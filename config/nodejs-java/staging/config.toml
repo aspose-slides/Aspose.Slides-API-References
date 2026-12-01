@@ -4,5 +4,6 @@ baseURL = "https://reference2.aspose.com/slides/nodejs-java"
 name = "Stage"
 URL = "s3://reference2.aspose.com/?prefix=slides/nodejs-java/&region=us-west-2"
 
-
-
+# Publish /llms.txt (api-theme llms output).
+[outputs]
+  home = ["html", "markdown", "llms"]
