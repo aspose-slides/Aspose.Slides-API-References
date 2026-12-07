@@ -2,6 +2,10 @@
 title: Aspose.Slides 产品系列
 additionalTitle: Aspose API 参考
 type: docs
+layout: family
+family: slides
+family_platform_first: true
+family_translated: [net]
 weight: 10
 url: /zh/
 keywords: "Aspose.Slides for .NET, Aspose Slides, Aspose PowerPoint, Aspose PPT, Aspose API Reference."

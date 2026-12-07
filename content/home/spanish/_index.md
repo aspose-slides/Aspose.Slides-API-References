@@ -2,6 +2,10 @@
 title: Familia de productos Aspose.Slides
 additionalTitle: Referencias de la API de Aspose
 type: docs
+layout: family
+family: slides
+family_platform_first: true
+family_translated: [net]
 weight: 10
 url: /es/
 keywords: "Aspose.Slides for .NET, Aspose Slides, Aspose PowerPoint, Aspose PPT, Aspose API Reference."
