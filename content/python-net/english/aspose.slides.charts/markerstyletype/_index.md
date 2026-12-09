@@ -17,7 +17,7 @@ The MarkerStyleType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
+| NOT_DEFINED | Not Defined marker style type. |
 | CIRCLE | Specifies a circle shall be drawn at each data point. |
 | DASH | Specifies a dash shall be drawn at each data point. |
 | DIAMOND | Specifies a diamond shall be drawn at each data point. |

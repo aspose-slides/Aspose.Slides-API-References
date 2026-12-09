@@ -17,15 +17,15 @@ The MotionPathPointsType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NONE |  |
-| AUTO |  |
-| CORNER |  |
-| STRAIGHT |  |
-| SMOOTH |  |
-| CURVE_AUTO |  |
-| CURVE_CORNER |  |
-| CURVE_STRAIGHT |  |
-| CURVE_SMOOTH |  |
+| NONE | None motion path point type. |
+| AUTO | Auto motion path point type. |
+| CORNER | Corner motion path point type. |
+| STRAIGHT | Straight motion path point type. |
+| SMOOTH | Smooth motion path point type. |
+| CURVE_AUTO | Curve Auto motion path point type. |
+| CURVE_CORNER | Curve Corner motion path point type. |
+| CURVE_STRAIGHT | Curve Straight motion path point type. |
+| CURVE_SMOOTH | Curve Smooth motion path point type. |
 
 
 ### See Also

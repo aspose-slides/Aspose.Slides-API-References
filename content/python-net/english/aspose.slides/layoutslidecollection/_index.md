@@ -20,13 +20,13 @@ Returns the layout slide by index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/layoutslidecollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/layoutslidecollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 
 | Method | Description |
 | :- | :- |
-| [`get_by_type(self, type)`](/slides/python-net/aspose.slides/layoutslidecollection/get_by_type/#slidelayouttype) | Returns the first layout slide of specified type.<br/>            A type of layout slide to find.[`LayoutSlide`](/slides/python-net/aspose.slides/layoutslide) with specified type or None if no layouts found. |
+| [`get_by_type(self, type)`](/slides/python-net/aspose.slides/layoutslidecollection/get_by_type/#slidelayouttype) | Returns the first layout slide of specified type. |
 | [`remove(self, value)`](/slides/python-net/aspose.slides/layoutslidecollection/remove/#ilayoutslide) | Removes a layout from the collection. |
 | [`remove_unused(self)`](/slides/python-net/aspose.slides/layoutslidecollection/remove_unused/#) | Removes unused layout slides (layout slides whose HasDependingSlides is false). |
 

@@ -17,9 +17,9 @@ The ColorSpace type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| RGB |  |
-| HSL |  |
+| NOT_DEFINED | Not Defined color space. |
+| RGB | RGB color space. |
+| HSL | HSL color space. |
 
 
 ### See Also

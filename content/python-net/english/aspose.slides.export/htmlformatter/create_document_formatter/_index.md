@@ -13,7 +13,7 @@ Creates and returns HTML formatter for a simple document view which consists of 
 
 ### Returns
 
-
+The created document formatter.
 
 
 

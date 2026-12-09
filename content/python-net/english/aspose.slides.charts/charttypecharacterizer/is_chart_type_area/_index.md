@@ -18,6 +18,11 @@ Return true if chartType is one of Area subtypes.
             [`ChartType.STACKED_AREA_3D`](/slides/python-net/aspose.slides.charts/charttype/STACKED_AREA_3D),
             [`ChartType.AREA_3D`](/slides/python-net/aspose.slides.charts/charttype/AREA_3D).
 
+### Returns
+
+**True** if the condition is met; otherwise, **False**.
+
+
 
 ```python
 @staticmethod
@@ -28,7 +33,7 @@ def is_chart_type_area(chart_type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) |  |
+| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) | The chart type. |
 
 
 

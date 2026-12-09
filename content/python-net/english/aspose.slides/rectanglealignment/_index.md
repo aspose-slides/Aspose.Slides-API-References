@@ -17,16 +17,16 @@ The RectangleAlignment type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| TOP_LEFT |  |
-| TOP |  |
-| TOP_RIGHT |  |
-| LEFT |  |
-| CENTER |  |
-| RIGHT |  |
-| BOTTOM_LEFT |  |
-| BOTTOM |  |
-| BOTTOM_RIGHT |  |
+| NOT_DEFINED | Not Defined rectangle alignment. |
+| TOP_LEFT | Top Left rectangle alignment. |
+| TOP | Top rectangle alignment. |
+| TOP_RIGHT | Top Right rectangle alignment. |
+| LEFT | Left rectangle alignment. |
+| CENTER | Center rectangle alignment. |
+| RIGHT | Right rectangle alignment. |
+| BOTTOM_LEFT | Bottom Left rectangle alignment. |
+| BOTTOM | Bottom rectangle alignment. |
+| BOTTOM_RIGHT | Bottom Right rectangle alignment. |
 
 
 ### See Also

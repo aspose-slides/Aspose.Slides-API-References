@@ -20,7 +20,7 @@ Returns the row at the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/rowcollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/rowcollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

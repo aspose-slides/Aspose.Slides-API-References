@@ -31,7 +31,7 @@ def __init__(self, str):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| str | **str** |  |
+| str | **str** | The str. |
 
 
 ## __init__(self, portion) {#portion}
@@ -46,7 +46,7 @@ def __init__(self, portion):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| portion | [`Portion`](/slides/python-net/aspose.slides/portion) |  |
+| portion | [`Portion`](/slides/python-net/aspose.slides/portion) | The portion. |
 
 
 

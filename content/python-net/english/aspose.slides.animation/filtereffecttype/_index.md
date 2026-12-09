@@ -17,25 +17,25 @@ The FilterEffectType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NONE |  |
-| BARN |  |
-| BLINDS |  |
-| BOX |  |
-| CHECKERBOARD |  |
-| CIRCLE |  |
-| DIAMOND |  |
-| DISSOLVE |  |
-| FADE |  |
-| IMAGE |  |
-| PIXELATE |  |
-| PLUS |  |
-| RANDOM_BAR |  |
-| SLIDE |  |
-| STRETCH |  |
-| STRIPS |  |
-| WEDGE |  |
-| WHEEL |  |
-| WIPE |  |
+| NONE | None filter effect type. |
+| BARN | Barn filter effect type. |
+| BLINDS | Blinds filter effect type. |
+| BOX | Box filter effect type. |
+| CHECKERBOARD | Checkerboard filter effect type. |
+| CIRCLE | Circle filter effect type. |
+| DIAMOND | Diamond filter effect type. |
+| DISSOLVE | Dissolve filter effect type. |
+| FADE | Fade filter effect type. |
+| IMAGE | Image filter effect type. |
+| PIXELATE | Pixelate filter effect type. |
+| PLUS | Plus filter effect type. |
+| RANDOM_BAR | Random Bar filter effect type. |
+| SLIDE | Slide filter effect type. |
+| STRETCH | Stretch filter effect type. |
+| STRIPS | Strips filter effect type. |
+| WEDGE | Wedge filter effect type. |
+| WHEEL | Wheel filter effect type. |
+| WIPE | Wipe filter effect type. |
 
 
 ### See Also

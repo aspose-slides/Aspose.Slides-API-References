@@ -13,7 +13,7 @@ Creates and returns HTML formatter for custom callback-driven html generation.
 
 ### Returns
 
-
+The created custom formatter.
 
 
 

@@ -17,12 +17,12 @@ The FontAlignment type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| DEFAULT |  |
-| AUTOMATIC |  |
-| TOP |  |
-| CENTER |  |
-| BOTTOM |  |
-| BASELINE |  |
+| DEFAULT | Default font alignment. |
+| AUTOMATIC | Automatic font alignment. |
+| TOP | Top font alignment. |
+| CENTER | Center font alignment. |
+| BOTTOM | Bottom font alignment. |
+| BASELINE | Baseline font alignment. |
 
 
 ### See Also

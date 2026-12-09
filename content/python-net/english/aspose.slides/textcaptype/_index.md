@@ -17,10 +17,10 @@ The TextCapType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| NONE |  |
-| SMALL |  |
-| ALL |  |
+| NOT_DEFINED | Not Defined text cap type. |
+| NONE | None text cap type. |
+| SMALL | Small text cap type. |
+| ALL | All text cap type. |
 
 
 ### See Also

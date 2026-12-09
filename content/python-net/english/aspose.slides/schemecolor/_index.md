@@ -18,23 +18,23 @@ The SchemeColor type exposes the following members:
 | Field | Description |
 | :- | :- |
 | NOT_DEFINED | Color scheme is not defined. |
-| BACKGROUND1 |  |
-| TEXT1 |  |
-| BACKGROUND2 |  |
-| TEXT2 |  |
-| ACCENT1 |  |
-| ACCENT2 |  |
-| ACCENT3 |  |
-| ACCENT4 |  |
-| ACCENT5 |  |
-| ACCENT6 |  |
-| HYPERLINK |  |
-| FOLLOWED_HYPERLINK |  |
-| STYLE_COLOR |  |
-| DARK1 |  |
-| LIGHT1 |  |
-| DARK2 |  |
-| LIGHT2 |  |
+| BACKGROUND1 | Background 1 scheme color. |
+| TEXT1 | Text 1 scheme color. |
+| BACKGROUND2 | Background 2 scheme color. |
+| TEXT2 | Text 2 scheme color. |
+| ACCENT1 | Accent 1 scheme color. |
+| ACCENT2 | Accent 2 scheme color. |
+| ACCENT3 | Accent 3 scheme color. |
+| ACCENT4 | Accent 4 scheme color. |
+| ACCENT5 | Accent 5 scheme color. |
+| ACCENT6 | Accent 6 scheme color. |
+| HYPERLINK | Hyperlink scheme color. |
+| FOLLOWED_HYPERLINK | Followed Hyperlink scheme color. |
+| STYLE_COLOR | Style Color scheme. |
+| DARK1 | Dark 1 scheme color. |
+| LIGHT1 | Light 1 scheme color. |
+| DARK2 | Dark 2 scheme color. |
+| LIGHT2 | Light 2 scheme color. |
 
 
 ### See Also

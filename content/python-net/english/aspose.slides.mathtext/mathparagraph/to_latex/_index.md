@@ -11,6 +11,11 @@ weight: 90
 ## to_latex(self) {#}
 Gets mathematical equation in LaTeX format
 
+### Returns
+
+The string value.
+
+
 
 ```python
 def to_latex(self):

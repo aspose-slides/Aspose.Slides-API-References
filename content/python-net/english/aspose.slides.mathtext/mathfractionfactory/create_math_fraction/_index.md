@@ -13,7 +13,7 @@ Creates a math fraction
 
 ### Returns
 
-
+The created math fraction.
 
 
 
@@ -34,7 +34,7 @@ Creates a math fraction
 
 ### Returns
 
-
+The created math fraction.
 
 
 

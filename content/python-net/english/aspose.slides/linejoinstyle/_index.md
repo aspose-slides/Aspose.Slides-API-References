@@ -17,10 +17,10 @@ The LineJoinStyle type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| ROUND |  |
-| BEVEL |  |
-| MITER |  |
+| NOT_DEFINED | Not Defined line join style. |
+| ROUND | Round line join style. |
+| BEVEL | Bevel line join style. |
+| MITER | Miter line join style. |
 
 
 ### See Also

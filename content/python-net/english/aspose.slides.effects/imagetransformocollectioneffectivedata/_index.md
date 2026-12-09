@@ -25,7 +25,7 @@ Returns element by index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.effects/imagetransformocollectioneffectivedata/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.effects/imagetransformocollectioneffectivedata/__getitem__/) | The zero-based index. |
 
 
 ### Remarks

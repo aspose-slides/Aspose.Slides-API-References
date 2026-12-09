@@ -14,6 +14,11 @@ Return true if chartType is one of Doughnut subtypes.
             [`ChartType.DOUGHNUT`](/slides/python-net/aspose.slides.charts/charttype/DOUGHNUT),
             [`ChartType.EXPLODED_DOUGHNUT`](/slides/python-net/aspose.slides.charts/charttype/EXPLODED_DOUGHNUT).
 
+### Returns
+
+**True** if the condition is met; otherwise, **False**.
+
+
 
 ```python
 @staticmethod
@@ -24,7 +29,7 @@ def is_chart_type_doughnut(chart_type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) |  |
+| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) | The chart type. |
 
 
 

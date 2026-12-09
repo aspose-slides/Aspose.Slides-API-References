@@ -13,7 +13,7 @@ Returns an automatic color of series based on series index and chart style. This
 
 ### Returns
 
-
+The automatic series color.
 
 
 

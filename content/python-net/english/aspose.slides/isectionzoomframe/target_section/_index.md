@@ -9,7 +9,7 @@ weight: 420
 
 
 ## target_section property
-Gets or sets the section object that the Section Zoom object is linked to.
+Gets or sets the section object that the Section Zoom object links to.
             Read/write [`ISection`](/slides/python-net/aspose.slides/isection).
 
 ### Definition:

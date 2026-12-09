@@ -18,6 +18,11 @@ Return true if chartType is one of Pie subtypes.
             [`ChartType.PIE_3D`](/slides/python-net/aspose.slides.charts/charttype/PIE_3D),
             [`ChartType.PIE_OF_PIE`](/slides/python-net/aspose.slides.charts/charttype/PIE_OF_PIE).
 
+### Returns
+
+**True** if the condition is met; otherwise, **False**.
+
+
 
 ```python
 @staticmethod
@@ -28,7 +33,7 @@ def is_chart_type_pie(chart_type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) |  |
+| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) | The chart type. |
 
 
 

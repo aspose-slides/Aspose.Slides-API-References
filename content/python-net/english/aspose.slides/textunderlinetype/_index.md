@@ -17,25 +17,25 @@ The TextUnderlineType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| NONE |  |
-| WORDS |  |
-| SINGLE |  |
-| DOUBLE |  |
-| HEAVY |  |
-| DOTTED |  |
-| HEAVY_DOTTED |  |
-| DASHED |  |
-| HEAVY_DASHED |  |
-| LONG_DASHED |  |
-| HEAVY_LONG_DASHED |  |
-| DOT_DASH |  |
-| HEAVY_DOT_DASH |  |
-| DOT_DOT_DASH |  |
-| HEAVY_DOT_DOT_DASH |  |
-| WAVY |  |
-| HEAVY_WAVY |  |
-| DOUBLE_WAVY |  |
+| NOT_DEFINED | Not Defined underline style. |
+| NONE | None underline style. |
+| WORDS | Words underline style. |
+| SINGLE | Single underline style. |
+| DOUBLE | Double underline style. |
+| HEAVY | Heavy underline style. |
+| DOTTED | Dotted underline style. |
+| HEAVY_DOTTED | Heavy Dotted underline style. |
+| DASHED | Dashed underline style. |
+| HEAVY_DASHED | Heavy Dashed underline style. |
+| LONG_DASHED | Long Dashed underline style. |
+| HEAVY_LONG_DASHED | Heavy Long Dashed underline style. |
+| DOT_DASH | Dot Dash underline style. |
+| HEAVY_DOT_DASH | Heavy Dot Dash underline style. |
+| DOT_DOT_DASH | Dot Dot Dash underline style. |
+| HEAVY_DOT_DOT_DASH | Heavy Dot Dot Dash underline style. |
+| WAVY | Wavy underline style. |
+| HEAVY_WAVY | Heavy Wavy underline style. |
+| DOUBLE_WAVY | Double Wavy underline style. |
 
 
 ### See Also

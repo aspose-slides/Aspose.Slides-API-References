@@ -19,7 +19,7 @@ Returns the gradient stop by index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/igradientstopcollectioneffectivedata/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/igradientstopcollectioneffectivedata/__getitem__/) | The zero-based index. |
 
 
 ### See Also

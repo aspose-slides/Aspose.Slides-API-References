@@ -11,6 +11,11 @@ weight: 30
 ## create_memory_stream_wrapper(self) {#}
 Creates MemoryStream wrapper.
 
+### Returns
+
+The created memory stream wrapper.
+
+
 
 ```python
 def create_memory_stream_wrapper(self):
@@ -22,6 +27,11 @@ def create_memory_stream_wrapper(self):
 ## create_memory_stream_wrapper(self, buffer) {#bytes}
 Creates MemoryStream wrapper based on the specified byte array.
 
+### Returns
+
+The created memory stream wrapper.
+
+
 
 ```python
 def create_memory_stream_wrapper(self, buffer):
@@ -31,7 +41,7 @@ def create_memory_stream_wrapper(self, buffer):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| buffer | **bytes** |  |
+| buffer | **bytes** | The buffer. |
 
 
 

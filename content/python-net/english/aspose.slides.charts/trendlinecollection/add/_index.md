@@ -11,6 +11,11 @@ weight: 10
 ## add(self, trendline_type) {#trendlinetype}
 Adds the new Trendline at the end of a collection and return it.
 
+### Returns
+
+The trendline.
+
+
 
 ```python
 def add(self, trendline_type):
@@ -20,7 +25,7 @@ def add(self, trendline_type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| trendline_type | [`TrendlineType`](/slides/python-net/aspose.slides.charts/trendlinetype) |  |
+| trendline_type | [`TrendlineType`](/slides/python-net/aspose.slides.charts/trendlinetype) | The trendline type. |
 
 
 

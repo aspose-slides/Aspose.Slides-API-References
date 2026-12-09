@@ -11,6 +11,11 @@ weight: 40
 ## insert(self, index, type) {#int-charttype}
 Creates new chart series and inserts it into the collection.
 
+### Returns
+
+The chart series.
+
+
 
 ```python
 def insert(self, index, type):
@@ -20,8 +25,8 @@ def insert(self, index, type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| index | **int** |  |
-| type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) |  |
+| index | **int** | The zero-based index. |
+| type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) | The type. |
 
 
 

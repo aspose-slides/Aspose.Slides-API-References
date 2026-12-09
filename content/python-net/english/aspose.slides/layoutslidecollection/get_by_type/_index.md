@@ -10,7 +10,11 @@ weight: 10
 
 ## get_by_type(self, type) {#slidelayouttype}
 Returns the first layout slide of specified type.
-            A type of layout slide to find.[`LayoutSlide`](/slides/python-net/aspose.slides/layoutslide) with specified type or None if no layouts found.
+
+### Returns
+
+[`LayoutSlide`](/slides/python-net/aspose.slides/layoutslide) with specified type or None if no layouts found.
+
 
 
 ```python
@@ -21,7 +25,7 @@ def get_by_type(self, type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| type | [`SlideLayoutType`](/slides/python-net/aspose.slides/slidelayouttype) |  |
+| type | [`SlideLayoutType`](/slides/python-net/aspose.slides/slidelayouttype) | A type of layout slide to find. |
 
 
 

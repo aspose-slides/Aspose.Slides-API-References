@@ -17,9 +17,9 @@ The FontCollectionIndex type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NONE |  |
-| MINOR |  |
-| MAJOR |  |
+| NONE | None font collection index. |
+| MINOR | Minor font collection index. |
+| MAJOR | Major font collection index. |
 
 
 ### See Also

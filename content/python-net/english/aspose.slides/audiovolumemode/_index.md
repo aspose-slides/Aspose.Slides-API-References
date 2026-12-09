@@ -17,7 +17,7 @@ The AudioVolumeMode type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| MIXED |  |
+| MIXED | Mixed audio volume mode. |
 | MUTE | Zero sound volume. |
 | LOW | Low sound volume. |
 | MEDIUM | Medium sound volume. |

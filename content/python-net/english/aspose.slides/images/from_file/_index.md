@@ -11,6 +11,11 @@ weight: 10
 ## from_file(filename) {#str}
 Create an image from the file .
 
+### Returns
+
+The image.
+
+
 
 ```python
 @staticmethod
@@ -21,11 +26,16 @@ def from_file(filename):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| filename | **str** |  |
+| filename | **str** | The file name. |
 
 
 ## from_file(filename, use_embedded_color_management) {#str-bool}
 Create an image from the file
+
+### Returns
+
+The image.
+
 
 
 ```python
@@ -37,8 +47,8 @@ def from_file(filename, use_embedded_color_management):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| filename | **str** |  |
-| use_embedded_color_management | **bool** |  |
+| filename | **str** | The file name. |
+| use_embedded_color_management | **bool** | A value indicating whether the use embedded color management flag is set. |
 
 
 

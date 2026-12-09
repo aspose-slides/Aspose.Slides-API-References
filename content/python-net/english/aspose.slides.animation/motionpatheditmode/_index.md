@@ -17,9 +17,9 @@ The MotionPathEditMode type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| RELATIVE |  |
-| FIXED |  |
+| NOT_DEFINED | Not Defined motion path edit mode. |
+| RELATIVE | Relative motion path edit mode. |
+| FIXED | Fixed motion path edit mode. |
 
 
 ### See Also

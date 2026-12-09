@@ -17,8 +17,8 @@ The TransitionInOutDirectionType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| IN |  |
-| OUT |  |
+| IN | In transition out direction type. |
+| OUT | Out transition in direction type. |
 
 
 ### See Also

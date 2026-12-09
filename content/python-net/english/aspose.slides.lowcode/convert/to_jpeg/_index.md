@@ -30,7 +30,7 @@ def to_jpeg(pres, output_file_name):
 
 | Exception | Description |
 | :- | :- |
-| **RuntimeError(Proxy error(ArgumentException))** |  |
+| **RuntimeError(Proxy error(ArgumentException))** | Thrown when the argument is invalid. |
 
 
 ## to_jpeg(pres, output_file_name, image_size) {#presentation-str-asposeslidessize}
@@ -56,13 +56,13 @@ def to_jpeg(pres, output_file_name, image_size):
 
 | Exception | Description |
 | :- | :- |
-| **RuntimeError(Proxy error(ArgumentException))** |  |
+| **RuntimeError(Proxy error(ArgumentException))** | Thrown when the argument is invalid. |
 
 
 ## to_jpeg(pres, output_file_name, scale, options) {#presentation-str-float-asposeslidesexportirenderingoptions}
 Converts the input presentation to a set of JPEG format images.  
-            If the output file name is given as "myPath/myFilename.jpeg", 
-            the result will be saved as a set of "myPath/myFilename_N.jpeg" files, where N is a slide number.
+             If the output file name is given as "myPath/myFilename.jpeg", 
+             the result will be saved as a set of "myPath/myFilename_N.jpeg" files, where N is a slide number.
 
 
 ```python
@@ -83,7 +83,7 @@ def to_jpeg(pres, output_file_name, scale, options):
 
 | Exception | Description |
 | :- | :- |
-| **RuntimeError(Proxy error(ArgumentException))** |  |
+| **RuntimeError(Proxy error(ArgumentException))** | Thrown when the argument is invalid. |
 
 
 

@@ -17,10 +17,10 @@ The LineArrowheadLength type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| SHORT |  |
-| MEDIUM |  |
-| LONG |  |
+| NOT_DEFINED | Not Defined line arrowhead length. |
+| SHORT | Short line arrowhead length. |
+| MEDIUM | Medium line arrowhead length. |
+| LONG | Long line arrowhead length. |
 
 
 ### See Also

@@ -20,7 +20,7 @@ Returns or sets the operation at the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/icoloroperationcollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/icoloroperationcollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

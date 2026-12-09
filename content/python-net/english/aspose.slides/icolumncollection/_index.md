@@ -20,7 +20,7 @@ Returns the column at the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/icolumncollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/icolumncollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

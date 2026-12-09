@@ -12,6 +12,11 @@ weight: 20
 Get all IHyperlinkContainer subobjects that contain not None HyperlinkClick.
             With given IHyperlinkContainer object you can manage its hyperlink (read, update or remove). See IHyperlinkContainer interface.
 
+### Returns
+
+The collection of items.
+
+
 
 ```python
 def get_hyperlink_clicks(self):

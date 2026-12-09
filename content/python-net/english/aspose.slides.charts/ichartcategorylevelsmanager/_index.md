@@ -19,7 +19,7 @@ Returns IChartDataCell object for defined level.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.charts/ichartcategorylevelsmanager/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.charts/ichartcategorylevelsmanager/__getitem__/) | The level. |
 
 ## Methods
 

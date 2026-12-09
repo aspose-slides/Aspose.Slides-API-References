@@ -17,7 +17,7 @@ The AudioPlayModePreset type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| MIXED |  |
+| MIXED | Mixed audio play mode. |
 | AUTO | Play automatically. |
 | ON_CLICK | Play only when the icon is clicked on. |
 | ALL_SLIDES | Play on all slides. <br/>            Please use [`IAudioFrame.play_across_slides`](/slides/python-net/aspose.slides/iaudioframe/play_across_slides) property instead.<br/>            This element is out of date since PowerPoint 2013. |

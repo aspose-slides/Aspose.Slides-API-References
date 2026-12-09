@@ -17,9 +17,9 @@ The BehaviorAccumulateType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| ALWAYS |  |
-| NONE |  |
+| NOT_DEFINED | Not Defined behavior accumulate type. |
+| ALWAYS | Always behavior accumulate type. |
+| NONE | None behavior accumulate type. |
 
 
 ### See Also

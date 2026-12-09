@@ -17,10 +17,10 @@ The TextVerticalOverflowType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| OVERFLOW |  |
-| ELLIPSIS |  |
-| CLIP |  |
+| NOT_DEFINED | Not Defined text vertical overflow type. |
+| OVERFLOW | Overflow text vertical type. |
+| ELLIPSIS | Ellipsis text vertical overflow type. |
+| CLIP | Clip text vertical overflow type. |
 
 
 ### See Also

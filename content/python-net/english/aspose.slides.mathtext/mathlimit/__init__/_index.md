@@ -20,8 +20,8 @@ def __init__(self, base_arg, limit):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| base_arg | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) |  |
-| limit | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) |  |
+| base_arg | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | The base argument. |
+| limit | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | The limit. |
 
 
 ## __init__(self, base_arg, limit, upper_limit) {#imathelement-imathelement-bool}
@@ -36,9 +36,9 @@ def __init__(self, base_arg, limit, upper_limit):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| base_arg | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) |  |
-| limit | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) |  |
-| upper_limit | **bool** |  |
+| base_arg | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | The base argument. |
+| limit | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | The limit. |
+| upper_limit | **bool** | A value indicating whether the upper limit flag is set. |
 
 
 

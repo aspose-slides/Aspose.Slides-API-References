@@ -17,10 +17,10 @@ The PropertyCalcModeType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| DISCRETE |  |
-| LINEAR |  |
-| FORMULA |  |
+| NOT_DEFINED | Not Defined property calc mode type. |
+| DISCRETE | Discrete property calc mode type. |
+| LINEAR | Linear property calc mode type. |
+| FORMULA | Formula property calc mode type. |
 
 
 ### See Also

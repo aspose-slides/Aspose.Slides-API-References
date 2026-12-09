@@ -16,6 +16,11 @@ Return true if chartType is one of Stock subtypes.
             [`ChartType.VOLUME_HIGH_LOW_CLOSE`](/slides/python-net/aspose.slides.charts/charttype/VOLUME_HIGH_LOW_CLOSE),
             [`ChartType.VOLUME_OPEN_HIGH_LOW_CLOSE`](/slides/python-net/aspose.slides.charts/charttype/VOLUME_OPEN_HIGH_LOW_CLOSE).
 
+### Returns
+
+**True** if the condition is met; otherwise, **False**.
+
+
 
 ```python
 @staticmethod
@@ -26,7 +31,7 @@ def is_chart_type_stock(chart_type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) |  |
+| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) | The chart type. |
 
 
 

@@ -13,7 +13,7 @@ Get the frame for the current time position previously set with the **Aspose.Sli
 
 ### Returns
 
-
+The frame.
 
 
 

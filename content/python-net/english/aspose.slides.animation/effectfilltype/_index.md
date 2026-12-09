@@ -17,11 +17,11 @@ The EffectFillType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| REMOVE |  |
-| FREEZE |  |
-| HOLD |  |
-| TRANSITION |  |
+| NOT_DEFINED | Not Defined effect fill type. |
+| REMOVE | Remove effect fill type. |
+| FREEZE | Freeze effect fill type. |
+| HOLD | Hold effect fill type. |
+| TRANSITION | Transition effect fill type. |
 
 
 ### See Also

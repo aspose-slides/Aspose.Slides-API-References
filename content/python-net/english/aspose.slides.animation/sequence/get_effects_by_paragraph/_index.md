@@ -11,6 +11,11 @@ weight: 40
 ## get_effects_by_paragraph(self, paragraph) {#iparagraph}
 Returns array of effects for the specified paragraph.
 
+### Returns
+
+An array of effect items.
+
+
 
 ```python
 def get_effects_by_paragraph(self, paragraph):
@@ -20,7 +25,7 @@ def get_effects_by_paragraph(self, paragraph):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| paragraph | [`IParagraph`](/slides/python-net/aspose.slides/iparagraph) |  |
+| paragraph | [`IParagraph`](/slides/python-net/aspose.slides/iparagraph) | The paragraph. |
 
 
 

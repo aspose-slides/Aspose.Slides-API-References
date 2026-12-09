@@ -17,11 +17,11 @@ The TransitionCornerAndCenterDirectionType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| LEFT_DOWN |  |
-| LEFT_UP |  |
-| RIGHT_DOWN |  |
-| RIGHT_UP |  |
-| CENTER |  |
+| LEFT_DOWN | Left Down transition corner and center direction type. |
+| LEFT_UP | Left Up transition corner and center direction type. |
+| RIGHT_DOWN | Right Down transition corner and center direction type. |
+| RIGHT_UP | Right Up transition corner and center direction type. |
+| CENTER | Center transition corner and direction type. |
 
 
 ### See Also

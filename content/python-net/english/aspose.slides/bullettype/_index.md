@@ -17,8 +17,8 @@ The BulletType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| NONE |  |
+| NOT_DEFINED | Not Defined bullet type. |
+| NONE | None bullet type. |
 | SYMBOL | Sysmbol bullets. |
 | NUMBERED | Numbered bullets. |
 | PICTURE | Picture bullets. |

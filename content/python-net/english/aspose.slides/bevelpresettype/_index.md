@@ -17,19 +17,19 @@ The BevelPresetType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| ANGLE |  |
-| ART_DECO |  |
-| CIRCLE |  |
-| CONVEX |  |
-| COOL_SLANT |  |
-| CROSS |  |
-| DIVOT |  |
-| HARD_EDGE |  |
-| RELAXED_INSET |  |
-| RIBLET |  |
-| SLOPE |  |
-| SOFT_ROUND |  |
+| NOT_DEFINED | Not Defined bevel preset. |
+| ANGLE | Angle bevel preset. |
+| ART_DECO | Art Deco bevel preset. |
+| CIRCLE | Circle bevel preset. |
+| CONVEX | Convex bevel preset. |
+| COOL_SLANT | Cool Slant bevel preset. |
+| CROSS | Cross bevel preset. |
+| DIVOT | Divot bevel preset. |
+| HARD_EDGE | Hard Edge bevel preset. |
+| RELAXED_INSET | Relaxed Inset bevel preset. |
+| RIBLET | Riblet bevel preset. |
+| SLOPE | Slope bevel preset. |
+| SOFT_ROUND | Soft Round bevel preset. |
 
 
 ### See Also

@@ -11,6 +11,11 @@ weight: 40
 ## get_image(self) {#}
 Returns a Thumbnail Image object (20% of real size).
 
+### Returns
+
+The image.
+
+
 
 ```python
 def get_image(self):

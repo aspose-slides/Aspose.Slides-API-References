@@ -29,7 +29,7 @@ Returns the series data point by index (its serial number in this collection).
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.charts/ichartdatapointcollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.charts/ichartdatapointcollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

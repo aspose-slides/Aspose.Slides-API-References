@@ -17,13 +17,13 @@ The LineArrowheadStyle type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| NONE |  |
-| TRIANGLE |  |
-| STEALTH |  |
-| DIAMOND |  |
-| OVAL |  |
-| OPEN |  |
+| NOT_DEFINED | Not Defined line end style. |
+| NONE | None line end style. |
+| TRIANGLE | Triangle line end style. |
+| STEALTH | Stealth line end style. |
+| DIAMOND | Diamond line end style. |
+| OVAL | Oval line end style. |
+| OPEN | Open line end style. |
 
 
 ### See Also

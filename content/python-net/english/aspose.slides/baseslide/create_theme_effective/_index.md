@@ -11,6 +11,11 @@ weight: 10
 ## create_theme_effective(self) {#}
 Returns an effective theme for this slide.
 
+### Returns
+
+The created theme effective.
+
+
 
 ```python
 def create_theme_effective(self):

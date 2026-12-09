@@ -11,6 +11,11 @@ weight: 20
 ## create_theme_effective(self) {#}
 Returns the theme object.
 
+### Returns
+
+The created theme effective.
+
+
 
 ```python
 def create_theme_effective(self):

@@ -20,7 +20,7 @@ Gets the element at the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/slidecollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/slidecollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 
@@ -34,7 +34,7 @@ Gets the element at the specified index.
 | [`insert_clone(self, index, source_slide, dest_layout)`](/slides/python-net/aspose.slides/slidecollection/insert_clone/#int-islide-ilayoutslide) | Inserts a copy of a specified slide to specified position of the collection. |
 | [`insert_clone(self, index, source_slide, dest_master, allow_clone_missing_layout)`](/slides/python-net/aspose.slides/slidecollection/insert_clone/#int-islide-imasterslide-bool) | Inserts a copy of a specified source slide to specified position of the collection.<br/>            Appropriate layout will be selected automatically from the specified <br/>            master (appropriate layout is the layout with the same Type or Name as <br/>            of layout of the source slide). If there is no appropriate layout then<br/>            layout of the source slide will be cloned (if allowCloneMissingLayout <br/>            is true) or PptxEditException will be thrown (if allowCloneMissingLayout<br/>            is false). |
 | [`to_array(self)`](/slides/python-net/aspose.slides/slidecollection/to_array/#) | Creates and returns an array with all slides in it. |
-| [`to_array(self, start_index, count)`](/slides/python-net/aspose.slides/slidecollection/to_array/#int-int) | Creates and returns an array with all slides from the specified range in it.<br/>            An index of a first slide to add.A number of slides to add. |
+| [`to_array(self, start_index, count)`](/slides/python-net/aspose.slides/slidecollection/to_array/#int-int) | Creates and returns an array with all slides from the specified range in it. |
 | [`reorder(self, index, slide)`](/slides/python-net/aspose.slides/slidecollection/reorder/#int-islide) | Moves slide from the collection to the specified position. |
 | [`reorder(self, index, slides)`](/slides/python-net/aspose.slides/slidecollection/reorder/#int-listislide) | Moves slides from the collection to the specified position.<br/>            Slides will be placed starting from index in order they appear in list. |
 | [`add_from_pdf(self, path)`](/slides/python-net/aspose.slides/slidecollection/add_from_pdf/#str) | Creates slides from the PDF document and adds them to the end of the collection. |

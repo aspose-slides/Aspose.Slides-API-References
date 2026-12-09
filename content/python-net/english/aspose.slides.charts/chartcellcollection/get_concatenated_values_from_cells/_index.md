@@ -11,6 +11,11 @@ weight: 30
 ## get_concatenated_values_from_cells(self) {#}
 Concatenation string from all cells string values.
 
+### Returns
+
+The concatenated values from cells.
+
+
 
 ```python
 def get_concatenated_values_from_cells(self):

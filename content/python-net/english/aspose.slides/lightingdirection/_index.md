@@ -17,15 +17,15 @@ The LightingDirection type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| TOP_LEFT |  |
-| TOP |  |
-| TOP_RIGHT |  |
-| RIGHT |  |
-| BOTTOM_RIGHT |  |
-| BOTTOM |  |
-| BOTTOM_LEFT |  |
-| LEFT |  |
+| NOT_DEFINED | Not Defined lighting direction. |
+| TOP_LEFT | Top Left lighting direction. |
+| TOP | Top lighting direction. |
+| TOP_RIGHT | Top Right lighting direction. |
+| RIGHT | Right lighting direction. |
+| BOTTOM_RIGHT | Bottom Right lighting direction. |
+| BOTTOM | Bottom lighting direction. |
+| BOTTOM_LEFT | Bottom Left lighting direction. |
+| LEFT | Left lighting direction. |
 
 
 ### See Also

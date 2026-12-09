@@ -11,6 +11,11 @@ weight: 10
 ## add(self, orientation, position) {#orientation-float}
 Adds the drawing guide at the end of the collection.
 
+### Returns
+
+The drawing guide.
+
+
 
 ```python
 def add(self, orientation, position):

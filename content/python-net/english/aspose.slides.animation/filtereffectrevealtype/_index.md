@@ -17,10 +17,10 @@ The FilterEffectRevealType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| NONE |  |
-| IN |  |
-| OUT |  |
+| NOT_DEFINED | Not Defined filter effect reveal type. |
+| NONE | None filter effect reveal type. |
+| IN | In filter effect reveal type. |
+| OUT | Out filter effect reveal type. |
 
 
 ### See Also

@@ -17,9 +17,9 @@ The EffectTriggerType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| AFTER_PREVIOUS |  |
-| ON_CLICK |  |
-| WITH_PREVIOUS |  |
+| AFTER_PREVIOUS | After Previous effect trigger type. |
+| ON_CLICK | On Click effect trigger type. |
+| WITH_PREVIOUS | With Previous effect trigger type. |
 
 
 ### See Also

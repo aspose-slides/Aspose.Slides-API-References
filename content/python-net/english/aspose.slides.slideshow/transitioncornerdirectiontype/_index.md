@@ -17,10 +17,10 @@ The TransitionCornerDirectionType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| LEFT_DOWN |  |
-| LEFT_UP |  |
-| RIGHT_DOWN |  |
-| RIGHT_UP |  |
+| LEFT_DOWN | Left Down transition corner direction type. |
+| LEFT_UP | Left Up transition corner direction type. |
+| RIGHT_DOWN | Right Down transition corner direction type. |
+| RIGHT_UP | Right Up transition corner direction type. |
 
 
 ### See Also

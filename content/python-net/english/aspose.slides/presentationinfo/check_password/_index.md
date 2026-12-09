@@ -35,8 +35,8 @@ When the password is None or empty, this method returns false.
 
 | Exception | Description |
 | :- | :- |
-| **RuntimeError(Proxy error(InvalidOperationException))** |  |
-| **RuntimeError(Proxy error(NotSupportedException))** |  |
+| **RuntimeError(Proxy error(InvalidOperationException))** | Thrown when the operation is not valid in the current state. |
+| **RuntimeError(Proxy error(NotSupportedException))** | Thrown when the operation is not supported. |
 
 
 

@@ -17,8 +17,8 @@ The PictureFillMode type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| TILE |  |
-| STRETCH |  |
+| TILE | Tile picture fill mode. |
+| STRETCH | Stretch picture fill mode. |
 
 
 ### See Also

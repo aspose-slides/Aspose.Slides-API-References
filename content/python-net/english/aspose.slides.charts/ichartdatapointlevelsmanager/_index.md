@@ -26,7 +26,7 @@ Returns IChartDataPointLevel object for defined level.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.charts/ichartdatapointlevelsmanager/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.charts/ichartdatapointlevelsmanager/__getitem__/) | The level. |
 
 
 ### See Also

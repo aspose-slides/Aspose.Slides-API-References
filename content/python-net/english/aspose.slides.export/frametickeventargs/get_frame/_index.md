@@ -11,6 +11,11 @@ weight: 10
 ## get_frame(self) {#}
 Get the current [`PresentationPlayer`](/slides/python-net/aspose.slides.export/presentationplayer) frame.
 
+### Returns
+
+The frame.
+
+
 
 ```python
 def get_frame(self):

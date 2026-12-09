@@ -27,7 +27,7 @@ Returns a cell by it's position.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/icellcollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/icellcollection/__getitem__/) | The zero-based index. |
 
 
 ### See Also

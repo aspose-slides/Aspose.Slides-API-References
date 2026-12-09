@@ -54,9 +54,9 @@ def __init__(self, source, target_frame, tooltip, history, stop_sounds_on_click,
 | source | [`Hyperlink`](/slides/python-net/aspose.slides/hyperlink) | Source hyperlink |
 | target_frame | **str** | Target frame |
 | tooltip | **str** | Tooltip text |
-| history | **bool** |  |
-| stop_sounds_on_click | **bool** |  |
-| highlight_click | **bool** |  |
+| history | **bool** | A value indicating whether the history flag is set. |
+| stop_sounds_on_click | **bool** | A value indicating whether the stop sounds on click flag is set. |
+| highlight_click | **bool** | A value indicating whether the highlight click flag is set. |
 
 
 

@@ -13,7 +13,7 @@ Slides should converted to a SVG format.
 
 ### Returns
 
-
+The result of the operation.
 
 
 

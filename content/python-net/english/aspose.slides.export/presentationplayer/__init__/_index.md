@@ -20,7 +20,7 @@ def __init__(self, generator, fps):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| generator | [`PresentationAnimationsGenerator`](/slides/python-net/aspose.slides.export/presentationanimationsgenerator) |  |
+| generator | [`PresentationAnimationsGenerator`](/slides/python-net/aspose.slides.export/presentationanimationsgenerator) | The generator. |
 | fps | **float** | Frames per second (FPS) |
 
 

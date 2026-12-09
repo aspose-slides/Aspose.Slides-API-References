@@ -65,8 +65,8 @@ def add_clone(self, source_slide, section):
 
 | Exception | Description |
 | :- | :- |
-| **RuntimeError(Proxy error(ArgumentNullException))** |  |
-| [`PptxEditException`](/slides/python-net/aspose.slides/pptxeditexception) |  |
+| **RuntimeError(Proxy error(ArgumentNullException))** | Thrown when the argument is **None**. |
+| [`PptxEditException`](/slides/python-net/aspose.slides/pptxeditexception) | Thrown when the presentation cannot be edited. |
 
 
 ## add_clone(self, source_slide, dest_layout) {#islide-ilayoutslide}

@@ -13,7 +13,7 @@ Reads a byte from the stream and advances the position within the stream by one 
 
 ### Returns
 
-
+The integer value.
 
 
 

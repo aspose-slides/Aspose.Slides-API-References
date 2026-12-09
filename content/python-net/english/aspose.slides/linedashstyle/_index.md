@@ -17,19 +17,19 @@ The LineDashStyle type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| SOLID |  |
-| DOT |  |
-| DASH |  |
-| LARGE_DASH |  |
-| DASH_DOT |  |
-| LARGE_DASH_DOT |  |
-| LARGE_DASH_DOT_DOT |  |
-| SYSTEM_DASH |  |
-| SYSTEM_DOT |  |
-| SYSTEM_DASH_DOT |  |
-| SYSTEM_DASH_DOT_DOT |  |
-| CUSTOM |  |
+| NOT_DEFINED | Not Defined line style. |
+| SOLID | Solid line style. |
+| DOT | Dot line style. |
+| DASH | Dash line style. |
+| LARGE_DASH | Large Dash line style. |
+| DASH_DOT | Dash Dot line style. |
+| LARGE_DASH_DOT | Large Dash Dot line style. |
+| LARGE_DASH_DOT_DOT | Large Dash Dot Dot line style. |
+| SYSTEM_DASH | System Dash line style. |
+| SYSTEM_DOT | System Dot line style. |
+| SYSTEM_DASH_DOT | System Dash Dot line style. |
+| SYSTEM_DASH_DOT_DOT | System Dash Dot Dot line style. |
+| CUSTOM | Custom line style. |
 
 
 ### See Also

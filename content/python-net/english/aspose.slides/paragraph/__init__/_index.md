@@ -31,7 +31,7 @@ def __init__(self, para):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| para | [`Paragraph`](/slides/python-net/aspose.slides/paragraph) |  |
+| para | [`Paragraph`](/slides/python-net/aspose.slides/paragraph) | The para. |
 
 
 

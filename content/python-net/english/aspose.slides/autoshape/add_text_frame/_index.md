@@ -12,6 +12,11 @@ weight: 20
 Adds a new TextFrame to a shape.
             If shape already has TextFrame then simply changes its text.
 
+### Returns
+
+The added text frame.
+
+
 
 ```python
 def add_text_frame(self, text):

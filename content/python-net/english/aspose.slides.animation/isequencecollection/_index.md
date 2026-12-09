@@ -25,7 +25,7 @@ Returns a sequense at the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.animation/isequencecollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.animation/isequencecollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

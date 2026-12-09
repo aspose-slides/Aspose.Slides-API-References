@@ -20,7 +20,7 @@ def remove(self, value):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| value | [`ITrendline`](/slides/python-net/aspose.slides.charts/itrendline) |  |
+| value | [`ITrendline`](/slides/python-net/aspose.slides.charts/itrendline) | The value. |
 
 
 

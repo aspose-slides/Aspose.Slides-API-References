@@ -25,7 +25,7 @@ Returns the sensitivity label by index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/sensitivitylabelcollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/sensitivitylabelcollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

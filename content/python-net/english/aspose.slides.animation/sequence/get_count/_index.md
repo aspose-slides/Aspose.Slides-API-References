@@ -11,6 +11,11 @@ weight: 30
 ## get_count(self, shape) {#ishape}
 Returns count of effects for the specified shape.
 
+### Returns
+
+The number of elements.
+
+
 
 ```python
 def get_count(self, shape):
@@ -20,7 +25,7 @@ def get_count(self, shape):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| shape | [`IShape`](/slides/python-net/aspose.slides/ishape) |  |
+| shape | [`IShape`](/slides/python-net/aspose.slides/ishape) | The shape. |
 
 
 

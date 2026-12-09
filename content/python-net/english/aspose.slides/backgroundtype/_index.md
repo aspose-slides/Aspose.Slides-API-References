@@ -17,9 +17,9 @@ The BackgroundType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| THEMED |  |
-| OWN_BACKGROUND |  |
+| NOT_DEFINED | Not Defined background type. |
+| THEMED | Themed background type. |
+| OWN_BACKGROUND | Own Background type. |
 
 
 ### See Also

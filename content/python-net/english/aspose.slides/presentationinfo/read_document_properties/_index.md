@@ -11,6 +11,11 @@ weight: 30
 ## read_document_properties(self) {#}
 Gets document properties of binded presentation.
 
+### Returns
+
+The document properties.
+
+
 
 ```python
 def read_document_properties(self):

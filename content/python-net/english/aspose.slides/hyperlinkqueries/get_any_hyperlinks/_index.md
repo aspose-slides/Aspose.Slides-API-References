@@ -12,6 +12,11 @@ weight: 10
 Get all IHyperlinkContainer subobjects that contain not None HyperlinkMouseOver.
             With given IHyperlinkContainer object you can manage its hyperlink (read, update or remove). See IHyperlinkContainer interface.
 
+### Returns
+
+The collection of items.
+
+
 
 ```python
 def get_any_hyperlinks(self):

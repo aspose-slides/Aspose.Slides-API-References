@@ -25,7 +25,7 @@ Returns a point at the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.animation/ipointcollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.animation/ipointcollection/__getitem__/) | The zero-based index. |
 
 
 ### See Also

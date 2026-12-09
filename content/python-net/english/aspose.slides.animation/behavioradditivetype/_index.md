@@ -17,12 +17,12 @@ The BehaviorAdditiveType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| NONE |  |
-| BASE |  |
-| SUM |  |
-| REPLACE |  |
-| MULTIPLY |  |
+| NOT_DEFINED | Not Defined behavior additive type. |
+| NONE | None behavior additive type. |
+| BASE | Base behavior additive type. |
+| SUM | Sum behavior additive type. |
+| REPLACE | Replace behavior additive type. |
+| MULTIPLY | Multiply behavior additive type. |
 
 
 ### See Also

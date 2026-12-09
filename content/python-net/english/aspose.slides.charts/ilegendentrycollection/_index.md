@@ -33,7 +33,7 @@ Gets properties of the legend entry corresponding to Chart.ChartData.Series[0].D
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.charts/ilegendentrycollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.charts/ilegendentrycollection/__getitem__/) | The zero-based index. |
 
 
 ### See Also

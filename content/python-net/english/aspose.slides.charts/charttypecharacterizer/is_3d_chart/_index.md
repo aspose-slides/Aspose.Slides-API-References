@@ -11,6 +11,11 @@ weight: 30
 ## is_3d_chart(chart_type) {#charttype}
 Return true if `chart_type` is one of 3D chart types.
 
+### Returns
+
+**True** if the condition is met; otherwise, **False**.
+
+
 
 ```python
 @staticmethod
@@ -21,7 +26,7 @@ def is_3d_chart(chart_type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) |  |
+| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) | The chart type. |
 
 
 

@@ -17,27 +17,27 @@ The TransitionType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NONE |  |
-| BLINDS |  |
-| CHECKER |  |
+| NONE | None transition. |
+| BLINDS | Blinds transition. |
+| CHECKER | Checker transition. |
 | CIRCLE | Relates to transition Shape (with option Circle) in PowerPoint 2010. |
-| COMB |  |
-| COVER |  |
-| CUT |  |
+| COMB | Comb transition. |
+| COVER | Cover transition. |
+| CUT | Cut transition. |
 | DIAMOND | Relates to transition Shape (with option Diamond) in PowerPoint 2010. |
-| DISSOLVE |  |
-| FADE |  |
-| NEWSFLASH |  |
+| DISSOLVE | Dissolve transition. |
+| FADE | Fade transition. |
+| NEWSFLASH | Newsflash transition. |
 | PLUS | Relates to transition Shape (with option Plus) in PowerPoint 2010. |
-| PULL |  |
-| PUSH |  |
-| RANDOM |  |
-| RANDOM_BAR |  |
+| PULL | Pull transition. |
+| PUSH | Push transition. |
+| RANDOM | Random transition. |
+| RANDOM_BAR | Random Bar transition. |
 | SPLIT | Equivalent to transition Wipe in PowerPoint 2010. |
-| STRIPS |  |
+| STRIPS | Strips transition. |
 | WEDGE | Relates to transition Clock (with option Wedge) in PowerPoint 2010. |
 | WHEEL | Relates to transition Clock (with option Clockwise) in PowerPoint 2010. |
-| WIPE |  |
+| WIPE | Wipe transition. |
 | ZOOM | Relates to transition Shape (with options In/Out) in PowerPoint 2010.<br/>            See also [`TransitionType.WARP`](/slides/python-net/aspose.slides.slideshow/transitiontype/WARP) that relates to transition Zoom in PowerPoint 2010. |
 | VORTEX | Available in PowerPoint 2010. |
 | SWITCH | Available in PowerPoint 2010. |

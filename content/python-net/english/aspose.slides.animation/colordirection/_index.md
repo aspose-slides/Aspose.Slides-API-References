@@ -17,9 +17,9 @@ The ColorDirection type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| CLOCKWISE |  |
-| COUNTER_CLOCKWISE |  |
+| NOT_DEFINED | Not Defined color direction. |
+| CLOCKWISE | Clockwise color direction. |
+| COUNTER_CLOCKWISE | Counter Clockwise color direction. |
 
 
 ### See Also

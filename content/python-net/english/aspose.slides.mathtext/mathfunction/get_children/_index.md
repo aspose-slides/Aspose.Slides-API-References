@@ -13,7 +13,7 @@ Get children elements
 
 ### Returns
 
-
+An array of math element items.
 
 
 

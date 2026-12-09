@@ -11,6 +11,11 @@ weight: 80
 ## get_children(self) {#}
 Get children elements
 
+### Returns
+
+An array of math element items.
+
+
 
 ```python
 def get_children(self):

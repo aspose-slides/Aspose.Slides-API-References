@@ -17,10 +17,10 @@ The TransitionSideDirectionType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| LEFT |  |
-| UP |  |
-| DOWN |  |
-| RIGHT |  |
+| LEFT | Left transition side direction type. |
+| UP | Up transition side direction type. |
+| DOWN | Down transition side direction type. |
+| RIGHT | Right transition side direction type. |
 
 
 ### See Also
