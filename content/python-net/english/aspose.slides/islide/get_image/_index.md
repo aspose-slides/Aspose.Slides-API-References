@@ -13,7 +13,7 @@ Returns a Thumbnail Image object (20% of real size).
 
 ### Returns
 
-Image object **aspose.slides.IImage**
+Image object **System.Drawing.Bitmap**
 
 
 
@@ -89,7 +89,7 @@ Returns an image object with custom scaling.
 
 ### Returns
 
-Image object **aspose.slides.IImage**
+Image object **System.Drawing.Bitmap**
 
 
 

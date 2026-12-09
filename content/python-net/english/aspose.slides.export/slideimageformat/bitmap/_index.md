@@ -13,7 +13,7 @@ Slides should be converted to a raster image.
 
 ### Returns
 
-
+The result of the operation.
 
 
 

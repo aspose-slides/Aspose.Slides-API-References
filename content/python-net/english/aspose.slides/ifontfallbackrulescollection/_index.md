@@ -14,13 +14,13 @@ Represents a collection of FontFallBack rules, defined by user
 The IFontFallBackRulesCollection type exposes the following members:
 
 Gets the rule at the specified index.
-            Read-only [`IFontFallBackRule`](/slides/python-net/aspose.slides/ifontfallbackrule).
+             Read-only [`IFontFallBackRule`](/slides/python-net/aspose.slides/ifontfallbackrule).
 
 ## Indexer
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/ifontfallbackrulescollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/ifontfallbackrulescollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

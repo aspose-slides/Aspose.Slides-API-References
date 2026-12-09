@@ -31,7 +31,7 @@ def join_portions_with_same_formatting(self, collection):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| collection | [`IShapeCollection`](/slides/python-net/aspose.slides/ishapecollection) |  |
+| collection | [`IShapeCollection`](/slides/python-net/aspose.slides/ishapecollection) | The collection. |
 
 
 

@@ -35,7 +35,7 @@ The EffectFormat type exposes the following members:
 
 | Method | Description |
 | :- | :- |
-| [`set_blur_effect(self, radius, grow)`](/slides/python-net/aspose.slides/effectformat/set_blur_effect/#float-bool) | Sets blur effect. |
+| [`set_blur_effect(self, radius, grow)`](/slides/python-net/aspose.slides/effectformat/set_blur_effect/#float-bool) | Sets the blur effect. The radius must be finite and non-negative.<br/>            The maximum radius is approximately 169,093.2 points (2,147,483,647 EMUs). |
 | [`enable_fill_overlay_effect(self)`](/slides/python-net/aspose.slides/effectformat/enable_fill_overlay_effect/#) | Enables fill overlay effect. |
 | [`enable_glow_effect(self)`](/slides/python-net/aspose.slides/effectformat/enable_glow_effect/#) | Enables glow effect. |
 | [`enable_inner_shadow_effect(self)`](/slides/python-net/aspose.slides/effectformat/enable_inner_shadow_effect/#) | Enables inner shadow effect. |

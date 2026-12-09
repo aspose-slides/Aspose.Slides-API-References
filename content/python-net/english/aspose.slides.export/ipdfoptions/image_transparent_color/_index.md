@@ -9,7 +9,8 @@ weight: 120
 
 
 ## image_transparent_color property
-Gets or sets the image transparent color.
+Gets or sets the RGB color assigned to fully transparent pixels
+            when [`IPdfOptions.apply_image_transparent`](/slides/python-net/aspose.slides.export/ipdfoptions/apply_image_transparent) is enabled.
 
 ### Definition:
 ```python

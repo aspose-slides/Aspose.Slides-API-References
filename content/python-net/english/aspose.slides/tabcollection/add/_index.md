@@ -45,8 +45,8 @@ def add(self, position, align):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| position | **float** |  |
-| align | [`TabAlignment`](/slides/python-net/aspose.slides/tabalignment) |  |
+| position | **float** | The position. |
+| align | [`TabAlignment`](/slides/python-net/aspose.slides/tabalignment) | The align. |
 
 
 

@@ -20,9 +20,9 @@ def read(self, buffer, offset, count):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| buffer | **bytes** |  |
-| offset | **int** |  |
-| count | **int** |  |
+| buffer | **bytes** | The buffer. |
+| offset | **int** | The offset. |
+| count | **int** | The number of elements. |
 
 
 

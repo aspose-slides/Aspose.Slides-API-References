@@ -17,10 +17,10 @@ The LineCapStyle type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| ROUND |  |
-| SQUARE |  |
-| FLAT |  |
+| NOT_DEFINED | Not Defined line cap style. |
+| ROUND | Round line cap style. |
+| SQUARE | Square line cap style. |
+| FLAT | Flat line cap style. |
 
 
 ### See Also

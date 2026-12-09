@@ -17,8 +17,8 @@ The TransitionLeftRightDirectionType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| LEFT |  |
-| RIGHT |  |
+| LEFT | Left transition right direction type. |
+| RIGHT | Right transition left direction type. |
 
 
 ### See Also

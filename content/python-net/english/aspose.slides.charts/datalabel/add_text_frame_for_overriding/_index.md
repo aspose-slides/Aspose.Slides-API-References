@@ -12,6 +12,11 @@ weight: 20
 Initialize TextFrameForOverriding with the text in paramener "text".
             If TextFrameForOverriding is already initialized then simply changes its text.
 
+### Returns
+
+The added text frame for overriding.
+
+
 
 ```python
 def add_text_frame_for_overriding(self, text):

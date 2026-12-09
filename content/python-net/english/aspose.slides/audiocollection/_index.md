@@ -20,7 +20,7 @@ Gets the element at the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/audiocollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/audiocollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

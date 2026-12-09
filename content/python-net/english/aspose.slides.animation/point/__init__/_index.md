@@ -31,9 +31,9 @@ def __init__(self, time, value, formula):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| time | **float** |  |
-| value | **any** |  |
-| formula | **str** |  |
+| time | **float** | The time. |
+| value | **any** | The value. |
+| formula | **str** | The formula. |
 
 
 

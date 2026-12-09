@@ -20,13 +20,13 @@ The FontFallBackRulesCollection type exposes the following members:
 | [`__init__(self)`](/slides/python-net/aspose.slides/fontfallbackrulescollection/__init__/#) |  |
 
 Gets the rule at the specified index.
-            Read-only [`IFontFallBackRule`](/slides/python-net/aspose.slides/ifontfallbackrule).
+             Read-only [`IFontFallBackRule`](/slides/python-net/aspose.slides/ifontfallbackrule).
 
 ## Indexer
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/fontfallbackrulescollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/fontfallbackrulescollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

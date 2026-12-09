@@ -20,7 +20,7 @@ Returns the layout slide by index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/ilayoutslidecollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/ilayoutslidecollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

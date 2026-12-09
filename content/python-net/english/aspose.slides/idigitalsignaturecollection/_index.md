@@ -19,7 +19,7 @@ Returns the signature by index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/idigitalsignaturecollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/idigitalsignaturecollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

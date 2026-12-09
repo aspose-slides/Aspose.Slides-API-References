@@ -17,9 +17,9 @@ The TransitionSoundMode type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| START_SOUND |  |
-| STOP_PREVOIUS_SOUND |  |
+| NOT_DEFINED | Not Defined transition sound mode. |
+| START_SOUND | Start Sound transition mode. |
+| STOP_PREVOIUS_SOUND | Stop Prevoius Sound transition mode. |
 
 
 ### See Also

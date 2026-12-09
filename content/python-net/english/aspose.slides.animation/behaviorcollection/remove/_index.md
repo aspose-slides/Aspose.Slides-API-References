@@ -11,6 +11,11 @@ weight: 70
 ## remove(self, item) {#ibehavior}
 Removes specified behavior from a collection.
 
+### Returns
+
+**True** if the item was removed; otherwise, **False**.
+
+
 
 ```python
 def remove(self, item):

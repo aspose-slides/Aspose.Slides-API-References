@@ -18,9 +18,9 @@ The MotionOriginType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| PARENT |  |
-| LAYOUT |  |
+| NOT_DEFINED | Not Defined motion origin type. |
+| PARENT | Parent motion origin type. |
+| LAYOUT | Layout motion origin type. |
 
 
 ### See Also

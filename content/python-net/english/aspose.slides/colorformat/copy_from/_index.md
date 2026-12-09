@@ -20,7 +20,7 @@ def copy_from(self, color):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| color | [`IColorFormat`](/slides/python-net/aspose.slides/icolorformat) |  |
+| color | [`IColorFormat`](/slides/python-net/aspose.slides/icolorformat) | The color. |
 
 
 

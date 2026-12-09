@@ -19,8 +19,8 @@ The HandleRepeatedSpaces type exposes the following members:
 | Field | Description |
 | :- | :- |
 | NONE | All spaces are preserved as regular space characters without any changes.<br/>            No transformation is applied, and multiple consecutive spaces are exported as-is. |
-| ALTERNATE_SPACES_TO_NBSP |  |
-| MULTIPLE_SPACES_TO_NBSP |  |
+| ALTERNATE_SPACES_TO_NBSP | Converts sequences of two or more consecutive regular spaces by alternating between<br/>            regular space characters and non-breaking space entities (`&nbsp;`).<br/>            The first space is always preserved as a regular space. |
+| MULTIPLE_SPACES_TO_NBSP | Converts sequences of two or more consecutive regular spaces by preserving the first<br/>            space as a regular space character and replacing all subsequent spaces with non-breaking<br/>            space entities (`&nbsp;`). |
 
 
 ### See Also

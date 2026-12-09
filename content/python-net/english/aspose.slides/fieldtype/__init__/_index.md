@@ -20,7 +20,7 @@ def __init__(self, str):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| str | **str** |  |
+| str | **str** | The str. |
 
 
 

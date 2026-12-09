@@ -26,7 +26,7 @@ Returns the drawing guide by index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/drawingguidescollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/drawingguidescollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

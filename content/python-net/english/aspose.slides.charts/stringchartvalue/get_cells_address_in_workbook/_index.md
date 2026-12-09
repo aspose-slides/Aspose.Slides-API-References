@@ -13,6 +13,11 @@ If DataSourceType property is DataSourceType.Worksheet then this method returns 
             of the cells in workbook which represent the string data. Otherwise return
             empty string.
 
+### Returns
+
+The cells address in workbook.
+
+
 
 ```python
 def get_cells_address_in_workbook(self):

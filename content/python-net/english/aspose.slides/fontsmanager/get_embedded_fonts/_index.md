@@ -11,6 +11,11 @@ weight: 20
 ## get_embedded_fonts(self) {#}
 Returns the fonts embedded in the presentation
 
+### Returns
+
+An array of font data items.
+
+
 
 ```python
 def get_embedded_fonts(self):

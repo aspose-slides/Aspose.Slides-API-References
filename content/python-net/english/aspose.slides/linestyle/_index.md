@@ -17,12 +17,12 @@ The LineStyle type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| SINGLE |  |
-| THIN_THIN |  |
-| THICK_THIN |  |
-| THIN_THICK |  |
-| THICK_BETWEEN_THIN |  |
+| NOT_DEFINED | Not Defined line style. |
+| SINGLE | Single line style. |
+| THIN_THIN | Thin Thin line style. |
+| THICK_THIN | Thick Thin line style. |
+| THIN_THICK | Thin Thick line style. |
+| THICK_BETWEEN_THIN | Thick Between Thin line style. |
 
 
 ### See Also

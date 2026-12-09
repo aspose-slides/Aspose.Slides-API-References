@@ -13,7 +13,7 @@ Creates and returns HTML formatter for a simple slide show html which shows slid
 
 ### Returns
 
-
+The created slide show formatter.
 
 
 

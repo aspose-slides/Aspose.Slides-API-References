@@ -11,6 +11,11 @@ weight: 50
 ## seek(self, offset, origin) {#int-systemioseekorigin}
 Sets the position within the current stream
 
+### Returns
+
+The integer value.
+
+
 
 ```python
 def seek(self, offset, origin):
@@ -20,8 +25,8 @@ def seek(self, offset, origin):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| offset | **int** |  |
-| origin | **System.IO.SeekOrigin** |  |
+| offset | **int** | The offset. |
+| origin | **System.IO.SeekOrigin** | The origin. |
 
 
 

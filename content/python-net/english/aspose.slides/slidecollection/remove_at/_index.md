@@ -26,7 +26,7 @@ def remove_at(self, index):
 
 | Exception | Description |
 | :- | :- |
-| **RuntimeError(Proxy error(ArgumentOutOfRangeException))** |  |
+| **RuntimeError(Proxy error(ArgumentOutOfRangeException))** | Thrown when the index is out of range. |
 
 
 

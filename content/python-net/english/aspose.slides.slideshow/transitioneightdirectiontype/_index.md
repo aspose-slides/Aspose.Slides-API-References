@@ -17,14 +17,14 @@ The TransitionEightDirectionType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| LEFT_DOWN |  |
-| LEFT_UP |  |
-| RIGHT_DOWN |  |
-| RIGHT_UP |  |
-| LEFT |  |
-| UP |  |
-| DOWN |  |
-| RIGHT |  |
+| LEFT_DOWN | Left Down transition direction. |
+| LEFT_UP | Left Up transition direction. |
+| RIGHT_DOWN | Right Down transition direction. |
+| RIGHT_UP | Right Up transition direction. |
+| LEFT | Left transition direction. |
+| UP | Up transition direction. |
+| DOWN | Down transition direction. |
+| RIGHT | Right transition direction. |
 
 
 ### See Also

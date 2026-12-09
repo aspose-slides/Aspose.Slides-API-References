@@ -17,10 +17,10 @@ The EffectRestartType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| ALWAYS |  |
-| WHEN_NOT_ACTIVE |  |
-| NEVER |  |
+| NOT_DEFINED | Not Defined effect restart type. |
+| ALWAYS | Always effect restart type. |
+| WHEN_NOT_ACTIVE | When Not Active effect restart type. |
+| NEVER | Never effect restart type. |
 
 
 ### See Also

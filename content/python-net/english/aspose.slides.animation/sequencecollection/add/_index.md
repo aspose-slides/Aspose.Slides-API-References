@@ -12,6 +12,11 @@ weight: 10
 Add new interactive sequence.
             Read/write [`Sequence`](/slides/python-net/aspose.slides.animation/sequence).
 
+### Returns
+
+The sequence.
+
+
 
 ```python
 def add(self, shape_trigger):
@@ -21,7 +26,7 @@ def add(self, shape_trigger):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| shape_trigger | [`IShape`](/slides/python-net/aspose.slides/ishape) |  |
+| shape_trigger | [`IShape`](/slides/python-net/aspose.slides/ishape) | The shape trigger. |
 
 
 

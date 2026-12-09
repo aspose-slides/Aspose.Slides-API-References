@@ -13,7 +13,7 @@ Creates new `VideoPlayerHtmlController`.
 
 ### Returns
 
-
+The created video player html controller.
 
 
 

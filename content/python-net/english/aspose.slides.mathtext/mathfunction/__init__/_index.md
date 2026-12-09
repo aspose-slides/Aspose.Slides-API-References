@@ -20,8 +20,8 @@ def __init__(self, func_name, base_argument):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| func_name | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) |  |
-| base_argument | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) |  |
+| func_name | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | The function name. |
+| base_argument | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | The base argument. |
 
 
 ## __init__(self, func_name, base_argument) {#str-imathelement}
@@ -36,8 +36,8 @@ def __init__(self, func_name, base_argument):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| func_name | **str** |  |
-| base_argument | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) |  |
+| func_name | **str** | The function name. |
+| base_argument | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | The base argument. |
 
 
 

@@ -13,7 +13,7 @@ Returns actual label text based on DataLabelFormat settings or TextFrameForOverr
 
 ### Returns
 
-
+The actual label text.
 
 
 

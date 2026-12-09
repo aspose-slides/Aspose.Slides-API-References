@@ -11,6 +11,11 @@ weight: 90
 ## get_sensitivity_labels(self) {#}
 Gets an array of sensitivity labels from the custom document properties (Microsoft Information Protection SDK Metadata).
 
+### Returns
+
+An array of sensitivity label items.
+
+
 
 ```python
 def get_sensitivity_labels(self):

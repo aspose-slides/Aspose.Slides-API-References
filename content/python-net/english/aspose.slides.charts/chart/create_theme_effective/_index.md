@@ -11,6 +11,11 @@ weight: 20
 ## create_theme_effective(self) {#}
 Returns an effective theme for this chart.
 
+### Returns
+
+The created theme effective.
+
+
 
 ```python
 def create_theme_effective(self):

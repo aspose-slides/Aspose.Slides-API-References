@@ -20,11 +20,11 @@ def insert(self, index, type, pts, pts_type, b_relative_coord):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| index | **int** |  |
-| type | [`MotionCommandPathType`](/slides/python-net/aspose.slides.animation/motioncommandpathtype) |  |
-| pts | **List[aspose.slides.PointF]** |  |
-| pts_type | [`MotionPathPointsType`](/slides/python-net/aspose.slides.animation/motionpathpointstype) |  |
-| b_relative_coord | **bool** |  |
+| index | **int** | The zero-based index. |
+| type | [`MotionCommandPathType`](/slides/python-net/aspose.slides.animation/motioncommandpathtype) | The type. |
+| pts | **List[aspose.slides.PointF]** | The array of point f items. |
+| pts_type | [`MotionPathPointsType`](/slides/python-net/aspose.slides.animation/motionpathpointstype) | The pts type. |
+| b_relative_coord | **bool** | A value indicating whether the b relative coord flag is set. |
 
 
 

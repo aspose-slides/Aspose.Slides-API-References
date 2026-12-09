@@ -9,7 +9,7 @@ weight: 40
 
 
 ## name property
-Returns or sets the author's name.
+Gets or sets the author's name.
             Read/write **str**.
 
 ### Definition:

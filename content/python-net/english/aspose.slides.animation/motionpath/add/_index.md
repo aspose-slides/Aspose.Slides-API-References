@@ -11,6 +11,11 @@ weight: 20
 ## add(self, type, pts, pts_type, b_relative_coord) {#motioncommandpathtype-listasposeslidespointf-motionpathpointstype-bool}
 Add new command to path
 
+### Returns
+
+The motion cmd path.
+
+
 
 ```python
 def add(self, type, pts, pts_type, b_relative_coord):
@@ -20,10 +25,10 @@ def add(self, type, pts, pts_type, b_relative_coord):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| type | [`MotionCommandPathType`](/slides/python-net/aspose.slides.animation/motioncommandpathtype) |  |
-| pts | **List[aspose.slides.PointF]** |  |
-| pts_type | [`MotionPathPointsType`](/slides/python-net/aspose.slides.animation/motionpathpointstype) |  |
-| b_relative_coord | **bool** |  |
+| type | [`MotionCommandPathType`](/slides/python-net/aspose.slides.animation/motioncommandpathtype) | The type. |
+| pts | **List[aspose.slides.PointF]** | The array of point f items. |
+| pts_type | [`MotionPathPointsType`](/slides/python-net/aspose.slides.animation/motionpathpointstype) | The pts type. |
+| b_relative_coord | **bool** | A value indicating whether the b relative coord flag is set. |
 
 
 

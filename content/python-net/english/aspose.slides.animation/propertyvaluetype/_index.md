@@ -17,10 +17,10 @@ The PropertyValueType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| STRING |  |
-| NUMBER |  |
-| COLOR |  |
+| NOT_DEFINED | Not Defined property value type. |
+| STRING | String property value type. |
+| NUMBER | Number property value type. |
+| COLOR | Color property value type. |
 
 
 ### See Also

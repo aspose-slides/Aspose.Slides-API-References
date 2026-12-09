@@ -17,12 +17,12 @@ The TextAnchorType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| TOP |  |
-| CENTER |  |
-| BOTTOM |  |
-| JUSTIFIED |  |
-| DISTRIBUTED |  |
+| NOT_DEFINED | Not Defined text anchor type. |
+| TOP | Top text anchor type. |
+| CENTER | Center text anchor type. |
+| BOTTOM | Bottom text anchor type. |
+| JUSTIFIED | Justified text anchor type. |
+| DISTRIBUTED | Distributed text anchor type. |
 
 
 ### See Also

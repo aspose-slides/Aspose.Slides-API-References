@@ -25,7 +25,7 @@ def read_vba_project(self, data):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| data | **bytes** |  |
+| data | **bytes** | The data. |
 
 
 

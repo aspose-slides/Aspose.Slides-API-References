@@ -31,7 +31,7 @@ def __init__(self, math_block):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| math_block | [`IMathBlock`](/slides/python-net/aspose.slides.mathtext/imathblock) |  |
+| math_block | [`IMathBlock`](/slides/python-net/aspose.slides.mathtext/imathblock) | The math block. |
 
 
 

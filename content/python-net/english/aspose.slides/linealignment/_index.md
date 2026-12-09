@@ -17,9 +17,9 @@ The LineAlignment type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| CENTER |  |
-| INSET |  |
+| NOT_DEFINED | Not Defined line alignment. |
+| CENTER | Center line alignment. |
+| INSET | Inset line alignment. |
 
 
 ### See Also

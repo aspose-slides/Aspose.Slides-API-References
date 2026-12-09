@@ -10,7 +10,6 @@ weight: 10
 
 ## replace_image(self, new_image_data) {#bytes}
 Replaces image data.
-            The new image's data.When newImageData parameter is None.
 
 
 ```python
@@ -21,12 +20,17 @@ def replace_image(self, new_image_data):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| new_image_data | **bytes** |  |
+| new_image_data | **bytes** | The new image's data. |
+
+### Exceptions
+
+| Exception | Description |
+| :- | :- |
+| **RuntimeError(Proxy error(ArgumentNullException))** | When newImageData parameter is None. |
 
 
 ## replace_image(self, new_image) {#iimage}
 Replaces image data. Attention: when Image is metafile - it will be rasterized. Use ReplaceImage(byte[]) instead
-            The new image.When newImage parameter is None.
 
 
 ```python
@@ -37,12 +41,17 @@ def replace_image(self, new_image):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| new_image | [`IImage`](/slides/python-net/aspose.slides/iimage) |  |
+| new_image | [`IImage`](/slides/python-net/aspose.slides/iimage) | The new image. |
+
+### Exceptions
+
+| Exception | Description |
+| :- | :- |
+| **RuntimeError(Proxy error(ArgumentNullException))** | When newImage parameter is None. |
 
 
 ## replace_image(self, new_image) {#ippimage}
 Replaces image data.
-            The new IPPImage.When newImage parameter is None.
 
 
 ```python
@@ -53,7 +62,13 @@ def replace_image(self, new_image):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| new_image | [`IPPImage`](/slides/python-net/aspose.slides/ippimage) |  |
+| new_image | [`IPPImage`](/slides/python-net/aspose.slides/ippimage) | The new IPPImage. |
+
+### Exceptions
+
+| Exception | Description |
+| :- | :- |
+| **RuntimeError(Proxy error(ArgumentNullException))** | When newImage parameter is None. |
 
 
 

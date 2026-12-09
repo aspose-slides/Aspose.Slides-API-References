@@ -56,7 +56,7 @@ def save(self, stream, format):
 
 
 ## save(self, fname, format, options) {#str-asposeslidesexportsaveformat-asposeslidesexportisaveoptions}
-
+Saves all slides of a presentation to a file with the specified format and with additional options.
 
 
 ```python
@@ -67,9 +67,9 @@ def save(self, fname, format, options):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| fname | **str** |  |
-| format | [`SaveFormat`](/slides/python-net/aspose.slides.export/saveformat) |  |
-| options | [`ISaveOptions`](/slides/python-net/aspose.slides.export/isaveoptions) |  |
+| fname | **str** | Path to the created file. |
+| format | [`SaveFormat`](/slides/python-net/aspose.slides.export/saveformat) | Format of the exported data. |
+| options | [`ISaveOptions`](/slides/python-net/aspose.slides.export/isaveoptions) | Additional format options. |
 
 
 ## save(self, stream, format, options) {#iorawiobase-asposeslidesexportsaveformat-asposeslidesexportisaveoptions}

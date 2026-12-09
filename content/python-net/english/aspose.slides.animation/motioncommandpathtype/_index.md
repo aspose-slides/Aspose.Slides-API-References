@@ -17,11 +17,11 @@ The MotionCommandPathType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| MOVE_TO |  |
-| LINE_TO |  |
-| CURVE_TO |  |
-| CLOSE_LOOP |  |
-| END |  |
+| MOVE_TO | Move To motion command path type. |
+| LINE_TO | Line To motion command path type. |
+| CURVE_TO | Curve To motion command path type. |
+| CLOSE_LOOP | Close Loop motion command path type. |
+| END | End motion command path type. |
 
 
 ### See Also

@@ -31,6 +31,11 @@ Return true if chartType is one of Column subtypes.
             [`ChartType.CONE_3D`](/slides/python-net/aspose.slides.charts/charttype/CONE_3D),
             [`ChartType.PYRAMID_3D`](/slides/python-net/aspose.slides.charts/charttype/PYRAMID_3D).
 
+### Returns
+
+**True** if the condition is met; otherwise, **False**.
+
+
 
 ```python
 @staticmethod
@@ -41,7 +46,7 @@ def is_chart_type_column(chart_type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) |  |
+| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) | The chart type. |
 
 
 

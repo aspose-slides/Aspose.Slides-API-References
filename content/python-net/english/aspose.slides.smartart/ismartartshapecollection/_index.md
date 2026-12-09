@@ -15,13 +15,12 @@ The ISmartArtShapeCollection type exposes the following members:
 
 Gets the element at the specified index.
             Read-only [`ISmartArtShape`](/slides/python-net/aspose.slides.smartart/ismartartshape).
-            Zero-based index of the element
 
 ## Indexer
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.smartart/ismartartshapecollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.smartart/ismartartshapecollection/__getitem__/) | The zero-based index of the element. |
 
 
 ### See Also

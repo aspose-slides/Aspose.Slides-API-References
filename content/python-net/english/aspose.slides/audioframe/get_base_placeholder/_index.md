@@ -10,7 +10,12 @@ weight: 30
 
 ## get_base_placeholder(self) {#}
 Returns a basic placeholder shape (shape from the layout and/or master slide that the current shape is inherited from).
-            A None is returned if the current shape is not inherited.
+             A None is returned if the current shape is not inherited.
+
+### Returns
+
+The base placeholder.
+
 
 
 ```python

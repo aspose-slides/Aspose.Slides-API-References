@@ -17,11 +17,11 @@ The GradientShape type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| LINEAR |  |
-| RECTANGLE |  |
-| RADIAL |  |
-| PATH |  |
+| NOT_DEFINED | Not Defined gradient shape. |
+| LINEAR | Linear gradient shape. |
+| RECTANGLE | Rectangle gradient shape. |
+| RADIAL | Radial gradient shape. |
+| PATH | Path gradient shape. |
 
 
 ### See Also

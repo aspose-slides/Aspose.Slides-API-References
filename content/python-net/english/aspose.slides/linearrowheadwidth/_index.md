@@ -17,10 +17,10 @@ The LineArrowheadWidth type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| NARROW |  |
-| MEDIUM |  |
-| WIDE |  |
+| NOT_DEFINED | Not Defined line arrowhead width. |
+| NARROW | Narrow line arrowhead width. |
+| MEDIUM | Medium line arrowhead width. |
+| WIDE | Wide line arrowhead width. |
 
 
 ### See Also

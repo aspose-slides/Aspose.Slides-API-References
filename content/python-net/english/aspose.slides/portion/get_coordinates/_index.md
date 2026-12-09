@@ -13,6 +13,11 @@ Get coordinates of the beginning of the portion. The X coordinate of point repre
             portion beginning from the first character including left side bearing. The Y coordinate 
             includes top side bearing.
 
+### Returns
+
+The coordinates.
+
+
 
 ```python
 def get_coordinates(self):

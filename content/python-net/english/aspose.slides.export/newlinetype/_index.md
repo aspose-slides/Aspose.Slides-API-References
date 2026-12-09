@@ -17,9 +17,9 @@ The NewLineType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| WINDOWS |  |
-| UNIX |  |
-| MAC | Mac (OS 9) new line - \\r |
+| WINDOWS | Windows new line sequence: carriage return followed by line feed (`\r\n`). |
+| UNIX | Unix and macOS new line sequence: line feed (`\n`). |
+| MAC | Classic Mac OS (OS 9) new line sequence: carriage return (`\r`). |
 
 
 ### See Also

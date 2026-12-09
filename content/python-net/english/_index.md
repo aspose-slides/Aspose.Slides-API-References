@@ -25,6 +25,7 @@ weight: 12
 | [`aspose.slides.importing`](/slides/python-net/aspose.slides.importing/) | Contains classes importing data into Microsoft PowerPoint presentations. |
 | [`aspose.slides.ink`](/slides/python-net/aspose.slides.ink/) | Contains classes for work with Ink. |
 | [`aspose.slides.lowcode`](/slides/python-net/aspose.slides.lowcode/) | Contains classes and methods to handle complex general operations in a low code way. |
+| [`aspose.slides.mail_merge`](/slides/python-net/aspose.slides.mail_merge/) |  |
 | [`aspose.slides.mathtext`](/slides/python-net/aspose.slides.mathtext/) | Contains classes for work with mathematical text in Microsoft PowerPoint presentations. |
 | [`aspose.slides.slideshow`](/slides/python-net/aspose.slides.slideshow/) | Contains classes for managing slideshows and slide transitions |
 | [`aspose.slides.smartart`](/slides/python-net/aspose.slides.smartart/) | Contains classes for work with SmartArt objects |

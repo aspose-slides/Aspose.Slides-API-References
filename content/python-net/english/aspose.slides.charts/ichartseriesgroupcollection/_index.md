@@ -19,7 +19,7 @@ Gets the series group by index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.charts/ichartseriesgroupcollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.charts/ichartseriesgroupcollection/__getitem__/) | The zero-based index. |
 
 
 ### Remarks

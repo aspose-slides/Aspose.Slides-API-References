@@ -27,7 +27,7 @@ Gets the element at the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/iparagraphcollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/iparagraphcollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

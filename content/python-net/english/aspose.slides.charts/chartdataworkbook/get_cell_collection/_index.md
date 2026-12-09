@@ -11,6 +11,11 @@ weight: 40
 ## get_cell_collection(self, formula, skip_hidden_cells) {#str-bool}
 Gets the set of cells.
 
+### Returns
+
+The cell collection.
+
+
 
 ```python
 def get_cell_collection(self, formula, skip_hidden_cells):

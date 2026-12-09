@@ -35,7 +35,7 @@ Gets the font name at the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/fontfallbackrule/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/fontfallbackrule/__getitem__/) | The zero-based index. |
 
 ## Methods
 

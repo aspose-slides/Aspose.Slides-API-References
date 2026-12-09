@@ -65,7 +65,7 @@ The Presentation type exposes the following members:
 | :- | :- |
 | [`save(self, fname, format)`](/slides/python-net/aspose.slides/presentation/save/#str-asposeslidesexportsaveformat) | Saves all slides of a presentation to a file with the specified format. |
 | [`save(self, stream, format)`](/slides/python-net/aspose.slides/presentation/save/#iorawiobase-asposeslidesexportsaveformat) | Saves all slides of a presentation to a stream in the specified format. |
-| [`save(self, fname, format, options)`](/slides/python-net/aspose.slides/presentation/save/#str-asposeslidesexportsaveformat-asposeslidesexportisaveoptions) |  |
+| [`save(self, fname, format, options)`](/slides/python-net/aspose.slides/presentation/save/#str-asposeslidesexportsaveformat-asposeslidesexportisaveoptions) | Saves all slides of a presentation to a file with the specified format and with additional options. |
 | [`save(self, stream, format, options)`](/slides/python-net/aspose.slides/presentation/save/#iorawiobase-asposeslidesexportsaveformat-asposeslidesexportisaveoptions) | Saves all slides of a presentation to a stream in the specified format and with additional options. |
 | [`save(self, options)`](/slides/python-net/aspose.slides/presentation/save/#asposeslidesexportxamlixamloptions) | Saves all slides of a presentation to a set of files representing XAML markup. |
 | [`save(self, fname, slides, format)`](/slides/python-net/aspose.slides/presentation/save/#str-listint-asposeslidesexportsaveformat) | Saves specified slides of a presentation to a file with the specified format with page number keeping. |

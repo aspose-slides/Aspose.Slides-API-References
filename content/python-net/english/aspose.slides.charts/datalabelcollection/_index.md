@@ -34,7 +34,7 @@ Gets the data label for the data point with the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.charts/datalabelcollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.charts/datalabelcollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

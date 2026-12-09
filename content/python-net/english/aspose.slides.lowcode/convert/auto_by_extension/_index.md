@@ -28,7 +28,7 @@ def auto_by_extension(pres_path, out_path):
 
 | Exception | Description |
 | :- | :- |
-| **RuntimeError(Proxy error(ArgumentOutOfRangeException))** |  |
+| **RuntimeError(Proxy error(ArgumentOutOfRangeException))** | Thrown when the index is out of range. |
 
 
 

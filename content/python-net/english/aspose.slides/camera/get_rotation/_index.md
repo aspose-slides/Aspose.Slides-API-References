@@ -15,6 +15,11 @@ A rotation is defined through the use of a latitude
             first element in return array - latitude, second - longitude, third - revolution.
             Returns None if no rotation defined.
 
+### Returns
+
+An array of float items.
+
+
 
 ```python
 def get_rotation(self):

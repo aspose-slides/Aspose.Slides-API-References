@@ -17,7 +17,7 @@ The VideoPlayModePreset type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| MIXED |  |
+| MIXED | Mixed video play mode. |
 | AUTO | Play automatically. |
 | ON_CLICK | Play only when the video frame is clicked on. |
 | ALL_SLIDES | Play on all slides. |

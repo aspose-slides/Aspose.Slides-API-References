@@ -12,6 +12,11 @@ weight: 40
 Get coordinates of rect that bounds paragraph. The rect includes all the lines of
             text in paragraph, including empty ones.
 
+### Returns
+
+The rect.
+
+
 
 ```python
 def get_rect(self):

@@ -20,8 +20,8 @@ def __init__(self, name, libid):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| name | **str** |  |
-| libid | **str** |  |
+| name | **str** | The name. |
+| libid | **str** | The libid. |
 
 
 

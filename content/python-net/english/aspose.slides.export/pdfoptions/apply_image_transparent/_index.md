@@ -9,7 +9,10 @@ weight: 40
 
 
 ## apply_image_transparent property
-Applies the specified transparent color to an image if `true`.
+Gets or sets whether to replace the RGB components of fully transparent
+            image pixels with those of [`PdfOptions.image_transparent_color`](/slides/python-net/aspose.slides.export/pdfoptions/image_transparent_color)
+            to adjust rendering quality during image processing.
+            The alpha channel is preserved.
 
 ### Definition:
 ```python

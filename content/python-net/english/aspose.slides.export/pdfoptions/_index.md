@@ -46,8 +46,8 @@ The PdfOptions type exposes the following members:
 | [`save_metafiles_as_png`](/slides/python-net/aspose.slides.export/pdfoptions/save_metafiles_as_png/) | True to convert all metafiles used in a presentation to the PNG images.<br/>            Read/write **bool**. |
 | [`sufficient_resolution`](/slides/python-net/aspose.slides.export/pdfoptions/sufficient_resolution/) | Returns or sets a value determining resolution of images inside PDF document.<br/>            <br/>Property affects on file size, time of export and image quality.<br/><br/><br/>The default value is **96** .<br/><br/><br/>            Read/write **float**. |
 | [`draw_slides_frame`](/slides/python-net/aspose.slides.export/pdfoptions/draw_slides_frame/) | True to draw black frame around each slide.<br/>             Read/write **bool**. |
-| [`image_transparent_color`](/slides/python-net/aspose.slides.export/pdfoptions/image_transparent_color/) | Gets or sets the image transparent color. |
-| [`apply_image_transparent`](/slides/python-net/aspose.slides.export/pdfoptions/apply_image_transparent/) | Applies the specified transparent color to an image if `true`. |
+| [`image_transparent_color`](/slides/python-net/aspose.slides.export/pdfoptions/image_transparent_color/) | Gets or sets the RGB color assigned to fully transparent pixels<br/>            when [`PdfOptions.apply_image_transparent`](/slides/python-net/aspose.slides.export/pdfoptions/apply_image_transparent) is enabled. |
+| [`apply_image_transparent`](/slides/python-net/aspose.slides.export/pdfoptions/apply_image_transparent/) | Gets or sets whether to replace the RGB components of fully transparent<br/>            image pixels with those of [`PdfOptions.image_transparent_color`](/slides/python-net/aspose.slides.export/pdfoptions/image_transparent_color)<br/>            to adjust rendering quality during image processing.<br/>            The alpha channel is preserved. |
 | [`include_ole_data`](/slides/python-net/aspose.slides.export/pdfoptions/include_ole_data/) | True to convert all OLE data from the presentation to embedded files in the resulting PDF.<br/>            Read/write **bool**. |
 
 

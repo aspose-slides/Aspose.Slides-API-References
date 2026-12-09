@@ -17,10 +17,10 @@ The CommandEffectType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| EVENT |  |
-| CALL |  |
-| VERB |  |
+| NOT_DEFINED | Not Defined command effect type. |
+| EVENT | Event command effect type. |
+| CALL | Call command effect type. |
+| VERB | Verb command effect type. |
 
 
 ### See Also

@@ -13,7 +13,7 @@ Creates a tile image for the pattern fill.
 
 ### Returns
 
-Tile **aspose.slides.IImage**.
+Tile **System.Drawing.Bitmap**.
 
 
 
@@ -33,7 +33,7 @@ Creates a tile image for the pattern fill with a specified colors.
 
 ### Returns
 
-Tile **aspose.slides.IImage**.
+Tile **System.Drawing.Bitmap**.
 
 
 

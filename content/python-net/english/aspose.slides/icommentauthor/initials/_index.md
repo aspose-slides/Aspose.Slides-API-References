@@ -9,7 +9,7 @@ weight: 30
 
 
 ## initials property
-Returns or sets the authors initials.
+Gets or sets the author's initials.
             Read/write **str**.
 
 ### Definition:

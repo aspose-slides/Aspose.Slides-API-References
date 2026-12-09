@@ -20,7 +20,7 @@ Returns an color scheme by index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.theme/iextracolorschemecollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.theme/iextracolorschemecollection/__getitem__/) | The zero-based index. |
 
 
 ### See Also

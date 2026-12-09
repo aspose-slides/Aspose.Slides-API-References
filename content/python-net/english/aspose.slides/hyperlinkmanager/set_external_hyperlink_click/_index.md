@@ -11,6 +11,11 @@ weight: 30
 ## set_external_hyperlink_click(self, url) {#str}
 Set external hyperlink on click.
 
+### Returns
+
+The hyperlink.
+
+
 
 ```python
 def set_external_hyperlink_click(self, url):

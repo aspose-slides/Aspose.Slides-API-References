@@ -36,7 +36,7 @@ def check_write_protection(self, password):
 
 | Exception | Description |
 | :- | :- |
-| **RuntimeError(Proxy error(InvalidOperationException))** |  |
+| **RuntimeError(Proxy error(InvalidOperationException))** | Thrown when the operation is not valid in the current state. |
 
 
 

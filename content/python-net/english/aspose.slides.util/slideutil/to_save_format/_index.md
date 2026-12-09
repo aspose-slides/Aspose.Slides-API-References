@@ -32,7 +32,7 @@ def to_save_format(format):
 
 | Exception | Description |
 | :- | :- |
-| **RuntimeError(Proxy error(ArgumentException))** |  |
+| **RuntimeError(Proxy error(ArgumentException))** | Thrown when the argument is invalid. |
 
 
 

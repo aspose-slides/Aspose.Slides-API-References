@@ -12,6 +12,11 @@ weight: 10
 Returns an automatic color of data point based on series index, data point index, ParentSeriesGroup.IsColorVaried property and chart style.
             This color is used by default if FillType equals NotDefined.
 
+### Returns
+
+The automatic data point color.
+
+
 
 ```python
 def get_automatic_data_point_color(self):

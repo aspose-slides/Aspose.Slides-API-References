@@ -17,9 +17,9 @@ The TransitionSpeed type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| FAST |  |
-| MEDIUM |  |
-| SLOW |  |
+| FAST | Fast transition speed. |
+| MEDIUM | Medium transition speed. |
+| SLOW | Slow transition speed. |
 
 
 ### See Also

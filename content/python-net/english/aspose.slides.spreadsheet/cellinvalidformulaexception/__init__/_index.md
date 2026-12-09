@@ -47,8 +47,8 @@ def __init__(self, message, reference):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| message | **str** |  |
-| reference | **str** |  |
+| message | **str** | The message. |
+| reference | **str** | The reference. |
 
 
 

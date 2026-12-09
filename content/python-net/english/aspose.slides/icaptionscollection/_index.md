@@ -26,7 +26,7 @@ Returns the closed captions at the specified index.
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides/icaptionscollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides/icaptionscollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

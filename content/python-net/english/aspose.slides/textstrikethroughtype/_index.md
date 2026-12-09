@@ -17,10 +17,10 @@ The TextStrikethroughType type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| NONE |  |
-| SINGLE |  |
-| DOUBLE |  |
+| NOT_DEFINED | Not Defined text strikethrough type. |
+| NONE | None text strikethrough type. |
+| SINGLE | Single text strikethrough type. |
+| DOUBLE | Double text strikethrough type. |
 
 
 ### See Also

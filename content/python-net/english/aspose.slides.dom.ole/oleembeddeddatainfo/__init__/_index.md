@@ -21,7 +21,6 @@ def __init__(self):
 
 ## __init__(self, embedded_file_data, embedded_file_extension) {#bytes-str}
 Creates a new instance of an embedded data info for OLE object.
-            File data of an embedded OLE object **int**[].File extension for the current embedded OLE object **str**.
 
 
 ```python
@@ -32,8 +31,8 @@ def __init__(self, embedded_file_data, embedded_file_extension):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| embedded_file_data | **bytes** |  |
-| embedded_file_extension | **str** |  |
+| embedded_file_data | **bytes** | The file data of the embedded OLE object. |
+| embedded_file_extension | **str** | The file extension of the embedded OLE object. |
 
 
 

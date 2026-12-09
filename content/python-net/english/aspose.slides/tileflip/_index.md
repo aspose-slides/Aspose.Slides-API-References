@@ -17,11 +17,11 @@ The TileFlip type exposes the following members:
 
 | Field | Description |
 | :- | :- |
-| NOT_DEFINED |  |
-| NO_FLIP |  |
-| FLIP_X |  |
-| FLIP_Y |  |
-| FLIP_BOTH |  |
+| NOT_DEFINED | Not Defined tile flip mode. |
+| NO_FLIP | No Flip tile mode. |
+| FLIP_X | Flip X tile mode. |
+| FLIP_Y | Flip Y tile mode. |
+| FLIP_BOTH | Flip Both tile mode. |
 
 
 ### See Also

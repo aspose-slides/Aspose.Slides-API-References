@@ -12,6 +12,11 @@ weight: 40
 Get coordinates of rect that bounds portion. The rect includes all the lines of
              text in portion, including empty ones.
 
+### Returns
+
+The rect.
+
+
 
 ```python
 def get_rect(self):

@@ -13,7 +13,7 @@ Returns an array with all slides, which depend on this master slide.
 
 ### Returns
 
-
+An array of slide items.
 
 
 

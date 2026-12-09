@@ -20,7 +20,7 @@ def add_field(self, field_type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| field_type | [`IFieldType`](/slides/python-net/aspose.slides/ifieldtype) |  |
+| field_type | [`IFieldType`](/slides/python-net/aspose.slides/ifieldtype) | The field type. |
 
 
 ## add_field(self, internal_string) {#str}

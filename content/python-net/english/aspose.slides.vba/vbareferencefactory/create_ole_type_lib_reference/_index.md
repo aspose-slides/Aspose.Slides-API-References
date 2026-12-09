@@ -25,8 +25,8 @@ def create_ole_type_lib_reference(self, name, libid):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| name | **str** |  |
-| libid | **str** |  |
+| name | **str** | The name. |
+| libid | **str** | The libid. |
 
 
 

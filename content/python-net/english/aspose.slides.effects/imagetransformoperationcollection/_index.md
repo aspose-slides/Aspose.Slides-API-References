@@ -28,7 +28,7 @@ Returns an [`ImageTransformOperation`](/slides/python-net/aspose.slides.effects/
 
 | Name | Description |
 | :- | :- |
-| [`[index]`](/slides/python-net/aspose.slides.effects/imagetransformoperationcollection/__getitem__/) |  |
+| [`[index]`](/slides/python-net/aspose.slides.effects/imagetransformoperationcollection/__getitem__/) | The zero-based index. |
 
 ## Methods
 

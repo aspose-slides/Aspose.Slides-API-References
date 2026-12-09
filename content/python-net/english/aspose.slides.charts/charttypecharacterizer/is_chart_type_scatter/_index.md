@@ -17,6 +17,11 @@ Return true if chartType is one of Scatter subtypes.
             [`ChartType.SCATTER_WITH_STRAIGHT_LINES`](/slides/python-net/aspose.slides.charts/charttype/SCATTER_WITH_STRAIGHT_LINES),
             [`ChartType.SCATTER_WITH_STRAIGHT_LINES_AND_MARKERS`](/slides/python-net/aspose.slides.charts/charttype/SCATTER_WITH_STRAIGHT_LINES_AND_MARKERS).
 
+### Returns
+
+**True** if the condition is met; otherwise, **False**.
+
+
 
 ```python
 @staticmethod
@@ -27,7 +32,7 @@ def is_chart_type_scatter(chart_type):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) |  |
+| chart_type | [`ChartType`](/slides/python-net/aspose.slides.charts/charttype) | The chart type. |
 
 
 

@@ -22,8 +22,8 @@ def add_embedded_font(self, font_data, embed_font_rule):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| font_data | [`IFontData`](/slides/python-net/aspose.slides/ifontdata) |  |
-| embed_font_rule | [`EmbedFontCharacters`](/slides/python-net/aspose.slides.export/embedfontcharacters) |  |
+| font_data | [`IFontData`](/slides/python-net/aspose.slides/ifontdata) | The font data. |
+| embed_font_rule | [`EmbedFontCharacters`](/slides/python-net/aspose.slides.export/embedfontcharacters) | The embed font rule. |
 
 
 ## add_embedded_font(self, font_data, embed_font_rule) {#bytes-asposeslidesexportembedfontcharacters}
@@ -40,8 +40,8 @@ def add_embedded_font(self, font_data, embed_font_rule):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| font_data | **bytes** |  |
-| embed_font_rule | [`EmbedFontCharacters`](/slides/python-net/aspose.slides.export/embedfontcharacters) |  |
+| font_data | **bytes** | The array of byte items. |
+| embed_font_rule | [`EmbedFontCharacters`](/slides/python-net/aspose.slides.export/embedfontcharacters) | The embed font rule. |
 
 
 

@@ -11,6 +11,11 @@ weight: 50
 ## get_effects_by_shape(self, shape) {#ishape}
 Returns array of effects for the specified shape.
 
+### Returns
+
+An array of effect items.
+
+
 
 ```python
 def get_effects_by_shape(self, shape):
@@ -20,7 +25,7 @@ def get_effects_by_shape(self, shape):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| shape | [`IShape`](/slides/python-net/aspose.slides/ishape) |  |
+| shape | [`IShape`](/slides/python-net/aspose.slides/ishape) | The shape. |
 
 
 
