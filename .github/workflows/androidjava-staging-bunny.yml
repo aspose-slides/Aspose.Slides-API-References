@@ -65,6 +65,19 @@ jobs:
           AWS_DEFAULT_REGION: us-east-1
           AWS_ENDPOINT_URL: https://s3-admin-qa.dynabic.com
 
+      - name: Serve the Markdown copies as Markdown
+        # sync guesses no type for .md on this runner, so browsers and assistants got a binary download.
+        run: |
+          aws s3 cp ./public/ s3://qa-reference-aspose-com/slides/androidjava/ --recursive --exclude "*" --include "*.md" \
+            --content-type "text/markdown; charset=utf-8" \
+            --endpoint-url https://s3-qa.dynabic.com \
+            --acl public-read
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.CEPH_S3_QA_ACCESS_KEY }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.CEPH_S3_QA_SECRET_KEY }}
+          AWS_DEFAULT_REGION: us-east-1
+          AWS_ENDPOINT_URL: https://s3-admin-qa.dynabic.com
+
       - name: Purge BunnyCDN Cache
         run: |
           curl -siG \

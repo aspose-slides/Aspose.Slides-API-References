@@ -6,4 +6,6 @@ URL = "s3://reference2.aspose.com/?prefix=slides/nodejs-java/&region=us-west-2"
 
 # Publish /llms.txt (api-theme llms output).
 [outputs]
+  page = ["html", "markdown"]
+  section = ["html", "markdown"]
   home = ["html", "markdown", "llms"]
