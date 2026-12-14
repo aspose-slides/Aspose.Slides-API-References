@@ -46,10 +46,10 @@ Gets the element at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[IChartSeries](../../com.aspose.slides/ichartseries) - The element at the specified index.
+[IChartSeries](../../com.aspose.slides/ichartseries)
 ### size() {#size--}
 ```
 public final int size()
@@ -86,11 +86,11 @@ Creates new chart series and inserts it into the collection.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
-| type | int |  |
+| index | int | The zero-based index. |
+| type | int | The type. |
 
 **Returns:**
-[IChartSeries](../../com.aspose.slides/ichartseries)
+[IChartSeries](../../com.aspose.slides/ichartseries) - The chart series.
 ### add(IChartDataCell cellWithSeriesName, int type) {#add-com.aspose.slides.IChartDataCell-int-}
 ```
 public final IChartSeries add(IChartDataCell cellWithSeriesName, int type)

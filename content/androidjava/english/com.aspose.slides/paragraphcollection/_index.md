@@ -57,8 +57,10 @@ public final boolean isReadOnly()
 
 Gets a value indicating whether the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only. Read-only boolean.
 
+Value: true if the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only; otherwise, false.
+
 **Returns:**
-boolean - true if the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only; otherwise, false.
+boolean
 ### get_Item(int index) {#get-Item-int-}
 ```
 public final IParagraph get_Item(int index)
@@ -70,7 +72,7 @@ Gets the element at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IParagraph](../../com.aspose.slides/iparagraph)

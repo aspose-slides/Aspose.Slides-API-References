@@ -16,16 +16,16 @@ Represents types of accumulation of effect behaviors.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Always](#Always) |  |
-| [None](#None) |  |
+| [NotDefined](#NotDefined) | Not Defined behavior accumulate type. |
+| [Always](#Always) | Always behavior accumulate type. |
+| [None](#None) | None behavior accumulate type. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined behavior accumulate type.
 
 ### Always {#Always}
 ```
@@ -33,7 +33,7 @@ public static final int Always
 ```
 
 
-
+Always behavior accumulate type.
 
 ### None {#None}
 ```
@@ -41,5 +41,5 @@ public static final int None
 ```
 
 
-
+None behavior accumulate type.
 

@@ -100,4 +100,4 @@ public int hashCode()
 Serves as a hash function for a particular type, suitable for use in hashing algorithms and data structures like a hash table.
 
 **Returns:**
-int
+int - The hash code for the object.

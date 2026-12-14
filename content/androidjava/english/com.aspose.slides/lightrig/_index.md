@@ -93,9 +93,9 @@ A rotation is defined through the use of a latitude coordinate, a longitude coor
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| latitude | float |  |
-| longitude | float |  |
-| revolution | float |  |
+| latitude | float | The latitude. |
+| longitude | float | The longitude. |
+| revolution | float | The revolution. |
 
 ### getRotation() {#getRotation--}
 ```
@@ -106,4 +106,4 @@ public final float[] getRotation()
 A rotation is defined through the use of a latitude coordinate, a longitude coordinate, and a revolution about the axis as the latitude and longitude coordinates. first element in return array - latitude, second - longitude, third - revolution. Returns null if no rotation defined.
 
 **Returns:**
-float[]
+float[] - An array of float items.

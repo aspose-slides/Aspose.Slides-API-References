@@ -16,16 +16,16 @@ Represents font's index in a collection.
 
 | Field | Description |
 | --- | --- |
-| [None](#None) |  |
-| [Minor](#Minor) |  |
-| [Major](#Major) |  |
+| [None](#None) | None font collection index. |
+| [Minor](#Minor) | Minor font collection index. |
+| [Major](#Major) | Major font collection index. |
 ### None {#None}
 ```
 public static final byte None
 ```
 
 
-
+None font collection index.
 
 ### Minor {#Minor}
 ```
@@ -33,7 +33,7 @@ public static final byte Minor
 ```
 
 
-
+Minor font collection index.
 
 ### Major {#Major}
 ```
@@ -41,5 +41,5 @@ public static final byte Major
 ```
 
 
-
+Major font collection index.
 

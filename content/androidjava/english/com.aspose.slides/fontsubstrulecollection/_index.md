@@ -60,7 +60,7 @@ Adds the new font substitution rule to the collection
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [IFontSubstRule](../../com.aspose.slides/ifontsubstrule) |  |
+| value | [IFontSubstRule](../../com.aspose.slides/ifontsubstrule) | The value. |
 
 ### remove(IFontSubstRule value) {#remove-com.aspose.slides.IFontSubstRule-}
 ```
@@ -86,7 +86,7 @@ Gets the element at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IFontSubstRule](../../com.aspose.slides/ifontsubstrule)

@@ -40,7 +40,7 @@ Returns the signature by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IDigitalSignature](../../com.aspose.slides/idigitalsignature)

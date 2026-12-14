@@ -71,7 +71,7 @@ Gets the set of cells.
 | skipHiddenCells | boolean | If true then method returns collection without hidden cells. |
 
 **Returns:**
-[IChartCellCollection](../../com.aspose.slides/ichartcellcollection)
+[IChartCellCollection](../../com.aspose.slides/ichartcellcollection) - The cell collection.
 ### getCell(String worksheetName, int row, int column) {#getCell-java.lang.String-int-int-}
 ```
 public final IChartDataCell getCell(String worksheetName, int row, int column)

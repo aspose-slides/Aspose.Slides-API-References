@@ -16,18 +16,18 @@ Defines tile flipping mode.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [NoFlip](#NoFlip) |  |
-| [FlipX](#FlipX) |  |
-| [FlipY](#FlipY) |  |
-| [FlipBoth](#FlipBoth) |  |
+| [NotDefined](#NotDefined) | Not Defined tile flip mode. |
+| [NoFlip](#NoFlip) | No Flip tile mode. |
+| [FlipX](#FlipX) | Flip X tile mode. |
+| [FlipY](#FlipY) | Flip Y tile mode. |
+| [FlipBoth](#FlipBoth) | Flip Both tile mode. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined tile flip mode.
 
 ### NoFlip {#NoFlip}
 ```
@@ -35,7 +35,7 @@ public static final int NoFlip
 ```
 
 
-
+No Flip tile mode.
 
 ### FlipX {#FlipX}
 ```
@@ -43,7 +43,7 @@ public static final int FlipX
 ```
 
 
-
+Flip X tile mode.
 
 ### FlipY {#FlipY}
 ```
@@ -51,7 +51,7 @@ public static final int FlipY
 ```
 
 
-
+Flip Y tile mode.
 
 ### FlipBoth {#FlipBoth}
 ```
@@ -59,5 +59,5 @@ public static final int FlipBoth
 ```
 
 
-
+Flip Both tile mode.
 

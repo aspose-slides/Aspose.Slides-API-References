@@ -800,14 +800,14 @@ public abstract Object get_Item(String name)
 
 Returns or sets the custom property associated with a specified name. Read/write Object.
 
---------------------
-
-Value can be **int**, **float**, **double**, **String**, **boolean** or **Date**.
-
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
+| name | java.lang.String | The name.
+
+--------------------
+
+Value can be **int**, **float**, **double**, **String**, **boolean** or **Date**. |
 
 **Returns:**
 java.lang.Object
@@ -819,14 +819,14 @@ public abstract void set_Item(String name, Object value)
 
 Returns or sets the custom property associated with a specified name. Read/write Object.
 
---------------------
-
-Value can be **int**, **float**, **double**, **String**, **boolean** or **Date**.
-
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
+| name | java.lang.String | The name.
+
+--------------------
+
+Value can be **int**, **float**, **double**, **String**, **boolean** or **Date**. |
 | value | java.lang.Object |  |
 
 ### clearCustomProperties() {#clearCustomProperties--}
@@ -1045,4 +1045,4 @@ Gets an array of sensitivity labels from the custom document properties (Microso
 > ```
 
 **Returns:**
-com.aspose.slides.ISensitivityLabel[]
+com.aspose.slides.ISensitivityLabel[] - An array of sensitivity label items.

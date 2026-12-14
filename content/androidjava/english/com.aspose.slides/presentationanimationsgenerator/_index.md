@@ -336,7 +336,7 @@ Run the animation events generation for each slide.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| slides | com.aspose.ms.System.Collections.Generic.IGenericEnumerable<com.aspose.slides.ISlide> |  |
+| slides | com.aspose.ms.System.Collections.Generic.IGenericEnumerable<com.aspose.slides.ISlide> | The slides. |
 
 ### run(System.Collections.Generic.IGenericEnumerable<ISlide> slides, int fps, PresentationPlayer.FrameTick onFrame) {#run-com.aspose.ms.System.Collections.Generic.IGenericEnumerable-com.aspose.slides.ISlide--int-com.aspose.slides.PresentationPlayer.FrameTick-}
 ```
@@ -387,7 +387,7 @@ Run the animation events generation for each slide.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| slides | com.aspose.ms.System.Collections.Generic.IGenericEnumerable<com.aspose.slides.ISlide> |  |
-| fps | int |  |
-| onFrame | [FrameTick](../../com.aspose.slides/frametick) |  |
+| slides | com.aspose.ms.System.Collections.Generic.IGenericEnumerable<com.aspose.slides.ISlide> | The slides. |
+| fps | int | The fps. |
+| onFrame | [FrameTick](../../com.aspose.slides/frametick) | The on frame. |
 

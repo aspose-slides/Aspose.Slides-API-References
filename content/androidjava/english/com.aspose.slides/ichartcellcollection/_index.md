@@ -54,10 +54,10 @@ Returns a cell (IChartDataCell) by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a cell. |
+| index | int | Index of a cell. Value: Cell with data. |
 
 **Returns:**
-[IChartDataCell](../../com.aspose.slides/ichartdatacell) - Cell with data.
+[IChartDataCell](../../com.aspose.slides/ichartdatacell)
 ### add(IChartDataCell chartDataCell) {#add-com.aspose.slides.IChartDataCell-}
 ```
 public abstract void add(IChartDataCell chartDataCell)

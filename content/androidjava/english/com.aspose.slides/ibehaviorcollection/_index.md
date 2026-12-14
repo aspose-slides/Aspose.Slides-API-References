@@ -37,10 +37,10 @@ Returns a behavior at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
 **Returns:**
-[IBehavior](../../com.aspose.slides/ibehavior) - Animation behavior.
+[IBehavior](../../com.aspose.slides/ibehavior)
 ### set_Item(int index, IBehavior value) {#set-Item-int-com.aspose.slides.IBehavior-}
 ```
 public abstract void set_Item(int index, IBehavior value)
@@ -52,7 +52,7 @@ Returns a behavior at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 | value | [IBehavior](../../com.aspose.slides/ibehavior) |  |
 
 ### getCount() {#getCount--}

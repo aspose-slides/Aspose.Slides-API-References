@@ -161,7 +161,7 @@ public final float[] getCustomDashPattern()
 ```
 
 
-Returns or sets the custom dash pattern. Read/write  float[] .
+Returns or sets the custom dash pattern. Each element represents the length of a dash or gap as a multiple of the line width. For example, 0.5 represents 50% of the line width, and 1.0 represents 100%. The maximum supported value for each element is approximately 21,474.84 times the line width. Read/write  float[] .
 
 **Returns:**
 float[]
@@ -171,7 +171,7 @@ public final void setCustomDashPattern(float[] value)
 ```
 
 
-Returns or sets the custom dash pattern. Read/write  float[] .
+Returns or sets the custom dash pattern. Each element represents the length of a dash or gap as a multiple of the line width. For example, 0.5 represents 50% of the line width, and 1.0 represents 100%. The maximum supported value for each element is approximately 21,474.84 times the line width. Read/write  float[] .
 
 **Parameters:**
 | Parameter | Type | Description |

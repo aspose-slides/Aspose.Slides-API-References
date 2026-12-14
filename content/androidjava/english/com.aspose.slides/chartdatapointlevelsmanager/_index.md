@@ -32,7 +32,7 @@ Returns IChartDataPointLevel object for defined level.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| level | int |  |
+| level | int | The level. |
 
 **Returns:**
 [IChartDataPointLevel](../../com.aspose.slides/ichartdatapointlevel)

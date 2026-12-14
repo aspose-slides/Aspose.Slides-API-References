@@ -36,7 +36,7 @@ Gets the element at the specified index. Read-only [Trendline](../../com.aspose.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ITrendline](../../com.aspose.slides/itrendline)
@@ -51,10 +51,10 @@ Adds the new Trendline at the end of a collection and return it.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| trendlineType | int |  |
+| trendlineType | int | The trendline type. |
 
 **Returns:**
-[ITrendline](../../com.aspose.slides/itrendline)
+[ITrendline](../../com.aspose.slides/itrendline) - The trendline.
 ### remove(ITrendline value) {#remove-com.aspose.slides.ITrendline-}
 ```
 public final void remove(ITrendline value)
@@ -66,7 +66,7 @@ Removes the specified value.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [ITrendline](../../com.aspose.slides/itrendline) |  |
+| value | [ITrendline](../../com.aspose.slides/itrendline) | The value. |
 
 ### iterator() {#iterator--}
 ```

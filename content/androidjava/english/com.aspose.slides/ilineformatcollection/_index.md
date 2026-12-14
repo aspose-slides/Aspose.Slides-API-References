@@ -28,7 +28,7 @@ Gets the element at the specified index. Read-only [ILineFormat](../../com.aspos
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ILineFormat](../../com.aspose.slides/ilineformat)

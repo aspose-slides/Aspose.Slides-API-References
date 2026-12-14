@@ -105,7 +105,7 @@ Creates new instance of the [PresentationPlayer](../../com.aspose.slides/present
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| generator | [PresentationAnimationsGenerator](../../com.aspose.slides/presentationanimationsgenerator) | Presentation animations generator |
+| generator | [PresentationAnimationsGenerator](../../com.aspose.slides/presentationanimationsgenerator) | The generator. |
 | fps | double | Frames per second (FPS) |
 
 ### dispose() {#dispose--}

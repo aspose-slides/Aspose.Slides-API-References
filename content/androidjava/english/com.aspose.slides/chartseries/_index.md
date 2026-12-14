@@ -294,7 +294,7 @@ Represents ErrorBars of series with derection X. Read-only [IErrorBarsFormat](..
 
 --------------------
 
-ErrorBars with X direction are avalible for series of type area, bar, scatter and bubble. For any other types of chart this property returns null (including 3D charts). In case of custom values use DataPoints collection to specify value (with ([IChartDataPoint.getErrorBarsCustomValues](../../com.aspose.slides/ichartdatapoint\#getErrorBarsCustomValues)) property).
+ErrorBars with X direction are avalible for series of type area, bar, scatter and bubble. For any other types of chart this property returns null (including 3D charts). In case of custom values use DataPoints collection to specify value (with [IChartDataPoint.getErrorBarsCustomValues](../../com.aspose.slides/ichartdatapoint\#getErrorBarsCustomValues) property).
 
 **Returns:**
 [IErrorBarsFormat](../../com.aspose.slides/ierrorbarsformat)
@@ -308,7 +308,7 @@ Represents ErrorBars of series with derection Y. Read-only [IErrorBarsFormat](..
 
 --------------------
 
-ErrorBars with Y direction are avalible for series of type area, bar, line, scatter and bubble. For any other types of chart this property returns null (including 3D charts). In case of custom values use DataPoints collection to specify value (with ([IChartDataPoint.getErrorBarsCustomValues](../../com.aspose.slides/ichartdatapoint\#getErrorBarsCustomValues)) property).
+ErrorBars with Y direction are avalible for series of type area, bar, line, scatter and bubble. For any other types of chart this property returns null (including 3D charts). In case of custom values use DataPoints collection to specify value (with [IChartDataPoint.getErrorBarsCustomValues](../../com.aspose.slides/ichartdatapoint\#getErrorBarsCustomValues) property).
 
 **Returns:**
 [IErrorBarsFormat](../../com.aspose.slides/ierrorbarsformat)
@@ -489,7 +489,7 @@ public final Integer getAutomaticSeriesColor()
 Returns an automatic color of series based on series index and chart style. This color is used by default if FillType equals NotDefined.
 
 **Returns:**
-java.lang.Integer - The java.lang.Integer object.
+java.lang.Integer - The automatic series color.
 ### getShowInnerPoints() {#getShowInnerPoints--}
 ```
 public final boolean getShowInnerPoints()

@@ -71,8 +71,8 @@ Initializes a new instance of the [CellInvalidFormulaException](../../com.aspose
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| message | java.lang.String | A string that describes the error. |
-| reference | java.lang.String | A string that describes a reference to the inner exception |
+| message | java.lang.String | The message. |
+| reference | java.lang.String | The reference. |
 
 ### getReference() {#getReference--}
 ```

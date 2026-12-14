@@ -16,15 +16,15 @@ Determines how picture will fill area.
 
 | Field | Description |
 | --- | --- |
-| [Tile](#Tile) |  |
-| [Stretch](#Stretch) |  |
+| [Tile](#Tile) | Tile picture fill mode. |
+| [Stretch](#Stretch) | Stretch picture fill mode. |
 ### Tile {#Tile}
 ```
 public static final int Tile
 ```
 
 
-
+Tile picture fill mode.
 
 ### Stretch {#Stretch}
 ```
@@ -32,5 +32,5 @@ public static final int Stretch
 ```
 
 
-
+Stretch picture fill mode.
 

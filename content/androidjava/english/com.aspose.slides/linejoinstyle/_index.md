@@ -16,17 +16,17 @@ Represents the lines join style.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Round](#Round) |  |
-| [Bevel](#Bevel) |  |
-| [Miter](#Miter) |  |
+| [NotDefined](#NotDefined) | Not Defined line join style. |
+| [Round](#Round) | Round line join style. |
+| [Bevel](#Bevel) | Bevel line join style. |
+| [Miter](#Miter) | Miter line join style. |
 ### NotDefined {#NotDefined}
 ```
 public static final byte NotDefined
 ```
 
 
-
+Not Defined line join style.
 
 ### Round {#Round}
 ```
@@ -34,7 +34,7 @@ public static final byte Round
 ```
 
 
-
+Round line join style.
 
 ### Bevel {#Bevel}
 ```
@@ -42,7 +42,7 @@ public static final byte Bevel
 ```
 
 
-
+Bevel line join style.
 
 ### Miter {#Miter}
 ```
@@ -50,5 +50,5 @@ public static final byte Miter
 ```
 
 
-
+Miter line join style.
 

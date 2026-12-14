@@ -37,7 +37,7 @@ Gets the element at the specified index. Read-only [IComment](../../com.aspose.s
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IComment](../../com.aspose.slides/icomment)

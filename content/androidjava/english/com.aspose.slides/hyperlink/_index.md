@@ -99,9 +99,9 @@ Creates an instance of a hyperlink using another hyperlink as source, overriding
 | source | [Hyperlink](../../com.aspose.slides/hyperlink) | Source hyperlink |
 | targetFrame | java.lang.String | Target frame |
 | tooltip | java.lang.String | Tooltip text |
-| history | boolean | Determines whether the target of the parent hyperlink shall be added to a list of viewed hyperlinks when it is invoked. |
-| stopSoundsOnClick | boolean | Determines whether the sound should be stopped on hyperlink click. |
-| highlightClick | boolean | Determines whether the hyperlink should be highlighted on click. |
+| history | boolean | A value indicating whether the history flag is set. |
+| stopSoundsOnClick | boolean | A value indicating whether the stop sounds on click flag is set. |
+| highlightClick | boolean | A value indicating whether the highlight click flag is set. |
 
 ### getVersion() {#getVersion--}
 ```

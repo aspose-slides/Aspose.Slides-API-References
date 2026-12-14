@@ -76,7 +76,7 @@ public abstract IMathElement[] getChildren()
 Get children elements
 
 **Returns:**
-com.aspose.slides.IMathElement[]
+com.aspose.slides.IMathElement[] - An array of math element items.
 ### join(IMathElement mathElement) {#join-com.aspose.slides.IMathElement-}
 ```
 public abstract IMathBlock join(IMathElement mathElement)

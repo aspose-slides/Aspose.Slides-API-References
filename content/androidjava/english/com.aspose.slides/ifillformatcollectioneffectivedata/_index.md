@@ -32,7 +32,7 @@ Gets the element at the specified index. Read-only [IFillFormatEffectiveData](..
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IFillFormatEffectiveData](../../com.aspose.slides/ifillformateffectivedata)

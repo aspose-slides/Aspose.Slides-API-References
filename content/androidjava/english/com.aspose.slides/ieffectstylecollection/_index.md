@@ -28,7 +28,7 @@ Returns an element at specified position. Read-only [IEffectStyle](../../com.asp
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Position of element. |
+| index | int | Position of element. Value: Element at specified position. |
 
 **Returns:**
-[IEffectStyle](../../com.aspose.slides/ieffectstyle) - Element at specified position.
+[IEffectStyle](../../com.aspose.slides/ieffectstyle)

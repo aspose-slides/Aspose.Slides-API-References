@@ -16,16 +16,16 @@ Represent trigger type of effect.
 
 | Field | Description |
 | --- | --- |
-| [AfterPrevious](#AfterPrevious) |  |
-| [OnClick](#OnClick) |  |
-| [WithPrevious](#WithPrevious) |  |
+| [AfterPrevious](#AfterPrevious) | After Previous effect trigger type. |
+| [OnClick](#OnClick) | On Click effect trigger type. |
+| [WithPrevious](#WithPrevious) | With Previous effect trigger type. |
 ### AfterPrevious {#AfterPrevious}
 ```
 public static final int AfterPrevious
 ```
 
 
-
+After Previous effect trigger type.
 
 ### OnClick {#OnClick}
 ```
@@ -33,7 +33,7 @@ public static final int OnClick
 ```
 
 
-
+On Click effect trigger type.
 
 ### WithPrevious {#WithPrevious}
 ```
@@ -41,5 +41,5 @@ public static final int WithPrevious
 ```
 
 
-
+With Previous effect trigger type.
 

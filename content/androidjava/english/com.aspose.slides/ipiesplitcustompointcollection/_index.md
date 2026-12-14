@@ -30,10 +30,10 @@ Returns chart data point by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of data-point. |
+| index | int | Index of data-point. Value: Chart data point. |
 
 **Returns:**
-[IChartDataPoint](../../com.aspose.slides/ichartdatapoint) - Chart data point.
+[IChartDataPoint](../../com.aspose.slides/ichartdatapoint)
 ### add(int dataPointIndex) {#add-int-}
 ```
 public abstract void add(int dataPointIndex)

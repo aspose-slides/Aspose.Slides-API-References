@@ -16,7 +16,7 @@ Constants which define audio volume.
 
 | Field | Description |
 | --- | --- |
-| [Mixed](#Mixed) |  |
+| [Mixed](#Mixed) | Mixed audio volume mode. |
 | [Mute](#Mute) | Zero sound volume. |
 | [Low](#Low) | Low sound volume. |
 | [Medium](#Medium) | Medium sound volume. |
@@ -27,7 +27,7 @@ public static final int Mixed
 ```
 
 
-
+Mixed audio volume mode.
 
 ### Mute {#Mute}
 ```

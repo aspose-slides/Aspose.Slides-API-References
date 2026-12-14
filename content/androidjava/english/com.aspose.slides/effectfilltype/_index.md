@@ -16,18 +16,18 @@ Represent fill types.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Remove](#Remove) |  |
-| [Freeze](#Freeze) |  |
-| [Hold](#Hold) |  |
-| [Transition](#Transition) |  |
+| [NotDefined](#NotDefined) | Not Defined effect fill type. |
+| [Remove](#Remove) | Remove effect fill type. |
+| [Freeze](#Freeze) | Freeze effect fill type. |
+| [Hold](#Hold) | Hold effect fill type. |
+| [Transition](#Transition) | Transition effect fill type. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined effect fill type.
 
 ### Remove {#Remove}
 ```
@@ -35,7 +35,7 @@ public static final int Remove
 ```
 
 
-
+Remove effect fill type.
 
 ### Freeze {#Freeze}
 ```
@@ -43,7 +43,7 @@ public static final int Freeze
 ```
 
 
-
+Freeze effect fill type.
 
 ### Hold {#Hold}
 ```
@@ -51,7 +51,7 @@ public static final int Hold
 ```
 
 
-
+Hold effect fill type.
 
 ### Transition {#Transition}
 ```
@@ -59,5 +59,5 @@ public static final int Transition
 ```
 
 
-
+Transition effect fill type.
 

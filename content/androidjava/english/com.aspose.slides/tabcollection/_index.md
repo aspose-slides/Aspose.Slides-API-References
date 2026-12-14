@@ -53,7 +53,7 @@ Gets the element at the specified index. Read-only [Tab](../../com.aspose.slides
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ITab](../../com.aspose.slides/itab)
@@ -68,8 +68,8 @@ Adds a Tab to the collection.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| position | double |  |
-| align | int |  |
+| position | double | The position. |
+| align | int | The align. |
 
 **Returns:**
 [ITab](../../com.aspose.slides/itab) - Added tab.

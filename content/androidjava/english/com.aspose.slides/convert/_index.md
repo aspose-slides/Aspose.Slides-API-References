@@ -237,7 +237,7 @@ Converts [Presentation](../../com.aspose.slides/presentation) to SVG.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | pres | [Presentation](../../com.aspose.slides/presentation) | Input presentation |
-| getOutPath | [GetOutPathCallback](../../com.aspose.slides/getoutpathcallback) | Callback that returns the SVG output path for each slide in the presentation |
+| getOutPath | [GetOutPathCallback](../../com.aspose.slides/getoutpathcallback) | >Callback that returns the SVG output path for each slide in the presentation |
 
 ### toSvg(Presentation pres, ISVGOptions options) {#toSvg-com.aspose.slides.Presentation-com.aspose.slides.ISVGOptions-}
 ```

@@ -46,10 +46,10 @@ Provides options that control how a presentation is saved in Pdf format.
 | [setDrawSlidesFrame(boolean value)](#setDrawSlidesFrame-boolean-) | True to draw black frame around each slide. |
 | [getSlidesLayoutOptions()](#getSlidesLayoutOptions--) | Gets or sets the mode in which slides are placed on the page when exporting a presentation [ISlidesLayoutOptions](../../com.aspose.slides/islideslayoutoptions). |
 | [setSlidesLayoutOptions(ISlidesLayoutOptions value)](#setSlidesLayoutOptions-com.aspose.slides.ISlidesLayoutOptions-) | Gets or sets the mode in which slides are placed on the page when exporting a presentation [ISlidesLayoutOptions](../../com.aspose.slides/islideslayoutoptions). |
-| [getImageTransparentColor()](#getImageTransparentColor--) | Gets or sets the image transparent color. |
-| [setImageTransparentColor(Integer value)](#setImageTransparentColor-java.lang.Integer-) | Gets or sets the image transparent color. |
-| [getApplyImageTransparent()](#getApplyImageTransparent--) | Applies the specified transparent color to an image if true. |
-| [setApplyImageTransparent(boolean value)](#setApplyImageTransparent-boolean-) | Applies the specified transparent color to an image if true. |
+| [getImageTransparentColor()](#getImageTransparentColor--) | Gets or sets the RGB color assigned to fully transparent pixels when \#getApplyImageTransparent.getApplyImageTransparent/\#setApplyImageTransparent(boolean).setApplyImageTransparent(boolean) is enabled. |
+| [setImageTransparentColor(Integer value)](#setImageTransparentColor-java.lang.Integer-) | Gets or sets the RGB color assigned to fully transparent pixels when \#getApplyImageTransparent.getApplyImageTransparent/\#setApplyImageTransparent(boolean).setApplyImageTransparent(boolean) is enabled. |
+| [getApplyImageTransparent()](#getApplyImageTransparent--) | Gets or sets whether to replace the RGB components of fully transparent image pixels with those of \#getImageTransparentColor.getImageTransparentColor/\#setImageTransparentColor(java.lang.Integer).setImageTransparentColor(java.lang.Integer) to adjust rendering quality during image processing. |
+| [setApplyImageTransparent(boolean value)](#setApplyImageTransparent-boolean-) | Gets or sets whether to replace the RGB components of fully transparent image pixels with those of \#getImageTransparentColor.getImageTransparentColor/\#setImageTransparentColor(java.lang.Integer).setImageTransparentColor(java.lang.Integer) to adjust rendering quality during image processing. |
 | [getInkOptions()](#getInkOptions--) | Provides options that control the look of Ink objects in exported document. |
 | [getIncludeOleData()](#getIncludeOleData--) | True to convert all OLE data from the presentation to embedded files in the resulting PDF. |
 | [setIncludeOleData(boolean value)](#setIncludeOleData-boolean-) | True to convert all OLE data from the presentation to embedded files in the resulting PDF. |
@@ -574,9 +574,7 @@ public abstract Integer getImageTransparentColor()
 ```
 
 
-Gets or sets the image transparent color.
-
-Value: The color of the image transparent.
+Gets or sets the RGB color assigned to fully transparent pixels when \#getApplyImageTransparent.getApplyImageTransparent/\#setApplyImageTransparent(boolean).setApplyImageTransparent(boolean) is enabled.
 
 **Returns:**
 java.lang.Integer
@@ -586,9 +584,7 @@ public abstract void setImageTransparentColor(Integer value)
 ```
 
 
-Gets or sets the image transparent color.
-
-Value: The color of the image transparent.
+Gets or sets the RGB color assigned to fully transparent pixels when \#getApplyImageTransparent.getApplyImageTransparent/\#setApplyImageTransparent(boolean).setApplyImageTransparent(boolean) is enabled.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -601,7 +597,7 @@ public abstract boolean getApplyImageTransparent()
 ```
 
 
-Applies the specified transparent color to an image if true.
+Gets or sets whether to replace the RGB components of fully transparent image pixels with those of \#getImageTransparentColor.getImageTransparentColor/\#setImageTransparentColor(java.lang.Integer).setImageTransparentColor(java.lang.Integer) to adjust rendering quality during image processing. The alpha channel is preserved.
 
 **Returns:**
 boolean
@@ -611,7 +607,7 @@ public abstract void setApplyImageTransparent(boolean value)
 ```
 
 
-Applies the specified transparent color to an image if true.
+Gets or sets whether to replace the RGB components of fully transparent image pixels with those of \#getImageTransparentColor.getImageTransparentColor/\#setImageTransparentColor(java.lang.Integer).setImageTransparentColor(java.lang.Integer) to adjust rendering quality during image processing. The alpha channel is preserved.
 
 **Parameters:**
 | Parameter | Type | Description |

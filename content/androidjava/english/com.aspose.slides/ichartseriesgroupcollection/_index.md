@@ -33,7 +33,7 @@ Gets the series group by series.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| ofSeries | [IChartSeries](../../com.aspose.slides/ichartseries) |  |
+| ofSeries | [IChartSeries](../../com.aspose.slides/ichartseries) | The of series. |
 
 **Returns:**
 [IChartSeriesGroup](../../com.aspose.slides/ichartseriesgroup)
@@ -48,7 +48,7 @@ Gets the series group by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IChartSeriesGroup](../../com.aspose.slides/ichartseriesgroup)

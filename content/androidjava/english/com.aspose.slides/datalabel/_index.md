@@ -45,6 +45,8 @@ Represents a series labels.
 | [getDataLabelFormat()](#getDataLabelFormat--) | Returns data label format. |
 | [getValueFromCell()](#getValueFromCell--) | Gets or sets workbook data cell. |
 | [setValueFromCell(IChartDataCell value)](#setValueFromCell-com.aspose.slides.IChartDataCell-) | Gets or sets workbook data cell. |
+| [getLabelShapeType()](#getLabelShapeType--) | Gets or sets the shape type of the data label. |
+| [setLabelShapeType(int value)](#setLabelShapeType-int-) | Gets or sets the shape type of the data label. |
 | [getActualX()](#getActualX--) | Specifies actual x location (left) of the chart element relative to the left top corner of the chart. |
 | [getActualY()](#getActualY--) | Specifies actual top of the chart element relative to the left top corner of the chart. |
 | [getActualWidth()](#getActualWidth--) | Specifies actual width of the chart element. |
@@ -119,7 +121,7 @@ public final String getActualLabelText()
 Returns actual label text based on DataLabelFormat settings or TextFrameForOverriding.Text value.
 
 **Returns:**
-java.lang.String - The java.lang.String object.
+java.lang.String - The actual label text.
 ### addTextFrameForOverriding(String text) {#addTextFrameForOverriding-java.lang.String-}
 ```
 public final ITextFrame addTextFrameForOverriding(String text)
@@ -134,7 +136,7 @@ Initialize TextFrameForOverriding with the text in paramener "text". If TextFram
 | text | java.lang.String | Text for a new TextFrameForOverriding. |
 
 **Returns:**
-[ITextFrame](../../com.aspose.slides/itextframe)
+[ITextFrame](../../com.aspose.slides/itextframe) - The added text frame for overriding.
 ### getTextFrameForOverriding() {#getTextFrameForOverriding--}
 ```
 public final ITextFrame getTextFrameForOverriding()
@@ -161,7 +163,7 @@ public final float getX()
 ```
 
 
-Returns or sets the x coordinate of a title as a fraction of the width of the chart. Read/write  float .
+Returns or sets the x coordinate of a title as a fraction of the width of the chart. Read/write float.
 
 **Returns:**
 float
@@ -171,7 +173,7 @@ public final void setX(float value)
 ```
 
 
-Returns or sets the x coordinate of a title as a fraction of the width of the chart. Read/write  float .
+Returns or sets the x coordinate of a title as a fraction of the width of the chart. Read/write float.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -184,7 +186,7 @@ public final float getY()
 ```
 
 
-Returns or sets the y coordinate of a title as a fraction of the height of the chart. Read/write  float .
+Returns or sets the y coordinate of a title as a fraction of the height of the chart. Read/write float.
 
 **Returns:**
 float
@@ -194,7 +196,7 @@ public final void setY(float value)
 ```
 
 
-Returns or sets the y coordinate of a title as a fraction of the height of the chart. Read/write  float .
+Returns or sets the y coordinate of a title as a fraction of the height of the chart. Read/write float.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -207,7 +209,7 @@ public final float getWidth()
 ```
 
 
-Returns or sets the width of a title as a fraction of the width of the chart. Read/write  float .
+Returns or sets the width of a title as a fraction of the width of the chart. Read/write float.
 
 **Returns:**
 float
@@ -217,7 +219,7 @@ public final void setWidth(float value)
 ```
 
 
-Returns or sets the width of a title as a fraction of the width of the chart. Read/write  float .
+Returns or sets the width of a title as a fraction of the width of the chart. Read/write float.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -230,7 +232,7 @@ public final float getHeight()
 ```
 
 
-Returns or sets the height of a title as a fraction of the height of the chart. Read/write  float .
+Returns or sets the height of a title as a fraction of the height of the chart. Read/write float.
 
 **Returns:**
 float
@@ -240,7 +242,7 @@ public final void setHeight(float value)
 ```
 
 
-Returns or sets the height of a title as a fraction of the height of the chart. Read/write  float .
+Returns or sets the height of a title as a fraction of the height of the chart. Read/write float.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -253,7 +255,7 @@ public final float getRight()
 ```
 
 
-Right. Read-only  float .
+Right. Read-only float.
 
 **Returns:**
 float
@@ -263,7 +265,7 @@ public final float getBottom()
 ```
 
 
-Bottom. Read-only  float .
+Bottom. Read-only float.
 
 **Returns:**
 float
@@ -300,13 +302,66 @@ Gets or sets workbook data cell. Applied if IDataLabelFormat.ShowLabelValueFromC
 | --- | --- | --- |
 | value | [IChartDataCell](../../com.aspose.slides/ichartdatacell) |  |
 
+### getLabelShapeType() {#getLabelShapeType--}
+```
+public final int getLabelShapeType()
+```
+
+
+Gets or sets the shape type of the data label. Returns [ShapeType.NotDefined](../../com.aspose.slides/shapetype\#NotDefined) if no shape is defined.
+
+--------------------
+
+> ```
+> Presentation pres = new Presentation("Chart.pptx");
+>  try {
+>      IChart chart = (IChart)pres.getSlides().get_Item(0).getShapes().get_Item(1);
+>      IChartSeries firstSeries = chart.getChartData().getSeries().get_Item(0);
+>      // Set the shape type of the first data label to Ellipse.
+>      firstSeries.getLabels().get_Item(0).setLabelShapeType(ShapeType.Ellipse);
+>      pres.save("ChartWithEllipseLabel.pptx", SaveFormat.Pptx);
+>  } finally {
+>      if (pres != null) pres.dispose();
+>  }
+> ```
+
+**Returns:**
+int
+### setLabelShapeType(int value) {#setLabelShapeType-int-}
+```
+public final void setLabelShapeType(int value)
+```
+
+
+Gets or sets the shape type of the data label. Returns [ShapeType.NotDefined](../../com.aspose.slides/shapetype\#NotDefined) if no shape is defined.
+
+--------------------
+
+> ```
+> Presentation pres = new Presentation("Chart.pptx");
+>  try {
+>      IChart chart = (IChart)pres.getSlides().get_Item(0).getShapes().get_Item(1);
+>      IChartSeries firstSeries = chart.getChartData().getSeries().get_Item(0);
+>      // Set the shape type of the first data label to Ellipse.
+>      firstSeries.getLabels().get_Item(0).setLabelShapeType(ShapeType.Ellipse);
+>      pres.save("ChartWithEllipseLabel.pptx", SaveFormat.Pptx);
+>  } finally {
+>      if (pres != null) pres.dispose();
+>  }
+> ```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
 ### getActualX() {#getActualX--}
 ```
 public final float getActualX()
 ```
 
 
-Specifies actual x location (left) of the chart element relative to the left top corner of the chart. Call method IChart.ValidateChartLayout() before to get actual values. Read  float .
+Specifies actual x location (left) of the chart element relative to the left top corner of the chart. Call method IChart.ValidateChartLayout() before to get actual values. Read float.
 
 **Returns:**
 float
@@ -316,7 +371,7 @@ public final float getActualY()
 ```
 
 
-Specifies actual top of the chart element relative to the left top corner of the chart. Call method IChart.ValidateChartLayout() before to get actual values. Read  float .
+Specifies actual top of the chart element relative to the left top corner of the chart. Call method IChart.ValidateChartLayout() before to get actual values. Read float.
 
 **Returns:**
 float
@@ -326,7 +381,7 @@ public final float getActualWidth()
 ```
 
 
-Specifies actual width of the chart element. Call method IChart.ValidateChartLayout() before to get actual values. Read  float .
+Specifies actual width of the chart element. Call method IChart.ValidateChartLayout() before to get actual values. Read float.
 
 **Returns:**
 float
@@ -336,7 +391,7 @@ public final float getActualHeight()
 ```
 
 
-Specifies actual height of the chart element. Call method IChart.ValidateChartLayout() before to get actual values. Read  float .
+Specifies actual height of the chart element. Call method IChart.ValidateChartLayout() before to get actual values. Read float.
 
 **Returns:**
 float

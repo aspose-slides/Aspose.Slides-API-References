@@ -26,7 +26,7 @@ Collection of math blocks (IMathBlock)
 | --- | --- |
 | [add(IMathBlock item)](#add-com.aspose.slides.IMathBlock-) | Adds IMathBlock to the end of collection. |
 | [insert(int index, IMathBlock item)](#insert-int-com.aspose.slides.IMathBlock-) | Inserts IMathBlock into the collection at the specified index. |
-| [remove(IMathBlock item)](#remove-com.aspose.slides.IMathBlock-) | Removes the first occurrence of a specific object from the collection. |
+| [remove(IMathBlock item)](#remove-com.aspose.slides.IMathBlock-) | Removes the first occurrence of a specific object from the collection/>. |
 | [removeAt(int index)](#removeAt-int-) | Removes an item at the specified index of the collection. |
 | [contains(IMathBlock item)](#contains-com.aspose.slides.IMathBlock-) | Determines whether the collection contains a specific value. |
 | [indexOf(IMathBlock item)](#indexOf-com.aspose.slides.IMathBlock-) | Determines the index of a specific IMathBlock in collection. |
@@ -86,7 +86,7 @@ public abstract boolean remove(IMathBlock item)
 ```
 
 
-Removes the first occurrence of a specific object from the collection.
+Removes the first occurrence of a specific object from the collection/>.
 
 --------------------
 
@@ -119,10 +119,11 @@ Removes an item at the specified index of the collection.
 > ```
 > Example:
 >  
+>  [C#]
 >  IMathBlockCollection blockCollection = new MathParagraph();
 >  IMathBlock block = new MathBlock(new MathematicalText("y"));
->  blockCollection.add(block);
->  blockCollection.removeAt(0);
+>  blockCollection.Add(block);
+>  blockCollection.RemoveAt(0);
 > ```
 
 **Parameters:**
@@ -225,10 +226,10 @@ Gets the item at the specified index. Read-only [IMathBlock](../../com.aspose.sl
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the item to get. |
+| index | int | The zero-based index of the item to get Value: The block of a mathematical text. |
 
 **Returns:**
-[IMathBlock](../../com.aspose.slides/imathblock) - The block of a mathematical text.
+[IMathBlock](../../com.aspose.slides/imathblock)
 ### set_Item(int index, IMathBlock value) {#set-Item-int-com.aspose.slides.IMathBlock-}
 ```
 public abstract void set_Item(int index, IMathBlock value)
@@ -251,8 +252,8 @@ Gets the item at the specified index. Read-only [IMathBlock](../../com.aspose.sl
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the item to set. |
-| value | [IMathBlock](../../com.aspose.slides/imathblock) | The block of a mathematical text. |
+| index | int | The zero-based index of the item to get Value: The block of a mathematical text. |
+| value | [IMathBlock](../../com.aspose.slides/imathblock) |  |
 
 ### clear() {#clear--}
 ```

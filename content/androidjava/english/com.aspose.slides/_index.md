@@ -71,6 +71,7 @@ url: /com.aspose.slides/
 | [BuildVersionInfo](../com.aspose.slides/buildversioninfo) | Contains information about version of Aspose.Slides. |
 | [BulletFormat](../com.aspose.slides/bulletformat) | Represents paragraph bullet formatting properties. |
 | [BulletType](../com.aspose.slides/bullettype) | Represents the type of the extended bullets. |
+| [CachedChartValue](../com.aspose.slides/cachedchartvalue) | Represents a cached chart value (e.g., X, Y, bubble size, or the main value). |
 | [Camera](../com.aspose.slides/camera) | Represents Camera. |
 | [CameraPresetType](../com.aspose.slides/camerapresettype) | Constants which define camera preset type. |
 | [CannotCombine2DAnd3DChartsException](../com.aspose.slides/cannotcombine2dand3dchartsexception) | Exception which thrown when trying to combine 2D and 3D chart types. |
@@ -323,6 +324,10 @@ url: /com.aspose.slides/
 | [LoadOptions](../com.aspose.slides/loadoptions) | Allows to specify additional options (such as format or default font) when loading a presentation. |
 | [LoadingStreamBehavior](../com.aspose.slides/loadingstreambehavior) | The java.io.InputStream passed to a method is considered as a Binary Large Object (BLOB) (see [IBlobManagementOptions](../com.aspose.slides/iblobmanagementoptions) description). |
 | [Luminance](../com.aspose.slides/luminance) | Represents a Luminance effect. |
+| [MailMergeDataSet](../com.aspose.slides/mailmergedataset) | Represents a single data set of a mail merge: a collection of named text values that fill the placeholders of one copy of the template. |
+| [MailMergeDataSource](../com.aspose.slides/mailmergedatasource) | Represents the data of a mail merge: an ordered collection of data sets, each of which fills one copy of the template. |
+| [MailMergeProcessor](../com.aspose.slides/mailmergeprocessor) | Performs a mail merge: fills the placeholders of a template presentation with data and creates either a single presentation with the template slides repeated for every data set, or a separate presentation for every data set. |
+| [MailMergedPresentationArgs](../com.aspose.slides/mailmergedpresentationargs) | Provides information about a presentation created by [IMailMergeProcessor.\#mergeToMultiplePresentations(IPresentation,IMailMergeDataSource,MailMergedPresentationHandler)](../com.aspose.slides/imailmergeprocessor\#mergeToMultiplePresentations-IPresentation-IMailMergeDataSource-MailMergedPresentationHandler-) and passed to [MailMergedPresentationHandler](../com.aspose.slides/mailmergedpresentationhandler). |
 | [MarkdownExportType](../com.aspose.slides/markdownexporttype) | Type of rendering document. |
 | [MarkdownSaveOptions](../com.aspose.slides/markdownsaveoptions) | Represents options that control how presentation should be saved to markdown. |
 | [Marker](../com.aspose.slides/marker) | Represents marker of a chert. |
@@ -733,6 +738,7 @@ url: /com.aspose.slides/
 | [IBulkTextFormattable](../com.aspose.slides/ibulktextformattable) | Represents an object with possibility of bulk setting child text elements' formats. |
 | [IBulletFormat](../com.aspose.slides/ibulletformat) | Represents paragraph bullet formatting properties. |
 | [IBulletFormatEffectiveData](../com.aspose.slides/ibulletformateffectivedata) | Immutable object which contains effective paragraph bullet formatting properties. |
+| [ICachedChartValue](../com.aspose.slides/icachedchartvalue) | Represents a cached chart value (e.g., X, Y, bubble size, or the main value). |
 | [ICamera](../com.aspose.slides/icamera) | Represents Camera. |
 | [ICameraEffectiveData](../com.aspose.slides/icameraeffectivedata) | Immutable object which contains effective camera properties. |
 | [ICaptions](../com.aspose.slides/icaptions) | Represents the WebVTT closed captions. |
@@ -938,6 +944,10 @@ url: /com.aspose.slides/
 | [ILoadOptions](../com.aspose.slides/iloadoptions) | Allows to specify additional options (such as format or default font) when loading a presentation. |
 | [ILuminance](../com.aspose.slides/iluminance) | Represents a Luminance effect. |
 | [ILuminanceEffectiveData](../com.aspose.slides/iluminanceeffectivedata) | Represents a Luminance effect. |
+| [IMailMergeDataSet](../com.aspose.slides/imailmergedataset) | Represents a single data set of a mail merge: a collection of named text values that fill the placeholders of one copy of the template. |
+| [IMailMergeDataSource](../com.aspose.slides/imailmergedatasource) | Represents the data of a mail merge: an ordered collection of data sets, each of which fills one copy of the template. |
+| [IMailMergeProcessor](../com.aspose.slides/imailmergeprocessor) | Performs a mail merge: fills the placeholders of a template presentation with data and creates either a single presentation with the template slides repeated for every data set, or a separate presentation for every data set. |
+| [IMailMergedPresentationArgs](../com.aspose.slides/imailmergedpresentationargs) | Provides information about a presentation created by [IMailMergeProcessor.\#mergeToMultiplePresentations(IPresentation,IMailMergeDataSource,MailMergedPresentationHandler)](../com.aspose.slides/imailmergeprocessor\#mergeToMultiplePresentations-IPresentation-IMailMergeDataSource-MailMergedPresentationHandler-) and passed to [MailMergedPresentationHandler](../com.aspose.slides/mailmergedpresentationhandler). |
 | [IMarker](../com.aspose.slides/imarker) | Represents marker of a chert. |
 | [IMasterHandoutSlide](../com.aspose.slides/imasterhandoutslide) | Represents master slide for handouts. |
 | [IMasterHandoutSlideHeaderFooterManager](../com.aspose.slides/imasterhandoutslideheaderfootermanager) | Represents manager which holds behavior of the master handout slide placeholders, including header placeholder. |
@@ -1190,3 +1200,4 @@ url: /com.aspose.slides/
 | [IXpsOptions](../com.aspose.slides/ixpsoptions) | Provides options that control how a presentation is saved in XPS format. |
 | [IZoomFrame](../com.aspose.slides/izoomframe) | Represents a Slide Zoom object in a slide. |
 | [IZoomObject](../com.aspose.slides/izoomobject) | Represents a Zoom object in a slide. |
+| [MailMergedPresentationHandler](../com.aspose.slides/mailmergedpresentationhandler) |  |

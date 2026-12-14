@@ -35,7 +35,7 @@ Returns or sets the operation at the specified index. Read/write [IColorOperatio
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IColorOperation](../../com.aspose.slides/icoloroperation)
@@ -50,7 +50,7 @@ Returns or sets the operation at the specified index. Read/write [IColorOperatio
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 | value | [IColorOperation](../../com.aspose.slides/icoloroperation) |  |
 
 ### add(int operation, float parameter) {#add-int-float-}

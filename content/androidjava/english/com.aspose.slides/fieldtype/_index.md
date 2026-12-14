@@ -58,7 +58,7 @@ Initializes a new instance of FieldType class.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| str | java.lang.String |  |
+| str | java.lang.String | The str. |
 
 ### getInternalString() {#getInternalString--}
 ```

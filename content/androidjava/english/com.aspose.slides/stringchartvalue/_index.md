@@ -106,7 +106,7 @@ public String toString()
 Returns string value data. Return null if DataSourceType is false and no string value was assigned.
 
 **Returns:**
-java.lang.String
+java.lang.String - The string value.
 ### setFromOneCell(IChartDataCell cell) {#setFromOneCell-com.aspose.slides.IChartDataCell-}
 ```
 public final void setFromOneCell(IChartDataCell cell)
@@ -129,4 +129,4 @@ public final String getCellsAddressInWorkbook()
 If DataSourceType property is DataSourceType.Worksheet then this method returns address of the cells in workbook which represent the string data. Otherwise return empty string.
 
 **Returns:**
-java.lang.String
+java.lang.String - The cells address in workbook.

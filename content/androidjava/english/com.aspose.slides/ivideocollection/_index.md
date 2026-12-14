@@ -31,7 +31,7 @@ Gets the element at the specified index. Read-only [IVideo](../../com.aspose.sli
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IVideo](../../com.aspose.slides/ivideo)

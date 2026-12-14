@@ -37,10 +37,10 @@ Gets the element at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[IChartSeries](../../com.aspose.slides/ichartseries) - The element at the specified index.
+[IChartSeries](../../com.aspose.slides/ichartseries)
 ### add(int type) {#add-int-}
 ```
 public abstract IChartSeries add(int type)

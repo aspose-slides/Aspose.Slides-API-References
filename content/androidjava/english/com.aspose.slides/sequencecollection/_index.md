@@ -48,10 +48,10 @@ Add new interactive sequence. Read/write [Sequence](../../com.aspose.slides/sequ
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| shapeTrigger | [IShape](../../com.aspose.slides/ishape) |  |
+| shapeTrigger | [IShape](../../com.aspose.slides/ishape) | The shape trigger. |
 
 **Returns:**
-[ISequence](../../com.aspose.slides/isequence)
+[ISequence](../../com.aspose.slides/isequence) - The sequence.
 ### remove(ISequence item) {#remove-com.aspose.slides.ISequence-}
 ```
 public final void remove(ISequence item)
@@ -76,7 +76,7 @@ Removes sequence at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a sequence that should be deleted. |
+| index | int | The zero-based index. |
 
 ### clear() {#clear--}
 ```
@@ -97,10 +97,10 @@ Returns a sequense at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[ISequence](../../com.aspose.slides/isequence) - The [ISequence](../../com.aspose.slides/isequence) object.
+[ISequence](../../com.aspose.slides/isequence)
 ### iterator() {#iterator--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<ISequence> iterator()

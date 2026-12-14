@@ -16,19 +16,19 @@ text box alignment within a text area.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Top](#Top) |  |
-| [Center](#Center) |  |
-| [Bottom](#Bottom) |  |
-| [Justified](#Justified) |  |
-| [Distributed](#Distributed) |  |
+| [NotDefined](#NotDefined) | Not Defined text anchor type. |
+| [Top](#Top) | Top text anchor type. |
+| [Center](#Center) | Center text anchor type. |
+| [Bottom](#Bottom) | Bottom text anchor type. |
+| [Justified](#Justified) | Justified text anchor type. |
+| [Distributed](#Distributed) | Distributed text anchor type. |
 ### NotDefined {#NotDefined}
 ```
 public static final byte NotDefined
 ```
 
 
-
+Not Defined text anchor type.
 
 ### Top {#Top}
 ```
@@ -36,7 +36,7 @@ public static final byte Top
 ```
 
 
-
+Top text anchor type.
 
 ### Center {#Center}
 ```
@@ -44,7 +44,7 @@ public static final byte Center
 ```
 
 
-
+Center text anchor type.
 
 ### Bottom {#Bottom}
 ```
@@ -52,7 +52,7 @@ public static final byte Bottom
 ```
 
 
-
+Bottom text anchor type.
 
 ### Justified {#Justified}
 ```
@@ -60,7 +60,7 @@ public static final byte Justified
 ```
 
 
-
+Justified text anchor type.
 
 ### Distributed {#Distributed}
 ```
@@ -68,5 +68,5 @@ public static final byte Distributed
 ```
 
 
-
+Distributed text anchor type.
 

@@ -52,7 +52,7 @@ Gets the element at the specified index. Read-only [MasterSlide](../../com.aspos
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IMasterSlide](../../com.aspose.slides/imasterslide)

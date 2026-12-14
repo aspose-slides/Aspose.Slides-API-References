@@ -16,16 +16,16 @@ Represents color space for color effect behavior.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [RGB](#RGB) |  |
-| [HSL](#HSL) |  |
+| [NotDefined](#NotDefined) | Not Defined color space. |
+| [RGB](#RGB) | RGB color space. |
+| [HSL](#HSL) | HSL color space. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined color space.
 
 ### RGB {#RGB}
 ```
@@ -33,7 +33,7 @@ public static final int RGB
 ```
 
 
-
+RGB color space.
 
 ### HSL {#HSL}
 ```
@@ -41,5 +41,5 @@ public static final int HSL
 ```
 
 
-
+HSL color space.
 

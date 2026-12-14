@@ -32,7 +32,7 @@ Returns the drawing guide by index. Read-only [IDrawingGuide](../../com.aspose.s
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IDrawingGuide](../../com.aspose.slides/idrawingguide)
@@ -51,7 +51,7 @@ Adds the drawing guide at the end of the collection.
 | position | float | Position of the the drawing guide in points. |
 
 **Returns:**
-[IDrawingGuide](../../com.aspose.slides/idrawingguide)
+[IDrawingGuide](../../com.aspose.slides/idrawingguide) - The drawing guide.
 ### removeAt(int index) {#removeAt-int-}
 ```
 public abstract void removeAt(int index)

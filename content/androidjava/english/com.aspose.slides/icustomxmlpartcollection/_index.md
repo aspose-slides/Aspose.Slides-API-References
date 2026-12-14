@@ -34,10 +34,10 @@ Returns the element at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the element to get. |
+| index | int | The zero-based index of the element to get. Value: The element at the specified index. |
 
 **Returns:**
-[ICustomXmlPart](../../com.aspose.slides/icustomxmlpart) - The element at the specified index.
+[ICustomXmlPart](../../com.aspose.slides/icustomxmlpart)
 ### add(byte[] xmlData) {#add-byte---}
 ```
 public abstract ICustomXmlPart add(byte[] xmlData)

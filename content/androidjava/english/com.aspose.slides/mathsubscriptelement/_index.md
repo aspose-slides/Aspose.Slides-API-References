@@ -55,8 +55,8 @@ Initializes a new instance of the MathSubscriptElement class.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| baseArg | [IMathElement](../../com.aspose.slides/imathelement) |  |
-| subScript | [IMathElement](../../com.aspose.slides/imathelement) |  |
+| baseArg | [IMathElement](../../com.aspose.slides/imathelement) | The base argument. |
+| subScript | [IMathElement](../../com.aspose.slides/imathelement) | The sub script. |
 
 ### getSubscript() {#getSubscript--}
 ```
@@ -88,4 +88,4 @@ public final IMathElement[] getChildren()
 Get children elements
 
 **Returns:**
-com.aspose.slides.IMathElement[]
+com.aspose.slides.IMathElement[] - An array of math element items.

@@ -116,6 +116,8 @@ Represents a Microsoft PowerPoint presentation.
 | [highlightRegex(Pattern regex, Integer highlightColor, IFindResultCallback callback)](#highlightRegex-java.util.regex.Pattern-java.lang.Integer-com.aspose.slides.IFindResultCallback-) | Highlights all matches of the regular expression with the specified color. |
 | [replaceText(String oldText, String newText, ITextSearchOptions options, IFindResultCallback callback)](#replaceText-java.lang.String-java.lang.String-com.aspose.slides.ITextSearchOptions-com.aspose.slides.IFindResultCallback-) | Replaces all occurrences of the specified text with another specified text. |
 | [replaceRegex(Pattern regex, String newText, IFindResultCallback callback)](#replaceRegex-java.util.regex.Pattern-java.lang.String-com.aspose.slides.IFindResultCallback-) | Replaces all matches of the regular expression with the specified string. |
+| [refreshChartsData()](#refreshChartsData--) | Reloads the data for all charts in the presentation from their source workbooks. |
+| [refreshChartsData(boolean skipFailedCharts)](#refreshChartsData-boolean-) | Reloads the data for all charts in the presentation from their source workbooks. |
 ### Presentation() {#Presentation--}
 ```
 public Presentation()
@@ -1531,10 +1533,7 @@ Saves specified slides of a presentation to a stream in the specified format wit
 >  try {
 >      for (int index = 0; index < pres.getSlides().size(); index++) {
 >          ISlide slide = pres.getSlides().get_Item(index);
->          FileOutputStream out = new FileOutputStream("slide_" + index + ".png");
->          slide.getThumbnail().compress(android.graphics.Bitmap.CompressFormat.PNG, 100, out);
->          out.flush();
->          out.close();
+>          slide.getImage().save("slide_" + index + ".png");
 >      }
 >  } catch(IOException e) {
 >  } finally {
@@ -1549,10 +1548,7 @@ Saves specified slides of a presentation to a stream in the specified format wit
 >      float scaleY = 2f;
 >      for (int index = 0; index < pres.getSlides().size(); index++) {
 >          ISlide slide = pres.getSlides().get_Item(index);
->          FileOutputStream out = new FileOutputStream("slide_" + index + ".png");
->          slide.getThumbnail(scaleX, scaleY).compress(android.graphics.Bitmap.CompressFormat.PNG, 100, out);
->          out.flush();
->          out.close();
+>          slide.getImage(scaleX, scaleY).save("slide_" + index + ".png");
 >      }
 >  } catch(IOException e) {
 >  } finally {
@@ -1563,13 +1559,10 @@ Saves specified slides of a presentation to a stream in the specified format wit
 >  
 >  Presentation pres = new Presentation("pres.pptx");
 >  try {
->      com.aspose.slides.android.Size size = new com.aspose.slides.android.Size(960, 720);
+>      Size size = new com.aspose.slides.android.Size(960, 720);
 >      for (int index = 0; index < pres.getSlides().size(); index++) {
 >          ISlide slide = pres.getSlides().get_Item(index);
->          FileOutputStream out = new FileOutputStream("slide_" + index + ".png");
->          slide.getThumbnail(size).compress(android.graphics.Bitmap.CompressFormat.PNG, 100, out);
->          out.flush();
->          out.close();
+>          slide.getImage(size).save("slide_" + index + ".png");
 >      }
 >  } catch(IOException e) {
 >  } finally {
@@ -1766,4 +1759,49 @@ Replaces all matches of the regular expression with the specified string.
 | regex | java.util.regex.Pattern | The regular expression java.util.regex.Pattern to get strings to replace. |
 | newText | java.lang.String | The string to replace all occurrences of the strings to be replaced. |
 | callback | [IFindResultCallback](../../com.aspose.slides/ifindresultcallback) | The callback object for receiving search results [IFindResultCallback](../../com.aspose.slides/ifindresultcallback). |
+
+### refreshChartsData() {#refreshChartsData--}
+```
+public final void refreshChartsData()
+```
+
+
+Reloads the data for all charts in the presentation from their source workbooks.
+
+--------------------
+
+> ```
+> Presentation presentation = new Presentation("PresentationWithCharts.pptx");
+>  try {
+>      presentation.refreshChartsData();
+>      presentation.save("PresentationWithCharts-out.pptx", SaveFormat.Pptx);
+>  } finally {
+>      if (presentation != null) presentation.dispose();
+>  }
+> ```
+
+### refreshChartsData(boolean skipFailedCharts) {#refreshChartsData-boolean-}
+```
+public final void refreshChartsData(boolean skipFailedCharts)
+```
+
+
+Reloads the data for all charts in the presentation from their source workbooks.
+
+--------------------
+
+> ```
+> Presentation presentation = new Presentation("PresentationWithCharts.pptx");
+>  try {
+>      presentation.refreshChartsData();
+>      presentation.save("PresentationWithCharts-out.pptx", SaveFormat.Pptx);
+>  } finally {
+>      if (presentation != null) presentation.dispose();
+>  }
+> ```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| skipFailedCharts | boolean | Determines whether the refresh process continues if a chart fails to update. If true, charts that cause an exception are skipped; otherwise the exception is propagated. |
 

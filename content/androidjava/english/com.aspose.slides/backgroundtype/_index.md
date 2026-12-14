@@ -16,16 +16,16 @@ Defines the slide background fill source.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Themed](#Themed) |  |
-| [OwnBackground](#OwnBackground) |  |
+| [NotDefined](#NotDefined) | Not Defined background type. |
+| [Themed](#Themed) | Themed background type. |
+| [OwnBackground](#OwnBackground) | Own Background type. |
 ### NotDefined {#NotDefined}
 ```
 public static final byte NotDefined
 ```
 
 
-
+Not Defined background type.
 
 ### Themed {#Themed}
 ```
@@ -33,7 +33,7 @@ public static final byte Themed
 ```
 
 
-
+Themed background type.
 
 ### OwnBackground {#OwnBackground}
 ```
@@ -41,5 +41,5 @@ public static final byte OwnBackground
 ```
 
 
-
+Own Background type.
 

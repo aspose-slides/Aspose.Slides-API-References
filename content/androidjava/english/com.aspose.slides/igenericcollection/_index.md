@@ -13,7 +13,7 @@ public interface IGenericCollection<T> extends System.Collections.Generic.IGener
 
 Auxiliary generic collection interface.
 
-T:
+ T : The type of elements in the collection.
 ## Methods
 
 | Method | Description |

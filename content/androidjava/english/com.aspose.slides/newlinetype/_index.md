@@ -43,14 +43,16 @@ Type of new line that will be used in generated document.
 
 | Field | Description |
 | --- | --- |
-| [Windows](#Windows) |  |
-| [Unix](#Unix) |  |
-| [Mac](#Mac) | Mac (OS 9) new line - \\\\r |
+| [Windows](#Windows) | Windows new line sequence: carriage return followed by line feed (\\r\\n). |
+| [Unix](#Unix) | Unix and macOS new line sequence: line feed (\\n). |
+| [Mac](#Mac) | Classic Mac OS (OS 9) new line sequence: carriage return (\\r). |
 ### Windows {#Windows}
 ```
 public static final int Windows
 ```
 
+
+Windows new line sequence: carriage return followed by line feed (\\r\\n).
 
 ### Unix {#Unix}
 ```
@@ -58,11 +60,13 @@ public static final int Unix
 ```
 
 
+Unix and macOS new line sequence: line feed (\\n).
+
 ### Mac {#Mac}
 ```
 public static final int Mac
 ```
 
 
-Mac (OS 9) new line - \\\\r
+Classic Mac OS (OS 9) new line sequence: carriage return (\\r).
 

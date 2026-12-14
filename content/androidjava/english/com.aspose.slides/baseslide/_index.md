@@ -131,7 +131,7 @@ Determines whether the two IBaseSlide instances are equal. Returning value is ca
 | slide | [IBaseSlide](../../com.aspose.slides/ibaseslide) | The IBaseSlide to compare with the current IBaseSlide. |
 
 **Returns:**
-boolean -  **true**  if the specified IBaseSlide is equal to the current IBaseSlide; otherwise,  **false** .
+boolean - **true** if the specified IBaseSlide is equal to the current IBaseSlide; otherwise, **false**.
 ### joinPortionsWithSameFormatting() {#joinPortionsWithSameFormatting--}
 ```
 public void joinPortionsWithSameFormatting()
@@ -151,7 +151,7 @@ Joins runs with same formatting in all paragraphs in all acceptable shapes.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| collection | [IShapeCollection](../../com.aspose.slides/ishapecollection) |  |
+| collection | [IShapeCollection](../../com.aspose.slides/ishapecollection) | The collection. |
 
 ### createThemeEffective() {#createThemeEffective--}
 ```
@@ -162,7 +162,7 @@ public final IThemeEffectiveData createThemeEffective()
 Returns an effective theme for this slide.
 
 **Returns:**
-[IThemeEffectiveData](../../com.aspose.slides/ithemeeffectivedata)
+[IThemeEffectiveData](../../com.aspose.slides/ithemeeffectivedata) - The created theme effective.
 ### getCustomData() {#getCustomData--}
 ```
 public final ICustomData getCustomData()

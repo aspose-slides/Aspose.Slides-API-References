@@ -46,10 +46,10 @@ Returns adjustment by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | adjustment's index. |
+| index | int | adjustment's index. Value: [AdjustValue](../../com.aspose.slides/adjustvalue). |
 
 **Returns:**
-[IAdjustValue](../../com.aspose.slides/iadjustvalue) - [AdjustValue](../../com.aspose.slides/adjustvalue).
+[IAdjustValue](../../com.aspose.slides/iadjustvalue)
 ### copyTo(System.Array array, int index) {#copyTo-com.aspose.ms.System.Array-int-}
 ```
 public final void copyTo(System.Array array, int index)
@@ -93,4 +93,4 @@ public final System.Collections.IEnumerator iterator()
 Returns an enumerator for the entire collection.
 
 **Returns:**
-com.aspose.ms.System.Collections.IEnumerator
+com.aspose.ms.System.Collections.IEnumerator - An enumerator for the collection.

@@ -46,8 +46,8 @@ Creates a new instance of an embedded data info for OLE object.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| embeddedFileData | byte[] | File data of an embedded OLE object byte[]. |
-| embeddedFileExtension | java.lang.String | File extension for the current embedded OLE object String. |
+| embeddedFileData | byte[] | The file data of the embedded OLE object. |
+| embeddedFileExtension | java.lang.String | The file extension of the embedded OLE object. |
 
 ### getEmbeddedFileData() {#getEmbeddedFileData--}
 ```

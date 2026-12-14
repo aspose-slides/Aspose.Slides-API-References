@@ -58,9 +58,9 @@ Initializes a new instance of the MathLimit class.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| baseArg | [IMathElement](../../com.aspose.slides/imathelement) |  |
-| limit | [IMathElement](../../com.aspose.slides/imathelement) |  |
-| upperLimit | boolean |  |
+| baseArg | [IMathElement](../../com.aspose.slides/imathelement) | The base argument. |
+| limit | [IMathElement](../../com.aspose.slides/imathelement) | The limit. |
+| upperLimit | boolean | A value indicating whether the upper limit flag is set. |
 
 ### MathLimit(IMathElement baseArg, IMathElement limit) {#MathLimit-com.aspose.slides.IMathElement-com.aspose.slides.IMathElement-}
 ```
@@ -81,8 +81,8 @@ Initializes a new instance of the MathLimit class with lower limit
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| baseArg | [IMathElement](../../com.aspose.slides/imathelement) |  |
-| limit | [IMathElement](../../com.aspose.slides/imathelement) |  |
+| baseArg | [IMathElement](../../com.aspose.slides/imathelement) | The base argument. |
+| limit | [IMathElement](../../com.aspose.slides/imathelement) | The limit. |
 
 ### getBase() {#getBase--}
 ```
@@ -172,7 +172,7 @@ public final IMathElement[] getChildren()
 Get children elements
 
 **Returns:**
-com.aspose.slides.IMathElement[]
+com.aspose.slides.IMathElement[] - An array of math element items.
 ### getControlCharacterProperties() {#getControlCharacterProperties--}
 ```
 public final OmmlControlCharacterPPTXUnsupportedProps getControlCharacterProperties()

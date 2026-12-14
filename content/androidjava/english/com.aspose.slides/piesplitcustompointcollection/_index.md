@@ -44,10 +44,10 @@ Returns chart data point for specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index. |
+| index | int | Index. Value: Chart data point. |
 
 **Returns:**
-[IChartDataPoint](../../com.aspose.slides/ichartdatapoint) - Chart data point.
+[IChartDataPoint](../../com.aspose.slides/ichartdatapoint)
 ### add(int dataPointIndex) {#add-int-}
 ```
 public final void add(int dataPointIndex)
@@ -157,8 +157,10 @@ public final boolean isReadOnly()
 
 Gets a value indicating whether the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only. Read-only boolean.
 
+Value: true if the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only; otherwise, false.
+
 **Returns:**
-boolean - true if the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only; otherwise, false.
+boolean
 ### isSynchronized() {#isSynchronized--}
 ```
 public final boolean isSynchronized()

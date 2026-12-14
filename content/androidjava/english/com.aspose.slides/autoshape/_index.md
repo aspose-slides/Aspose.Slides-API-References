@@ -158,7 +158,7 @@ Adds a new TextFrame to a shape. If shape already has TextFrame then simply chan
 | text | java.lang.String | Default text for a new TextFrame. |
 
 **Returns:**
-[ITextFrame](../../com.aspose.slides/itextframe)
+[ITextFrame](../../com.aspose.slides/itextframe) - The added text frame.
 ### isTextBox() {#isTextBox--}
 ```
 public final boolean isTextBox()

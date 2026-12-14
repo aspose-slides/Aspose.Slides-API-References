@@ -28,7 +28,7 @@ Returns adjustment by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | adjustment's index. |
+| index | int | adjustment's index. Value: [IAdjustValue](../../com.aspose.slides/iadjustvalue). |
 
 **Returns:**
-[IAdjustValue](../../com.aspose.slides/iadjustvalue) - [IAdjustValue](../../com.aspose.slides/iadjustvalue).
+[IAdjustValue](../../com.aspose.slides/iadjustvalue)

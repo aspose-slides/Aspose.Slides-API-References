@@ -60,6 +60,8 @@ Manages fonts across the presentation.
 | [getFonts()](#getFonts--) | Returns the fonts used in the presentation |
 | [getSubstitutions()](#getSubstitutions--) | Gets the information about fonts that will be replaced on the presentation's rendering. |
 | [getSubstitutions(int[] slides)](#getSubstitutions-int---) | Gets the information about fonts that will be replaced during rendering of the specified slides. |
+| [getPreferRegisteredFontsOverEmbedded()](#getPreferRegisteredFontsOverEmbedded--) | Specifies whether registered fonts should be preferred over embedded fonts with the same font name and style. |
+| [setPreferRegisteredFontsOverEmbedded(boolean value)](#setPreferRegisteredFontsOverEmbedded-boolean-) | Specifies whether registered fonts should be preferred over embedded fonts with the same font name and style. |
 | [getEmbeddedFonts()](#getEmbeddedFonts--) | Returns the fonts embedded in the presentation |
 | [removeEmbeddedFont(IFontData fontData)](#removeEmbeddedFont-com.aspose.slides.IFontData-) | Removes the embedded font |
 | [addEmbeddedFont(IFontData fontData, int embedFontRule)](#addEmbeddedFont-com.aspose.slides.IFontData-int-) | Adds the embedded font |
@@ -225,6 +227,61 @@ Gets the information about fonts that will be replaced during rendering of the s
 
 **Returns:**
 com.aspose.ms.System.Collections.Generic.IGenericEnumerable<com.aspose.slides.FontSubstitutionInfo> - A collection of all font substitutions ([FontSubstitutionInfo](../../com.aspose.slides/fontsubstitutioninfo)) for the specified slides.
+### getPreferRegisteredFontsOverEmbedded() {#getPreferRegisteredFontsOverEmbedded--}
+```
+public final boolean getPreferRegisteredFontsOverEmbedded()
+```
+
+
+Specifies whether registered fonts should be preferred over embedded fonts with the same font name and style. When enabled, matching embedded fonts are temporarily replaced with corresponding registered fonts during export.
+
+--------------------
+
+> ```
+> Presentation pres = new Presentation("SomePresentation.pptx");
+>  try {
+>      pres.getFontsManager().setPreferRegisteredFontsOverEmbedded(true);
+>      pres.save("Presentation-out.pdf", SaveFormat.Pdf);
+>  } finally {
+>      if (pres != null) pres.dispose();
+>  }
+> ```
+
+--------------------
+
+Default is **false**.
+
+**Returns:**
+boolean
+### setPreferRegisteredFontsOverEmbedded(boolean value) {#setPreferRegisteredFontsOverEmbedded-boolean-}
+```
+public final void setPreferRegisteredFontsOverEmbedded(boolean value)
+```
+
+
+Specifies whether registered fonts should be preferred over embedded fonts with the same font name and style. When enabled, matching embedded fonts are temporarily replaced with corresponding registered fonts during export.
+
+--------------------
+
+> ```
+> Presentation pres = new Presentation("SomePresentation.pptx");
+>  try {
+>      pres.getFontsManager().setPreferRegisteredFontsOverEmbedded(true);
+>      pres.save("Presentation-out.pdf", SaveFormat.Pdf);
+>  } finally {
+>      if (pres != null) pres.dispose();
+>  }
+> ```
+
+--------------------
+
+Default is **false**.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean |  |
+
 ### getEmbeddedFonts() {#getEmbeddedFonts--}
 ```
 public final IFontData[] getEmbeddedFonts()
@@ -234,7 +291,7 @@ public final IFontData[] getEmbeddedFonts()
 Returns the fonts embedded in the presentation
 
 **Returns:**
-com.aspose.slides.IFontData[]
+com.aspose.slides.IFontData[] - An array of font data items.
 ### removeEmbeddedFont(IFontData fontData) {#removeEmbeddedFont-com.aspose.slides.IFontData-}
 ```
 public final void removeEmbeddedFont(IFontData fontData)
@@ -246,7 +303,7 @@ Removes the embedded font
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontData | [IFontData](../../com.aspose.slides/ifontdata) |  |
+| fontData | [IFontData](../../com.aspose.slides/ifontdata) | The font data. |
 
 ### addEmbeddedFont(IFontData fontData, int embedFontRule) {#addEmbeddedFont-com.aspose.slides.IFontData-int-}
 ```
@@ -259,8 +316,12 @@ Adds the embedded font
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontData | [IFontData](../../com.aspose.slides/ifontdata) |  |
-| embedFontRule | int |  |
+| fontData | [IFontData](../../com.aspose.slides/ifontdata) | The font data. |
+| embedFontRule | int | The embed font rule.
+
+--------------------
+
+Keep in mind when copying any fonts that most fonts are copyrighted. First locate the license of a font before hand and verify they can be freely transferred to another machine. |
 
 ### addEmbeddedFont(byte[] fontData, int embedFontRule) {#addEmbeddedFont-byte---int-}
 ```
@@ -273,8 +334,12 @@ Adds the embedded font
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontData | byte[] |  |
-| embedFontRule | int |  |
+| fontData | byte[] | The array of byte items. |
+| embedFontRule | int | The embed font rule.
+
+--------------------
+
+Keep in mind when copying any fonts that most fonts are copyrighted. First locate the license of a font before hand and verify they can be freely transferred to another machine. |
 
 ### replaceFont(IFontData sourceFont, IFontData destFont) {#replaceFont-com.aspose.slides.IFontData-com.aspose.slides.IFontData-}
 ```

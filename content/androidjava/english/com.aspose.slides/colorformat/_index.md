@@ -413,7 +413,7 @@ Copy color format from "color".
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| color | [IColorFormat](../../com.aspose.slides/icolorformat) |  |
+| color | [IColorFormat](../../com.aspose.slides/icolorformat) | The color. |
 
 ### equals(Object obj) {#equals-java.lang.Object-}
 ```

@@ -144,7 +144,7 @@ Checks whether a password to modify is correct for a write protected presentatio
 
 --------------------
 
-1. You should check the (\#isWriteProtected.isWriteProtected) property before calling this method. 2. When password is null or empty, this method returns false. |
+1. You should check the \#isWriteProtected.isWriteProtected property before calling this method. 2. When password is null or empty, this method returns false. |
 
 **Returns:**
 boolean - True if the presentation is write protected and the password is correct. False otherwise.
@@ -157,7 +157,7 @@ public final IDocumentProperties readDocumentProperties()
 Gets document properties of binded presentation.
 
 **Returns:**
-[IDocumentProperties](../../com.aspose.slides/idocumentproperties)
+[IDocumentProperties](../../com.aspose.slides/idocumentproperties) - The document properties.
 ### updateDocumentProperties(IDocumentProperties documentProperties) {#updateDocumentProperties-com.aspose.slides.IDocumentProperties-}
 ```
 public final void updateDocumentProperties(IDocumentProperties documentProperties)
@@ -183,7 +183,7 @@ Updates properties of binded presentation.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| documentProperties | [IDocumentProperties](../../com.aspose.slides/idocumentproperties) |  |
+| documentProperties | [IDocumentProperties](../../com.aspose.slides/idocumentproperties) | The document properties. |
 
 ### writeBindedPresentation(OutputStream stream) {#writeBindedPresentation-java.io.OutputStream-}
 ```

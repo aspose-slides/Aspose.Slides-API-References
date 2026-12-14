@@ -83,7 +83,7 @@ Returns the series data point by index (its serial number in this collection).
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IChartDataPoint](../../com.aspose.slides/ichartdatapoint)
@@ -98,7 +98,7 @@ Return index (serial number in this collection) of data point in this collection
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| pt | [IChartDataPoint](../../com.aspose.slides/ichartdatapoint) |  |
+| pt | [IChartDataPoint](../../com.aspose.slides/ichartdatapoint) | The pt. |
 
 **Returns:**
 int

@@ -47,10 +47,10 @@ Returns an [IImageTransformOperation](../../com.aspose.slides/iimagetransformope
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of item. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[IImageTransformOperation](../../com.aspose.slides/iimagetransformoperation) - The [IImageTransformOperation](../../com.aspose.slides/iimagetransformoperation) object.
+[IImageTransformOperation](../../com.aspose.slides/iimagetransformoperation)
 ### removeAt(int index) {#removeAt-int-}
 ```
 public abstract void removeAt(int index)

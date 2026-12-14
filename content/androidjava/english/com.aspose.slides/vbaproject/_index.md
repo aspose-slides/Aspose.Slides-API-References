@@ -49,7 +49,7 @@ This constructor loads VBA project from binary representation of OLE container.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | byte[] |  |
+| data | byte[] | The data. |
 
 ### getName() {#getName--}
 ```

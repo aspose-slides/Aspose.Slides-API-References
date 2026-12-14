@@ -16,18 +16,18 @@ Represent types of command for animation motion effect behavior.
 
 | Field | Description |
 | --- | --- |
-| [MoveTo](#MoveTo) |  |
-| [LineTo](#LineTo) |  |
-| [CurveTo](#CurveTo) |  |
-| [CloseLoop](#CloseLoop) |  |
-| [End](#End) |  |
+| [MoveTo](#MoveTo) | Move To motion command path type. |
+| [LineTo](#LineTo) | Line To motion command path type. |
+| [CurveTo](#CurveTo) | Curve To motion command path type. |
+| [CloseLoop](#CloseLoop) | Close Loop motion command path type. |
+| [End](#End) | End motion command path type. |
 ### MoveTo {#MoveTo}
 ```
 public static final int MoveTo
 ```
 
 
-
+Move To motion command path type.
 
 ### LineTo {#LineTo}
 ```
@@ -35,7 +35,7 @@ public static final int LineTo
 ```
 
 
-
+Line To motion command path type.
 
 ### CurveTo {#CurveTo}
 ```
@@ -43,7 +43,7 @@ public static final int CurveTo
 ```
 
 
-
+Curve To motion command path type.
 
 ### CloseLoop {#CloseLoop}
 ```
@@ -51,7 +51,7 @@ public static final int CloseLoop
 ```
 
 
-
+Close Loop motion command path type.
 
 ### End {#End}
 ```
@@ -59,5 +59,5 @@ public static final int End
 ```
 
 
-
+End motion command path type.
 

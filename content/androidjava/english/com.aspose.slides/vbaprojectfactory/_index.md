@@ -64,7 +64,7 @@ Reads VBA project from OLE container.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | byte[] |  |
+| data | byte[] | The data. |
 
 **Returns:**
 [IVbaProject](../../com.aspose.slides/ivbaproject) - Read VBA project

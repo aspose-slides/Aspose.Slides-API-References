@@ -55,10 +55,10 @@ Returns a point at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[IPoint](../../com.aspose.slides/ipoint) - The [IPoint](../../com.aspose.slides/ipoint) object.
+[IPoint](../../com.aspose.slides/ipoint)
 ### iterator() {#iterator--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<IPoint> iterator()

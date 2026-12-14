@@ -37,7 +37,7 @@ Gets the element at the specified index. Read-only [IFillFormat](../../com.aspos
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IFillFormat](../../com.aspose.slides/ifillformat)

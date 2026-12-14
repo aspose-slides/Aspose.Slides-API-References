@@ -224,7 +224,7 @@ public final IImage getImage()
 Returns a Thumbnail Image object (20% of real size).
 
 **Returns:**
-[IImage](../../com.aspose.slides/iimage)
+[IImage](../../com.aspose.slides/iimage) - The image.
 ### getImage(Size imageSize) {#getImage-com.aspose.slides.android.Size-}
 ```
 public final IImage getImage(Size imageSize)

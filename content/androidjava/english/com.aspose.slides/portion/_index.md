@@ -57,7 +57,7 @@ Initializes a new instance of the Portion class.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| str | java.lang.String |  |
+| str | java.lang.String | The str. |
 
 ### Portion(Portion portion) {#Portion-com.aspose.slides.Portion-}
 ```
@@ -70,7 +70,7 @@ Initializes a new instance of the Portion class.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| portion | [Portion](../../com.aspose.slides/portion) |  |
+| portion | [Portion](../../com.aspose.slides/portion) | The portion. |
 
 ### getPortionFormat() {#getPortionFormat--}
 ```
@@ -136,7 +136,7 @@ Converts this portion to the automaticaly updated field.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fieldType | [IFieldType](../../com.aspose.slides/ifieldtype) |  |
+| fieldType | [IFieldType](../../com.aspose.slides/ifieldtype) | The field type. |
 
 ### addField(String internalString) {#addField-java.lang.String-}
 ```
@@ -190,7 +190,7 @@ Get coordinates of rect that bounds portion. The rect includes all the lines of 
 > ```
 
 **Returns:**
-android.graphics.RectF
+android.graphics.RectF - The rect.
 ### getCoordinates() {#getCoordinates--}
 ```
 public final PointF getCoordinates()
@@ -200,7 +200,7 @@ public final PointF getCoordinates()
 Get coordinates of the beginning of the portion. The X coordinate of point represents the portion beginning from the first character including left side bearing. The Y coordinate includes top side bearing.
 
 **Returns:**
-android.graphics.PointF
+android.graphics.PointF - The coordinates.
 ### getSlide() {#getSlide--}
 ```
 public final IBaseSlide getSlide()

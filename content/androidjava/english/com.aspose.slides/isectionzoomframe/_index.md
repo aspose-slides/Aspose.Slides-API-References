@@ -16,20 +16,20 @@ Represents a Section Zoom object in a slide.
 
 | Method | Description |
 | --- | --- |
-| [getTargetSection()](#getTargetSection--) | Gets or sets the section object that the Section Zoom object is linked to. |
-| [setTargetSection(ISection value)](#setTargetSection-com.aspose.slides.ISection-) | Gets or sets the section object that the Section Zoom object is linked to. |
+| [getTargetSection()](#getTargetSection--) | Gets or sets the section object that the Section Zoom object links to. |
+| [setTargetSection(ISection value)](#setTargetSection-com.aspose.slides.ISection-) | Gets or sets the section object that the Section Zoom object links to. |
 ### getTargetSection() {#getTargetSection--}
 ```
 public abstract ISection getTargetSection()
 ```
 
 
-Gets or sets the section object that the Section Zoom object is linked to. Read/write [ISection](../../com.aspose.slides/isection).
+Gets or sets the section object that the Section Zoom object links to. Read/write [ISection](../../com.aspose.slides/isection).
 
 --------------------
 
 > ```
-> This example demonstrates changing target section and creates a new image for the section zoom object:
+> Next example demonstrates changing target section and creates new image for the section zoom object:
 >  
 >  Presentation pres = new Presentation();
 >  try {
@@ -48,12 +48,12 @@ public abstract void setTargetSection(ISection value)
 ```
 
 
-Gets or sets the section object that the Section Zoom object is linked to. Read/write [ISection](../../com.aspose.slides/isection).
+Gets or sets the section object that the Section Zoom object links to. Read/write [ISection](../../com.aspose.slides/isection).
 
 --------------------
 
 > ```
-> This example demonstrates changing target section and creates a new image for the section zoom object:
+> Next example demonstrates changing target section and creates new image for the section zoom object:
 >  
 >  Presentation pres = new Presentation();
 >  try {

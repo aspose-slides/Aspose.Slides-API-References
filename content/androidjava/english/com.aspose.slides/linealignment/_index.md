@@ -16,16 +16,16 @@ Represents the lines alignment type.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Center](#Center) |  |
-| [Inset](#Inset) |  |
+| [NotDefined](#NotDefined) | Not Defined line alignment. |
+| [Center](#Center) | Center line alignment. |
+| [Inset](#Inset) | Inset line alignment. |
 ### NotDefined {#NotDefined}
 ```
 public static final byte NotDefined
 ```
 
 
-
+Not Defined line alignment.
 
 ### Center {#Center}
 ```
@@ -33,7 +33,7 @@ public static final byte Center
 ```
 
 
-
+Center line alignment.
 
 ### Inset {#Inset}
 ```
@@ -41,5 +41,5 @@ public static final byte Inset
 ```
 
 
-
+Inset line alignment.
 

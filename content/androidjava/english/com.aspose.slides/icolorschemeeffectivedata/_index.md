@@ -41,7 +41,7 @@ Gets the element at the specified index. Read-only java.lang.Integer.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | byte |  |
+| index | byte | The zero-based index. |
 
 **Returns:**
 java.lang.Integer

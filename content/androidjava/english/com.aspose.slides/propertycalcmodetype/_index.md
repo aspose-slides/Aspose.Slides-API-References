@@ -16,17 +16,17 @@ Represent calc mode for animation property.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Discrete](#Discrete) |  |
-| [Linear](#Linear) |  |
-| [Formula](#Formula) |  |
+| [NotDefined](#NotDefined) | Not Defined property calc mode type. |
+| [Discrete](#Discrete) | Discrete property calc mode type. |
+| [Linear](#Linear) | Linear property calc mode type. |
+| [Formula](#Formula) | Formula property calc mode type. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined property calc mode type.
 
 ### Discrete {#Discrete}
 ```
@@ -34,7 +34,7 @@ public static final int Discrete
 ```
 
 
-
+Discrete property calc mode type.
 
 ### Linear {#Linear}
 ```
@@ -42,7 +42,7 @@ public static final int Linear
 ```
 
 
-
+Linear property calc mode type.
 
 ### Formula {#Formula}
 ```
@@ -50,5 +50,5 @@ public static final int Formula
 ```
 
 
-
+Formula property calc mode type.
 

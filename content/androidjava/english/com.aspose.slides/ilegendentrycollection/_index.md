@@ -26,7 +26,7 @@ Gets properties of the legend entry corresponding to Chart.ChartData.Series[0].D
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ILegendEntryProperties](../../com.aspose.slides/ilegendentryproperties)

@@ -145,7 +145,7 @@ Gets or sets the color of comments area (Applies only if comments are displayed 
 
 --------------------
 
-Default is **SkyBlue**.
+Default is **Color.SkyBlue**.
 
 **Returns:**
 java.lang.Integer
@@ -159,7 +159,7 @@ Gets or sets the color of comments area (Applies only if comments are displayed 
 
 --------------------
 
-Default is **SkyBlue**.
+Default is **Color.SkyBlue**.
 
 **Parameters:**
 | Parameter | Type | Description |

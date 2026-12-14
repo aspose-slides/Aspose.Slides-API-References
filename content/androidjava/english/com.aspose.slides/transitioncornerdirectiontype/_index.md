@@ -16,17 +16,17 @@ Represent corner direction transition types.
 
 | Field | Description |
 | --- | --- |
-| [LeftDown](#LeftDown) |  |
-| [LeftUp](#LeftUp) |  |
-| [RightDown](#RightDown) |  |
-| [RightUp](#RightUp) |  |
+| [LeftDown](#LeftDown) | Left Down transition corner direction type. |
+| [LeftUp](#LeftUp) | Left Up transition corner direction type. |
+| [RightDown](#RightDown) | Right Down transition corner direction type. |
+| [RightUp](#RightUp) | Right Up transition corner direction type. |
 ### LeftDown {#LeftDown}
 ```
 public static final int LeftDown
 ```
 
 
-
+Left Down transition corner direction type.
 
 ### LeftUp {#LeftUp}
 ```
@@ -34,7 +34,7 @@ public static final int LeftUp
 ```
 
 
-
+Left Up transition corner direction type.
 
 ### RightDown {#RightDown}
 ```
@@ -42,7 +42,7 @@ public static final int RightDown
 ```
 
 
-
+Right Down transition corner direction type.
 
 ### RightUp {#RightUp}
 ```
@@ -50,5 +50,5 @@ public static final int RightUp
 ```
 
 
-
+Right Up transition corner direction type.
 

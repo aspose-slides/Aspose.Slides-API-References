@@ -19,10 +19,10 @@ Represents an author of comments.
 
 | Method | Description |
 | --- | --- |
-| [getName()](#getName--) | Returns or sets the author's name. |
-| [setName(String value)](#setName-java.lang.String-) | Returns or sets the author's name. |
-| [getInitials()](#getInitials--) | Returns or sets the authors initials. |
-| [setInitials(String value)](#setInitials-java.lang.String-) | Returns or sets the authors initials. |
+| [getName()](#getName--) | Gets or sets the author's name. |
+| [setName(String value)](#setName-java.lang.String-) | Gets or sets the author's name. |
+| [getInitials()](#getInitials--) | Gets or sets the author's initials. |
+| [setInitials(String value)](#setInitials-java.lang.String-) | Gets or sets the author's initials. |
 | [getComments()](#getComments--) | Returns the collection of comments made by this author. |
 | [remove()](#remove--) | Removes the author from the parent collection. |
 | [getParent_Immediate()](#getParent-Immediate--) |  |
@@ -32,7 +32,7 @@ public final String getName()
 ```
 
 
-Returns or sets the author's name. Read/write String.
+Gets or sets the author's name. Read/write String.
 
 **Returns:**
 java.lang.String
@@ -42,7 +42,7 @@ public final void setName(String value)
 ```
 
 
-Returns or sets the author's name. Read/write String.
+Gets or sets the author's name. Read/write String.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -55,7 +55,7 @@ public final String getInitials()
 ```
 
 
-Returns or sets the authors initials. Read/write String.
+Gets or sets the author's initials. Read/write String.
 
 **Returns:**
 java.lang.String
@@ -65,7 +65,7 @@ public final void setInitials(String value)
 ```
 
 
-Returns or sets the authors initials. Read/write String.
+Gets or sets the author's initials. Read/write String.
 
 **Parameters:**
 | Parameter | Type | Description |

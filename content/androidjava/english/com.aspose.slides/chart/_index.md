@@ -331,7 +331,7 @@ public final IThemeEffectiveData createThemeEffective()
 Returns an effective theme for this chart.
 
 **Returns:**
-[IThemeEffectiveData](../../com.aspose.slides/ithemeeffectivedata)
+[IThemeEffectiveData](../../com.aspose.slides/ithemeeffectivedata) - The created theme effective.
 ### getThemeManager() {#getThemeManager--}
 ```
 public final IOverrideThemeManager getThemeManager()

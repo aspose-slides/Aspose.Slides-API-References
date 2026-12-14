@@ -39,8 +39,8 @@ This constructor creates new OLE Automation type library reference.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
-| libid | java.lang.String |  |
+| name | java.lang.String | The name. |
+| libid | java.lang.String | The libid. |
 
 ### getName() {#getName--}
 ```

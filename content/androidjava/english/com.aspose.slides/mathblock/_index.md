@@ -156,10 +156,10 @@ Gets or sets IMathElement at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the item |
+| index | int | The zero-based index of the item Value: The mathematical element. |
 
 **Returns:**
-[IMathElement](../../com.aspose.slides/imathelement) - The mathematical element.
+[IMathElement](../../com.aspose.slides/imathelement)
 ### set_Item(int index, IMathElement value) {#set-Item-int-com.aspose.slides.IMathElement-}
 ```
 public final void set_Item(int index, IMathElement value)
@@ -180,8 +180,8 @@ Gets or sets IMathElement at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the item |
-| value | [IMathElement](../../com.aspose.slides/imathelement) | The mathematical element. |
+| index | int | The zero-based index of the item Value: The mathematical element. |
+| value | [IMathElement](../../com.aspose.slides/imathelement) |  |
 
 ### isReadOnly() {#isReadOnly--}
 ```
@@ -202,7 +202,7 @@ public final IMathElement[] getChildren()
 Get children elements
 
 **Returns:**
-com.aspose.slides.IMathElement[]
+com.aspose.slides.IMathElement[] - An array of math element items.
 ### getParent_Immediate() {#getParent-Immediate--}
 ```
 public final IDOMObject getParent_Immediate()

@@ -16,19 +16,19 @@ Represents additive type for effect behavior.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [None](#None) |  |
-| [Base](#Base) |  |
-| [Sum](#Sum) |  |
-| [Replace](#Replace) |  |
-| [Multiply](#Multiply) |  |
+| [NotDefined](#NotDefined) | Not Defined behavior additive type. |
+| [None](#None) | None behavior additive type. |
+| [Base](#Base) | Base behavior additive type. |
+| [Sum](#Sum) | Sum behavior additive type. |
+| [Replace](#Replace) | Replace behavior additive type. |
+| [Multiply](#Multiply) | Multiply behavior additive type. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined behavior additive type.
 
 ### None {#None}
 ```
@@ -36,7 +36,7 @@ public static final int None
 ```
 
 
-
+None behavior additive type.
 
 ### Base {#Base}
 ```
@@ -44,7 +44,7 @@ public static final int Base
 ```
 
 
-
+Base behavior additive type.
 
 ### Sum {#Sum}
 ```
@@ -52,7 +52,7 @@ public static final int Sum
 ```
 
 
-
+Sum behavior additive type.
 
 ### Replace {#Replace}
 ```
@@ -60,7 +60,7 @@ public static final int Replace
 ```
 
 
-
+Replace behavior additive type.
 
 ### Multiply {#Multiply}
 ```
@@ -68,5 +68,5 @@ public static final int Multiply
 ```
 
 
-
+Multiply behavior additive type.
 

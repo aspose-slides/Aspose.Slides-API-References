@@ -71,7 +71,7 @@ Set external hyperlink on click.
 | url | java.lang.String | Hyperlink URL. |
 
 **Returns:**
-[IHyperlink](../../com.aspose.slides/ihyperlink)
+[IHyperlink](../../com.aspose.slides/ihyperlink) - The hyperlink.
 ### setInternalHyperlinkClick(ISlide targetSlide) {#setInternalHyperlinkClick-com.aspose.slides.ISlide-}
 ```
 public final IHyperlink setInternalHyperlinkClick(ISlide targetSlide)

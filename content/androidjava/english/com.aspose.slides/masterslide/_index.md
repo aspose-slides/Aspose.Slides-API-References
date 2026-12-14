@@ -100,7 +100,7 @@ Returns the collection of child layout slides for this master slide. Read-only [
 
 --------------------
 
-You can access to alternative API for adding/inserting/removing/cloning layout slides by using ([IPresentation.getLayoutSlides](../../com.aspose.slides/ipresentation\#getLayoutSlides)) property.
+You can access to alternative API for adding/inserting/removing/cloning layout slides by using [IPresentation.getLayoutSlides](../../com.aspose.slides/ipresentation\#getLayoutSlides) property.
 
 **Returns:**
 [IMasterLayoutSlideCollection](../../com.aspose.slides/imasterlayoutslidecollection)
@@ -136,7 +136,7 @@ public final ISlide[] getDependingSlides()
 Returns an array with all slides, which depend on this master slide.
 
 **Returns:**
-com.aspose.slides.ISlide[] - Array of [ISlide](../../com.aspose.slides/islide)
+com.aspose.slides.ISlide[] - An array of slide items.
 ### hasDependingSlides() {#hasDependingSlides--}
 ```
 public final boolean hasDependingSlides()

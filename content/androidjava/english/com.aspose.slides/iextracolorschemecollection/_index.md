@@ -28,7 +28,7 @@ Returns an color scheme by index. Read-only [IExtraColorScheme](../../com.aspose
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IExtraColorScheme](../../com.aspose.slides/iextracolorscheme)

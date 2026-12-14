@@ -37,12 +37,12 @@ Represents timing properties for the effect behavior.
 | [get_Item(int index)](#get-Item-int-) | Returns a property at the specified index. |
 | [set_Item(int index, IBehaviorProperty value)](#set-Item-int-com.aspose.slides.IBehaviorProperty-) | Sets a property at the specified index. |
 | [iterator()](#iterator--) | Returns an enumerator that iterates through the collection. |
-| [indexOfItem(IBehaviorProperty item)](#indexOfItem-com.aspose.slides.IBehaviorProperty-) |  |
-| [insertItem(int index, IBehaviorProperty item)](#insertItem-int-com.aspose.slides.IBehaviorProperty-) |  |
-| [addItem(IBehaviorProperty item)](#addItem-com.aspose.slides.IBehaviorProperty-) |  |
-| [containsItem(IBehaviorProperty item)](#containsItem-com.aspose.slides.IBehaviorProperty-) |  |
+| [indexOfItem(IBehaviorProperty item)](#indexOfItem-com.aspose.slides.IBehaviorProperty-) | Determines the index of a specific item in the List. |
+| [insertItem(int index, IBehaviorProperty item)](#insertItem-int-com.aspose.slides.IBehaviorProperty-) | Inserts a new property to the collection at the specified index. |
+| [addItem(IBehaviorProperty item)](#addItem-com.aspose.slides.IBehaviorProperty-) | Adds a new property to the collection. |
+| [containsItem(IBehaviorProperty item)](#containsItem-com.aspose.slides.IBehaviorProperty-) | Determines whether the [IGenericCollection](../../com.aspose.slides/igenericcollection) contains a specific value. |
 | [copyToTArray(IBehaviorProperty[] array, int arrayIndex)](#copyToTArray-com.aspose.slides.IBehaviorProperty---int-) |  |
-| [removeItem(IBehaviorProperty item)](#removeItem-com.aspose.slides.IBehaviorProperty-) |  |
+| [removeItem(IBehaviorProperty item)](#removeItem-com.aspose.slides.IBehaviorProperty-) | Removes specified property from the collection. |
 | [iteratorJava()](#iteratorJava--) | Returns a java iterator for the entire collection. |
 ### size() {#size--}
 ```
@@ -62,8 +62,10 @@ public final boolean isReadOnly()
 
 Gets a value indicating whether the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only. Read-only boolean.
 
+Value: true if the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only; otherwise, false.
+
 **Returns:**
-boolean - true if the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only; otherwise, false.
+boolean
 ### add(IBehaviorProperty item) {#add-com.aspose.slides.IBehaviorProperty-}
 ```
 public final void add(IBehaviorProperty item)
@@ -176,7 +178,7 @@ Removes specified property from the collection.
 | item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) | Property to remove. |
 
 **Returns:**
-boolean
+boolean - true if the item was removed; otherwise, false.
 ### remove(String propertyValue) {#remove-java.lang.String-}
 ```
 public final boolean remove(String propertyValue)
@@ -191,7 +193,7 @@ Removes specified property from the collection.
 | propertyValue | java.lang.String | Value of the property to remove. |
 
 **Returns:**
-boolean
+boolean - true if the item was removed; otherwise, false.
 ### removeAt(int index) {#removeAt-int-}
 ```
 public final void removeAt(int index)
@@ -254,10 +256,10 @@ Returns a property at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a property to return. |
+| index | int | Index of a property to return. Value: Animation behavior property. |
 
 **Returns:**
-[IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) - Animation behavior property.
+[IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty)
 ### set_Item(int index, IBehaviorProperty value) {#set-Item-int-com.aspose.slides.IBehaviorProperty-}
 ```
 public final void set_Item(int index, IBehaviorProperty value)
@@ -269,7 +271,7 @@ Sets a property at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a property to return. |
+| index | int | Index of a property to return. Value: Animation behavior property. |
 | value | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) |  |
 
 ### iterator() {#iterator--}
@@ -288,28 +290,28 @@ public int indexOfItem(IBehaviorProperty item)
 ```
 
 
-
+Determines the index of a specific item in the List.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) |  |
+| item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) | The object to locate in the List. |
 
 **Returns:**
-int
+int - The index of item if found in the list; otherwise, -1.
 ### insertItem(int index, IBehaviorProperty item) {#insertItem-int-com.aspose.slides.IBehaviorProperty-}
 ```
 public void insertItem(int index, IBehaviorProperty item)
 ```
 
 
-
+Inserts a new property to the collection at the specified index.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
-| item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) |  |
+| index | int | Index where a new property should be inserted. |
+| item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) | Property to add. |
 
 ### addItem(IBehaviorProperty item) {#addItem-com.aspose.slides.IBehaviorProperty-}
 ```
@@ -317,12 +319,12 @@ public void addItem(IBehaviorProperty item)
 ```
 
 
-
+Adds a new property to the collection.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) |  |
+| item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) | Property to add. |
 
 ### containsItem(IBehaviorProperty item) {#containsItem-com.aspose.slides.IBehaviorProperty-}
 ```
@@ -330,15 +332,15 @@ public boolean containsItem(IBehaviorProperty item)
 ```
 
 
-
+Determines whether the [IGenericCollection](../../com.aspose.slides/igenericcollection) contains a specific value.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) |  |
+| item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) | The property to locate in the [IGenericCollection](../../com.aspose.slides/igenericcollection). |
 
 **Returns:**
-boolean
+boolean - true if item is found in the [IGenericCollection](../../com.aspose.slides/igenericcollection); otherwise, false.
 ### copyToTArray(IBehaviorProperty[] array, int arrayIndex) {#copyToTArray-com.aspose.slides.IBehaviorProperty---int-}
 ```
 public void copyToTArray(IBehaviorProperty[] array, int arrayIndex)
@@ -359,15 +361,15 @@ public boolean removeItem(IBehaviorProperty item)
 ```
 
 
-
+Removes specified property from the collection.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) |  |
+| item | [IBehaviorProperty](../../com.aspose.slides/ibehaviorproperty) | Property to remove. |
 
 **Returns:**
-boolean
+boolean - true if the item was removed; otherwise, false.
 ### iteratorJava() {#iteratorJava--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<IBehaviorProperty> iteratorJava()
