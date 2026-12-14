@@ -16,26 +16,26 @@ url: /aspose.slides/motionpatheditmode/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Relative](#Relative) | 0 |  |
-[Fixed](#Fixed) | 1 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined motion path edit mode. |
+[Relative](#Relative) | 0 | Relative motion path edit mode. |
+[Fixed](#Fixed) | 1 | Fixed motion path edit mode. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined motion path edit mode.
 
 ---
 
 ### Relative {#Relative}
-
+Relative motion path edit mode.
 
 ---
 
 ### Fixed {#Fixed}
-
+Fixed motion path edit mode.
 
 ---
 

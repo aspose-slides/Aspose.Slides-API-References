@@ -44,7 +44,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | ArgumentOutOfRangeException | If unknown or unsupported format |
+ | ArgumentOutOfRangeException | Thrown when the index is out of range. |
 
 
 ---
@@ -70,7 +70,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | null | ArgumentException |
+ | ArgumentException | Thrown when the argument is invalid. |
 
 
 ---
@@ -97,7 +97,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | null | ArgumentException |
+ | ArgumentException | Thrown when the argument is invalid. |
 
 
 ---
@@ -125,7 +125,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | null | ArgumentException |
+ | ArgumentException | Thrown when the argument is invalid. |
 
 
 ---
@@ -233,7 +233,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | null | ArgumentException |
+ | ArgumentException | Thrown when the argument is invalid. |
 
 
 ---
@@ -260,7 +260,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | null | ArgumentException |
+ | ArgumentException | Thrown when the argument is invalid. |
 
 
 ---
@@ -288,7 +288,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | null | ArgumentException |
+ | ArgumentException | Thrown when the argument is invalid. |
 
 
 ---
@@ -344,7 +344,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | pres | [Presentation](../presentation) | Input presentation |
-| getOutPath | [Convert.GetOutPathCallback](../convert.getoutpathcallback) | Callback that returns the SVG output path for each slide in the presentation |
+| getOutPath | [Convert.GetOutPathCallback](../convert.getoutpathcallback) | >Callback that returns the SVG output path for each slide in the presentation |
 
  **Returns:**
 void
@@ -414,7 +414,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | null | ArgumentException |
+ | ArgumentException | Thrown when the argument is invalid. |
 
 
 ---
@@ -442,7 +442,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | null | ArgumentException |
+ | ArgumentException | Thrown when the argument is invalid. |
 
 
 ---

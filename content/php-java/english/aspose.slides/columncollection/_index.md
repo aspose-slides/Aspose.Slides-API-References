@@ -50,6 +50,12 @@ Object
 | --- | --- |
 | get_Item (int) | Returns the column at the specified index. Read-only Column. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [Column](../column)
 

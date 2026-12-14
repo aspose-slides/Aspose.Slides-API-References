@@ -104,7 +104,7 @@ int
 | getChildren () | Get children elements |
 
  **Returns:**
-[MathLeftSubSuperscriptElement](../mathleftsubsuperscriptelement), [MathLimit](../mathlimit), [MathMatrix](../mathmatrix), [MathBlock](../mathblock), [MathRadical](../mathradical), [MathPhantom](../mathphantom), [MathArray](../matharray), [MathDelimiter](../mathdelimiter), [MathAccent](../mathaccent), [MathNaryOperator](../mathnaryoperator), [MathGroupingCharacter](../mathgroupingcharacter), [MathBorderBox](../mathborderbox), [MathBar](../mathbar), [MathFunction](../mathfunction), [MathSuperscriptElement](../mathsuperscriptelement), [MathSubscriptElement](../mathsubscriptelement), [MathematicalText](../mathematicaltext), [BaseScript](../basescript), [MathFraction](../mathfraction), [MathElementBase](../mathelementbase), [MathBox](../mathbox), [MathRightSubSuperscriptElement](../mathrightsubsuperscriptelement)
+[MathLeftSubSuperscriptElement](../mathleftsubsuperscriptelement), [MathLimit](../mathlimit), [MathMatrix](../mathmatrix), [MathBlock](../mathblock), [MathRadical](../mathradical), [MathPhantom](../mathphantom), [MathArray](../matharray), [MathDelimiter](../mathdelimiter), [MathNaryOperator](../mathnaryoperator), [MathAccent](../mathaccent), [MathBorderBox](../mathborderbox), [MathGroupingCharacter](../mathgroupingcharacter), [MathBar](../mathbar), [MathSuperscriptElement](../mathsuperscriptelement), [MathSubscriptElement](../mathsubscriptelement), [MathFunction](../mathfunction), [MathFraction](../mathfraction), [MathematicalText](../mathematicaltext), [BaseScript](../basescript), [MathBox](../mathbox), [MathElementBase](../mathelementbase), [MathRightSubSuperscriptElement](../mathrightsubsuperscriptelement)
 
 
 ---
@@ -244,10 +244,10 @@ int
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
-[MathLeftSubSuperscriptElement](../mathleftsubsuperscriptelement), [MathLimit](../mathlimit), [MathMatrix](../mathmatrix), [MathBlock](../mathblock), [MathRadical](../mathradical), [MathPhantom](../mathphantom), [MathArray](../matharray), [MathDelimiter](../mathdelimiter), [MathAccent](../mathaccent), [MathNaryOperator](../mathnaryoperator), [MathGroupingCharacter](../mathgroupingcharacter), [MathBorderBox](../mathborderbox), [MathBar](../mathbar), [MathFunction](../mathfunction), [MathSuperscriptElement](../mathsuperscriptelement), [MathSubscriptElement](../mathsubscriptelement), [MathematicalText](../mathematicaltext), [BaseScript](../basescript), [MathFraction](../mathfraction), [MathElementBase](../mathelementbase), [MathBox](../mathbox), [MathRightSubSuperscriptElement](../mathrightsubsuperscriptelement)
+[MathLeftSubSuperscriptElement](../mathleftsubsuperscriptelement), [MathLimit](../mathlimit), [MathMatrix](../mathmatrix), [MathBlock](../mathblock), [MathRadical](../mathradical), [MathPhantom](../mathphantom), [MathArray](../matharray), [MathDelimiter](../mathdelimiter), [MathNaryOperator](../mathnaryoperator), [MathAccent](../mathaccent), [MathBorderBox](../mathborderbox), [MathGroupingCharacter](../mathgroupingcharacter), [MathBar](../mathbar), [MathSuperscriptElement](../mathsuperscriptelement), [MathSubscriptElement](../mathsubscriptelement), [MathFunction](../mathfunction), [MathFraction](../mathfraction), [MathematicalText](../mathematicaltext), [BaseScript](../basescript), [MathBox](../mathbox), [MathElementBase](../mathelementbase), [MathRightSubSuperscriptElement](../mathrightsubsuperscriptelement)
 
 
 ---
@@ -472,7 +472,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -492,7 +492,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -512,7 +512,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -532,7 +532,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -552,7 +552,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -572,7 +572,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -592,7 +592,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -612,27 +612,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
-
- **Returns:**
-void
-
-
----
-
-
-### set_Item {#set_Item}
-
-| Name | Description |
-| --- | --- |
-| set_Item (int, int, [MathAccent](../mathaccent)) | Element of matrix |
-
- **Parameters:**
-
-| Name | Type | Description |
-| --- | --- | --- |
-| row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -652,7 +632,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -665,14 +645,14 @@ void
 
 | Name | Description |
 | --- | --- |
-| set_Item (int, int, [MathGroupingCharacter](../mathgroupingcharacter)) | Element of matrix |
+| set_Item (int, int, [MathAccent](../mathaccent)) | Element of matrix |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -692,7 +672,27 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
+
+ **Returns:**
+void
+
+
+---
+
+
+### set_Item {#set_Item}
+
+| Name | Description |
+| --- | --- |
+| set_Item (int, int, [MathGroupingCharacter](../mathgroupingcharacter)) | Element of matrix |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| row | int | The zero-based index of the row to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -712,27 +712,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
-
- **Returns:**
-void
-
-
----
-
-
-### set_Item {#set_Item}
-
-| Name | Description |
-| --- | --- |
-| set_Item (int, int, [MathFunction](../mathfunction)) | Element of matrix |
-
- **Parameters:**
-
-| Name | Type | Description |
-| --- | --- | --- |
-| row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -752,7 +732,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -772,7 +752,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -785,34 +765,14 @@ void
 
 | Name | Description |
 | --- | --- |
-| set_Item (int, int, [MathematicalText](../mathematicaltext)) | Element of matrix |
+| set_Item (int, int, [MathFunction](../mathfunction)) | Element of matrix |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
-
- **Returns:**
-void
-
-
----
-
-
-### set_Item {#set_Item}
-
-| Name | Description |
-| --- | --- |
-| set_Item (int, int, [BaseScript](../basescript)) | Element of matrix |
-
- **Parameters:**
-
-| Name | Type | Description |
-| --- | --- | --- |
-| row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -832,7 +792,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -845,14 +805,34 @@ void
 
 | Name | Description |
 | --- | --- |
-| set_Item (int, int, [MathElementBase](../mathelementbase)) | Element of matrix |
+| set_Item (int, int, [MathematicalText](../mathematicaltext)) | Element of matrix |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
+
+ **Returns:**
+void
+
+
+---
+
+
+### set_Item {#set_Item}
+
+| Name | Description |
+| --- | --- |
+| set_Item (int, int, [BaseScript](../basescript)) | Element of matrix |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| row | int | The zero-based index of the row to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -872,7 +852,27 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
+
+ **Returns:**
+void
+
+
+---
+
+
+### set_Item {#set_Item}
+
+| Name | Description |
+| --- | --- |
+| set_Item (int, int, [MathElementBase](../mathelementbase)) | Element of matrix |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| row | int | The zero-based index of the row to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void
@@ -892,7 +892,7 @@ void
 | Name | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
  **Returns:**
 void

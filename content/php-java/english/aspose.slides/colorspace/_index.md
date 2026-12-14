@@ -16,26 +16,26 @@ url: /aspose.slides/colorspace/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[RGB](#RGB) | 0 |  |
-[HSL](#HSL) | 1 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined color space. |
+[RGB](#RGB) | 0 | RGB color space. |
+[HSL](#HSL) | 1 | HSL color space. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined color space.
 
 ---
 
 ### RGB {#RGB}
-
+RGB color space.
 
 ---
 
 ### HSL {#HSL}
-
+HSL color space.
 
 ---
 

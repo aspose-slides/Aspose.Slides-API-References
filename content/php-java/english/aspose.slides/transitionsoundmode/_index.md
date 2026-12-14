@@ -16,26 +16,26 @@ url: /aspose.slides/transitionsoundmode/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[StartSound](#StartSound) | 0 |  |
-[StopPrevoiusSound](#StopPrevoiusSound) | 1 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined transition sound mode. |
+[StartSound](#StartSound) | 0 | Start Sound transition mode. |
+[StopPrevoiusSound](#StopPrevoiusSound) | 1 | Stop Prevoius Sound transition mode. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined transition sound mode.
 
 ---
 
 ### StartSound {#StartSound}
-
+Start Sound transition mode.
 
 ---
 
 ### StopPrevoiusSound {#StopPrevoiusSound}
-
+Stop Prevoius Sound transition mode.
 
 ---
 

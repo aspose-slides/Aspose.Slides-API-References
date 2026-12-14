@@ -95,6 +95,12 @@ int
 | --- | --- |
 | get_Item (int) | Returns the closed captions at the specified index. Read-only ICaptions. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [Captions](../captions)
 

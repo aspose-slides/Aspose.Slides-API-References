@@ -62,6 +62,12 @@ Object
 | --- | --- |
 | get_Item (int) | Gets the rule at the specified index. Read-only IFontFallBackRule. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [FontFallBackRule](../fontfallbackrule)
 

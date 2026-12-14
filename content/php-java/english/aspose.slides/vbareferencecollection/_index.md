@@ -17,6 +17,12 @@ url: /aspose.slides/vbareferencecollection/
 | --- | --- |
 | add ([VbaReferenceOleTypeLib](../vbareferenceoletypelib)) | Adds the new reference to references collection |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| value | [VbaReferenceOleTypeLib](../vbareferenceoletypelib) | The value. |
+
  **Returns:**
 void
 
@@ -42,6 +48,12 @@ Object
 | Name | Description |
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
 
  **Returns:**
 [VbaReferenceOleTypeLib](../vbareferenceoletypelib)

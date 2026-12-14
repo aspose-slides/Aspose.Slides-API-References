@@ -16,27 +16,27 @@ url: /aspose.slides/transitiontype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[None](#None) | 0 |  |
-[Blinds](#Blinds) | 1 |  |
-[Checker](#Checker) | 2 |  |
+[None](#None) | 0 | None transition. |
+[Blinds](#Blinds) | 1 | Blinds transition. |
+[Checker](#Checker) | 2 | Checker transition. |
 [Circle](#Circle) | 3 | Relates to transition Shape (with option Circle) in PowerPoint 2010. |
-[Comb](#Comb) | 4 |  |
-[Cover](#Cover) | 5 |  |
-[Cut](#Cut) | 6 |  |
+[Comb](#Comb) | 4 | Comb transition. |
+[Cover](#Cover) | 5 | Cover transition. |
+[Cut](#Cut) | 6 | Cut transition. |
 [Diamond](#Diamond) | 7 | Relates to transition Shape (with option Diamond) in PowerPoint 2010. |
-[Dissolve](#Dissolve) | 8 |  |
-[Fade](#Fade) | 9 |  |
-[Newsflash](#Newsflash) | 10 |  |
+[Dissolve](#Dissolve) | 8 | Dissolve transition. |
+[Fade](#Fade) | 9 | Fade transition. |
+[Newsflash](#Newsflash) | 10 | Newsflash transition. |
 [Plus](#Plus) | 11 | Relates to transition Shape (with option Plus) in PowerPoint 2010. |
-[Pull](#Pull) | 12 |  |
-[Push](#Push) | 13 |  |
-[Random](#Random) | 14 |  |
-[RandomBar](#RandomBar) | 15 |  |
+[Pull](#Pull) | 12 | Pull transition. |
+[Push](#Push) | 13 | Push transition. |
+[Random](#Random) | 14 | Random transition. |
+[RandomBar](#RandomBar) | 15 | Random Bar transition. |
 [Split](#Split) | 16 | Equivalent to transition Wipe in PowerPoint 2010. |
-[Strips](#Strips) | 17 |  |
+[Strips](#Strips) | 17 | Strips transition. |
 [Wedge](#Wedge) | 18 | Relates to transition Clock (with option Wedge) in PowerPoint 2010. |
 [Wheel](#Wheel) | 19 | Relates to transition Clock (with option Clockwise) in PowerPoint 2010. |
-[Wipe](#Wipe) | 20 |  |
+[Wipe](#Wipe) | 20 | Wipe transition. |
 [Zoom](#Zoom) | 21 | Relates to transition Shape (with options In/Out) in PowerPoint 2010. See also TransitionType#Warp that relates to transition Zoom in PowerPoint 2010. |
 [Vortex](#Vortex) | 22 | Available in PowerPoint 2010. |
 [Switch](#Switch) | 23 | Available in PowerPoint 2010. |
@@ -79,17 +79,17 @@ url: /aspose.slides/transitiontype/
 
 
 ### None {#None}
-
+None transition.
 
 ---
 
 ### Blinds {#Blinds}
-
+Blinds transition.
 
 ---
 
 ### Checker {#Checker}
-
+Checker transition.
 
 ---
 
@@ -99,17 +99,17 @@ Relates to transition Shape (with option Circle) in PowerPoint 2010.
 ---
 
 ### Comb {#Comb}
-
+Comb transition.
 
 ---
 
 ### Cover {#Cover}
-
+Cover transition.
 
 ---
 
 ### Cut {#Cut}
-
+Cut transition.
 
 ---
 
@@ -119,17 +119,17 @@ Relates to transition Shape (with option Diamond) in PowerPoint 2010.
 ---
 
 ### Dissolve {#Dissolve}
-
+Dissolve transition.
 
 ---
 
 ### Fade {#Fade}
-
+Fade transition.
 
 ---
 
 ### Newsflash {#Newsflash}
-
+Newsflash transition.
 
 ---
 
@@ -139,22 +139,22 @@ Relates to transition Shape (with option Plus) in PowerPoint 2010.
 ---
 
 ### Pull {#Pull}
-
+Pull transition.
 
 ---
 
 ### Push {#Push}
-
+Push transition.
 
 ---
 
 ### Random {#Random}
-
+Random transition.
 
 ---
 
 ### RandomBar {#RandomBar}
-
+Random Bar transition.
 
 ---
 
@@ -164,7 +164,7 @@ Equivalent to transition Wipe in PowerPoint 2010.
 ---
 
 ### Strips {#Strips}
-
+Strips transition.
 
 ---
 
@@ -179,7 +179,7 @@ Relates to transition Clock (with option Clockwise) in PowerPoint 2010.
 ---
 
 ### Wipe {#Wipe}
-
+Wipe transition.
 
 ---
 

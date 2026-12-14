@@ -72,7 +72,7 @@ Object
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the element |
+| index | int | The zero-based index of the element Value: The SmartArt node |
 
  **Returns:**
 [SmartArtNode](../smartartnode)

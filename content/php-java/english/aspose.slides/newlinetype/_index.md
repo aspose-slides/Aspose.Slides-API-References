@@ -16,26 +16,26 @@ url: /aspose.slides/newlinetype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[Windows](#Windows) | 0 |  |
-[Unix](#Unix) | 1 |  |
-[Mac](#Mac) | 2 | Mac (OS 9) new line - \\r |
+[Windows](#Windows) | 0 | Windows new line sequence: carriage return followed by line feed (\r\n). |
+[Unix](#Unix) | 1 | Unix and macOS new line sequence: line feed (\n). |
+[Mac](#Mac) | 2 | Classic Mac OS (OS 9) new line sequence: carriage return (\r). |
 
 
 ---
 
 
 ### Windows {#Windows}
-
+Windows new line sequence: carriage return followed by line feed (\r\n).
 
 ---
 
 ### Unix {#Unix}
-
+Unix and macOS new line sequence: line feed (\n).
 
 ---
 
 ### Mac {#Mac}
-Mac (OS 9) new line - \\r
+Classic Mac OS (OS 9) new line sequence: carriage return (\r).
 
 ---
 

@@ -15,21 +15,14 @@ url: /aspose.slides/sequencecollection/
 
 | Name | Description |
 | --- | --- |
-| add ([Connector](../connector)) | Add new interactive sequence. Read/write Sequence. |
-
- **Returns:**
-[Sequence](../sequence)
-
-
----
-
-
-### add {#add}
-
-| Name | Description |
-| --- | --- |
 | add ([GraphicalObject](../graphicalobject)) | Add new interactive sequence. Read/write Sequence. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [GraphicalObject](../graphicalobject) | The shape trigger. |
+
  **Returns:**
 [Sequence](../sequence)
 
@@ -41,7 +34,13 @@ url: /aspose.slides/sequencecollection/
 
 | Name | Description |
 | --- | --- |
-| add ([Shape](../shape)) | Add new interactive sequence. Read/write Sequence. |
+| add ([Connector](../connector)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [Connector](../connector) | The shape trigger. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -56,6 +55,31 @@ url: /aspose.slides/sequencecollection/
 | --- | --- |
 | add ([Table](../table)) | Add new interactive sequence. Read/write Sequence. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [Table](../table) | The shape trigger. |
+
+ **Returns:**
+[Sequence](../sequence)
+
+
+---
+
+
+### add {#add}
+
+| Name | Description |
+| --- | --- |
+| add ([Shape](../shape)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [Shape](../shape) | The shape trigger. |
+
  **Returns:**
 [Sequence](../sequence)
 
@@ -68,6 +92,12 @@ url: /aspose.slides/sequencecollection/
 | Name | Description |
 | --- | --- |
 | add ([SmartArtShape](../smartartshape)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [SmartArtShape](../smartartshape) | The shape trigger. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -82,18 +112,11 @@ url: /aspose.slides/sequencecollection/
 | --- | --- |
 | add ([Ink](../ink)) | Add new interactive sequence. Read/write Sequence. |
 
- **Returns:**
-[Sequence](../sequence)
+ **Parameters:**
 
-
----
-
-
-### add {#add}
-
-| Name | Description |
-| --- | --- |
-| add ([GeometryShape](../geometryshape)) | Add new interactive sequence. Read/write Sequence. |
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [Ink](../ink) | The shape trigger. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -108,6 +131,12 @@ url: /aspose.slides/sequencecollection/
 | --- | --- |
 | add ([SummaryZoomFrame](../summaryzoomframe)) | Add new interactive sequence. Read/write Sequence. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [SummaryZoomFrame](../summaryzoomframe) | The shape trigger. |
+
  **Returns:**
 [Sequence](../sequence)
 
@@ -119,7 +148,13 @@ url: /aspose.slides/sequencecollection/
 
 | Name | Description |
 | --- | --- |
-| add ([ZoomFrame](../zoomframe)) | Add new interactive sequence. Read/write Sequence. |
+| add ([GeometryShape](../geometryshape)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [GeometryShape](../geometryshape) | The shape trigger. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -134,6 +169,12 @@ url: /aspose.slides/sequencecollection/
 | --- | --- |
 | add ([SummaryZoomSection](../summaryzoomsection)) | Add new interactive sequence. Read/write Sequence. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [SummaryZoomSection](../summaryzoomsection) | The shape trigger. |
+
  **Returns:**
 [Sequence](../sequence)
 
@@ -145,7 +186,13 @@ url: /aspose.slides/sequencecollection/
 
 | Name | Description |
 | --- | --- |
-| add ([OleObjectFrame](../oleobjectframe)) | Add new interactive sequence. Read/write Sequence. |
+| add ([ZoomFrame](../zoomframe)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [ZoomFrame](../zoomframe) | The shape trigger. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -160,6 +207,31 @@ url: /aspose.slides/sequencecollection/
 | --- | --- |
 | add ([VideoFrame](../videoframe)) | Add new interactive sequence. Read/write Sequence. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [VideoFrame](../videoframe) | The shape trigger. |
+
+ **Returns:**
+[Sequence](../sequence)
+
+
+---
+
+
+### add {#add}
+
+| Name | Description |
+| --- | --- |
+| add ([OleObjectFrame](../oleobjectframe)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [OleObjectFrame](../oleobjectframe) | The shape trigger. |
+
  **Returns:**
 [Sequence](../sequence)
 
@@ -172,6 +244,12 @@ url: /aspose.slides/sequencecollection/
 | Name | Description |
 | --- | --- |
 | add ([SmartArt](../smartart)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [SmartArt](../smartart) | The shape trigger. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -186,6 +264,12 @@ url: /aspose.slides/sequencecollection/
 | --- | --- |
 | add ([GroupShape](../groupshape)) | Add new interactive sequence. Read/write Sequence. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [GroupShape](../groupshape) | The shape trigger. |
+
  **Returns:**
 [Sequence](../sequence)
 
@@ -198,6 +282,12 @@ url: /aspose.slides/sequencecollection/
 | Name | Description |
 | --- | --- |
 | add ([InkActions](../inkactions)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [InkActions](../inkactions) | The shape trigger. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -212,6 +302,12 @@ url: /aspose.slides/sequencecollection/
 | --- | --- |
 | add ([AutoShape](../autoshape)) | Add new interactive sequence. Read/write Sequence. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [AutoShape](../autoshape) | The shape trigger. |
+
  **Returns:**
 [Sequence](../sequence)
 
@@ -224,6 +320,12 @@ url: /aspose.slides/sequencecollection/
 | Name | Description |
 | --- | --- |
 | add ([SectionZoomFrame](../sectionzoomframe)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [SectionZoomFrame](../sectionzoomframe) | The shape trigger. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -238,18 +340,11 @@ url: /aspose.slides/sequencecollection/
 | --- | --- |
 | add ([PictureFrame](../pictureframe)) | Add new interactive sequence. Read/write Sequence. |
 
- **Returns:**
-[Sequence](../sequence)
+ **Parameters:**
 
-
----
-
-
-### add {#add}
-
-| Name | Description |
-| --- | --- |
-| add ([AudioFrame](../audioframe)) | Add new interactive sequence. Read/write Sequence. |
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [PictureFrame](../pictureframe) | The shape trigger. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -264,6 +359,31 @@ url: /aspose.slides/sequencecollection/
 | --- | --- |
 | add ([Chart](../chart)) | Add new interactive sequence. Read/write Sequence. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [Chart](../chart) | The shape trigger. |
+
+ **Returns:**
+[Sequence](../sequence)
+
+
+---
+
+
+### add {#add}
+
+| Name | Description |
+| --- | --- |
+| add ([AudioFrame](../audioframe)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [AudioFrame](../audioframe) | The shape trigger. |
+
  **Returns:**
 [Sequence](../sequence)
 
@@ -277,6 +397,12 @@ url: /aspose.slides/sequencecollection/
 | --- | --- |
 | add ([ZoomObject](../zoomobject)) | Add new interactive sequence. Read/write Sequence. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [ZoomObject](../zoomobject) | The shape trigger. |
+
  **Returns:**
 [Sequence](../sequence)
 
@@ -289,6 +415,12 @@ url: /aspose.slides/sequencecollection/
 | Name | Description |
 | --- | --- |
 | add ([LegacyDiagram](../legacydiagram)) | Add new interactive sequence. Read/write Sequence. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [LegacyDiagram](../legacydiagram) | The shape trigger. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -333,7 +465,7 @@ int
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
  **Returns:**
 [Sequence](../sequence)
@@ -397,7 +529,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a sequence that should be deleted. |
+| index | int | The zero-based index. |
 
  **Returns:**
 void

@@ -21,7 +21,7 @@ url: /aspose.slides/baseoverridethememanager/
 
 | Name | Type | Description |
 | --- | --- | --- |
-| scheme | [ExtraColorScheme](../extracolorscheme) | The IExtraColorScheme object. |
+| scheme | [ExtraColorScheme](../extracolorscheme) | The scheme. |
 
  **Returns:**
 void

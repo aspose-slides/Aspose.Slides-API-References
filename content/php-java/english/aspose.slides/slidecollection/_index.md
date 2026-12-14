@@ -341,6 +341,12 @@ Object
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. Read-only Slide. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [Slide](../slide)
 
@@ -795,7 +801,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | ArgumentOutOfRangeException | When index parameter contains wrong section number. |
+ | ArgumentOutOfRangeException | Thrown when the index is out of range. |
 
 
 ---

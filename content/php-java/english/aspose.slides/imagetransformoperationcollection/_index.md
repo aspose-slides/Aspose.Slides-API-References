@@ -269,13 +269,13 @@ url: /aspose.slides/imagetransformoperationcollection/
 
 | Name | Description |
 | --- | --- |
-| addItem ([ImageTransformOperation](../imagetransformoperation)) | Adds the new image effect to the end of a collection. |
+| addItem ([SoftEdge](../softedge)) | Adds the new image effect to the end of a collection. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| operation | [ImageTransformOperation](../imagetransformoperation) | The image effect to add to the end of a collection. |
+| operation | [SoftEdge](../softedge) | The image effect to add to the end of a collection. |
 
  **Returns:**
 void
@@ -288,13 +288,13 @@ void
 
 | Name | Description |
 | --- | --- |
-| addItem ([SoftEdge](../softedge)) | Adds the new image effect to the end of a collection. |
+| addItem ([ImageTransformOperation](../imagetransformoperation)) | Adds the new image effect to the end of a collection. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| operation | [SoftEdge](../softedge) | The image effect to add to the end of a collection. |
+| operation | [ImageTransformOperation](../imagetransformoperation) | The image effect to add to the end of a collection. |
 
  **Returns:**
 void
@@ -497,13 +497,13 @@ void
 
 | Name | Description |
 | --- | --- |
-| addItem ([InnerShadow](../innershadow)) | Adds the new image effect to the end of a collection. |
+| addItem ([ColorChange](../colorchange)) | Adds the new image effect to the end of a collection. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| operation | [InnerShadow](../innershadow) | The image effect to add to the end of a collection. |
+| operation | [ColorChange](../colorchange) | The image effect to add to the end of a collection. |
 
  **Returns:**
 void
@@ -516,13 +516,13 @@ void
 
 | Name | Description |
 | --- | --- |
-| addItem ([ColorChange](../colorchange)) | Adds the new image effect to the end of a collection. |
+| addItem ([InnerShadow](../innershadow)) | Adds the new image effect to the end of a collection. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| operation | [ColorChange](../colorchange) | The image effect to add to the end of a collection. |
+| operation | [InnerShadow](../innershadow) | The image effect to add to the end of a collection. |
 
  **Returns:**
 void
@@ -797,13 +797,13 @@ void
 
 | Name | Description |
 | --- | --- |
-| containsItem ([ImageTransformOperation](../imagetransformoperation)) | Determines whether the IGenericCollection contains a specific value. |
+| containsItem ([SoftEdge](../softedge)) | Determines whether the IGenericCollection contains a specific value. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| item | [ImageTransformOperation](../imagetransformoperation) | The object to locate in the IGenericCollection. |
+| item | [SoftEdge](../softedge) | The object to locate in the IGenericCollection. |
 
  **Returns:**
 boolean
@@ -816,13 +816,13 @@ boolean
 
 | Name | Description |
 | --- | --- |
-| containsItem ([SoftEdge](../softedge)) | Determines whether the IGenericCollection contains a specific value. |
+| containsItem ([ImageTransformOperation](../imagetransformoperation)) | Determines whether the IGenericCollection contains a specific value. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| item | [SoftEdge](../softedge) | The object to locate in the IGenericCollection. |
+| item | [ImageTransformOperation](../imagetransformoperation) | The object to locate in the IGenericCollection. |
 
  **Returns:**
 boolean
@@ -1025,13 +1025,13 @@ boolean
 
 | Name | Description |
 | --- | --- |
-| containsItem ([InnerShadow](../innershadow)) | Determines whether the IGenericCollection contains a specific value. |
+| containsItem ([ColorChange](../colorchange)) | Determines whether the IGenericCollection contains a specific value. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| item | [InnerShadow](../innershadow) | The object to locate in the IGenericCollection. |
+| item | [ColorChange](../colorchange) | The object to locate in the IGenericCollection. |
 
  **Returns:**
 boolean
@@ -1044,13 +1044,13 @@ boolean
 
 | Name | Description |
 | --- | --- |
-| containsItem ([ColorChange](../colorchange)) | Determines whether the IGenericCollection contains a specific value. |
+| containsItem ([InnerShadow](../innershadow)) | Determines whether the IGenericCollection contains a specific value. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| item | [ColorChange](../colorchange) | The object to locate in the IGenericCollection. |
+| item | [InnerShadow](../innershadow) | The object to locate in the IGenericCollection. |
 
  **Returns:**
 boolean
@@ -1317,10 +1317,10 @@ long
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
  **Returns:**
-[ImageTransformOperation](../imagetransformoperation), [SoftEdge](../softedge), [Glow](../glow), [AlphaFloor](../alphafloor), [AlphaModulateFixed](../alphamodulatefixed), [OuterShadow](../outershadow), [Blur](../blur), [AlphaReplace](../alphareplace), [FillOverlay](../filloverlay), [HSL](../hsl), [AlphaBiLevel](../alphabilevel), [BrightnessContrast](../brightnesscontrast), [InnerShadow](../innershadow), [ColorChange](../colorchange), [AlphaModulate](../alphamodulate), [Reflection](../reflection), [GrayScale](../grayscale), [Duotone](../duotone), [Luminance](../luminance), [AlphaInverse](../alphainverse), [AlphaCeiling](../alphaceiling), [PresetShadow](../presetshadow), [BiLevel](../bilevel), [ColorReplace](../colorreplace), [Tint](../tint)
+[SoftEdge](../softedge), [ImageTransformOperation](../imagetransformoperation), [Glow](../glow), [AlphaFloor](../alphafloor), [AlphaModulateFixed](../alphamodulatefixed), [OuterShadow](../outershadow), [Blur](../blur), [AlphaReplace](../alphareplace), [FillOverlay](../filloverlay), [HSL](../hsl), [AlphaBiLevel](../alphabilevel), [BrightnessContrast](../brightnesscontrast), [ColorChange](../colorchange), [InnerShadow](../innershadow), [AlphaModulate](../alphamodulate), [Reflection](../reflection), [GrayScale](../grayscale), [Duotone](../duotone), [Luminance](../luminance), [AlphaInverse](../alphainverse), [AlphaCeiling](../alphaceiling), [PresetShadow](../presetshadow), [BiLevel](../bilevel), [ColorReplace](../colorreplace), [Tint](../tint)
 
 
 ---
@@ -1330,7 +1330,7 @@ long
 
 | Name | Description |
 | --- | --- |
-| isReadOnly () | Gets a value indicating whether the IGenericCollection is read-only. Read-only boolean. |
+| isReadOnly () | Gets a value indicating whether the IGenericCollection is read-only. Read-only boolean. Value: true if the IGenericCollection is read-only; otherwise, false. |
 
  **Returns:**
 boolean
@@ -1388,13 +1388,13 @@ void
 
 | Name | Description |
 | --- | --- |
-| removeItem ([ImageTransformOperation](../imagetransformoperation)) | Removes the first occurrence of a specific object from the IGenericCollection. |
+| removeItem ([SoftEdge](../softedge)) | Removes the first occurrence of a specific object from the IGenericCollection. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| item | [ImageTransformOperation](../imagetransformoperation) | The object to remove from the IGenericCollection. |
+| item | [SoftEdge](../softedge) | The object to remove from the IGenericCollection. |
 
  **Returns:**
 boolean
@@ -1413,13 +1413,13 @@ boolean
 
 | Name | Description |
 | --- | --- |
-| removeItem ([SoftEdge](../softedge)) | Removes the first occurrence of a specific object from the IGenericCollection. |
+| removeItem ([ImageTransformOperation](../imagetransformoperation)) | Removes the first occurrence of a specific object from the IGenericCollection. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| item | [SoftEdge](../softedge) | The object to remove from the IGenericCollection. |
+| item | [ImageTransformOperation](../imagetransformoperation) | The object to remove from the IGenericCollection. |
 
  **Returns:**
 boolean
@@ -1688,13 +1688,13 @@ boolean
 
 | Name | Description |
 | --- | --- |
-| removeItem ([InnerShadow](../innershadow)) | Removes the first occurrence of a specific object from the IGenericCollection. |
+| removeItem ([ColorChange](../colorchange)) | Removes the first occurrence of a specific object from the IGenericCollection. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| item | [InnerShadow](../innershadow) | The object to remove from the IGenericCollection. |
+| item | [ColorChange](../colorchange) | The object to remove from the IGenericCollection. |
 
  **Returns:**
 boolean
@@ -1713,13 +1713,13 @@ boolean
 
 | Name | Description |
 | --- | --- |
-| removeItem ([ColorChange](../colorchange)) | Removes the first occurrence of a specific object from the IGenericCollection. |
+| removeItem ([InnerShadow](../innershadow)) | Removes the first occurrence of a specific object from the IGenericCollection. |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| item | [ColorChange](../colorchange) | The object to remove from the IGenericCollection. |
+| item | [InnerShadow](../innershadow) | The object to remove from the IGenericCollection. |
 
  **Returns:**
 boolean

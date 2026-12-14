@@ -166,6 +166,19 @@ float
 ---
 
 
+### getLabelShapeType {#getLabelShapeType}
+
+| Name | Description |
+| --- | --- |
+| getLabelShapeType () | Gets or sets the shape type of the data label. Returns ShapeType#NotDefined if no shape is defined. |
+
+ **Returns:**
+int
+
+
+---
+
+
 ### getPresentation {#getPresentation}
 
 | Name | Description |
@@ -314,6 +327,19 @@ boolean
 | Name | Description |
 | --- | --- |
 | setHeight (float) | Returns or sets the height of a title as a fraction of the height of the chart. Read/write float. |
+
+ **Returns:**
+void
+
+
+---
+
+
+### setLabelShapeType {#setLabelShapeType}
+
+| Name | Description |
+| --- | --- |
+| setLabelShapeType (int) | Gets or sets the shape type of the data label. Returns ShapeType#NotDefined if no shape is defined. |
 
  **Returns:**
 void

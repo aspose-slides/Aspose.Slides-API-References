@@ -16,38 +16,38 @@ url: /aspose.slides/tileflip/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[NoFlip](#NoFlip) | 0 |  |
-[FlipX](#FlipX) | 1 |  |
-[FlipY](#FlipY) | 2 |  |
-[FlipBoth](#FlipBoth) | 3 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined tile flip mode. |
+[NoFlip](#NoFlip) | 0 | No Flip tile mode. |
+[FlipX](#FlipX) | 1 | Flip X tile mode. |
+[FlipY](#FlipY) | 2 | Flip Y tile mode. |
+[FlipBoth](#FlipBoth) | 3 | Flip Both tile mode. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined tile flip mode.
 
 ---
 
 ### NoFlip {#NoFlip}
-
+No Flip tile mode.
 
 ---
 
 ### FlipX {#FlipX}
-
+Flip X tile mode.
 
 ---
 
 ### FlipY {#FlipY}
-
+Flip Y tile mode.
 
 ---
 
 ### FlipBoth {#FlipBoth}
-
+Flip Both tile mode.
 
 ---
 

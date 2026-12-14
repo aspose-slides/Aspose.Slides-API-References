@@ -28,7 +28,7 @@ int
 
 | Name | Description |
 | --- | --- |
-| getContentMarkTypes () | Returns the list of types of content marking that ought to be applied to a file. |
+| getContentMarkTypes () | Returns the list of types of content marking that ought to be applied to a file. Value: A list of content types SensitivityLabelContentType |
 
  **Returns:**
 [BehaviorPropertyCollection](../behaviorpropertycollection), KeyedCollection, ReadOnlyCollection, Collection, List

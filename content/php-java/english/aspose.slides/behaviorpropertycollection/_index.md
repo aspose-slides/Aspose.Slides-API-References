@@ -53,7 +53,13 @@ void
 
 | Name | Description |
 | --- | --- |
-| addItem ([BehaviorProperty](../behaviorproperty)) |  |
+| addItem ([BehaviorProperty](../behaviorproperty)) | Adds a new property to the collection. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| item | [BehaviorProperty](../behaviorproperty) | Property to add. |
 
  **Returns:**
 void
@@ -117,7 +123,13 @@ boolean
 
 | Name | Description |
 | --- | --- |
-| containsItem ([BehaviorProperty](../behaviorproperty)) |  |
+| containsItem ([BehaviorProperty](../behaviorproperty)) | Determines whether the IGenericCollection contains a specific value. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| item | [BehaviorProperty](../behaviorproperty) | The property to locate in the IGenericCollection. |
 
  **Returns:**
 boolean
@@ -146,7 +158,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentException | The number of elements in the source IGenericCollection is greater than the available space from arrayIndex to the end of the destination array. |
+ | ArgumentException | The number of elements in the source IGenericCollection is greater than the available space from arrayIndex to the end of the destination array. |
 
 
 ---
@@ -175,7 +187,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a property to return. |
+| index | int | Index of a property to return. Value: Animation behavior property. |
 
  **Returns:**
 [BehaviorProperty](../behaviorproperty)
@@ -226,7 +238,13 @@ int
 
 | Name | Description |
 | --- | --- |
-| indexOfItem ([BehaviorProperty](../behaviorproperty)) |  |
+| indexOfItem ([BehaviorProperty](../behaviorproperty)) | Determines the index of a specific item in the List. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| item | [BehaviorProperty](../behaviorproperty) | The object to locate in the List. |
 
  **Returns:**
 int
@@ -279,7 +297,14 @@ void
 
 | Name | Description |
 | --- | --- |
-| insertItem (int, [BehaviorProperty](../behaviorproperty)) |  |
+| insertItem (int, [BehaviorProperty](../behaviorproperty)) | Inserts a new property to the collection at the specified index. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | Index where a new property should be inserted. |
+| item | [BehaviorProperty](../behaviorproperty) | Property to add. |
 
  **Returns:**
 void
@@ -292,7 +317,7 @@ void
 
 | Name | Description |
 | --- | --- |
-| isReadOnly () | Gets a value indicating whether the IGenericCollection is read-only. Read-only boolean. |
+| isReadOnly () | Gets a value indicating whether the IGenericCollection is read-only. Read-only boolean. Value: true if the IGenericCollection is read-only; otherwise, false. |
 
  **Returns:**
 boolean
@@ -388,7 +413,13 @@ void
 
 | Name | Description |
 | --- | --- |
-| removeItem ([BehaviorProperty](../behaviorproperty)) |  |
+| removeItem ([BehaviorProperty](../behaviorproperty)) | Removes specified property from the collection. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| item | [BehaviorProperty](../behaviorproperty) | Property to remove. |
 
  **Returns:**
 boolean
@@ -407,7 +438,7 @@ boolean
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a property to return. |
+| index | int | Index of a property to return. Value: Animation behavior property. |
 
  **Returns:**
 void

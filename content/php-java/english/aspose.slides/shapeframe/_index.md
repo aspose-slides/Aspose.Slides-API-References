@@ -234,7 +234,7 @@ float
 
 | Name | Description |
 | --- | --- |
-| hashCode () |  |
+| hashCode () | Returns a hash code for this object. |
 
  **Returns:**
 int

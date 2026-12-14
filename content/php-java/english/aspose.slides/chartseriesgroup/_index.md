@@ -86,7 +86,7 @@ int
 
 | Name | Description |
 | --- | --- |
-| getGapDepth () | Returns or sets the distance, as a percentage of the marker width, between the data series in a 3D chart. Read/write int. |
+| getGapDepth () | Gets or sets the distance between data series in a 3D chart, as a percentage of the marker width. The value must be between 0 and 500. Read/write int. This property applies to series of the following types: 3D bar and column subtypes (see also ChartTypeCharacterizer#isBar3DChart(int) method), ChartType#Line3D, ChartType#Area3D, ChartType#StackedArea3D, ChartType#PercentsStackedArea3D. |
 
  **Returns:**
 int
@@ -99,7 +99,7 @@ int
 
 | Name | Description |
 | --- | --- |
-| getGapWidth () | Specifies the space between bar or column clusters, as a percentage of the bar or column width. Read/write int. |
+| getGapWidth () | Gets or sets the space between bar or column clusters, as a percentage of the bar or column width. The value must be between 0 and 500. Read/write int. This property applies to series of the following types: Bar subtypes (see also ChartTypeCharacterizer#isChartTypeBar(int) method), Column subtypes (see also ChartTypeCharacterizer#isChartTypeColumn(int) method), ChartType#BarOfPie, ChartType#PieOfPie, ChartType#BoxAndWhisker, ChartType#Funnel, ChartType#Histogram, ChartType#Waterfall. |
 
  **Returns:**
 int
@@ -276,6 +276,12 @@ int
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [ChartSeries](../chartseries)
 
@@ -378,7 +384,7 @@ void
 
 | Name | Description |
 | --- | --- |
-| setGapDepth (int) | Returns or sets the distance, as a percentage of the marker width, between the data series in a 3D chart. Read/write int. |
+| setGapDepth (int) | Gets or sets the distance between data series in a 3D chart, as a percentage of the marker width. The value must be between 0 and 500. Read/write int. This property applies to series of the following types: 3D bar and column subtypes (see also ChartTypeCharacterizer#isBar3DChart(int) method), ChartType#Line3D, ChartType#Area3D, ChartType#StackedArea3D, ChartType#PercentsStackedArea3D. |
 
  **Returns:**
 void
@@ -391,7 +397,7 @@ void
 
 | Name | Description |
 | --- | --- |
-| setGapWidth (int) | Specifies the space between bar or column clusters, as a percentage of the bar or column width. Read/write int. |
+| setGapWidth (int) | Gets or sets the space between bar or column clusters, as a percentage of the bar or column width. The value must be between 0 and 500. Read/write int. This property applies to series of the following types: Bar subtypes (see also ChartTypeCharacterizer#isChartTypeBar(int) method), Column subtypes (see also ChartTypeCharacterizer#isChartTypeColumn(int) method), ChartType#BarOfPie, ChartType#PieOfPie, ChartType#BoxAndWhisker, ChartType#Funnel, ChartType#Histogram, ChartType#Waterfall. |
 
  **Returns:**
 void

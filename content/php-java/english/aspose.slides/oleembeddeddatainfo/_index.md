@@ -34,8 +34,8 @@ OleEmbeddedDataInfo
 
 | Name | Type | Description |
 | --- | --- | --- |
-| embeddedFileData | byte[] | File data of an embedded OLE object byte[]. |
-| embeddedFileExtension | String | File extension for the current embedded OLE object String. |
+| embeddedFileData | byte[] | The file data of the embedded OLE object. |
+| embeddedFileExtension | String | The file extension of the embedded OLE object. |
 
  **Returns:**
 OleEmbeddedDataInfo

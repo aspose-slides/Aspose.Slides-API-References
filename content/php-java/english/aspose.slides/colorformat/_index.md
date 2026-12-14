@@ -17,6 +17,12 @@ url: /aspose.slides/colorformat/
 | --- | --- |
 | copyFrom ([ColorFormat](../colorformat)) | Copy color format from "color". |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| color | [ColorFormat](../colorformat) | The color. |
+
  **Returns:**
 void
 

@@ -122,6 +122,12 @@ Object
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. Value: The element at the specified index. |
+
  **Returns:**
 [ChartSeries](../chartseries)
 
@@ -129,7 +135,7 @@ Object
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentOutOfRangeException | index is not a valid index in the IList. |
+ | ArgumentOutOfRangeException | index is not a valid index in the IList. |
 
 
 ---
@@ -159,6 +165,13 @@ int
 | Name | Description |
 | --- | --- |
 | insert (int, int) | Creates new chart series and inserts it into the collection. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+| type | int | The type. |
 
  **Returns:**
 [ChartSeries](../chartseries)
@@ -225,7 +238,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentException | The value parameter was not found in the collection. |
+ | ArgumentException | The value parameter was not found in the collection. |
 
 
 ---

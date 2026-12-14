@@ -16,8 +16,8 @@ url: /aspose.slides/bullettype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[None](#None) | 0 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined bullet type. |
+[None](#None) | 0 | None bullet type. |
 [Symbol](#Symbol) | 1 | Sysmbol bullets. |
 [Numbered](#Numbered) | 2 | Numbered bullets. |
 [Picture](#Picture) | 3 | Picture bullets. |
@@ -27,12 +27,12 @@ url: /aspose.slides/bullettype/
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined bullet type.
 
 ---
 
 ### None {#None}
-
+None bullet type.
 
 ---
 

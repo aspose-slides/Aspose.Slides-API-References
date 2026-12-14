@@ -30,6 +30,12 @@ FontSubstRuleCollection
 | --- | --- |
 | add ([FontSubstRule](../fontsubstrule)) | Adds the new font substitution rule to the collection |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| value | [FontSubstRule](../fontsubstrule) | The value. |
+
  **Returns:**
 void
 
@@ -55,6 +61,12 @@ Object
 | Name | Description |
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
 
  **Returns:**
 [FontSubstRule](../fontsubstrule)

@@ -120,7 +120,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentException | The number of elements in the source IGenericCollection is greater than the available space from arrayIndex to the end of the destination array. |
+ | ArgumentException | The number of elements in the source IGenericCollection is greater than the available space from arrayIndex to the end of the destination array. |
 
 
 ---
@@ -144,6 +144,12 @@ int
 | Name | Description |
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
 
  **Returns:**
 [MathPortion](../mathportion), [Portion](../portion)
@@ -234,7 +240,7 @@ void
 
 | Name | Description |
 | --- | --- |
-| isReadOnly () | Gets a value indicating whether the IGenericCollection is read-only. Read-only boolean. |
+| isReadOnly () | Gets a value indicating whether the IGenericCollection is read-only. Read-only boolean. Value: true if the IGenericCollection is read-only; otherwise, false. |
 
  **Returns:**
 boolean
@@ -288,7 +294,7 @@ boolean
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.NotSupportedException | The IGenericCollection is read-only. |
+ | NotSupportedException | The IGenericCollection is read-only. |
 
 
 ---
@@ -313,7 +319,7 @@ boolean
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.NotSupportedException | The IGenericCollection is read-only. |
+ | NotSupportedException | The IGenericCollection is read-only. |
 
 
 ---
@@ -344,6 +350,12 @@ void
 | --- | --- |
 | set_Item (int, [MathPortion](../mathportion)) | Gets the element at the specified index. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 void
 
@@ -356,6 +368,12 @@ void
 | Name | Description |
 | --- | --- |
 | set_Item (int, [Portion](../portion)) | Gets the element at the specified index. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
 
  **Returns:**
 void

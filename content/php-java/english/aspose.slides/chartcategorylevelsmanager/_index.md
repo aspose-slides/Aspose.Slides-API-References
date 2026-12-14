@@ -17,6 +17,12 @@ url: /aspose.slides/chartcategorylevelsmanager/
 | --- | --- |
 | deleteGroupingItem (int) | Delete grouping item for defined level. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| level | int | The level. |
+
  **Returns:**
 void
 
@@ -30,6 +36,12 @@ void
 | --- | --- |
 | get_Item (int) | Returns IChartDataCell object for defined level. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| level | int | The level. |
+
  **Returns:**
 [ChartDataCell](../chartdatacell)
 
@@ -42,6 +54,13 @@ void
 | Name | Description |
 | --- | --- |
 | setGroupingItem (int, Object) | Sets grouping item for defined level. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| level | int | The level. |
+| value | Object | The value. |
 
  **Returns:**
 void

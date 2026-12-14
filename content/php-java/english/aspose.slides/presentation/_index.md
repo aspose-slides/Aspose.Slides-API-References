@@ -754,6 +754,38 @@ void
 ---
 
 
+### refreshChartsData {#refreshChartsData}
+
+| Name | Description |
+| --- | --- |
+| refreshChartsData () | Reloads the data for all charts in the presentation from their source workbooks. |
+
+ **Returns:**
+void
+
+
+---
+
+
+### refreshChartsData {#refreshChartsData}
+
+| Name | Description |
+| --- | --- |
+| refreshChartsData (boolean) | Reloads the data for all charts in the presentation from their source workbooks. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| skipFailedCharts | boolean | Determines whether the refresh process continues if a chart fails to update. If true, charts that cause an exception are skipped; otherwise the exception is propagated. |
+
+ **Returns:**
+void
+
+
+---
+
+
 ### replaceRegex {#replaceRegex}
 
 | Name | Description |

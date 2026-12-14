@@ -16,38 +16,38 @@ url: /aspose.slides/effectfilltype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Remove](#Remove) | 0 |  |
-[Freeze](#Freeze) | 1 |  |
-[Hold](#Hold) | 2 |  |
-[Transition](#Transition) | 3 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined effect fill type. |
+[Remove](#Remove) | 0 | Remove effect fill type. |
+[Freeze](#Freeze) | 1 | Freeze effect fill type. |
+[Hold](#Hold) | 2 | Hold effect fill type. |
+[Transition](#Transition) | 3 | Transition effect fill type. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined effect fill type.
 
 ---
 
 ### Remove {#Remove}
-
+Remove effect fill type.
 
 ---
 
 ### Freeze {#Freeze}
-
+Freeze effect fill type.
 
 ---
 
 ### Hold {#Hold}
-
+Hold effect fill type.
 
 ---
 
 ### Transition {#Transition}
-
+Transition effect fill type.
 
 ---
 

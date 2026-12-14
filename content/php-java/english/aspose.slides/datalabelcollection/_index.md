@@ -63,6 +63,19 @@ int
 ---
 
 
+### getDefaultLabelShapeType {#getDefaultLabelShapeType}
+
+| Name | Description |
+| --- | --- |
+| getDefaultLabelShapeType () | Gets or sets the default shape type for data labels. Returns ShapeType#NotDefined if no shape is defined. Setting this property also sets the IDataLabel.LabelShapeType( IDataLabel#getLabelShapeType/ IDataLabel#setLabelShapeType(int)) property for all data labels in the collection to the same value. |
+
+ **Returns:**
+int
+
+
+---
+
+
 ### getLeaderLinesFormat {#getLeaderLinesFormat}
 
 | Name | Description |
@@ -119,7 +132,13 @@ int
 
 | Name | Description |
 | --- | --- |
-| get_Item (int) | Gets the data label for the data point with the specified index. Alternate way to access data label is: - series.getDataPoints().get_Item(i).getLabel() - manage label properties. |
+| get_Item (int) | Gets the data label for the data point with the specified index. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. Alternate way to access data label is: - series.getDataPoints().get_Item(i).getLabel() - manage label properties. |
 
  **Returns:**
 [DataLabel](../datalabel)
@@ -194,6 +213,19 @@ boolean
 
  **Returns:**
 
+
+
+---
+
+
+### setDefaultLabelShapeType {#setDefaultLabelShapeType}
+
+| Name | Description |
+| --- | --- |
+| setDefaultLabelShapeType (int) | Gets or sets the default shape type for data labels. Returns ShapeType#NotDefined if no shape is defined. Setting this property also sets the IDataLabel.LabelShapeType( IDataLabel#getLabelShapeType/ IDataLabel#setLabelShapeType(int)) property for all data labels in the collection to the same value. |
+
+ **Returns:**
+void
 
 
 ---

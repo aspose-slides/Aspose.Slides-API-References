@@ -441,7 +441,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of the geometry path that should be deleted. |
+| index | int | The zero-based index. |
 
  **Returns:**
 void

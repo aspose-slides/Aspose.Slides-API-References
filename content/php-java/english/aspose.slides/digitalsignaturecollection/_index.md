@@ -62,6 +62,12 @@ Object
 | --- | --- |
 | get_Item (int) | Returns the signature by index. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [DigitalSignature](../digitalsignature)
 

@@ -17,6 +17,13 @@ url: /aspose.slides/vbareferenceoletypelib/
 | --- | --- |
 | VbaReferenceOleTypeLib(String, String) | This function creates new OLE Automation type library reference. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| name | String | The name. |
+| libid | String | The libid. |
+
  **Returns:**
 VbaReferenceOleTypeLib
 

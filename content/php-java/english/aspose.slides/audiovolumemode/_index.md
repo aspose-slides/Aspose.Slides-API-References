@@ -16,7 +16,7 @@ url: /aspose.slides/audiovolumemode/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[Mixed](#Mixed) | -1 |  |
+[Mixed](#Mixed) | -1 | Mixed audio volume mode. |
 [Mute](#Mute) | 0 | Zero sound volume. |
 [Low](#Low) | 1 | Low sound volume. |
 [Medium](#Medium) | 2 | Medium sound volume. |
@@ -27,7 +27,7 @@ url: /aspose.slides/audiovolumemode/
 
 
 ### Mixed {#Mixed}
-
+Mixed audio volume mode.
 
 ---
 

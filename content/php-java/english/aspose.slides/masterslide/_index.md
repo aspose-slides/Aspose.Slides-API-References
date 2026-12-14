@@ -92,7 +92,7 @@ url: /aspose.slides/masterslide/
 
 | Name | Description |
 | --- | --- |
-| getLayoutSlides () | Returns the collection of child layout slides for this master slide. Read-only IMasterLayoutSlideCollection. You can access to alternative API for adding/inserting/removing/cloning layout slides by using ( IPresentation#getLayoutSlides) property. |
+| getLayoutSlides () | Returns the collection of child layout slides for this master slide. Read-only IMasterLayoutSlideCollection. You can access to alternative API for adding/inserting/removing/cloning layout slides by using IPresentation#getLayoutSlides property. |
 
  **Returns:**
 [MasterLayoutSlideCollection](../masterlayoutslidecollection)

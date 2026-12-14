@@ -386,7 +386,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentException | The number of elements in the source IGenericCollection is greater than the available space from arrayIndex to the end of the destination array. |
+ | ArgumentException | The number of elements in the source IGenericCollection is greater than the available space from arrayIndex to the end of the destination array. |
 
 
 ---
@@ -415,7 +415,7 @@ int
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
  **Returns:**
 [ScaleEffect](../scaleeffect), [ColorEffect](../coloreffect), [PropertyEffect](../propertyeffect), [SetEffect](../seteffect), [RotationEffect](../rotationeffect), [MotionEffect](../motioneffect), [Behavior](../behavior), [CommandEffect](../commandeffect), [FilterEffect](../filtereffect)
@@ -779,7 +779,7 @@ void
 
 | Name | Description |
 | --- | --- |
-| isReadOnly () | Gets a value indicating whether the IGenericCollection is read-only. Read-only boolean. |
+| isReadOnly () | Gets a value indicating whether the IGenericCollection is read-only. Read-only boolean. Value: true if the IGenericCollection is read-only; otherwise, false. |
 
  **Returns:**
 boolean
@@ -1014,7 +1014,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
  **Returns:**
 void
@@ -1033,7 +1033,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
  **Returns:**
 void
@@ -1052,7 +1052,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
  **Returns:**
 void
@@ -1071,7 +1071,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
  **Returns:**
 void
@@ -1090,7 +1090,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
  **Returns:**
 void
@@ -1109,7 +1109,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
  **Returns:**
 void
@@ -1128,7 +1128,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
  **Returns:**
 void
@@ -1147,7 +1147,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
  **Returns:**
 void
@@ -1166,7 +1166,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
  **Returns:**
 void

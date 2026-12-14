@@ -30,6 +30,12 @@ Paragraph
 | --- | --- |
 | Paragraph([Paragraph](../paragraph)) | Copy function that initializes a new instance of a Paragraph class. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| para | [Paragraph](../paragraph) | The para. |
+
  **Returns:**
 Paragraph
 

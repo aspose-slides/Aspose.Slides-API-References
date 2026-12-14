@@ -28,7 +28,13 @@ Images
 
 | Name | Description |
 | --- | --- |
-| fromData (byte[]) | Create an image from byte array. |
+| fromData (byte[]) | Create an image from the byte array . |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| imageData | byte[] | The byte array. |
 
  **Returns:**
 IImage
@@ -41,7 +47,13 @@ IImage
 
 | Name | Description |
 | --- | --- |
-| fromFile (String) | Create an image from the file. |
+| fromFile (String) | Create an image from the file |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| filename | String | The file name.. |
 
  **Returns:**
 IImage
@@ -55,6 +67,12 @@ IImage
 | Name | Description |
 | --- | --- |
 | fromStream (InputStream) | Create an image from the stream. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| stream | InputStream | The stream. |
 
  **Returns:**
 IImage

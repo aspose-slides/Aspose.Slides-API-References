@@ -108,6 +108,12 @@ Object
 | --- | --- |
 | get_Item (int) | Returns or sets the operation at the specified index. Read/write ColorOperation. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [ColorOperation](../coloroperation)
 
@@ -219,6 +225,12 @@ void
 | Name | Description |
 | --- | --- |
 | set_Item (int, [ColorOperation](../coloroperation)) | Returns or sets the operation at the specified index. Read/write ColorOperation. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
 
  **Returns:**
 void

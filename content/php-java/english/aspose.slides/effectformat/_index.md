@@ -366,17 +366,23 @@ void
 
 | Name | Description |
 | --- | --- |
-| setBlurEffect (double, boolean) | Sets blur effect. |
+| setBlurEffect (double, boolean) | Sets the blur effect. The radius must be finite and non-negative. The maximum radius is approximately 169,093.2 points (2,147,483,647 EMUs). |
 
  **Parameters:**
 
 | Name | Type | Description |
 | --- | --- | --- |
-| radius | double | Radius. |
-| grow | boolean | Grow. |
+| radius | double | The blur radius, in points. |
+| grow | boolean | {@code true} to allow the blur to extend beyond the object's original bounds, or {@code false} to keep it within those bounds. |
 
  **Returns:**
 void
+
+ **Exception**
+
+| Error | Condition |
+| --- | --- |
+ | ArgumentOutOfRangeException | {@code radius} is negative, NaN, or infinite, or its value exceeds Integer#MAX_VALUE after conversion to EMUs. |
 
 
 ---

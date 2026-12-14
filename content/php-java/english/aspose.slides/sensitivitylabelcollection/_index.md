@@ -110,6 +110,12 @@ int
 | --- | --- |
 | get_Item (int) | Returns the sensitivity label by index. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [SensitivityLabel](../sensitivitylabel)
 

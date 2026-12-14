@@ -17,6 +17,13 @@ url: /aspose.slides/fontsmanager/
 | --- | --- |
 | addEmbeddedFont ([FontData](../fontdata), int) | Adds the embedded font |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| fontData | [FontData](../fontdata) | The font data. |
+| embedFontRule | int | The embed font rule. Keep in mind when copying any fonts that most fonts are copyrighted. First locate the license of a font before hand and verify they can be freely transferred to another machine. |
+
  **Returns:**
 void
 
@@ -24,7 +31,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | ArgumentException | An ArgumentException can be thrown if font data is null or this font is already embedded Keep in mind when copying any fonts that most fonts are copyrighted. First locate the license of a font before hand and verify they can be freely transferred to another machine. |
+ | ArgumentException | An ArgumentException can be thrown if font data is null or this font is already embedded |
 
 
 ---
@@ -36,6 +43,13 @@ void
 | --- | --- |
 | addEmbeddedFont (byte[], int) | Adds the embedded font |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| fontData | byte[] | The array of byte items. |
+| embedFontRule | int | The embed font rule. Keep in mind when copying any fonts that most fonts are copyrighted. First locate the license of a font before hand and verify they can be freely transferred to another machine. |
+
  **Returns:**
 void
 
@@ -43,7 +57,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | ArgumentException | An ArgumentException can be thrown if font data is null or this font is already embedded Keep in mind when copying any fonts that most fonts are copyrighted. First locate the license of a font before hand and verify they can be freely transferred to another machine. |
+ | ArgumentException | An ArgumentException can be thrown if font data is null or this font is already embedded |
 
 
 ---
@@ -147,6 +161,19 @@ int
 ---
 
 
+### getPreferRegisteredFontsOverEmbedded {#getPreferRegisteredFontsOverEmbedded}
+
+| Name | Description |
+| --- | --- |
+| getPreferRegisteredFontsOverEmbedded () | Specifies whether registered fonts should be preferred over embedded fonts with the same font name and style. When enabled, matching embedded fonts are temporarily replaced with corresponding registered fonts during export. Default is false. |
+
+ **Returns:**
+boolean
+
+
+---
+
+
 ### getSubstitutions {#getSubstitutions}
 
 | Name | Description |
@@ -154,7 +181,7 @@ int
 | getSubstitutions () | Gets the information about fonts that will be replaced on the presentation's rendering. |
 
  **Returns:**
-[CommentCollection](../commentcollection), [BehaviorPropertyCollection](../behaviorpropertycollection), [LineFormatCollection](../lineformatcollection), [ColumnCollection](../columncollection), SortedList, [ChartDataWorksheetCollection](../chartdataworksheetcollection), [EffectStyleCollection](../effectstylecollection), [SensitivityLabelCollection](../sensitivitylabelcollection), [SmartArtNodeCollection](../smartartnodecollection), [GradientStopCollectionEffectiveData](../gradientstopcollectioneffectivedata), [DigitalSignatureCollection](../digitalsignaturecollection), [TabCollection](../tabcollection), [PieSplitCustomPointCollection](../piesplitcustompointcollection), [SlideCollection](../slidecollection), List, [ChartCategoryCollection](../chartcategorycollection), [DrawingGuidesCollection](../drawingguidescollection), [SmartArtShapeCollection](../smartartshapecollection), [ShapeCollection](../shapecollection), [ImageTransformOperationCollection](../imagetransformoperationcollection), [FontFallBackRulesCollection](../fontfallbackrulescollection), SortedDictionary, [Sequence](../sequence), [SummaryZoomSectionCollection](../summaryzoomsectioncollection), [RowCollection](../rowcollection), LinkedList, [ChartSeriesCollection](../chartseriescollection), Stack, [ChartCellCollection](../chartcellcollection), [CommentAuthorCollection](../commentauthorcollection), Collection, [Row](../row), [AudioCollection](../audiocollection), [DataLabelCollection](../datalabelcollection), [CustomXmlPartCollection](../customxmlpartcollection), Dictionary, [MathBlock](../mathblock), [ImageTransformOCollectionEffectiveData](../imagetransformocollectioneffectivedata), [TrendlineCollection](../trendlinecollection), [CaptionsCollection](../captionscollection), [ParagraphCollection](../paragraphcollection), [MasterSlideCollection](../masterslidecollection), [TextAnimationCollection](../textanimationcollection), ReadOnlyCollection, [SectionCollection](../sectioncollection), [MotionPath](../motionpath), [ChartDataPointCollection](../chartdatapointcollection), [ControlPropertiesCollection](../controlpropertiescollection), [FontSubstRuleCollection](../fontsubstrulecollection), [BehaviorCollection](../behaviorcollection), [Column](../column), [VbaReferenceCollection](../vbareferencecollection), [PointCollection](../pointcollection), [ImageCollection](../imagecollection), [MasterLayoutSlideCollection](../masterlayoutslidecollection), [FillFormatCollection](../fillformatcollection), [PortionCollection](../portioncollection), [GradientStopCollection](../gradientstopcollection), [LayoutSlideCollection](../layoutslidecollection), Queue, [GlobalLayoutSlideCollection](../globallayoutslidecollection), [TagCollection](../tagcollection), [SequenceCollection](../sequencecollection), [ControlCollection](../controlcollection), [ExtraColorSchemeCollection](../extracolorschemecollection), [SectionSlideCollection](../sectionslidecollection), [ColorOperationCollection](../coloroperationcollection), [CellCollection](../cellcollection), [VbaModuleCollection](../vbamodulecollection), KeyedCollection, [MathParagraph](../mathparagraph), [VideoCollection](../videocollection)
+[CommentCollection](../commentcollection), [LineFormatCollection](../lineformatcollection), [BehaviorPropertyCollection](../behaviorpropertycollection), [ColumnCollection](../columncollection), SortedList, [ChartDataWorksheetCollection](../chartdataworksheetcollection), [SensitivityLabelCollection](../sensitivitylabelcollection), [EffectStyleCollection](../effectstylecollection), [SmartArtNodeCollection](../smartartnodecollection), [GradientStopCollectionEffectiveData](../gradientstopcollectioneffectivedata), [DigitalSignatureCollection](../digitalsignaturecollection), [TabCollection](../tabcollection), [PieSplitCustomPointCollection](../piesplitcustompointcollection), [SlideCollection](../slidecollection), List, [ChartCategoryCollection](../chartcategorycollection), [DrawingGuidesCollection](../drawingguidescollection), [SmartArtShapeCollection](../smartartshapecollection), [ImageTransformOperationCollection](../imagetransformoperationcollection), [ShapeCollection](../shapecollection), [FontFallBackRulesCollection](../fontfallbackrulescollection), SortedDictionary, [Sequence](../sequence), [SummaryZoomSectionCollection](../summaryzoomsectioncollection), [RowCollection](../rowcollection), LinkedList, [ChartSeriesCollection](../chartseriescollection), Stack, [ChartCellCollection](../chartcellcollection), [CommentAuthorCollection](../commentauthorcollection), Collection, [AudioCollection](../audiocollection), [Row](../row), [DataLabelCollection](../datalabelcollection), [CustomXmlPartCollection](../customxmlpartcollection), Dictionary, [MathBlock](../mathblock), [TrendlineCollection](../trendlinecollection), [ImageTransformOCollectionEffectiveData](../imagetransformocollectioneffectivedata), [CaptionsCollection](../captionscollection), [ParagraphCollection](../paragraphcollection), [MasterSlideCollection](../masterslidecollection), [TextAnimationCollection](../textanimationcollection), ReadOnlyCollection, [SectionCollection](../sectioncollection), [ChartDataPointCollection](../chartdatapointcollection), [MotionPath](../motionpath), [ControlPropertiesCollection](../controlpropertiescollection), [FontSubstRuleCollection](../fontsubstrulecollection), [BehaviorCollection](../behaviorcollection), [Column](../column), [VbaReferenceCollection](../vbareferencecollection), [ImageCollection](../imagecollection), [PointCollection](../pointcollection), [FillFormatCollection](../fillformatcollection), [MasterLayoutSlideCollection](../masterlayoutslidecollection), [GradientStopCollection](../gradientstopcollection), [PortionCollection](../portioncollection), [LayoutSlideCollection](../layoutslidecollection), Queue, [GlobalLayoutSlideCollection](../globallayoutslidecollection), [TagCollection](../tagcollection), [SequenceCollection](../sequencecollection), [ControlCollection](../controlcollection), [ExtraColorSchemeCollection](../extracolorschemecollection), [SectionSlideCollection](../sectionslidecollection), [ColorOperationCollection](../coloroperationcollection), [VbaModuleCollection](../vbamodulecollection), [CellCollection](../cellcollection), KeyedCollection, [MathParagraph](../mathparagraph), [VideoCollection](../videocollection)
 
 
 ---
@@ -173,7 +200,7 @@ int
 | slides | int[] | An array of slide indexes for which to retrieve font substitution information, starting from 1. |
 
  **Returns:**
-[CommentCollection](../commentcollection), [BehaviorPropertyCollection](../behaviorpropertycollection), [LineFormatCollection](../lineformatcollection), [ColumnCollection](../columncollection), SortedList, [ChartDataWorksheetCollection](../chartdataworksheetcollection), [EffectStyleCollection](../effectstylecollection), [SensitivityLabelCollection](../sensitivitylabelcollection), [SmartArtNodeCollection](../smartartnodecollection), [GradientStopCollectionEffectiveData](../gradientstopcollectioneffectivedata), [DigitalSignatureCollection](../digitalsignaturecollection), [TabCollection](../tabcollection), [PieSplitCustomPointCollection](../piesplitcustompointcollection), [SlideCollection](../slidecollection), List, [ChartCategoryCollection](../chartcategorycollection), [DrawingGuidesCollection](../drawingguidescollection), [SmartArtShapeCollection](../smartartshapecollection), [ShapeCollection](../shapecollection), [ImageTransformOperationCollection](../imagetransformoperationcollection), [FontFallBackRulesCollection](../fontfallbackrulescollection), SortedDictionary, [Sequence](../sequence), [SummaryZoomSectionCollection](../summaryzoomsectioncollection), [RowCollection](../rowcollection), LinkedList, [ChartSeriesCollection](../chartseriescollection), Stack, [ChartCellCollection](../chartcellcollection), [CommentAuthorCollection](../commentauthorcollection), Collection, [Row](../row), [AudioCollection](../audiocollection), [DataLabelCollection](../datalabelcollection), [CustomXmlPartCollection](../customxmlpartcollection), Dictionary, [MathBlock](../mathblock), [ImageTransformOCollectionEffectiveData](../imagetransformocollectioneffectivedata), [TrendlineCollection](../trendlinecollection), [CaptionsCollection](../captionscollection), [ParagraphCollection](../paragraphcollection), [MasterSlideCollection](../masterslidecollection), [TextAnimationCollection](../textanimationcollection), ReadOnlyCollection, [SectionCollection](../sectioncollection), [MotionPath](../motionpath), [ChartDataPointCollection](../chartdatapointcollection), [ControlPropertiesCollection](../controlpropertiescollection), [FontSubstRuleCollection](../fontsubstrulecollection), [BehaviorCollection](../behaviorcollection), [Column](../column), [VbaReferenceCollection](../vbareferencecollection), [PointCollection](../pointcollection), [ImageCollection](../imagecollection), [MasterLayoutSlideCollection](../masterlayoutslidecollection), [FillFormatCollection](../fillformatcollection), [PortionCollection](../portioncollection), [GradientStopCollection](../gradientstopcollection), [LayoutSlideCollection](../layoutslidecollection), Queue, [GlobalLayoutSlideCollection](../globallayoutslidecollection), [TagCollection](../tagcollection), [SequenceCollection](../sequencecollection), [ControlCollection](../controlcollection), [ExtraColorSchemeCollection](../extracolorschemecollection), [SectionSlideCollection](../sectionslidecollection), [ColorOperationCollection](../coloroperationcollection), [CellCollection](../cellcollection), [VbaModuleCollection](../vbamodulecollection), KeyedCollection, [MathParagraph](../mathparagraph), [VideoCollection](../videocollection)
+[CommentCollection](../commentcollection), [LineFormatCollection](../lineformatcollection), [BehaviorPropertyCollection](../behaviorpropertycollection), [ColumnCollection](../columncollection), SortedList, [ChartDataWorksheetCollection](../chartdataworksheetcollection), [SensitivityLabelCollection](../sensitivitylabelcollection), [EffectStyleCollection](../effectstylecollection), [SmartArtNodeCollection](../smartartnodecollection), [GradientStopCollectionEffectiveData](../gradientstopcollectioneffectivedata), [DigitalSignatureCollection](../digitalsignaturecollection), [TabCollection](../tabcollection), [PieSplitCustomPointCollection](../piesplitcustompointcollection), [SlideCollection](../slidecollection), List, [ChartCategoryCollection](../chartcategorycollection), [DrawingGuidesCollection](../drawingguidescollection), [SmartArtShapeCollection](../smartartshapecollection), [ImageTransformOperationCollection](../imagetransformoperationcollection), [ShapeCollection](../shapecollection), [FontFallBackRulesCollection](../fontfallbackrulescollection), SortedDictionary, [Sequence](../sequence), [SummaryZoomSectionCollection](../summaryzoomsectioncollection), [RowCollection](../rowcollection), LinkedList, [ChartSeriesCollection](../chartseriescollection), Stack, [ChartCellCollection](../chartcellcollection), [CommentAuthorCollection](../commentauthorcollection), Collection, [AudioCollection](../audiocollection), [Row](../row), [DataLabelCollection](../datalabelcollection), [CustomXmlPartCollection](../customxmlpartcollection), Dictionary, [MathBlock](../mathblock), [TrendlineCollection](../trendlinecollection), [ImageTransformOCollectionEffectiveData](../imagetransformocollectioneffectivedata), [CaptionsCollection](../captionscollection), [ParagraphCollection](../paragraphcollection), [MasterSlideCollection](../masterslidecollection), [TextAnimationCollection](../textanimationcollection), ReadOnlyCollection, [SectionCollection](../sectioncollection), [ChartDataPointCollection](../chartdatapointcollection), [MotionPath](../motionpath), [ControlPropertiesCollection](../controlpropertiescollection), [FontSubstRuleCollection](../fontsubstrulecollection), [BehaviorCollection](../behaviorcollection), [Column](../column), [VbaReferenceCollection](../vbareferencecollection), [ImageCollection](../imagecollection), [PointCollection](../pointcollection), [FillFormatCollection](../fillformatcollection), [MasterLayoutSlideCollection](../masterlayoutslidecollection), [GradientStopCollection](../gradientstopcollection), [PortionCollection](../portioncollection), [LayoutSlideCollection](../layoutslidecollection), Queue, [GlobalLayoutSlideCollection](../globallayoutslidecollection), [TagCollection](../tagcollection), [SequenceCollection](../sequencecollection), [ControlCollection](../controlcollection), [ExtraColorSchemeCollection](../extracolorschemecollection), [SectionSlideCollection](../sectionslidecollection), [ColorOperationCollection](../coloroperationcollection), [VbaModuleCollection](../vbamodulecollection), [CellCollection](../cellcollection), KeyedCollection, [MathParagraph](../mathparagraph), [VideoCollection](../videocollection)
 
 
 ---
@@ -184,6 +211,12 @@ int
 | Name | Description |
 | --- | --- |
 | removeEmbeddedFont ([FontData](../fontdata)) | Removes the embedded font |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| fontData | [FontData](../fontdata) | The font data. |
 
  **Returns:**
 void
@@ -268,6 +301,19 @@ void
 | Name | Description |
 | --- | --- |
 | setFontSubstRuleList ([FontSubstRuleCollection](../fontsubstrulecollection)) | Font substitutions to use when rendering. Read/write IFontSubstRuleCollection. |
+
+ **Returns:**
+void
+
+
+---
+
+
+### setPreferRegisteredFontsOverEmbedded {#setPreferRegisteredFontsOverEmbedded}
+
+| Name | Description |
+| --- | --- |
+| setPreferRegisteredFontsOverEmbedded (boolean) | Specifies whether registered fonts should be preferred over embedded fonts with the same font name and style. When enabled, matching embedded fonts are temporarily replaced with corresponding registered fonts during export. Default is false. |
 
  **Returns:**
 void

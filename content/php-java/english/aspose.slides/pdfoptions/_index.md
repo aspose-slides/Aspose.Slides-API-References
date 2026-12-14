@@ -54,7 +54,7 @@ String
 
 | Name | Description |
 | --- | --- |
-| getApplyImageTransparent () | Applies the specified transparent color to an image if true. |
+| getApplyImageTransparent () | Gets or sets whether to replace the RGB components of fully transparent image pixels with those of #getImageTransparentColor/ #setImageTransparentColor(java.awt.Color) to adjust rendering quality during image processing. The alpha channel is preserved. |
 
  **Returns:**
 boolean
@@ -132,7 +132,7 @@ boolean
 
 | Name | Description |
 | --- | --- |
-| getImageTransparentColor () | Gets or sets the image transparent color. Value: The color of the image transparent. |
+| getImageTransparentColor () | Gets or sets the RGB color assigned to fully transparent pixels when ApplyImageTransparent( #getApplyImageTransparent/ #setApplyImageTransparent(boolean)) is enabled. |
 
  **Returns:**
 Color
@@ -301,7 +301,7 @@ void
 
 | Name | Description |
 | --- | --- |
-| setApplyImageTransparent (boolean) | Applies the specified transparent color to an image if true. |
+| setApplyImageTransparent (boolean) | Gets or sets whether to replace the RGB components of fully transparent image pixels with those of #getImageTransparentColor/ #setImageTransparentColor(java.awt.Color) to adjust rendering quality during image processing. The alpha channel is preserved. |
 
  **Returns:**
 void
@@ -379,7 +379,7 @@ void
 
 | Name | Description |
 | --- | --- |
-| setImageTransparentColor (Color) | Gets or sets the image transparent color. Value: The color of the image transparent. |
+| setImageTransparentColor (Color) | Gets or sets the RGB color assigned to fully transparent pixels when #getApplyImageTransparent/ #setApplyImageTransparent(boolean) is enabled. |
 
  **Returns:**
 void

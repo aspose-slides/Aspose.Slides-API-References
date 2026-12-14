@@ -16,26 +16,26 @@ url: /aspose.slides/backgroundtype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Themed](#Themed) | 0 |  |
-[OwnBackground](#OwnBackground) | 1 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined background type. |
+[Themed](#Themed) | 0 | Themed background type. |
+[OwnBackground](#OwnBackground) | 1 | Own Background type. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined background type.
 
 ---
 
 ### Themed {#Themed}
-
+Themed background type.
 
 ---
 
 ### OwnBackground {#OwnBackground}
-
+Own Background type.
 
 ---
 

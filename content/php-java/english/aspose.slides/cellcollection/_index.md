@@ -54,7 +54,13 @@ Object
 
 | Name | Description |
 | --- | --- |
-| get_Item (int) | Returns a cell by it's position. Read-only Cell. One Cell object can be returned for several indexes in case cell is merged. |
+| get_Item (int) | Returns a cell by it's position. Read-only Cell. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. One Cell object can be returned for several indexes in case cell is merged. |
 
  **Returns:**
 [Cell](../cell)

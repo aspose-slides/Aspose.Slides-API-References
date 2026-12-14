@@ -34,7 +34,7 @@ Object
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of the worksheet in the collection. |
+| index | int | Index of the worksheet in the collection. Value: Instance of the IChartDataWorksheet. |
 
  **Returns:**
 [ChartDataWorksheet](../chartdataworksheet)

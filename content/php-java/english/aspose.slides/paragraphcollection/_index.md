@@ -234,6 +234,12 @@ int
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [Paragraph](../paragraph)
 
@@ -304,7 +310,7 @@ void
 
 | Name | Description |
 | --- | --- |
-| isReadOnly () | Gets a value indicating whether the IGenericCollection is read-only. Read-only boolean. |
+| isReadOnly () | Gets a value indicating whether the IGenericCollection is read-only. Read-only boolean. Value: true if the IGenericCollection is read-only; otherwise, false. |
 
  **Returns:**
 boolean

@@ -16,32 +16,32 @@ url: /aspose.slides/linejoinstyle/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Round](#Round) | 0 |  |
-[Bevel](#Bevel) | 1 |  |
-[Miter](#Miter) | 2 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined line join style. |
+[Round](#Round) | 0 | Round line join style. |
+[Bevel](#Bevel) | 1 | Bevel line join style. |
+[Miter](#Miter) | 2 | Miter line join style. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined line join style.
 
 ---
 
 ### Round {#Round}
-
+Round line join style.
 
 ---
 
 ### Bevel {#Bevel}
-
+Bevel line join style.
 
 ---
 
 ### Miter {#Miter}
-
+Miter line join style.
 
 ---
 

@@ -16,26 +16,26 @@ url: /aspose.slides/colordirection/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Clockwise](#Clockwise) | 0 |  |
-[CounterClockwise](#CounterClockwise) | 1 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined color direction. |
+[Clockwise](#Clockwise) | 0 | Clockwise color direction. |
+[CounterClockwise](#CounterClockwise) | 1 | Counter Clockwise color direction. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined color direction.
 
 ---
 
 ### Clockwise {#Clockwise}
-
+Clockwise color direction.
 
 ---
 
 ### CounterClockwise {#CounterClockwise}
-
+Counter Clockwise color direction.
 
 ---
 

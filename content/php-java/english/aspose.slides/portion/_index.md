@@ -30,6 +30,12 @@ Portion
 | --- | --- |
 | Portion(String) | Initializes a new instance of the Portion class. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| str | String | The str. |
+
  **Returns:**
 Portion
 
@@ -43,6 +49,12 @@ Portion
 | --- | --- |
 | Portion([Portion](../portion)) | Initializes a new instance of the Portion class. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| portion | [Portion](../portion) | The portion. |
+
  **Returns:**
 Portion
 
@@ -55,6 +67,12 @@ Portion
 | Name | Description |
 | --- | --- |
 | addField ([FieldType](../fieldtype)) | Converts this portion to the automaticaly updated field. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| fieldType | [FieldType](../fieldtype) | The field type. |
 
  **Returns:**
 void

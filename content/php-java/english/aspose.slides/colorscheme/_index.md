@@ -95,6 +95,12 @@ url: /aspose.slides/colorscheme/
 | --- | --- |
 | getByColorSchemeIndex (byte) | Gets the element at the specified index. Read-only IColorFormat. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | byte | The zero-based index. |
+
  **Returns:**
 [ColorFormat](../colorformat)
 

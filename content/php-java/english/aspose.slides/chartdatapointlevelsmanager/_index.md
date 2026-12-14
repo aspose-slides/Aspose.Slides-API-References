@@ -31,6 +31,12 @@ int
 | --- | --- |
 | get_Item (int) | Returns IChartDataPointLevel object for defined level. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| level | int | The level. |
+
  **Returns:**
 [ChartDataPointLevel](../chartdatapointlevel)
 

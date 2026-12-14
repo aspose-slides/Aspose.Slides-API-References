@@ -17,26 +17,26 @@ url: /aspose.slides/motionorigintype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Parent](#Parent) | 0 |  |
-[Layout](#Layout) | 1 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined motion origin type. |
+[Parent](#Parent) | 0 | Parent motion origin type. |
+[Layout](#Layout) | 1 | Layout motion origin type. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined motion origin type.
 
 ---
 
 ### Parent {#Parent}
-
+Parent motion origin type.
 
 ---
 
 ### Layout {#Layout}
-
+Layout motion origin type.
 
 ---
 

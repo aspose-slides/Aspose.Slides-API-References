@@ -112,10 +112,16 @@ byte
 
 | Name | Description |
 | --- | --- |
-| getCustomDashPattern () | Returns or sets the custom dash pattern. Read/write float[]. |
+| getCustomDashPattern () | Returns or sets the custom dash pattern. Each element represents the length of a dash or gap as a multiple of the line width. For example, 0.5 represents 50% of the line width, and 1.0 represents 100%. The maximum supported value for each element is approximately 21,474.84 times the line width. Read/write float[]. |
 
  **Returns:**
 float
+
+ **Exception**
+
+| Error | Condition |
+| --- | --- |
+ | ArgumentOutOfRangeException | An element of the assigned array is negative or non-finite, or its value exceeds Integer#MAX_VALUE after conversion to thousandths of a percent. |
 
 
 ---
@@ -359,10 +365,16 @@ void
 
 | Name | Description |
 | --- | --- |
-| setCustomDashPattern (float[]) | Returns or sets the custom dash pattern. Read/write float[]. |
+| setCustomDashPattern (float[]) | Returns or sets the custom dash pattern. Each element represents the length of a dash or gap as a multiple of the line width. For example, 0.5 represents 50% of the line width, and 1.0 represents 100%. The maximum supported value for each element is approximately 21,474.84 times the line width. Read/write float[]. |
 
  **Returns:**
 void
+
+ **Exception**
+
+| Error | Condition |
+| --- | --- |
+ | ArgumentOutOfRangeException | An element of the assigned array is negative or non-finite, or its value exceeds Integer#MAX_VALUE after conversion to thousandths of a percent. |
 
 
 ---

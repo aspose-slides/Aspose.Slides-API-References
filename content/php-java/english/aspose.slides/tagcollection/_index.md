@@ -137,7 +137,7 @@ String
 
 | Name | Type | Description |
 | --- | --- | --- |
-| name | String | Key of a tag. |
+| name | String | Key of a tag. Value: Value of a tag. |
 
  **Returns:**
 String
@@ -252,7 +252,7 @@ void
 
 | Name | Type | Description |
 | --- | --- | --- |
-| name | String | Key of a tag. |
+| name | String | Key of a tag. Value: Value of a tag. |
 
  **Returns:**
 void

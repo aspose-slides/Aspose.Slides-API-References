@@ -49,7 +49,7 @@ void
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.InvalidOperationException | if limit exceeded |
+ | InvalidOperationException | if limit exceeded |
 
 
 ---
@@ -104,7 +104,7 @@ int
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a cell. |
+| index | int | Index of a cell. Value: Cell with data. |
 
  **Returns:**
 [ChartDataCell](../chartdatacell)

@@ -15,7 +15,7 @@ url: /aspose.slides/extracolorschemecollection/
 
 | Name | Description |
 | --- | --- |
-| getSyncRoot () | Returns an object that can be used to synchronize access to the collection. Read-only Object. Returns a synchronization root. Read-only Object. |
+| getSyncRoot () | Returns an object that can be used to synchronize access to the collection. Read-only Object. |
 
  **Returns:**
 Object
@@ -29,6 +29,12 @@ Object
 | Name | Description |
 | --- | --- |
 | get_Item (int) | Returns an color scheme by index. Read-only ExtraColorScheme. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
 
  **Returns:**
 [ExtraColorScheme](../extracolorscheme)

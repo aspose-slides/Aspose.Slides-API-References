@@ -16,20 +16,20 @@ url: /aspose.slides/transitioninoutdirectiontype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[In](#In) | 0 |  |
-[Out](#Out) | 1 |  |
+[In](#In) | 0 | In transition out direction type. |
+[Out](#Out) | 1 | Out transition in direction type. |
 
 
 ---
 
 
 ### In {#In}
-
+In transition out direction type.
 
 ---
 
 ### Out {#Out}
-
+Out transition in direction type.
 
 ---
 

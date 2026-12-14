@@ -17,6 +17,13 @@ url: /aspose.slides/tabcollection/
 | --- | --- |
 | add (double, int) | Adds a Tab to the collection. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| position | double | The position. |
+| align | int | The align. |
+
  **Returns:**
 [Tab](../tab)
 
@@ -93,6 +100,12 @@ Object
 | Name | Description |
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. Read-only Tab. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
 
  **Returns:**
 [Tab](../tab)

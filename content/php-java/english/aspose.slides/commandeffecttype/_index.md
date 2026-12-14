@@ -16,32 +16,32 @@ url: /aspose.slides/commandeffecttype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Event](#Event) | 0 |  |
-[Call](#Call) | 1 |  |
-[Verb](#Verb) | 2 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined command effect type. |
+[Event](#Event) | 0 | Event command effect type. |
+[Call](#Call) | 1 | Call command effect type. |
+[Verb](#Verb) | 2 | Verb command effect type. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined command effect type.
 
 ---
 
 ### Event {#Event}
-
+Event command effect type.
 
 ---
 
 ### Call {#Call}
-
+Call command effect type.
 
 ---
 
 ### Verb {#Verb}
-
+Verb command effect type.
 
 ---
 

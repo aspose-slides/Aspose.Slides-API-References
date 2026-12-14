@@ -173,6 +173,13 @@ boolean
 | --- | --- |
 | get_Item (int, int) | Returns the cell at the specified column and row indexes. Read-only Cell. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| columnIndex | int | The column index. |
+| rowIndex | int | The row index. |
+
  **Returns:**
 [Cell](../cell)
 

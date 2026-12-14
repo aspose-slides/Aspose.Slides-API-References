@@ -21,7 +21,7 @@ url: /aspose.slides/presentationplayer/
 
 | Name | Type | Description |
 | --- | --- | --- |
-| generator | [PresentationAnimationsGenerator](../presentationanimationsgenerator) | Presentation animations generator |
+| generator | [PresentationAnimationsGenerator](../presentationanimationsgenerator) | The generator. |
 | fps | double | Frames per second (FPS) |
 
  **Returns:**
