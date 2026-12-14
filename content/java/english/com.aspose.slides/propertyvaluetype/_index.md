@@ -16,17 +16,17 @@ Represent property value types.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [String](#String) |  |
-| [Number](#Number) |  |
-| [Color](#Color) |  |
+| [NotDefined](#NotDefined) | Not Defined property value type. |
+| [String](#String) | String property value type. |
+| [Number](#Number) | Number property value type. |
+| [Color](#Color) | Color property value type. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined property value type.
 
 ### String {#String}
 ```
@@ -34,7 +34,7 @@ public static final int String
 ```
 
 
-
+String property value type.
 
 ### Number {#Number}
 ```
@@ -42,7 +42,7 @@ public static final int Number
 ```
 
 
-
+Number property value type.
 
 ### Color {#Color}
 ```
@@ -50,5 +50,5 @@ public static final int Color
 ```
 
 
-
+Color property value type.
 

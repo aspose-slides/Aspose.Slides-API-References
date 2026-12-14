@@ -706,14 +706,14 @@ public final Object get_Item(String name)
 
 Returns or sets the custom property associated with a specified name. Read/write Object.
 
---------------------
-
-Value can be **int**, **float**, **String**, **boolean** or **Date**.
-
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
+| name | java.lang.String | The name.
+
+--------------------
+
+Value can be **int**, **float**, **String**, **boolean** or **Date**. |
 
 **Returns:**
 java.lang.Object
@@ -725,14 +725,14 @@ public final void set_Item(String name, Object value)
 
 Returns or sets the custom property associated with a specified name. Read/write Object.
 
---------------------
-
-Value can be **int**, **float**, **String**, **boolean** or **Date**.
-
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
+| name | java.lang.String | The name.
+
+--------------------
+
+Value can be **int**, **float**, **String**, **boolean** or **Date**. |
 | value | java.lang.Object |  |
 
 ### getCustomPropertyValue(String name, boolean[] value) {#getCustomPropertyValue-java.lang.String-boolean---}
@@ -943,7 +943,7 @@ Gets an array of sensitivity labels from the custom document properties (Microso
 > ```
 
 **Returns:**
-com.aspose.slides.ISensitivityLabel[]
+com.aspose.slides.ISensitivityLabel[] - An array of sensitivity label items.
 ### clearBuiltInProperties() {#clearBuiltInProperties--}
 ```
 public final void clearBuiltInProperties()

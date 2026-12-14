@@ -367,7 +367,7 @@ Determines whether the two SlideShowTransition instances are equal. Read/write b
 | obj | java.lang.Object | The SlideShowTransition to compare with the current SlideShowTransition. |
 
 **Returns:**
-boolean -  **true**  if the specified SlideShowTransition is equal to the current SlideShowTransition; otherwise,  **false** .
+boolean - **true** if the specified SlideShowTransition is equal to the current SlideShowTransition; otherwise, **false**.
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()

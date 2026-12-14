@@ -46,10 +46,10 @@ Gets the element at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[IChartCategory](../../com.aspose.slides/ichartcategory) - The element at the specified index.
+[IChartCategory](../../com.aspose.slides/ichartcategory)
 ### getUseCells() {#getUseCells--}
 ```
 public final boolean getUseCells()
@@ -227,8 +227,6 @@ public final Object getSyncRoot()
 
 
 Returns an object that can be used to synchronize access to the collection. Read-only Object.
-
-Returns a synchronization root. Read-only Object.
 
 **Returns:**
 java.lang.Object

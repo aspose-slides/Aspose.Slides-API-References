@@ -89,7 +89,7 @@ Gets the element at the specified index. Read-only [IShape](../../com.aspose.sli
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IShape](../../com.aspose.slides/ishape)

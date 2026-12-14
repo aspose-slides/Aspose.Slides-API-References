@@ -31,7 +31,7 @@ Returns the column at the specified index. Read-only [IColumn](../../com.aspose.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IColumn](../../com.aspose.slides/icolumn)

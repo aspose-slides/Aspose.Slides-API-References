@@ -33,7 +33,7 @@ Represents effect properties of shape.
 | [setReflectionEffect(IReflection value)](#setReflectionEffect-com.aspose.slides.IReflection-) | Reflection. |
 | [getSoftEdgeEffect()](#getSoftEdgeEffect--) | Soft edge. |
 | [setSoftEdgeEffect(ISoftEdge value)](#setSoftEdgeEffect-com.aspose.slides.ISoftEdge-) | Soft edge. |
-| [setBlurEffect(double radius, boolean grow)](#setBlurEffect-double-boolean-) | Sets blur effect. |
+| [setBlurEffect(double radius, boolean grow)](#setBlurEffect-double-boolean-) | Sets the blur effect. |
 | [enableFillOverlayEffect()](#enableFillOverlayEffect--) | Enables fill overlay effect. |
 | [enableGlowEffect()](#enableGlowEffect--) | Enables glow effect. |
 | [enableInnerShadowEffect()](#enableInnerShadowEffect--) | Enables inner shadow effect. |
@@ -250,13 +250,13 @@ public abstract void setBlurEffect(double radius, boolean grow)
 ```
 
 
-Sets blur effect.
+Sets the blur effect. The radius must be finite and non-negative. The maximum radius is approximately 169,093.2 points (2,147,483,647 EMUs).
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| radius | double | Radius. |
-| grow | boolean | Grow. |
+| radius | double | The blur radius, in points. |
+| grow | boolean |  true  to allow the blur to extend beyond the object's original bounds, or  false  to keep it within those bounds. |
 
 ### enableFillOverlayEffect() {#enableFillOverlayEffect--}
 ```

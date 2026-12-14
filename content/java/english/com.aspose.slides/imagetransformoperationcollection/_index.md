@@ -70,10 +70,10 @@ Returns an [ImageTransformOperation](../../com.aspose.slides/imagetransformopera
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[IImageTransformOperation](../../com.aspose.slides/iimagetransformoperation) - The [IImageTransformOperation](../../com.aspose.slides/iimagetransformoperation) object.
+[IImageTransformOperation](../../com.aspose.slides/iimagetransformoperation)
 ### removeAt(int index) {#removeAt-int-}
 ```
 public final void removeAt(int index)
@@ -336,8 +336,10 @@ public final boolean isReadOnly()
 
 Gets a value indicating whether the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only. Read-only boolean.
 
+Value: true if the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only; otherwise, false.
+
 **Returns:**
-boolean - true if the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only; otherwise, false.
+boolean
 ### addItem(IImageTransformOperation operation) {#addItem-com.aspose.slides.IImageTransformOperation-}
 ```
 public final void addItem(IImageTransformOperation operation)
@@ -402,7 +404,7 @@ Removes the first occurrence of a specific object from the [IGenericCollection](
 | item | [IImageTransformOperation](../../com.aspose.slides/iimagetransformoperation) | The object to remove from the [IGenericCollection](../../com.aspose.slides/igenericcollection). |
 
 **Returns:**
-boolean - true if  item  was successfully removed from the [IGenericCollection](../../com.aspose.slides/igenericcollection); otherwise, false. This method also returns false if item is not found in the original [IGenericCollection](../../com.aspose.slides/igenericcollection).
+boolean - true if item was successfully removed from the [IGenericCollection](../../com.aspose.slides/igenericcollection); otherwise, false. This method also returns false if item is not found in the original [IGenericCollection](../../com.aspose.slides/igenericcollection).
 ### iterator() {#iterator--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<IImageTransformOperation> iterator()

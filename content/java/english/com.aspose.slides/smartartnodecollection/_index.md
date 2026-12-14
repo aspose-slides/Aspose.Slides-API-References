@@ -41,10 +41,10 @@ Returns node by index
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the element |
+| index | int | The zero-based index of the element Value: The SmartArt node |
 
 **Returns:**
-[ISmartArtNode](../../com.aspose.slides/ismartartnode) - The SmartArt node
+[ISmartArtNode](../../com.aspose.slides/ismartartnode)
 ### size() {#size--}
 ```
 public final int size()
@@ -137,8 +137,8 @@ Copies all elements from the collection to the specified array.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| array | com.aspose.ms.System.Array | Target array. |
-| index | int | Starting index in the target array. |
+| array | com.aspose.ms.System.Array | The array. |
+| index | int | The zero-based index. |
 
 ### isSynchronized() {#isSynchronized--}
 ```

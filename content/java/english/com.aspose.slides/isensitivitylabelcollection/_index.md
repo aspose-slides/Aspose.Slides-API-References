@@ -33,7 +33,7 @@ Returns the sensitivity label by index. Read-only [ISensitivityLabel](../../com.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ISensitivityLabel](../../com.aspose.slides/isensitivitylabel)
@@ -54,7 +54,7 @@ Adds the sensitivity label at the end of the collection.
 | methodType | int | The assignment method for the sensitivity label. |
 
 **Returns:**
-[ISensitivityLabel](../../com.aspose.slides/isensitivitylabel)
+[ISensitivityLabel](../../com.aspose.slides/isensitivitylabel) - The sensitivity label.
 ### add(ISensitivityLabel label) {#add-com.aspose.slides.ISensitivityLabel-}
 ```
 public abstract int add(ISensitivityLabel label)

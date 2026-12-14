@@ -224,7 +224,7 @@ public final IImage getImage()
 Returns a Thumbnail Image object (20% of real size).
 
 **Returns:**
-[IImage](../../com.aspose.slides/iimage)
+[IImage](../../com.aspose.slides/iimage) - The image.
 ### getImage(Dimension imageSize) {#getImage-java.awt.Dimension-}
 ```
 public final IImage getImage(Dimension imageSize)

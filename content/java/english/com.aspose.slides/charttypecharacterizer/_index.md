@@ -22,8 +22,8 @@ Helper for getting additional information about charts and series by its ChartTy
 | Method | Description |
 | --- | --- |
 | [isBar3DChart(int chartType)](#isBar3DChart-int-) | Return true if chartType is one of bar3DChart subtypes (3D columns or bars). |
-| [is2DChart(int chartType)](#is2DChart-int-) | Return true if chartType is one of 2D chart types. |
-| [is3DChart(int chartType)](#is3DChart-int-) | Return true if chartType is one of 3D chart types. |
+| [is2DChart(int chartType)](#is2DChart-int-) | Return true if [ChartType](../../com.aspose.slides/charttype) is one of 2D chart types. |
+| [is3DChart(int chartType)](#is3DChart-int-) | Return true if [ChartType](../../com.aspose.slides/charttype) is one of 3D chart types. |
 | [isChartTypeColumn(int chartType)](#isChartTypeColumn-int-) | Return true if chartType is one of Column subtypes. |
 | [isChartTypeLine(int chartType)](#isChartTypeLine-int-) | Return true if chartType is one of Line subtypes. |
 | [isChartTypePie(int chartType)](#isChartTypePie-int-) | Return true if chartType is one of Pie subtypes. |
@@ -59,40 +59,40 @@ Return true if chartType is one of bar3DChart subtypes (3D columns or bars).
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### is2DChart(int chartType) {#is2DChart-int-}
 ```
 public static boolean is2DChart(int chartType)
 ```
 
 
-Return true if chartType is one of 2D chart types.
+Return true if [ChartType](../../com.aspose.slides/charttype) is one of 2D chart types.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### is3DChart(int chartType) {#is3DChart-int-}
 ```
 public static boolean is3DChart(int chartType)
 ```
 
 
-Return true if chartType is one of 3D chart types.
+Return true if [ChartType](../../com.aspose.slides/charttype) is one of 3D chart types.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypeColumn(int chartType) {#isChartTypeColumn-int-}
 ```
 public static boolean isChartTypeColumn(int chartType)
@@ -104,10 +104,10 @@ Return true if chartType is one of Column subtypes. Subtypes set corresponds to 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypeLine(int chartType) {#isChartTypeLine-int-}
 ```
 public static boolean isChartTypeLine(int chartType)
@@ -119,10 +119,10 @@ Return true if chartType is one of Line subtypes. Subtypes set corresponds to th
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypePie(int chartType) {#isChartTypePie-int-}
 ```
 public static boolean isChartTypePie(int chartType)
@@ -134,10 +134,10 @@ Return true if chartType is one of Pie subtypes. Subtypes set corresponds to the
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypeBar(int chartType) {#isChartTypeBar-int-}
 ```
 public static boolean isChartTypeBar(int chartType)
@@ -149,10 +149,10 @@ Return true if chartType is one of Bar subtypes. Subtypes set corresponds to the
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypeArea(int chartType) {#isChartTypeArea-int-}
 ```
 public static boolean isChartTypeArea(int chartType)
@@ -164,10 +164,10 @@ Return true if chartType is one of Area subtypes. Subtypes set corresponds to th
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypeScatter(int chartType) {#isChartTypeScatter-int-}
 ```
 public static boolean isChartTypeScatter(int chartType)
@@ -179,10 +179,10 @@ Return true if chartType is one of Scatter subtypes. Subtypes set corresponds to
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypeStock(int chartType) {#isChartTypeStock-int-}
 ```
 public static boolean isChartTypeStock(int chartType)
@@ -194,10 +194,10 @@ Return true if chartType is one of Stock subtypes. Subtypes set corresponds to t
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypeSurface(int chartType) {#isChartTypeSurface-int-}
 ```
 public static boolean isChartTypeSurface(int chartType)
@@ -209,10 +209,10 @@ Return true if chartType is one of Surface subtypes. Subtypes set corresponds to
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypeDoughnut(int chartType) {#isChartTypeDoughnut-int-}
 ```
 public static boolean isChartTypeDoughnut(int chartType)
@@ -224,10 +224,10 @@ Return true if chartType is one of Doughnut subtypes. Subtypes set corresponds t
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypeBubble(int chartType) {#isChartTypeBubble-int-}
 ```
 public static boolean isChartTypeBubble(int chartType)
@@ -239,10 +239,10 @@ Return true if chartType is one of Bubble subtypes. Subtypes set corresponds to 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isChartTypeRadar(int chartType) {#isChartTypeRadar-int-}
 ```
 public static boolean isChartTypeRadar(int chartType)
@@ -254,10 +254,10 @@ Return true if chartType is one of Radar subtypes. Subtypes set corresponds to t
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chartType | int |  |
+| chartType | int | The chart type. |
 
 **Returns:**
-boolean
+boolean - true if the condition is met; otherwise, false.
 ### isSeriesUsesXValueCoordinate(int seriesType) {#isSeriesUsesXValueCoordinate-int-}
 ```
 public static boolean isSeriesUsesXValueCoordinate(int seriesType)

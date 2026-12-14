@@ -16,17 +16,17 @@ Represent restart types for timing.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Always](#Always) |  |
-| [WhenNotActive](#WhenNotActive) |  |
-| [Never](#Never) |  |
+| [NotDefined](#NotDefined) | Not Defined effect restart type. |
+| [Always](#Always) | Always effect restart type. |
+| [WhenNotActive](#WhenNotActive) | When Not Active effect restart type. |
+| [Never](#Never) | Never effect restart type. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined effect restart type.
 
 ### Always {#Always}
 ```
@@ -34,7 +34,7 @@ public static final int Always
 ```
 
 
-
+Always effect restart type.
 
 ### WhenNotActive {#WhenNotActive}
 ```
@@ -42,7 +42,7 @@ public static final int WhenNotActive
 ```
 
 
-
+When Not Active effect restart type.
 
 ### Never {#Never}
 ```
@@ -50,5 +50,5 @@ public static final int Never
 ```
 
 
-
+Never effect restart type.
 

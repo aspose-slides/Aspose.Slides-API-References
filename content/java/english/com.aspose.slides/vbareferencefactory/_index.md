@@ -53,8 +53,8 @@ Creates new OLE Automation type library reference.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String |  |
-| libid | java.lang.String |  |
+| name | java.lang.String | The name. |
+| libid | java.lang.String | The libid. |
 
 **Returns:**
 [IVbaReferenceOleTypeLib](../../com.aspose.slides/ivbareferenceoletypelib) - New OLE Automation type library reference

@@ -16,16 +16,16 @@ Represent sound mode of transition.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [StartSound](#StartSound) |  |
-| [StopPrevoiusSound](#StopPrevoiusSound) |  |
+| [NotDefined](#NotDefined) | Not Defined transition sound mode. |
+| [StartSound](#StartSound) | Start Sound transition mode. |
+| [StopPrevoiusSound](#StopPrevoiusSound) | Stop Prevoius Sound transition mode. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined transition sound mode.
 
 ### StartSound {#StartSound}
 ```
@@ -33,7 +33,7 @@ public static final int StartSound
 ```
 
 
-
+Start Sound transition mode.
 
 ### StopPrevoiusSound {#StopPrevoiusSound}
 ```
@@ -41,5 +41,5 @@ public static final int StopPrevoiusSound
 ```
 
 
-
+Stop Prevoius Sound transition mode.
 

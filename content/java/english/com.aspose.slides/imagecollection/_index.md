@@ -53,7 +53,7 @@ Gets the element at the specified index. Read-only [IPPImage](../../com.aspose.s
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IPPImage](../../com.aspose.slides/ippimage)

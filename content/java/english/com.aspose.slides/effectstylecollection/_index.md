@@ -37,10 +37,10 @@ Returns an element at specified position. Read-only [EffectStyle](../../com.aspo
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Position of element. |
+| index | int | Position of element. Value: Element at specified position. |
 
 **Returns:**
-[IEffectStyle](../../com.aspose.slides/ieffectstyle) - Element at specified position.
+[IEffectStyle](../../com.aspose.slides/ieffectstyle)
 ### iterator() {#iterator--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<IEffectStyle> iterator()
@@ -67,7 +67,7 @@ public final int size()
 ```
 
 
-Returns a number of elements in the collection. Read-only int, Read-only int.
+Returns a number of elements in the collection. Read-only int.
 
 **Returns:**
 int

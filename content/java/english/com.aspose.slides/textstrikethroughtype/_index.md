@@ -16,17 +16,17 @@ Represents the type of text strikethrough.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [None](#None) |  |
-| [Single](#Single) |  |
-| [Double](#Double) |  |
+| [NotDefined](#NotDefined) | Not Defined text strikethrough type. |
+| [None](#None) | None text strikethrough type. |
+| [Single](#Single) | Single text strikethrough type. |
+| [Double](#Double) | Double text strikethrough type. |
 ### NotDefined {#NotDefined}
 ```
 public static final byte NotDefined
 ```
 
 
-
+Not Defined text strikethrough type.
 
 ### None {#None}
 ```
@@ -34,7 +34,7 @@ public static final byte None
 ```
 
 
-
+None text strikethrough type.
 
 ### Single {#Single}
 ```
@@ -42,7 +42,7 @@ public static final byte Single
 ```
 
 
-
+Single text strikethrough type.
 
 ### Double {#Double}
 ```
@@ -50,5 +50,5 @@ public static final byte Double
 ```
 
 
-
+Double text strikethrough type.
 

@@ -55,8 +55,8 @@ Returns the cell at the specified column and row indexes. Read-only [Cell](../..
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| columnIndex | int |  |
-| rowIndex | int |  |
+| columnIndex | int | The column index. |
+| rowIndex | int | The row index. |
 
 **Returns:**
 [ICell](../../com.aspose.slides/icell)

@@ -40,7 +40,7 @@ Gets the element at the specified index. Read-only [IColorFormat](../../com.aspo
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | byte |  |
+| index | byte | The zero-based index. |
 
 **Returns:**
 [IColorFormat](../../com.aspose.slides/icolorformat)

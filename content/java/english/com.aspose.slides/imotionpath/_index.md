@@ -113,7 +113,7 @@ Returns a command at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: Command at specified index [IMotionCmdPath](../../com.aspose.slides/imotioncmdpath) |
 
 **Returns:**
-[IMotionCmdPath](../../com.aspose.slides/imotioncmdpath) - Command at specified index [IMotionCmdPath](../../com.aspose.slides/imotioncmdpath)
+[IMotionCmdPath](../../com.aspose.slides/imotioncmdpath)

@@ -16,17 +16,17 @@ Represents the width of an arrowhead.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Narrow](#Narrow) |  |
-| [Medium](#Medium) |  |
-| [Wide](#Wide) |  |
+| [NotDefined](#NotDefined) | Not Defined line arrowhead width. |
+| [Narrow](#Narrow) | Narrow line arrowhead width. |
+| [Medium](#Medium) | Medium line arrowhead width. |
+| [Wide](#Wide) | Wide line arrowhead width. |
 ### NotDefined {#NotDefined}
 ```
 public static final byte NotDefined
 ```
 
 
-
+Not Defined line arrowhead width.
 
 ### Narrow {#Narrow}
 ```
@@ -34,7 +34,7 @@ public static final byte Narrow
 ```
 
 
-
+Narrow line arrowhead width.
 
 ### Medium {#Medium}
 ```
@@ -42,7 +42,7 @@ public static final byte Medium
 ```
 
 
-
+Medium line arrowhead width.
 
 ### Wide {#Wide}
 ```
@@ -50,5 +50,5 @@ public static final byte Wide
 ```
 
 
-
+Wide line arrowhead width.
 

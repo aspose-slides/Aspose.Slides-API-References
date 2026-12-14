@@ -50,13 +50,13 @@ Add new command to path
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | [MotionCommandPathType](../../com.aspose.slides/motioncommandpathtype) |
-| pts | java.awt.geom.Point2D.Float[] | Array of points |
-| ptsType | int | [MotionPathPointsType](../../com.aspose.slides/motionpathpointstype) |
-| bRelativeCoord | boolean | Relative coordinates boolean |
+| type | int | The type. |
+| pts | java.awt.geom.Point2D.Float[] | The array of point f items. |
+| ptsType | int | The pts type. |
+| bRelativeCoord | boolean | A value indicating whether the b relative coord flag is set. |
 
 **Returns:**
-[IMotionCmdPath](../../com.aspose.slides/imotioncmdpath)
+[IMotionCmdPath](../../com.aspose.slides/imotioncmdpath) - The motion cmd path.
 ### getCount() {#getCount--}
 ```
 public final int getCount()
@@ -78,11 +78,11 @@ Insert new command to path
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index at which item should be inserted. |
-| type | int | [MotionCommandPathType](../../com.aspose.slides/motioncommandpathtype) |
-| pts | java.awt.geom.Point2D.Float[] | Array of points |
-| ptsType | int | [MotionPathPointsType](../../com.aspose.slides/motionpathpointstype) |
-| bRelativeCoord | boolean | Relative coordinates boolean |
+| index | int | The zero-based index. |
+| type | int | The type. |
+| pts | java.awt.geom.Point2D.Float[] | The array of point f items. |
+| ptsType | int | The pts type. |
+| bRelativeCoord | boolean | A value indicating whether the b relative coord flag is set. |
 
 ### clear() {#clear--}
 ```
@@ -116,7 +116,7 @@ Removes a command at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a command that should be deleted. |
+| index | int | The zero-based index. |
 
 ### get_Item(int index) {#get-Item-int-}
 ```
@@ -129,10 +129,10 @@ Returns a command at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[IMotionCmdPath](../../com.aspose.slides/imotioncmdpath) - The [IMotionCmdPath](../../com.aspose.slides/imotioncmdpath) object.
+[IMotionCmdPath](../../com.aspose.slides/imotioncmdpath)
 ### iterator() {#iterator--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<IMotionCmdPath> iterator()

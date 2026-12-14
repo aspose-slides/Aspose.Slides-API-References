@@ -357,7 +357,7 @@ public abstract void setFirstSlideNumber(int value)
 ```
 
 
-Represents the first slide number in the presentation. Read/write  int .
+Represents the first slide number in the presentation. Read/write int.
 
 **Parameters:**
 | Parameter | Type | Description |

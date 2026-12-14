@@ -580,7 +580,7 @@ Read/write  boolean .
 
 --------------------
 
-Default is  **false** .
+Default is **false**.
 
 **Returns:**
 boolean
@@ -613,7 +613,7 @@ Read/write  boolean .
 
 --------------------
 
-Default is  **false** .
+Default is **false**.
 
 **Parameters:**
 | Parameter | Type | Description |

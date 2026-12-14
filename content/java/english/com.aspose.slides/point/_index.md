@@ -50,9 +50,9 @@ Create animation point with time, value and formula.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| time | float | Time value. |
-| value | java.lang.Object | Point value. |
-| formula | java.lang.String | Formula. |
+| time | float | The time. |
+| value | java.lang.Object | The value. |
+| formula | java.lang.String | The formula. |
 
 ### getTime() {#getTime--}
 ```

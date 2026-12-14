@@ -16,17 +16,17 @@ Represents command effect type for command effect behavior.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Event](#Event) |  |
-| [Call](#Call) |  |
-| [Verb](#Verb) |  |
+| [NotDefined](#NotDefined) | Not Defined command effect type. |
+| [Event](#Event) | Event command effect type. |
+| [Call](#Call) | Call command effect type. |
+| [Verb](#Verb) | Verb command effect type. |
 ### NotDefined {#NotDefined}
 ```
 public static final byte NotDefined
 ```
 
 
-
+Not Defined command effect type.
 
 ### Event {#Event}
 ```
@@ -34,7 +34,7 @@ public static final byte Event
 ```
 
 
-
+Event command effect type.
 
 ### Call {#Call}
 ```
@@ -42,7 +42,7 @@ public static final byte Call
 ```
 
 
-
+Call command effect type.
 
 ### Verb {#Verb}
 ```
@@ -50,5 +50,5 @@ public static final byte Verb
 ```
 
 
-
+Verb command effect type.
 

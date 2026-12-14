@@ -58,7 +58,7 @@ Copy constructor that initializes a new instance of a Paragraph class.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| para | [Paragraph](../../com.aspose.slides/paragraph) |  |
+| para | [Paragraph](../../com.aspose.slides/paragraph) | The para. |
 
 ### getPortions() {#getPortions--}
 ```
@@ -130,7 +130,7 @@ public final Rectangle2D.Float getRect()
 Get coordinates of rect that bounds paragraph. The rect includes all the lines of text in paragraph, including empty ones.
 
 **Returns:**
-java.awt.geom.Rectangle2D.Float
+java.awt.geom.Rectangle2D.Float - The rect.
 ### getLinesCount() {#getLinesCount--}
 ```
 public final int getLinesCount()

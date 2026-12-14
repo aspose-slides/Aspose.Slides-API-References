@@ -87,7 +87,7 @@ Initializes a new instance of the MathParagraph class.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| mathBlock | [IMathBlock](../../com.aspose.slides/imathblock) |  |
+| mathBlock | [IMathBlock](../../com.aspose.slides/imathblock) | The math block. |
 
 ### getJustification() {#getJustification--}
 ```
@@ -184,10 +184,10 @@ Gets the item at the specified index. Read-only [IMathBlock](../../com.aspose.sl
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the item to get |
+| index | int | The zero-based index of the item to get Value: The block of a mathematical text. |
 
 **Returns:**
-[IMathBlock](../../com.aspose.slides/imathblock) - The block of a mathematical text.
+[IMathBlock](../../com.aspose.slides/imathblock)
 ### set_Item(int index, IMathBlock value) {#set-Item-int-com.aspose.slides.IMathBlock-}
 ```
 public final void set_Item(int index, IMathBlock value)
@@ -211,8 +211,8 @@ Gets the item at the specified index. Read-only [IMathBlock](../../com.aspose.sl
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the item to get |
-| value | [IMathBlock](../../com.aspose.slides/imathblock) | The block of a mathematical text. |
+| index | int | The zero-based index of the item to get Value: The block of a mathematical text. |
+| value | [IMathBlock](../../com.aspose.slides/imathblock) |  |
 
 ### clear() {#clear--}
 ```
@@ -442,4 +442,4 @@ Gets mathematical equation in LaTeX format
 > ```
 
 **Returns:**
-java.lang.String
+java.lang.String - The string value.

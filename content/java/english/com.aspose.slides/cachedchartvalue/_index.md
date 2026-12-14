@@ -42,7 +42,7 @@ public String toString()
 Returns a string representation of the cached value.
 
 **Returns:**
-java.lang.String
+java.lang.String - The string value.
 ### toDouble() {#toDouble--}
 ```
 public final double toDouble()

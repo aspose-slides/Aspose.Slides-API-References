@@ -16,15 +16,15 @@ Specifies a direction restricted to the values of left and right.
 
 | Field | Description |
 | --- | --- |
-| [Left](#Left) |  |
-| [Right](#Right) |  |
+| [Left](#Left) | Left transition right direction type. |
+| [Right](#Right) | Right transition left direction type. |
 ### Left {#Left}
 ```
 public static final int Left
 ```
 
 
-
+Left transition right direction type.
 
 ### Right {#Right}
 ```
@@ -32,5 +32,5 @@ public static final int Right
 ```
 
 
-
+Right transition left direction type.
 

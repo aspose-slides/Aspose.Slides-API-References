@@ -45,7 +45,7 @@ Gets the element at the specified index. Read-only [ISection](../../com.aspose.s
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ISection](../../com.aspose.slides/isection)

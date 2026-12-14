@@ -16,16 +16,16 @@ Represents color direction for color effect behavior.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Clockwise](#Clockwise) |  |
-| [CounterClockwise](#CounterClockwise) |  |
+| [NotDefined](#NotDefined) | Not Defined color direction. |
+| [Clockwise](#Clockwise) | Clockwise color direction. |
+| [CounterClockwise](#CounterClockwise) | Counter Clockwise color direction. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined color direction.
 
 ### Clockwise {#Clockwise}
 ```
@@ -33,7 +33,7 @@ public static final int Clockwise
 ```
 
 
-
+Clockwise color direction.
 
 ### CounterClockwise {#CounterClockwise}
 ```
@@ -41,5 +41,5 @@ public static final int CounterClockwise
 ```
 
 
-
+Counter Clockwise color direction.
 

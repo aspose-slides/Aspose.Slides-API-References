@@ -56,8 +56,8 @@ Initializes a new instance of the MathFunction class.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| funcName | [IMathElement](../../com.aspose.slides/imathelement) |  |
-| baseArgument | [IMathElement](../../com.aspose.slides/imathelement) |  |
+| funcName | [IMathElement](../../com.aspose.slides/imathelement) | The function name. |
+| baseArgument | [IMathElement](../../com.aspose.slides/imathelement) | The base argument. |
 
 ### MathFunction(String funcName, IMathElement baseArgument) {#MathFunction-java.lang.String-com.aspose.slides.IMathElement-}
 ```
@@ -78,8 +78,8 @@ Initializes a new instance of the MathFunction class.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| funcName | java.lang.String |  |
-| baseArgument | [IMathElement](../../com.aspose.slides/imathelement) |  |
+| funcName | java.lang.String | The function name. |
+| baseArgument | [IMathElement](../../com.aspose.slides/imathelement) | The base argument. |
 
 ### getName() {#getName--}
 ```
@@ -128,7 +128,7 @@ public final IMathElement[] getChildren()
 Get children elements
 
 **Returns:**
-com.aspose.slides.IMathElement[] - Array of [IMathElement](../../com.aspose.slides/imathelement)
+com.aspose.slides.IMathElement[] - An array of math element items.
 ### getControlCharacterProperties() {#getControlCharacterProperties--}
 ```
 public final OmmlControlCharacterPPTXUnsupportedProps getControlCharacterProperties()

@@ -48,7 +48,7 @@ Adds the new reference to references collection
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [IVbaReference](../../com.aspose.slides/ivbareference) |  |
+| value | [IVbaReference](../../com.aspose.slides/ivbareference) | The value. |
 
 ### get_Item(int index) {#get-Item-int-}
 ```
@@ -61,7 +61,7 @@ Gets the element at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IVbaReference](../../com.aspose.slides/ivbareference)

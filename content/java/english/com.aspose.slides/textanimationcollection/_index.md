@@ -70,7 +70,7 @@ Returns element by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ITextAnimation](../../com.aspose.slides/itextanimation)
@@ -85,10 +85,10 @@ Returns all elements
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| shape | [IShape](../../com.aspose.slides/ishape) | [IShape](../../com.aspose.slides/ishape) to remove. |
+| shape | [IShape](../../com.aspose.slides/ishape) | The shape. Value: The element at the specified index. |
 
 **Returns:**
-com.aspose.slides.ITextAnimation[] - Array of [ITextAnimation](../../com.aspose.slides/itextanimation)
+com.aspose.slides.ITextAnimation[]
 ### iterator() {#iterator--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<ITextAnimation> iterator()

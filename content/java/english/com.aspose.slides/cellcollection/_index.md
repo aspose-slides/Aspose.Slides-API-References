@@ -57,14 +57,14 @@ public final ICell get_Item(int index)
 
 Returns a cell by it's position. Read-only [Cell](../../com.aspose.slides/cell).
 
---------------------
-
-One Cell object can be returned for several indexes in case cell is merged.
-
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index.
+
+--------------------
+
+One Cell object can be returned for several indexes in case cell is merged. |
 
 **Returns:**
 [ICell](../../com.aspose.slides/icell)

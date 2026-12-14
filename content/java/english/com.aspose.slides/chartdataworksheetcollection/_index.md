@@ -56,10 +56,10 @@ Returns the worksheet by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of the worksheet in the collection. |
+| index | int | Index of the worksheet in the collection. Value: Instance of the IChartDataWorksheet. |
 
 **Returns:**
-[IChartDataWorksheet](../../com.aspose.slides/ichartdataworksheet) - Instance of the IChartDataWorksheet.
+[IChartDataWorksheet](../../com.aspose.slides/ichartdataworksheet)
 ### size() {#size--}
 ```
 public final int size()

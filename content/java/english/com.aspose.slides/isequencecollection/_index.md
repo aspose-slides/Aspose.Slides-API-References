@@ -92,7 +92,7 @@ Returns a sequense at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[ISequence](../../com.aspose.slides/isequence) - The [ISequence](../../com.aspose.slides/isequence) object.
+[ISequence](../../com.aspose.slides/isequence)

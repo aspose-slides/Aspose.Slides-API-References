@@ -75,7 +75,7 @@ Removes segment at the specified index of the geometry path.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of the geometry path that should be deleted. |
+| index | int | The zero-based index. |
 
 ### lineTo(Point2D.Float point) {#lineTo-java.awt.geom.Point2D.Float-}
 ```

@@ -34,10 +34,10 @@ Returns image by its index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index. |
+| index | int | Index. Value: Image. |
 
 **Returns:**
-[IPPImage](../../com.aspose.slides/ippimage) - Image.
+[IPPImage](../../com.aspose.slides/ippimage)
 ### addImage(IImage image) {#addImage-com.aspose.slides.IImage-}
 ```
 public abstract IPPImage addImage(IImage image)

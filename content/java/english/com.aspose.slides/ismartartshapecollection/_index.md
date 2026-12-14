@@ -28,7 +28,7 @@ Gets the element at the specified index. Read-only [ISmartArtShape](../../com.as
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Zero-based index of the element |
+| index | int | The zero-based index of the element. |
 
 **Returns:**
 [ISmartArtShape](../../com.aspose.slides/ismartartshape)

@@ -38,7 +38,7 @@ public final String getCellsAddress()
 Returns address of the set of cells in workbook.
 
 **Returns:**
-java.lang.String
+java.lang.String - The cells address.
 ### getConcatenatedValuesFromCells() {#getConcatenatedValuesFromCells--}
 ```
 public final String getConcatenatedValuesFromCells()
@@ -48,7 +48,7 @@ public final String getConcatenatedValuesFromCells()
 Concatenation string from all cells string values.
 
 **Returns:**
-java.lang.String
+java.lang.String - The concatenated values from cells.
 ### get_Item(int index) {#get-Item-int-}
 ```
 public final IChartDataCell get_Item(int index)
@@ -60,10 +60,10 @@ Returns a cell (IChartDataCell) by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a cell. |
+| index | int | Index of a cell. Value: Cell with data. |
 
 **Returns:**
-[IChartDataCell](../../com.aspose.slides/ichartdatacell) - Cell with data.
+[IChartDataCell](../../com.aspose.slides/ichartdatacell)
 ### add(IChartDataCell cell) {#add-com.aspose.slides.IChartDataCell-}
 ```
 public final void add(IChartDataCell cell)

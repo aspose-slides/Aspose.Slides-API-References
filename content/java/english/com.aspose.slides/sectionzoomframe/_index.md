@@ -15,12 +15,23 @@ public class SectionZoomFrame extends ZoomObject implements ISectionZoomFrame
 ```
 
 Represents a Section Zoom object in a slide.
+## Fields
+
+| Field | Description |
+| --- | --- |
+| [VALUE](#VALUE) |  |
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [getTargetSection()](#getTargetSection--) | Gets or sets the section object that the Section Zoom object links to. |
 | [setTargetSection(ISection value)](#setTargetSection-com.aspose.slides.ISection-) | Gets or sets the section object that the Section Zoom object links to. |
+### VALUE {#VALUE}
+```
+public static final String VALUE
+```
+
+
 ### getTargetSection() {#getTargetSection--}
 ```
 public final ISection getTargetSection()

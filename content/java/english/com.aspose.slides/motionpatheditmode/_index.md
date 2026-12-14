@@ -16,16 +16,16 @@ Specifies how the motion path moves when the target shape is moved
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Relative](#Relative) |  |
-| [Fixed](#Fixed) |  |
+| [NotDefined](#NotDefined) | Not Defined motion path edit mode. |
+| [Relative](#Relative) | Relative motion path edit mode. |
+| [Fixed](#Fixed) | Fixed motion path edit mode. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined motion path edit mode.
 
 ### Relative {#Relative}
 ```
@@ -33,7 +33,7 @@ public static final int Relative
 ```
 
 
-
+Relative motion path edit mode.
 
 ### Fixed {#Fixed}
 ```
@@ -41,5 +41,5 @@ public static final int Fixed
 ```
 
 
-
+Fixed motion path edit mode.
 

@@ -51,8 +51,10 @@ public final boolean isReadOnly()
 
 Gets a value indicating whether the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only. Read-only boolean.
 
+Value: true if the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only; otherwise, false.
+
 **Returns:**
-boolean - true if the [IGenericCollection](../../com.aspose.slides/igenericcollection) is read-only; otherwise, false.
+boolean
 ### add(IBehavior item) {#add-com.aspose.slides.IBehavior-}
 ```
 public final void add(IBehavior item)
@@ -123,7 +125,7 @@ Removes specified behavior from a collection.
 | item | [IBehavior](../../com.aspose.slides/ibehavior) | Behavior to remove. |
 
 **Returns:**
-boolean
+boolean - true if the item was removed; otherwise, false.
 ### removeAt(int index) {#removeAt-int-}
 ```
 public final void removeAt(int index)
@@ -171,10 +173,10 @@ Returns a behavior at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 
 **Returns:**
-[IBehavior](../../com.aspose.slides/ibehavior) - Animation behavior.
+[IBehavior](../../com.aspose.slides/ibehavior)
 ### set_Item(int index, IBehavior value) {#set-Item-int-com.aspose.slides.IBehavior-}
 ```
 public final void set_Item(int index, IBehavior value)
@@ -186,7 +188,7 @@ Sets a behavior at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a behavior to return. |
+| index | int | Index of a behavior to return. Value: Animation begavior. |
 | value | [IBehavior](../../com.aspose.slides/ibehavior) |  |
 
 ### iterator() {#iterator--}
@@ -198,7 +200,7 @@ public final System.Collections.Generic.IGenericEnumerator<IBehavior> iterator()
 Returns an enumerator that iterates through the collection.
 
 **Returns:**
-com.aspose.ms.System.Collections.Generic.IGenericEnumerator<com.aspose.slides.IBehavior> - A IGenericEnumerator that can be used to iterate through the collection.
+com.aspose.ms.System.Collections.Generic.IGenericEnumerator<com.aspose.slides.IBehavior> - A IGenericEnumeratorthat can be used to iterate through the collection.
 ### iteratorJava() {#iteratorJava--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<IBehavior> iteratorJava()

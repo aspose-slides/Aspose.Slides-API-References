@@ -31,7 +31,7 @@ Returns the layout slide by index. Read-only [ILayoutSlide](../../com.aspose.sli
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ILayoutSlide](../../com.aspose.slides/ilayoutslide)

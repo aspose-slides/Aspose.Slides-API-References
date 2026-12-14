@@ -389,7 +389,7 @@ public final IMathElement[] getChildren()
 Get children elements
 
 **Returns:**
-com.aspose.slides.IMathElement[]
+com.aspose.slides.IMathElement[] - An array of math element items.
 ### getControlCharacterProperties() {#getControlCharacterProperties--}
 ```
 public final OmmlControlCharacterPPTXUnsupportedProps getControlCharacterProperties()

@@ -129,11 +129,7 @@ Defines the maximum total size (in bytes) that all BLOBs may occupy in memory. B
 
 This property is ignored if \#isTemporaryFilesAllowed.isTemporaryFilesAllowed/\#setTemporaryFilesAllowed(boolean).setTemporaryFilesAllowed(boolean) is set to false, since memory is then the only storage location available and limiting in-memory BLOB usage has no effect.
 
---------------------
-
 The default value is 629,145,600 bytes (600 MB).
-
---------------------
 
 You may set this property to zero, but a small minimum amount of memory will still be reserved.
 
@@ -151,11 +147,7 @@ Defines the maximum total size (in bytes) that all BLOBs may occupy in memory. B
 
 This property is ignored if \#isTemporaryFilesAllowed.isTemporaryFilesAllowed/\#setTemporaryFilesAllowed(boolean).setTemporaryFilesAllowed(boolean) is set to false, since memory is then the only storage location available and limiting in-memory BLOB usage has no effect.
 
---------------------
-
 The default value is 629,145,600 bytes (600 MB).
-
---------------------
 
 You may set this property to zero, but a small minimum amount of memory will still be reserved.
 

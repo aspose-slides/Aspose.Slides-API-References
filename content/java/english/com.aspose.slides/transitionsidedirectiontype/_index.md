@@ -16,17 +16,17 @@ Represent side direction transition types.
 
 | Field | Description |
 | --- | --- |
-| [Left](#Left) |  |
-| [Up](#Up) |  |
-| [Down](#Down) |  |
-| [Right](#Right) |  |
+| [Left](#Left) | Left transition side direction type. |
+| [Up](#Up) | Up transition side direction type. |
+| [Down](#Down) | Down transition side direction type. |
+| [Right](#Right) | Right transition side direction type. |
 ### Left {#Left}
 ```
 public static final int Left
 ```
 
 
-
+Left transition side direction type.
 
 ### Up {#Up}
 ```
@@ -34,7 +34,7 @@ public static final int Up
 ```
 
 
-
+Up transition side direction type.
 
 ### Down {#Down}
 ```
@@ -42,7 +42,7 @@ public static final int Down
 ```
 
 
-
+Down transition side direction type.
 
 ### Right {#Right}
 ```
@@ -50,5 +50,5 @@ public static final int Right
 ```
 
 
-
+Right transition side direction type.
 

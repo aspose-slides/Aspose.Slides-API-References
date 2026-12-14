@@ -49,7 +49,7 @@ Gets the rule at the specified index. Read-only [IFontFallBackRule](../../com.as
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IFontFallBackRule](../../com.aspose.slides/ifontfallbackrule)

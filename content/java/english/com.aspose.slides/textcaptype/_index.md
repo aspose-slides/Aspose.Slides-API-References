@@ -16,17 +16,17 @@ Represents the type of text capitalisation.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [None](#None) |  |
-| [Small](#Small) |  |
-| [All](#All) |  |
+| [NotDefined](#NotDefined) | Not Defined text cap type. |
+| [None](#None) | None text cap type. |
+| [Small](#Small) | Small text cap type. |
+| [All](#All) | All text cap type. |
 ### NotDefined {#NotDefined}
 ```
 public static final byte NotDefined
 ```
 
 
-
+Not Defined text cap type.
 
 ### None {#None}
 ```
@@ -34,7 +34,7 @@ public static final byte None
 ```
 
 
-
+None text cap type.
 
 ### Small {#Small}
 ```
@@ -42,7 +42,7 @@ public static final byte Small
 ```
 
 
-
+Small text cap type.
 
 ### All {#All}
 ```
@@ -50,5 +50,5 @@ public static final byte All
 ```
 
 
-
+All text cap type.
 

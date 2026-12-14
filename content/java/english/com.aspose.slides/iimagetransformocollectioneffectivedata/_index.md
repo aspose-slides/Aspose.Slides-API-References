@@ -32,7 +32,7 @@ Returns element by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of item. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[IEffectEffectiveData](../../com.aspose.slides/ieffecteffectivedata) - The [IEffectEffectiveData](../../com.aspose.slides/ieffecteffectivedata) object.
+[IEffectEffectiveData](../../com.aspose.slides/ieffecteffectivedata)

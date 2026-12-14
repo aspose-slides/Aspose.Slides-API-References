@@ -47,10 +47,10 @@ Gets the element at the specified index. Read-only [SmartArtShape](../../com.asp
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of shape |
+| index | int | The zero-based index. Value: The SmartArt shape |
 
 **Returns:**
-[ISmartArtShape](../../com.aspose.slides/ismartartshape) - The SmartArt shape
+[ISmartArtShape](../../com.aspose.slides/ismartartshape)
 ### isSynchronized() {#isSynchronized--}
 ```
 public final boolean isSynchronized()

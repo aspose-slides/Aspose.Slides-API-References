@@ -87,4 +87,4 @@ Get the current [PresentationPlayer](../../com.aspose.slides/presentationplayer)
 > ```
 
 **Returns:**
-[IImage](../../com.aspose.slides/iimage)
+[IImage](../../com.aspose.slides/iimage) - The frame.

@@ -191,10 +191,10 @@ Returns or sets a key and a value pair of a tag.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String | Key of a tag. |
+| name | java.lang.String | Key of a tag. Value: Value of a tag. |
 
 **Returns:**
-java.lang.String - Value of a tag.
+java.lang.String
 ### set_Item(String name, String value) {#set-Item-java.lang.String-java.lang.String-}
 ```
 public final void set_Item(String name, String value)
@@ -206,7 +206,7 @@ Returns or sets a key and a value pair of a tag.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String | Key of a tag. |
+| name | java.lang.String | Key of a tag. Value: Value of a tag. |
 | value | java.lang.String |  |
 
 ### copyTo(System.Array array, int index) {#copyTo-com.aspose.ms.System.Array-int-}

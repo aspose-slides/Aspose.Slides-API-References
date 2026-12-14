@@ -33,7 +33,7 @@ Gets the element at the specified index. Read-only [IMasterSlide](../../com.aspo
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IMasterSlide](../../com.aspose.slides/imasterslide)

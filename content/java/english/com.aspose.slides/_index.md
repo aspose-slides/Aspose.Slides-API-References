@@ -324,6 +324,10 @@ url: /com.aspose.slides/
 | [LoadOptions](../com.aspose.slides/loadoptions) | Allows to specify additional options (such as format or default font) when loading a presentation. |
 | [LoadingStreamBehavior](../com.aspose.slides/loadingstreambehavior) | The java.io.InputStream passed to a method is considered as a Binary Large Object (BLOB) (see [IBlobManagementOptions](../com.aspose.slides/iblobmanagementoptions) description). |
 | [Luminance](../com.aspose.slides/luminance) | Represents a Luminance effect. |
+| [MailMergeDataSet](../com.aspose.slides/mailmergedataset) | Represents a single data set of a mail merge: a collection of named text values that fill the placeholders of one copy of the template. |
+| [MailMergeDataSource](../com.aspose.slides/mailmergedatasource) | Represents the data of a mail merge: an ordered collection of data sets, each of which fills one copy of the template. |
+| [MailMergeProcessor](../com.aspose.slides/mailmergeprocessor) | Performs a mail merge: fills the placeholders of a template presentation with data and creates either a single presentation with the template slides repeated for every data set, or a separate presentation for every data set. |
+| [MailMergedPresentationArgs](../com.aspose.slides/mailmergedpresentationargs) | Provides information about a presentation created by [IMailMergeProcessor.\#mergeToMultiplePresentations(IPresentation,IMailMergeDataSource,MailMergedPresentationHandler)](../com.aspose.slides/imailmergeprocessor\#mergeToMultiplePresentations-IPresentation-IMailMergeDataSource-MailMergedPresentationHandler-) and passed to [MailMergedPresentationHandler](../com.aspose.slides/mailmergedpresentationhandler). |
 | [MarkdownExportType](../com.aspose.slides/markdownexporttype) | Type of rendering document. |
 | [MarkdownSaveOptions](../com.aspose.slides/markdownsaveoptions) | Represents options that control how presentation should be saved to markdown. |
 | [Marker](../com.aspose.slides/marker) | Represents marker of a chert. |
@@ -940,6 +944,10 @@ url: /com.aspose.slides/
 | [ILoadOptions](../com.aspose.slides/iloadoptions) | Allows to specify additional options (such as format or default font) when loading a presentation. |
 | [ILuminance](../com.aspose.slides/iluminance) | Represents a Luminance effect. |
 | [ILuminanceEffectiveData](../com.aspose.slides/iluminanceeffectivedata) | Represents a Luminance effect. |
+| [IMailMergeDataSet](../com.aspose.slides/imailmergedataset) | Represents a single data set of a mail merge: a collection of named text values that fill the placeholders of one copy of the template. |
+| [IMailMergeDataSource](../com.aspose.slides/imailmergedatasource) | Represents the data of a mail merge: an ordered collection of data sets, each of which fills one copy of the template. |
+| [IMailMergeProcessor](../com.aspose.slides/imailmergeprocessor) | Performs a mail merge: fills the placeholders of a template presentation with data and creates either a single presentation with the template slides repeated for every data set, or a separate presentation for every data set. |
+| [IMailMergedPresentationArgs](../com.aspose.slides/imailmergedpresentationargs) | Provides information about a presentation created by [IMailMergeProcessor.\#mergeToMultiplePresentations(IPresentation,IMailMergeDataSource,MailMergedPresentationHandler)](../com.aspose.slides/imailmergeprocessor\#mergeToMultiplePresentations-IPresentation-IMailMergeDataSource-MailMergedPresentationHandler-) and passed to [MailMergedPresentationHandler](../com.aspose.slides/mailmergedpresentationhandler). |
 | [IMarker](../com.aspose.slides/imarker) | Represents marker of a chert. |
 | [IMasterHandoutSlide](../com.aspose.slides/imasterhandoutslide) | Represents master slide for handouts. |
 | [IMasterHandoutSlideHeaderFooterManager](../com.aspose.slides/imasterhandoutslideheaderfootermanager) | Represents manager which holds behavior of the master handout slide placeholders, including header placeholder. |
@@ -1192,3 +1200,4 @@ url: /com.aspose.slides/
 | [IXpsOptions](../com.aspose.slides/ixpsoptions) | Provides options that control how a presentation is saved in XPS format. |
 | [IZoomFrame](../com.aspose.slides/izoomframe) | Represents a Slide Zoom object in a slide. |
 | [IZoomObject](../com.aspose.slides/izoomobject) | Represents a Zoom object in a slide. |
+| [MailMergedPresentationHandler](../com.aspose.slides/mailmergedpresentationhandler) |  |

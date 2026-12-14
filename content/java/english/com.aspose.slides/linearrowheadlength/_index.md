@@ -16,17 +16,17 @@ Represents the length of an arrowhead.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Short](#Short) |  |
-| [Medium](#Medium) |  |
-| [Long](#Long) |  |
+| [NotDefined](#NotDefined) | Not Defined line arrowhead length. |
+| [Short](#Short) | Short line arrowhead length. |
+| [Medium](#Medium) | Medium line arrowhead length. |
+| [Long](#Long) | Long line arrowhead length. |
 ### NotDefined {#NotDefined}
 ```
 public static final byte NotDefined
 ```
 
 
-
+Not Defined line arrowhead length.
 
 ### Short {#Short}
 ```
@@ -34,7 +34,7 @@ public static final byte Short
 ```
 
 
-
+Short line arrowhead length.
 
 ### Medium {#Medium}
 ```
@@ -42,7 +42,7 @@ public static final byte Medium
 ```
 
 
-
+Medium line arrowhead length.
 
 ### Long {#Long}
 ```
@@ -50,5 +50,5 @@ public static final byte Long
 ```
 
 
-
+Long line arrowhead length.
 

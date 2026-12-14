@@ -37,10 +37,10 @@ Gets the element at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[IChartCategory](../../com.aspose.slides/ichartcategory) - The element at the specified index.
+[IChartCategory](../../com.aspose.slides/ichartcategory)
 ### getUseCells() {#getUseCells--}
 ```
 public abstract boolean getUseCells()

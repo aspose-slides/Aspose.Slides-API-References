@@ -1510,7 +1510,7 @@ Saves specified slides of a presentation to a stream in the specified format wit
 >  try {
 >      for (int index = 0; index < pres.getSlides().size(); index++) {
 >          ISlide slide = pres.getSlides().get_Item(index);
->          ImageIO.write(slide.getThumbnail(), "PNG", new java.io.File("slide_" + index + ".png"));
+>          slide.getImage().save("slide_" + index + ".png");
 >      }
 >  } catch(IOException e) {
 >  } finally {
@@ -1525,7 +1525,7 @@ Saves specified slides of a presentation to a stream in the specified format wit
 >      float scaleY = 2f;
 >      for (int index = 0; index < pres.getSlides().size(); index++) {
 >          ISlide slide = pres.getSlides().get_Item(index);
->          ImageIO.write(slide.getThumbnail(scaleX, scaleY), "PNG", new java.io.File("slide_" + index + ".png"));
+>          slide.getImage(scaleX, scaleY).save("slide_" + index + ".png");
 >      }
 >  } catch(IOException e) {
 >  } finally {
@@ -1539,7 +1539,7 @@ Saves specified slides of a presentation to a stream in the specified format wit
 >      Dimension size = new Dimension(960, 720);
 >      for (int index = 0; index < pres.getSlides().size(); index++) {
 >          ISlide slide = pres.getSlides().get_Item(index);
->          ImageIO.write(slide.getThumbnail(size), "PNG", new java.io.File("slide_" + index + ".png"));
+>          slide.getImage(size).save("slide_" + index + ".png");
 >      }
 >  } catch(IOException e) {
 >  } finally {

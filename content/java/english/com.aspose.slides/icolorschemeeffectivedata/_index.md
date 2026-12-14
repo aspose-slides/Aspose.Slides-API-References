@@ -41,7 +41,7 @@ Gets the element at the specified index. Read-only java.awt.Color.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | byte |  |
+| index | byte | The zero-based index. |
 
 **Returns:**
 java.awt.Color

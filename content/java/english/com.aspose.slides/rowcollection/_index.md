@@ -50,7 +50,7 @@ Returns the row at the specified index. Read-only [Row](../../com.aspose.slides/
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IRow](../../com.aspose.slides/irow)

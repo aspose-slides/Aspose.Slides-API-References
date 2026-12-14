@@ -36,7 +36,7 @@ Returns the gradient stop by index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IGradientStop](../../com.aspose.slides/igradientstop)

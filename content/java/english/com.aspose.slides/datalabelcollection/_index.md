@@ -181,14 +181,14 @@ public final IDataLabel get_Item(int index)
 
 Gets the data label for the data point with the specified index.
 
---------------------
-
-Alternate way to access data label is: - series.getDataPoints().get\_Item(i).getLabel() - manage label properties.
-
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index.
+
+--------------------
+
+Alternate way to access data label is: - series.getDataPoints().get\_Item(i).getLabel() - manage label properties. |
 
 **Returns:**
 [IDataLabel](../../com.aspose.slides/idatalabel)

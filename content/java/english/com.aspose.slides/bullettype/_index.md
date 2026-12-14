@@ -16,8 +16,8 @@ Represents the type of the extended bullets.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [None](#None) |  |
+| [NotDefined](#NotDefined) | Not Defined bullet type. |
+| [None](#None) | None bullet type. |
 | [Symbol](#Symbol) | Sysmbol bullets. |
 | [Numbered](#Numbered) | Numbered bullets. |
 | [Picture](#Picture) | Picture bullets. |
@@ -27,7 +27,7 @@ public static final byte NotDefined
 ```
 
 
-
+Not Defined bullet type.
 
 ### None {#None}
 ```
@@ -35,7 +35,7 @@ public static final byte None
 ```
 
 
-
+None bullet type.
 
 ### Symbol {#Symbol}
 ```

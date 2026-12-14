@@ -147,5 +147,7 @@ public abstract System.Collections.Generic.IGenericList<Integer> getContentMarkT
 
 Returns the list of types of content marking that ought to be applied to a file.
 
+Value: A list of content types [SensitivityLabelContentType](../../com.aspose.slides/sensitivitylabelcontenttype)
+
 **Returns:**
-com.aspose.ms.System.Collections.Generic.IGenericList<java.lang.Integer> - A list of content types [SensitivityLabelContentType](../../com.aspose.slides/sensitivitylabelcontenttype)
+com.aspose.ms.System.Collections.Generic.IGenericList<java.lang.Integer>

@@ -16,16 +16,16 @@ Specifies what the origin of the motion path is relative to. Such as the layout 
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Parent](#Parent) |  |
-| [Layout](#Layout) |  |
+| [NotDefined](#NotDefined) | Not Defined motion origin type. |
+| [Parent](#Parent) | Parent motion origin type. |
+| [Layout](#Layout) | Layout motion origin type. |
 ### NotDefined {#NotDefined}
 ```
 public static final int NotDefined
 ```
 
 
-
+Not Defined motion origin type.
 
 ### Parent {#Parent}
 ```
@@ -33,7 +33,7 @@ public static final int Parent
 ```
 
 
-
+Parent motion origin type.
 
 ### Layout {#Layout}
 ```
@@ -41,5 +41,5 @@ public static final int Layout
 ```
 
 
-
+Layout motion origin type.
 

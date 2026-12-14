@@ -16,15 +16,15 @@ Represent in or out direction transition types.
 
 | Field | Description |
 | --- | --- |
-| [In](#In) |  |
-| [Out](#Out) |  |
+| [In](#In) | In transition out direction type. |
+| [Out](#Out) | Out transition in direction type. |
 ### In {#In}
 ```
 public static final int In
 ```
 
 
-
+In transition out direction type.
 
 ### Out {#Out}
 ```
@@ -32,5 +32,5 @@ public static final int Out
 ```
 
 
-
+Out transition in direction type.
 

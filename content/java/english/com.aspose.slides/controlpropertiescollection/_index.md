@@ -66,7 +66,7 @@ Returns or sets property.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String | Name of property. |
+| name | java.lang.String | Name of property. Value: The element at the specified index. |
 
 **Returns:**
 java.lang.String - Property.
@@ -81,7 +81,7 @@ Returns or sets property.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String | Name of property. |
+| name | java.lang.String | Name of property. Value: The element at the specified index. |
 | value | java.lang.String |  |
 
 ### getNamesOfProperties() {#getNamesOfProperties--}

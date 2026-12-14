@@ -34,7 +34,7 @@ Returns the closed captions at the specified index. Read-only [ICaptions](../../
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ICaptions](../../com.aspose.slides/icaptions)

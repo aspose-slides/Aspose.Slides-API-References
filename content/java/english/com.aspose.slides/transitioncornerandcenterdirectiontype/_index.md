@@ -16,18 +16,18 @@ Specifies a direction restricted to the corners and center.
 
 | Field | Description |
 | --- | --- |
-| [LeftDown](#LeftDown) |  |
-| [LeftUp](#LeftUp) |  |
-| [RightDown](#RightDown) |  |
-| [RightUp](#RightUp) |  |
-| [Center](#Center) |  |
+| [LeftDown](#LeftDown) | Left Down transition corner and center direction type. |
+| [LeftUp](#LeftUp) | Left Up transition corner and center direction type. |
+| [RightDown](#RightDown) | Right Down transition corner and center direction type. |
+| [RightUp](#RightUp) | Right Up transition corner and center direction type. |
+| [Center](#Center) | Center transition corner and direction type. |
 ### LeftDown {#LeftDown}
 ```
 public static final int LeftDown
 ```
 
 
-
+Left Down transition corner and center direction type.
 
 ### LeftUp {#LeftUp}
 ```
@@ -35,7 +35,7 @@ public static final int LeftUp
 ```
 
 
-
+Left Up transition corner and center direction type.
 
 ### RightDown {#RightDown}
 ```
@@ -43,7 +43,7 @@ public static final int RightDown
 ```
 
 
-
+Right Down transition corner and center direction type.
 
 ### RightUp {#RightUp}
 ```
@@ -51,7 +51,7 @@ public static final int RightUp
 ```
 
 
-
+Right Up transition corner and center direction type.
 
 ### Center {#Center}
 ```
@@ -59,5 +59,5 @@ public static final int Center
 ```
 
 
-
+Center transition corner and direction type.
 

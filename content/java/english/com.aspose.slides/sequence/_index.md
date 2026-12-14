@@ -70,7 +70,7 @@ Removes an effect from a collection.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a effect that should be deleted. |
+| index | int | The zero-based index. |
 
 ### clear() {#clear--}
 ```
@@ -91,10 +91,10 @@ Returns an effect at the specified index.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
 **Returns:**
-[IEffect](../../com.aspose.slides/ieffect) - The [IEffect](../../com.aspose.slides/ieffect) object.
+[IEffect](../../com.aspose.slides/ieffect)
 ### iterator() {#iterator--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<IEffect> iterator()
@@ -149,7 +149,7 @@ Remove effect for the specified shape.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| shape | [IShape](../../com.aspose.slides/ishape) |  |
+| shape | [IShape](../../com.aspose.slides/ishape) | The shape. |
 
 ### getEffectsByShape(IShape shape) {#getEffectsByShape-com.aspose.slides.IShape-}
 ```
@@ -162,10 +162,10 @@ Returns array of effects for the specified shape.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| shape | [IShape](../../com.aspose.slides/ishape) |  |
+| shape | [IShape](../../com.aspose.slides/ishape) | The shape. |
 
 **Returns:**
-com.aspose.slides.IEffect[]
+com.aspose.slides.IEffect[] - An array of effect items.
 ### getEffectsByParagraph(IParagraph paragraph) {#getEffectsByParagraph-com.aspose.slides.IParagraph-}
 ```
 public final IEffect[] getEffectsByParagraph(IParagraph paragraph)
@@ -177,10 +177,10 @@ Returns array of effects for the specified paragraph.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| paragraph | [IParagraph](../../com.aspose.slides/iparagraph) |  |
+| paragraph | [IParagraph](../../com.aspose.slides/iparagraph) | The paragraph. |
 
 **Returns:**
-com.aspose.slides.IEffect[]
+com.aspose.slides.IEffect[] - An array of effect items.
 ### getCount(IShape shape) {#getCount-com.aspose.slides.IShape-}
 ```
 public final int getCount(IShape shape)
@@ -192,10 +192,10 @@ Returns count of effects for the specified shape.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| shape | [IShape](../../com.aspose.slides/ishape) |  |
+| shape | [IShape](../../com.aspose.slides/ishape) | The shape. |
 
 **Returns:**
-int
+int - The number of elements.
 ### addEffect(IShape shape, int effectType, int subtype, int triggerType) {#addEffect-com.aspose.slides.IShape-int-int-int-}
 ```
 public final IEffect addEffect(IShape shape, int effectType, int subtype, int triggerType)

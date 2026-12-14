@@ -73,10 +73,10 @@ Elements of matrix
 | Parameter | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 
 **Returns:**
-[IMathElement](../../com.aspose.slides/imathelement) - IMathElement
+[IMathElement](../../com.aspose.slides/imathelement)
 ### set_Item(int row, int column, IMathElement value) {#set-Item-int-int-com.aspose.slides.IMathElement-}
 ```
 public abstract void set_Item(int row, int column, IMathElement value)
@@ -98,7 +98,7 @@ Elements of matrix
 | Parameter | Type | Description |
 | --- | --- | --- |
 | row | int | The zero-based index of the row to get item |
-| column | int | The zero-based index of the column to get item |
+| column | int | The zero-based index of the column to get item Value: The element at the specified index. |
 | value | [IMathElement](../../com.aspose.slides/imathelement) |  |
 
 ### getRowCount() {#getRowCount--}

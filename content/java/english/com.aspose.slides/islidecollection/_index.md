@@ -60,7 +60,7 @@ Gets the element at the specified index. Read-only [ISlide](../../com.aspose.sli
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ISlide](../../com.aspose.slides/islide)

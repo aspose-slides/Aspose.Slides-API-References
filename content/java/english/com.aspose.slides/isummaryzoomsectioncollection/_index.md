@@ -48,7 +48,7 @@ Gets the element at the specified index. Read-only [ISummaryZoomSection](../../c
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ISummaryZoomSection](../../com.aspose.slides/isummaryzoomsection)

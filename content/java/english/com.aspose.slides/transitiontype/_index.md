@@ -16,27 +16,27 @@ Represent slide show transition type.
 
 | Field | Description |
 | --- | --- |
-| [None](#None) |  |
-| [Blinds](#Blinds) |  |
-| [Checker](#Checker) |  |
+| [None](#None) | None transition. |
+| [Blinds](#Blinds) | Blinds transition. |
+| [Checker](#Checker) | Checker transition. |
 | [Circle](#Circle) | Relates to transition Shape (with option Circle) in PowerPoint 2010. |
-| [Comb](#Comb) |  |
-| [Cover](#Cover) |  |
-| [Cut](#Cut) |  |
+| [Comb](#Comb) | Comb transition. |
+| [Cover](#Cover) | Cover transition. |
+| [Cut](#Cut) | Cut transition. |
 | [Diamond](#Diamond) | Relates to transition Shape (with option Diamond) in PowerPoint 2010. |
-| [Dissolve](#Dissolve) |  |
-| [Fade](#Fade) |  |
-| [Newsflash](#Newsflash) |  |
+| [Dissolve](#Dissolve) | Dissolve transition. |
+| [Fade](#Fade) | Fade transition. |
+| [Newsflash](#Newsflash) | Newsflash transition. |
 | [Plus](#Plus) | Relates to transition Shape (with option Plus) in PowerPoint 2010. |
-| [Pull](#Pull) |  |
-| [Push](#Push) |  |
-| [Random](#Random) |  |
-| [RandomBar](#RandomBar) |  |
+| [Pull](#Pull) | Pull transition. |
+| [Push](#Push) | Push transition. |
+| [Random](#Random) | Random transition. |
+| [RandomBar](#RandomBar) | Random Bar transition. |
 | [Split](#Split) | Equivalent to transition Wipe in PowerPoint 2010. |
-| [Strips](#Strips) |  |
+| [Strips](#Strips) | Strips transition. |
 | [Wedge](#Wedge) | Relates to transition Clock (with option Wedge) in PowerPoint 2010. |
 | [Wheel](#Wheel) | Relates to transition Clock (with option Clockwise) in PowerPoint 2010. |
-| [Wipe](#Wipe) |  |
+| [Wipe](#Wipe) | Wipe transition. |
 | [Zoom](#Zoom) | Relates to transition Shape (with options In/Out) in PowerPoint 2010. |
 | [Vortex](#Vortex) | Available in PowerPoint 2010. |
 | [Switch](#Switch) | Available in PowerPoint 2010. |
@@ -79,7 +79,7 @@ public static final int None
 ```
 
 
-
+None transition.
 
 ### Blinds {#Blinds}
 ```
@@ -87,7 +87,7 @@ public static final int Blinds
 ```
 
 
-
+Blinds transition.
 
 ### Checker {#Checker}
 ```
@@ -95,7 +95,7 @@ public static final int Checker
 ```
 
 
-
+Checker transition.
 
 ### Circle {#Circle}
 ```
@@ -111,7 +111,7 @@ public static final int Comb
 ```
 
 
-
+Comb transition.
 
 ### Cover {#Cover}
 ```
@@ -119,7 +119,7 @@ public static final int Cover
 ```
 
 
-
+Cover transition.
 
 ### Cut {#Cut}
 ```
@@ -127,7 +127,7 @@ public static final int Cut
 ```
 
 
-
+Cut transition.
 
 ### Diamond {#Diamond}
 ```
@@ -143,7 +143,7 @@ public static final int Dissolve
 ```
 
 
-
+Dissolve transition.
 
 ### Fade {#Fade}
 ```
@@ -151,7 +151,7 @@ public static final int Fade
 ```
 
 
-
+Fade transition.
 
 ### Newsflash {#Newsflash}
 ```
@@ -159,7 +159,7 @@ public static final int Newsflash
 ```
 
 
-
+Newsflash transition.
 
 ### Plus {#Plus}
 ```
@@ -175,7 +175,7 @@ public static final int Pull
 ```
 
 
-
+Pull transition.
 
 ### Push {#Push}
 ```
@@ -183,7 +183,7 @@ public static final int Push
 ```
 
 
-
+Push transition.
 
 ### Random {#Random}
 ```
@@ -191,7 +191,7 @@ public static final int Random
 ```
 
 
-
+Random transition.
 
 ### RandomBar {#RandomBar}
 ```
@@ -199,7 +199,7 @@ public static final int RandomBar
 ```
 
 
-
+Random Bar transition.
 
 ### Split {#Split}
 ```
@@ -215,7 +215,7 @@ public static final int Strips
 ```
 
 
-
+Strips transition.
 
 ### Wedge {#Wedge}
 ```
@@ -239,7 +239,7 @@ public static final int Wipe
 ```
 
 
-
+Wipe transition.
 
 ### Zoom {#Zoom}
 ```

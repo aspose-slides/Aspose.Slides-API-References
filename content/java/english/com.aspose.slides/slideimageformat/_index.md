@@ -46,7 +46,7 @@ Slides should converted to a SVG format.
 | options | [SVGOptions](../../com.aspose.slides/svgoptions) | Options for SVG export. |
 
 **Returns:**
-[SlideImageFormat](../../com.aspose.slides/slideimageformat) - The [SlideImageFormat](../../com.aspose.slides/slideimageformat) object.
+[SlideImageFormat](../../com.aspose.slides/slideimageformat) - The result of the operation.
 ### bitmap(float scale, int imageFormat) {#bitmap-float-int-}
 ```
 public static SlideImageFormat bitmap(float scale, int imageFormat)
@@ -62,4 +62,4 @@ Slides should be converted to a raster image.
 | imageFormat | int | The format of the resulting image (e.g., PNG, JPEG). |
 
 **Returns:**
-[SlideImageFormat](../../com.aspose.slides/slideimageformat) - 
+[SlideImageFormat](../../com.aspose.slides/slideimageformat) - The result of the operation.

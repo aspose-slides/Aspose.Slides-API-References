@@ -121,7 +121,7 @@ public final String getActualLabelText()
 Returns actual label text based on DataLabelFormat settings or TextFrameForOverriding.Text value.
 
 **Returns:**
-java.lang.String - The java.lang.String object.
+java.lang.String - The actual label text.
 ### addTextFrameForOverriding(String text) {#addTextFrameForOverriding-java.lang.String-}
 ```
 public final ITextFrame addTextFrameForOverriding(String text)
@@ -136,7 +136,7 @@ Initialize TextFrameForOverriding with the text in paramener "text". If TextFram
 | text | java.lang.String | Text for a new TextFrameForOverriding. |
 
 **Returns:**
-[ITextFrame](../../com.aspose.slides/itextframe)
+[ITextFrame](../../com.aspose.slides/itextframe) - The added text frame for overriding.
 ### getTextFrameForOverriding() {#getTextFrameForOverriding--}
 ```
 public final ITextFrame getTextFrameForOverriding()
@@ -163,7 +163,7 @@ public final float getX()
 ```
 
 
-Returns or sets the x coordinate of a title as a fraction of the width of the chart. Read/write  float .
+Returns or sets the x coordinate of a title as a fraction of the width of the chart. Read/write float.
 
 **Returns:**
 float
@@ -173,7 +173,7 @@ public final void setX(float value)
 ```
 
 
-Returns or sets the x coordinate of a title as a fraction of the width of the chart. Read/write  float .
+Returns or sets the x coordinate of a title as a fraction of the width of the chart. Read/write float.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -186,7 +186,7 @@ public final float getY()
 ```
 
 
-Returns or sets the y coordinate of a title as a fraction of the height of the chart. Read/write  float .
+Returns or sets the y coordinate of a title as a fraction of the height of the chart. Read/write float.
 
 **Returns:**
 float
@@ -196,7 +196,7 @@ public final void setY(float value)
 ```
 
 
-Returns or sets the y coordinate of a title as a fraction of the height of the chart. Read/write  float .
+Returns or sets the y coordinate of a title as a fraction of the height of the chart. Read/write float.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -209,7 +209,7 @@ public final float getWidth()
 ```
 
 
-Returns or sets the width of a title as a fraction of the width of the chart. Read/write  float .
+Returns or sets the width of a title as a fraction of the width of the chart. Read/write float.
 
 **Returns:**
 float
@@ -219,7 +219,7 @@ public final void setWidth(float value)
 ```
 
 
-Returns or sets the width of a title as a fraction of the width of the chart. Read/write  float .
+Returns or sets the width of a title as a fraction of the width of the chart. Read/write float.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -232,7 +232,7 @@ public final float getHeight()
 ```
 
 
-Returns or sets the height of a title as a fraction of the height of the chart. Read/write  float .
+Returns or sets the height of a title as a fraction of the height of the chart. Read/write float.
 
 **Returns:**
 float
@@ -242,7 +242,7 @@ public final void setHeight(float value)
 ```
 
 
-Returns or sets the height of a title as a fraction of the height of the chart. Read/write  float .
+Returns or sets the height of a title as a fraction of the height of the chart. Read/write float.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -255,7 +255,7 @@ public final float getRight()
 ```
 
 
-Right. Read-only  float .
+Right. Read-only float.
 
 **Returns:**
 float
@@ -265,7 +265,7 @@ public final float getBottom()
 ```
 
 
-Bottom. Read-only  float .
+Bottom. Read-only float.
 
 **Returns:**
 float

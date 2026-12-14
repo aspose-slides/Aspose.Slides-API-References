@@ -57,7 +57,7 @@ public final IThemeEffectiveData createThemeEffective()
 Returns the theme object.
 
 **Returns:**
-[IThemeEffectiveData](../../com.aspose.slides/ithemeeffectivedata)
+[IThemeEffectiveData](../../com.aspose.slides/ithemeeffectivedata) - The created theme effective.
 ### isOverrideThemeEnabled() {#isOverrideThemeEnabled--}
 ```
 public final boolean isOverrideThemeEnabled()
@@ -92,5 +92,5 @@ Applies extra color scheme to a slide.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| scheme | [IExtraColorScheme](../../com.aspose.slides/iextracolorscheme) | [IExtraColorScheme](../../com.aspose.slides/iextracolorscheme) object. |
+| scheme | [IExtraColorScheme](../../com.aspose.slides/iextracolorscheme) | The scheme. |
 

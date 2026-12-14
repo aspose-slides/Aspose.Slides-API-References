@@ -42,7 +42,7 @@ public final byte[] getBinaryData()
 Returns the copy of an image's data. Read-only  byte[] .
 
 **Returns:**
-byte[] - Array of bytes
+byte[] - An array of byte items.
 ### getImage() {#getImage--}
 ```
 public final IImage getImage()

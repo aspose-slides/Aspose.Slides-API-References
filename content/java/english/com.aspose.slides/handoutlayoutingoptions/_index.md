@@ -136,7 +136,7 @@ Specifies whether or not to print the displayed slide numbers.
 
 --------------------
 
-Default value is  **true** .
+Default value is **true**.
 
 **Returns:**
 boolean
@@ -169,7 +169,7 @@ Specifies whether or not to print the displayed slide numbers.
 
 --------------------
 
-Default value is  **true** .
+Default value is **true**.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -205,7 +205,7 @@ Specifies whether to draw frames around the displayed slides or not.
 
 --------------------
 
-Default value is  **true** .
+Default value is **true**.
 
 **Returns:**
 boolean
@@ -238,7 +238,7 @@ Specifies whether to draw frames around the displayed slides or not.
 
 --------------------
 
-Default value is  **true** .
+Default value is **true**.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -274,7 +274,7 @@ Specifies whether or not to display comments on slides
 
 --------------------
 
-Default value is  **false** .
+Default value is **false**.
 
 **Returns:**
 boolean
@@ -307,7 +307,7 @@ Specifies whether or not to display comments on slides
 
 --------------------
 
-Default value is  **false** .
+Default value is **false**.
 
 **Parameters:**
 | Parameter | Type | Description |

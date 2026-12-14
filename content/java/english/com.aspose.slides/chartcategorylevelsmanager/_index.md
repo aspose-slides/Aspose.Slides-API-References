@@ -33,7 +33,7 @@ Returns IChartDataCell object for defined level.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| level | int |  |
+| level | int | The level. |
 
 **Returns:**
 [IChartDataCell](../../com.aspose.slides/ichartdatacell)
@@ -48,8 +48,8 @@ Sets grouping item for defined level.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| level | int |  |
-| value | java.lang.Object |  |
+| level | int | The level. |
+| value | java.lang.Object | The value. |
 
 ### deleteGroupingItem(int level) {#deleteGroupingItem-int-}
 ```
@@ -62,5 +62,5 @@ Delete grouping item for defined level.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| level | int |  |
+| level | int | The level. |
 

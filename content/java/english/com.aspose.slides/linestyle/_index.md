@@ -16,19 +16,19 @@ Represents the style of a line.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
-| [Single](#Single) |  |
-| [ThinThin](#ThinThin) |  |
-| [ThickThin](#ThickThin) |  |
-| [ThinThick](#ThinThick) |  |
-| [ThickBetweenThin](#ThickBetweenThin) |  |
+| [NotDefined](#NotDefined) | Not Defined line style. |
+| [Single](#Single) | Single line style. |
+| [ThinThin](#ThinThin) | Thin Thin line style. |
+| [ThickThin](#ThickThin) | Thick Thin line style. |
+| [ThinThick](#ThinThick) | Thin Thick line style. |
+| [ThickBetweenThin](#ThickBetweenThin) | Thick Between Thin line style. |
 ### NotDefined {#NotDefined}
 ```
 public static final byte NotDefined
 ```
 
 
-
+Not Defined line style.
 
 ### Single {#Single}
 ```
@@ -36,7 +36,7 @@ public static final byte Single
 ```
 
 
-
+Single line style.
 
 ### ThinThin {#ThinThin}
 ```
@@ -44,7 +44,7 @@ public static final byte ThinThin
 ```
 
 
-
+Thin Thin line style.
 
 ### ThickThin {#ThickThin}
 ```
@@ -52,7 +52,7 @@ public static final byte ThickThin
 ```
 
 
-
+Thick Thin line style.
 
 ### ThinThick {#ThinThick}
 ```
@@ -60,7 +60,7 @@ public static final byte ThinThick
 ```
 
 
-
+Thin Thick line style.
 
 ### ThickBetweenThin {#ThickBetweenThin}
 ```
@@ -68,5 +68,5 @@ public static final byte ThickBetweenThin
 ```
 
 
-
+Thick Between Thin line style.
 

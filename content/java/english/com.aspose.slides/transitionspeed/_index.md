@@ -16,16 +16,16 @@ Represent transition speed types.
 
 | Field | Description |
 | --- | --- |
-| [Fast](#Fast) |  |
-| [Medium](#Medium) |  |
-| [Slow](#Slow) |  |
+| [Fast](#Fast) | Fast transition speed. |
+| [Medium](#Medium) | Medium transition speed. |
+| [Slow](#Slow) | Slow transition speed. |
 ### Fast {#Fast}
 ```
 public static final int Fast
 ```
 
 
-
+Fast transition speed.
 
 ### Medium {#Medium}
 ```
@@ -33,7 +33,7 @@ public static final int Medium
 ```
 
 
-
+Medium transition speed.
 
 ### Slow {#Slow}
 ```
@@ -41,5 +41,5 @@ public static final int Slow
 ```
 
 
-
+Slow transition speed.
 

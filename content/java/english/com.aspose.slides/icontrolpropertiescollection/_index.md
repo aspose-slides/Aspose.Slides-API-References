@@ -71,10 +71,10 @@ Returns or sets property.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String | Name of property. |
+| name | java.lang.String | Name of property. Value: The element at the specified index. |
 
 **Returns:**
-java.lang.String - Property.
+java.lang.String
 ### set_Item(String name, String value) {#set-Item-java.lang.String-java.lang.String-}
 ```
 public abstract void set_Item(String name, String value)
@@ -86,7 +86,7 @@ Returns or sets property.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | java.lang.String | Name of property. |
+| name | java.lang.String | Name of property. Value: The element at the specified index. |
 | value | java.lang.String |  |
 
 ### getNamesOfProperties() {#getNamesOfProperties--}

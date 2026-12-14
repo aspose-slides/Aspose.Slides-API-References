@@ -106,4 +106,4 @@ Gets mathematical equation in LaTeX format
 > ```
 
 **Returns:**
-java.lang.String
+java.lang.String - The string value.

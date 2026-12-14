@@ -291,7 +291,7 @@ public final IFontData[] getEmbeddedFonts()
 Returns the fonts embedded in the presentation
 
 **Returns:**
-com.aspose.slides.IFontData[]
+com.aspose.slides.IFontData[] - An array of font data items.
 ### removeEmbeddedFont(IFontData fontData) {#removeEmbeddedFont-com.aspose.slides.IFontData-}
 ```
 public final void removeEmbeddedFont(IFontData fontData)
@@ -303,7 +303,7 @@ Removes the embedded font
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontData | [IFontData](../../com.aspose.slides/ifontdata) |  |
+| fontData | [IFontData](../../com.aspose.slides/ifontdata) | The font data. |
 
 ### addEmbeddedFont(IFontData fontData, int embedFontRule) {#addEmbeddedFont-com.aspose.slides.IFontData-int-}
 ```
@@ -316,8 +316,12 @@ Adds the embedded font
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontData | [IFontData](../../com.aspose.slides/ifontdata) |  |
-| embedFontRule | int |  |
+| fontData | [IFontData](../../com.aspose.slides/ifontdata) | The font data. |
+| embedFontRule | int | The embed font rule.
+
+--------------------
+
+Keep in mind when copying any fonts that most fonts are copyrighted. First locate the license of a font before hand and verify they can be freely transferred to another machine. |
 
 ### addEmbeddedFont(byte[] fontData, int embedFontRule) {#addEmbeddedFont-byte---int-}
 ```
@@ -330,8 +334,12 @@ Adds the embedded font
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontData | byte[] |  |
-| embedFontRule | int |  |
+| fontData | byte[] | The array of byte items. |
+| embedFontRule | int | The embed font rule.
+
+--------------------
+
+Keep in mind when copying any fonts that most fonts are copyrighted. First locate the license of a font before hand and verify they can be freely transferred to another machine. |
 
 ### replaceFont(IFontData sourceFont, IFontData destFont) {#replaceFont-com.aspose.slides.IFontData-com.aspose.slides.IFontData-}
 ```

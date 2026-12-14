@@ -32,7 +32,7 @@ Gets the element at the specified index. Read-only [ITab](../../com.aspose.slide
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ITab](../../com.aspose.slides/itab)

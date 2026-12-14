@@ -16,7 +16,7 @@ Determines form of marker on chart's data point.
 
 | Field | Description |
 | --- | --- |
-| [NotDefined](#NotDefined) |  |
+| [NotDefined](#NotDefined) | Not Defined marker style type. |
 | [Circle](#Circle) | Specifies a circle shall be drawn at each data point. |
 | [Dash](#Dash) | Specifies a dash shall be drawn at each data point. |
 | [Diamond](#Diamond) | Specifies a diamond shall be drawn at each data point. |
@@ -34,7 +34,7 @@ public static final int NotDefined
 ```
 
 
-
+Not Defined marker style type.
 
 ### Circle {#Circle}
 ```

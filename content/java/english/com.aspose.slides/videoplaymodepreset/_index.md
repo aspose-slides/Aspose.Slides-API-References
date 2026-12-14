@@ -16,7 +16,7 @@ Constants which define how a video is played.
 
 | Field | Description |
 | --- | --- |
-| [Mixed](#Mixed) |  |
+| [Mixed](#Mixed) | Mixed video play mode. |
 | [Auto](#Auto) | Play automatically. |
 | [OnClick](#OnClick) | Play only when the video frame is clicked on. |
 | [AllSlides](#AllSlides) | Play on all slides. |
@@ -27,7 +27,7 @@ public static final int Mixed
 ```
 
 
-
+Mixed video play mode.
 
 ### Auto {#Auto}
 ```

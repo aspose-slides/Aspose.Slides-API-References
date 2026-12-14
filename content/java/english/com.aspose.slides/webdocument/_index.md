@@ -62,7 +62,7 @@ public final Output getOutput()
 ```
 
 
-Returns collection of output elements of the document. Read-only [Output](../../com.aspose.slides/output)(\#getOutput.getOutput).
+Returns collection of output elements of the document. Read-only \#getOutput.getOutput.
 
 --------------------
 
@@ -91,7 +91,7 @@ Returns global storage of the document. Read-only [Storage](../../com.aspose.sli
 --------------------
 
 > ```
-> Using this (#getGlobal.getGlobal) property (implementation of [Storage](../../com.aspose.slides/storage) interface) a
+> Using this #getGlobal.getGlobal property (implementation of [Storage](../../com.aspose.slides/storage) interface) a
 >   property can be put to use it later in the template:
 >   
 >   WebDocumentOptions options = new WebDocumentOptions();

@@ -33,7 +33,7 @@ public final System.Collections.Generic.IGenericList<IHyperlinkContainer> getHyp
 Get all IHyperlinkContainer subobjects that contain not null HyperlinkClick. With given IHyperlinkContainer object you can manage its hyperlink (read, update or remove). See IHyperlinkContainer interface.
 
 **Returns:**
-com.aspose.ms.System.Collections.Generic.IGenericList<com.aspose.slides.IHyperlinkContainer>
+com.aspose.ms.System.Collections.Generic.IGenericList<com.aspose.slides.IHyperlinkContainer> - The collection of items.
 ### getHyperlinkMouseOvers() {#getHyperlinkMouseOvers--}
 ```
 public final System.Collections.Generic.IGenericList<IHyperlinkContainer> getHyperlinkMouseOvers()
@@ -43,7 +43,7 @@ public final System.Collections.Generic.IGenericList<IHyperlinkContainer> getHyp
 Get all IHyperlinkContainer subobjects that contain not null HyperlinkMouseOver. With given IHyperlinkContainer object you can manage its hyperlink (read, update or remove). See IHyperlinkContainer interface.
 
 **Returns:**
-com.aspose.ms.System.Collections.Generic.IGenericList<com.aspose.slides.IHyperlinkContainer>
+com.aspose.ms.System.Collections.Generic.IGenericList<com.aspose.slides.IHyperlinkContainer> - The collection of items.
 ### getAnyHyperlinks() {#getAnyHyperlinks--}
 ```
 public final System.Collections.Generic.IGenericList<IHyperlinkContainer> getAnyHyperlinks()
@@ -53,7 +53,7 @@ public final System.Collections.Generic.IGenericList<IHyperlinkContainer> getAny
 Get all IHyperlinkContainer subobjects that contain not null HyperlinkMouseOver. With given IHyperlinkContainer object you can manage its hyperlink (read, update or remove). See IHyperlinkContainer interface.
 
 **Returns:**
-com.aspose.ms.System.Collections.Generic.IGenericList<com.aspose.slides.IHyperlinkContainer>
+com.aspose.ms.System.Collections.Generic.IGenericList<com.aspose.slides.IHyperlinkContainer> - The collection of items.
 ### removeAllHyperlinks() {#removeAllHyperlinks--}
 ```
 public final void removeAllHyperlinks()

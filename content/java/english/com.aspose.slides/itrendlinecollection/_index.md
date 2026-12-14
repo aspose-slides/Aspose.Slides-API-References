@@ -31,7 +31,7 @@ Gets the element at the specified index. Read-only [ITrendline](../../com.aspose
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [ITrendline](../../com.aspose.slides/itrendline)

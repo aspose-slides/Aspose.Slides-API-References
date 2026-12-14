@@ -27,4 +27,4 @@ Callback that will be invoked for each [Slide](../../com.aspose.slides/slide), t
 | index | int | Index of the current slide |
 
 **Returns:**
-java.lang.String
+java.lang.String - The out path callback.

@@ -48,7 +48,7 @@ Returns an color scheme by index. Read-only [ExtraColorScheme](../../com.aspose.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int |  |
+| index | int | The zero-based index. |
 
 **Returns:**
 [IExtraColorScheme](../../com.aspose.slides/iextracolorscheme)
@@ -113,8 +113,6 @@ public final Object getSyncRoot()
 
 
 Returns an object that can be used to synchronize access to the collection. Read-only Object.
-
-Returns a synchronization root. Read-only Object.
 
 **Returns:**
 java.lang.Object
