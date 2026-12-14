@@ -30,6 +30,12 @@ VbaProject
 | --- | --- |
 | VbaProject(byte[]) | This function loads VBA project from binary representation of OLE container. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| data | byte[] | The data. |
+
  **Returns:**
 VbaProject
 

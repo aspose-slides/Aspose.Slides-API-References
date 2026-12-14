@@ -122,7 +122,7 @@ int
 | getSlide () | Returns the parent slide of a FillFormat. Read-only BaseSlide. |
 
  **Returns:**
-[MasterNotesSlide](../masternotesslide), [MasterHandoutSlide](../masterhandoutslide), [Slide](../slide), [NotesSlide](../notesslide), [MasterSlide](../masterslide), [BaseSlide](../baseslide), [LayoutSlide](../layoutslide)
+[BaseSlide](../baseslide), [NotesSlide](../notesslide), [Slide](../slide), [MasterSlide](../masterslide), [MasterHandoutSlide](../masterhandoutslide), [LayoutSlide](../layoutslide), [MasterNotesSlide](../masternotesslide)
 
 
 ---
@@ -132,7 +132,13 @@ int
 
 | Name | Description |
 | --- | --- |
-| get_Item (int) | Gets the data label for the data point with the specified index. Alternate way to access data label is: - series.getDataPoints().get_Item(i).getLabel() - manage label properties. |
+| get_Item (int) | Gets the data label for the data point with the specified index. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. Alternate way to access data label is: - series.getDataPoints().get_Item(i).getLabel() - manage label properties. |
 
  **Returns:**
 [DataLabel](../datalabel)

@@ -68,10 +68,10 @@ Object
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
  **Returns:**
-TintEffectiveData, AlphaInverseEffectiveData, BlurEffectiveData, OuterShadowEffectiveData, AlphaFloorEffectiveData, FillOverlayEffectiveData, DuotoneEffectiveData, BiLevelEffectiveData, ColorReplaceEffectiveData, PresetShadowEffectiveData, GlowEffectiveData, GrayScaleEffectiveData, SoftEdgeEffectiveData, EffectEffectiveData, AlphaReplaceEffectiveData, LuminanceEffectiveData, AlphaModulateEffectiveData, ReflectionEffectiveData, ColorChangeEffectiveData, AlphaCeilingEffectiveData, AlphaBiLevelEffectiveData, InnerShadowEffectiveData, BrightnessContrastEffectiveData, AlphaModulateFixedEffectiveData, HSLEffectiveData
+TintEffectiveData, HSLEffectiveData, AlphaCeilingEffectiveData, AlphaFloorEffectiveData, BrightnessContrastEffectiveData, AlphaModulateFixedEffectiveData, EffectEffectiveData, ColorChangeEffectiveData, AlphaBiLevelEffectiveData, GlowEffectiveData, DuotoneEffectiveData, LuminanceEffectiveData, ColorReplaceEffectiveData, PresetShadowEffectiveData, ReflectionEffectiveData, InnerShadowEffectiveData, BlurEffectiveData, OuterShadowEffectiveData, FillOverlayEffectiveData, BiLevelEffectiveData, GrayScaleEffectiveData, AlphaReplaceEffectiveData, SoftEdgeEffectiveData, AlphaModulateEffectiveData, AlphaInverseEffectiveData
 
 
 ---

@@ -18,6 +18,12 @@ url: /aspose.slides/fieldtype/
 | --- | --- |
 | FieldType(String) | Initializes a new instance of FieldType class. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| str | String | The str. |
+
  **Returns:**
 FieldType
 

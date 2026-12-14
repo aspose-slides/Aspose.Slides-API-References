@@ -30,6 +30,12 @@ MathParagraph
 | --- | --- |
 | MathParagraph([MathBlock](../mathblock)) | Initializes a new instance of the MathParagraph class. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| mathBlock | [MathBlock](../mathblock) | The math block. |
+
  **Returns:**
 MathParagraph
 
@@ -118,7 +124,7 @@ int
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the item to get |
+| index | int | The zero-based index of the item to get Value: The block of a mathematical text. |
 
  **Returns:**
 [MathBlock](../mathblock)
@@ -244,8 +250,7 @@ boolean
 
 | Name | Type | Description |
 | --- | --- | --- |
-| value | int | The block of a mathematical text. |
-| index | [MathBlock](../mathblock) | The zero-based index of the item to get |
+| index | int | The zero-based index of the item to get Value: The block of a mathematical text. |
 
 
 ---

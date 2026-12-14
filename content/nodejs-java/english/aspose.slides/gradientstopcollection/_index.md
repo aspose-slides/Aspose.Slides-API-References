@@ -113,6 +113,12 @@ long
 | --- | --- |
 | get_Item (int) | Returns the gradient stop by index. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [GradientStop](../gradientstop)
 

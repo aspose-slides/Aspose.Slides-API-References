@@ -16,20 +16,20 @@ url: /aspose.slides/picturefillmode/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[Tile](#Tile) | 0 |  |
-[Stretch](#Stretch) | 1 |  |
+[Tile](#Tile) | 0 | Tile picture fill mode. |
+[Stretch](#Stretch) | 1 | Stretch picture fill mode. |
 
 
 ---
 
 
 ### Tile {#Tile}
-
+Tile picture fill mode.
 
 ---
 
 ### Stretch {#Stretch}
-
+Stretch picture fill mode.
 
 ---
 

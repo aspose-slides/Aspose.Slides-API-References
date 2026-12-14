@@ -50,6 +50,12 @@ Object
 | --- | --- |
 | get_Item (int) | Returns the row at the specified index. Read-only Row. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [Row](../row)
 

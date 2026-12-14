@@ -73,8 +73,8 @@ CellInvalidFormulaException
 
 | Name | Type | Description |
 | --- | --- | --- |
-| message | String | A string that describes the error. |
-| reference | String | A string that describes a reference to the inner exception |
+| message | String | The message. |
+| reference | String | The reference. |
 
  **Returns:**
 CellInvalidFormulaException

@@ -105,6 +105,12 @@ Object
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. Read-only ICommentAuthor. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [CommentAuthor](../commentauthor)
 

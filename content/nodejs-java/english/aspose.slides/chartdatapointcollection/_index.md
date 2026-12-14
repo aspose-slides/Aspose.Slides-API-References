@@ -933,6 +933,12 @@ Object
 | --- | --- |
 | get_Item (int) | Returns the series data point by index (its serial number in this collection). |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [ChartDataPoint](../chartdatapoint)
 
@@ -945,6 +951,12 @@ Object
 | Name | Description |
 | --- | --- |
 | get_Item ([ChartDataPoint](../chartdatapoint)) | Return index (serial number) of data point in this collection. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| pt | [ChartDataPoint](../chartdatapoint) | The pt. |
 
  **Returns:**
 int

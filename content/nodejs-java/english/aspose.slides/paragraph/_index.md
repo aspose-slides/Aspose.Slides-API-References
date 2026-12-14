@@ -30,6 +30,12 @@ Paragraph
 | --- | --- |
 | Paragraph([Paragraph](../paragraph)) | Copy function that initializes a new instance of a Paragraph class. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| para | [Paragraph](../paragraph) | The para. |
+
  **Returns:**
 Paragraph
 
@@ -155,7 +161,7 @@ Rectangle2D.Float
 | getSlide () | Returns the parent slide of a paragraph. Read-only BaseSlide. |
 
  **Returns:**
-[MasterNotesSlide](../masternotesslide), [MasterHandoutSlide](../masterhandoutslide), [Slide](../slide), [NotesSlide](../notesslide), [MasterSlide](../masterslide), [BaseSlide](../baseslide), [LayoutSlide](../layoutslide)
+[BaseSlide](../baseslide), [NotesSlide](../notesslide), [Slide](../slide), [MasterSlide](../masterslide), [MasterHandoutSlide](../masterhandoutslide), [LayoutSlide](../layoutslide), [MasterNotesSlide](../masternotesslide)
 
 
 ---

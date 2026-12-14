@@ -18,7 +18,7 @@ url: /aspose.slides/moderncomment/
 | getShape () | Returns a shape associated with the comment. Read-only IShape. |
 
  **Returns:**
-[SectionZoomFrame](../sectionzoomframe), [SummaryZoomSection](../summaryzoomsection), [ZoomFrame](../zoomframe), [VideoFrame](../videoframe), [Chart](../chart), [ZoomObject](../zoomobject), [OleObjectFrame](../oleobjectframe), [LegacyDiagram](../legacydiagram), [GeometryShape](../geometryshape), [AutoShape](../autoshape), [SummaryZoomFrame](../summaryzoomframe), [GroupShape](../groupshape), [SmartArtShape](../smartartshape), [Connector](../connector), [Ink](../ink), [GraphicalObject](../graphicalobject), [PictureFrame](../pictureframe), [AudioFrame](../audioframe), [Shape](../shape), [Table](../table), [InkActions](../inkactions), [SmartArt](../smartart)
+[AutoShape](../autoshape), [Connector](../connector), [Ink](../ink), [GeometryShape](../geometryshape), [SummaryZoomFrame](../summaryzoomframe), [Chart](../chart), [GraphicalObject](../graphicalobject), [PictureFrame](../pictureframe), [GroupShape](../groupshape), [VideoFrame](../videoframe), [Table](../table), [ZoomFrame](../zoomframe), [SmartArtShape](../smartartshape), [OleObjectFrame](../oleobjectframe), [SectionZoomFrame](../sectionzoomframe), [SmartArt](../smartart), [SummaryZoomSection](../summaryzoomsection), [InkActions](../inkactions), [AudioFrame](../audioframe), [LegacyDiagram](../legacydiagram), [ZoomObject](../zoomobject), [Shape](../shape)
 
 
 ---

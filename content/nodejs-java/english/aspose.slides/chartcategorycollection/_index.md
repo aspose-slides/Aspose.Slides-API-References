@@ -82,7 +82,7 @@ int
 
 | Name | Description |
 | --- | --- |
-| getSyncRoot () | Returns an object that can be used to synchronize access to the collection. Read-only Object. Returns a synchronization root. Read-only Object. |
+| getSyncRoot () | Returns an object that can be used to synchronize access to the collection. Read-only Object. |
 
  **Returns:**
 Object
@@ -109,6 +109,12 @@ boolean
 | Name | Description |
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
  **Returns:**
 [ChartCategory](../chartcategory)

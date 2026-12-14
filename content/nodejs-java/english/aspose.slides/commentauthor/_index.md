@@ -28,10 +28,16 @@ url: /aspose.slides/commentauthor/
 
 | Name | Description |
 | --- | --- |
-| getInitials () | Returns or sets the authors initials. Read/write String. |
+| getInitials () | Gets or sets the author's initials. Read/write String. |
 
  **Returns:**
 String
+
+ **Error**
+
+| Error | Condition |
+| --- | --- |
+ | PptxEditException | Thrown when an author with the supplied initials and the current name already exists in the collection. |
 
 
 ---
@@ -41,10 +47,16 @@ String
 
 | Name | Description |
 | --- | --- |
-| getName () | Returns or sets the author's name. Read/write String. |
+| getName () | Gets or sets the author's name. Read/write String. |
 
  **Returns:**
 String
+
+ **Error**
+
+| Error | Condition |
+| --- | --- |
+ | PptxEditException | Thrown when an author with the supplied name and the current initials already exists in the collection. |
 
 
 ---
@@ -70,7 +82,13 @@ String
 
 | Name | Description |
 | --- | --- |
-| setInitials (String) | Returns or sets the authors initials. Read/write String. |
+| setInitials (String) | Gets or sets the author's initials. Read/write String. |
+
+ **Error**
+
+| Error | Condition |
+| --- | --- |
+ | PptxEditException | Thrown when an author with the supplied initials and the current name already exists in the collection. |
 
 
 ---
@@ -80,7 +98,13 @@ String
 
 | Name | Description |
 | --- | --- |
-| setName (String) | Returns or sets the author's name. Read/write String. |
+| setName (String) | Gets or sets the author's name. Read/write String. |
+
+ **Error**
+
+| Error | Condition |
+| --- | --- |
+ | PptxEditException | Thrown when an author with the supplied name and the current initials already exists in the collection. |
 
 
 ---

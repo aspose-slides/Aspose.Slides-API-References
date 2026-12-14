@@ -56,6 +56,12 @@ VbaProjectFactory
 | --- | --- |
 | readVbaProject (byte[]) | Reads VBA project from OLE container. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| data | byte[] | The data. |
+
  **Returns:**
 [VbaProject](../vbaproject)
 

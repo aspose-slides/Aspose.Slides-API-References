@@ -34,7 +34,7 @@ Object
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of shape |
+| index | int | The zero-based index. Value: The SmartArt shape |
 
  **Returns:**
 [SmartArtShape](../smartartshape)

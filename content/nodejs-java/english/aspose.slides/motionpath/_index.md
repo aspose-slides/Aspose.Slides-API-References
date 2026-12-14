@@ -34,10 +34,10 @@ MotionPath
 
 | Name | Type | Description |
 | --- | --- | --- |
-| type | int | MotionCommandPathType |
-| pts | java.awt.geom.Point2D.Float[] | Array of points |
-| ptsType | int | MotionPathPointsType |
-| bRelativeCoord | boolean | Relative coordinates boolean |
+| type | int | The type. |
+| pts | java.awt.geom.Point2D.Float[] | The array of point f items. |
+| ptsType | int | The pts type. |
+| bRelativeCoord | boolean | A value indicating whether the b relative coord flag is set. |
 
  **Returns:**
 [MotionCmdPath](../motioncmdpath)
@@ -79,7 +79,7 @@ int
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element. |
+| index | int | The zero-based index. Value: The element at the specified index. |
 
  **Returns:**
 [MotionCmdPath](../motioncmdpath)
@@ -98,11 +98,11 @@ int
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index at which item should be inserted. |
-| type | int | MotionCommandPathType |
-| pts | java.awt.geom.Point2D.Float[] | Array of points |
-| ptsType | int | MotionPathPointsType |
-| bRelativeCoord | boolean | Relative coordinates boolean |
+| index | int | The zero-based index. |
+| type | int | The type. |
+| pts | java.awt.geom.Point2D.Float[] | The array of point f items. |
+| ptsType | int | The pts type. |
+| bRelativeCoord | boolean | A value indicating whether the b relative coord flag is set. |
 
 
 ---
@@ -160,7 +160,7 @@ int
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Index of a command that should be deleted. |
+| index | int | The zero-based index. |
 
 
 ---

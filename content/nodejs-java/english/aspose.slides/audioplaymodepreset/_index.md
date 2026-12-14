@@ -16,7 +16,7 @@ url: /aspose.slides/audioplaymodepreset/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[Mixed](#Mixed) | -1 |  |
+[Mixed](#Mixed) | -1 | Mixed audio play mode. |
 [Auto](#Auto) | 0 | Play automatically. |
 [OnClick](#OnClick) | 1 | Play only when the icon is clicked on. |
 [AllSlides](#AllSlides) | 2 | Play on all slides. Please use ( IAudioFrame#getPlayAcrossSlides/ IAudioFrame#setPlayAcrossSlides(boolean)) property instead. This element is out of date since PowerPoint 2013. |
@@ -27,7 +27,7 @@ url: /aspose.slides/audioplaymodepreset/
 
 
 ### Mixed {#Mixed}
-
+Mixed audio play mode.
 
 ---
 

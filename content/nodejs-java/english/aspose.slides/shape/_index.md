@@ -63,7 +63,7 @@ String
 | getBasePlaceholder () | Returns a basic placeholder shape (shape from the layout and/or master slide that the current shape is inherited from). A null is returned if the current shape is not inherited. |
 
  **Returns:**
-[SectionZoomFrame](../sectionzoomframe), [SummaryZoomSection](../summaryzoomsection), [ZoomFrame](../zoomframe), [VideoFrame](../videoframe), [Chart](../chart), [ZoomObject](../zoomobject), [OleObjectFrame](../oleobjectframe), [LegacyDiagram](../legacydiagram), [GeometryShape](../geometryshape), [AutoShape](../autoshape), [SummaryZoomFrame](../summaryzoomframe), [GroupShape](../groupshape), [SmartArtShape](../smartartshape), [Connector](../connector), [Ink](../ink), [GraphicalObject](../graphicalobject), [PictureFrame](../pictureframe), [AudioFrame](../audioframe), [Shape](../shape), [Table](../table), [InkActions](../inkactions), [SmartArt](../smartart)
+[AutoShape](../autoshape), [Connector](../connector), [Ink](../ink), [GeometryShape](../geometryshape), [SummaryZoomFrame](../summaryzoomframe), [Chart](../chart), [GraphicalObject](../graphicalobject), [PictureFrame](../pictureframe), [GroupShape](../groupshape), [VideoFrame](../videoframe), [Table](../table), [ZoomFrame](../zoomframe), [SmartArtShape](../smartartshape), [OleObjectFrame](../oleobjectframe), [SectionZoomFrame](../sectionzoomframe), [SmartArt](../smartart), [SummaryZoomSection](../summaryzoomsection), [InkActions](../inkactions), [AudioFrame](../audioframe), [LegacyDiagram](../legacydiagram), [ZoomObject](../zoomobject), [Shape](../shape)
 
 
 ---
@@ -357,7 +357,7 @@ float
 | getShapeLock () | Returns shape's locks. Read-only IBaseShapeLock. |
 
  **Returns:**
-[PictureFrameLock](../pictureframelock), [GroupShapeLock](../groupshapelock), [BaseShapeLock](../baseshapelock), [ConnectorLock](../connectorlock), [GraphicalObjectLock](../graphicalobjectlock), [AutoShapeLock](../autoshapelock)
+[GraphicalObjectLock](../graphicalobjectlock), [BaseShapeLock](../baseshapelock), [PictureFrameLock](../pictureframelock), [ConnectorLock](../connectorlock), [GroupShapeLock](../groupshapelock), [AutoShapeLock](../autoshapelock)
 
 
 ---
@@ -370,7 +370,7 @@ float
 | getSlide () | Returns the parent slide of a shape. Read-only IBaseSlide. |
 
  **Returns:**
-[MasterNotesSlide](../masternotesslide), [MasterHandoutSlide](../masterhandoutslide), [Slide](../slide), [NotesSlide](../notesslide), [MasterSlide](../masterslide), [BaseSlide](../baseslide), [LayoutSlide](../layoutslide)
+[BaseSlide](../baseslide), [NotesSlide](../notesslide), [Slide](../slide), [MasterSlide](../masterslide), [MasterHandoutSlide](../masterhandoutslide), [LayoutSlide](../layoutslide), [MasterNotesSlide](../masternotesslide)
 
 
 ---

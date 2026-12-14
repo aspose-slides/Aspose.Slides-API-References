@@ -30,7 +30,7 @@ boolean
 
 | Error | Condition |
 | --- | --- |
- | NotSupportedException | if format is not supported to check passwords. |
+ | NotSupportedException | Thrown when the operation is not supported. |
 
 
 ---
@@ -46,7 +46,7 @@ boolean
 
 | Name | Type | Description |
 | --- | --- | --- |
-| password | String | The password to check. 1. You should check the ( #isWriteProtected) property before calling this function. 2. When password is null or empty, this function returns false. |
+| password | String | The password to check. 1. You should check the #isWriteProtected property before calling this function. 2. When password is null or empty, this function returns false. |
 
  **Returns:**
 boolean
@@ -55,7 +55,7 @@ boolean
 
 | Error | Condition |
 | --- | --- |
- | InvalidOperationException | If a presentation is protected by a password to open or format does not support write protection |
+ | InvalidOperationException | Thrown when the operation is not valid in the current state. |
 
 
 ---
@@ -131,6 +131,12 @@ byte
 | Name | Description |
 | --- | --- |
 | updateDocumentProperties ([DocumentProperties](../documentproperties)) | Updates properties of binded presentation. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| documentProperties | [DocumentProperties](../documentproperties) | The document properties. |
 
 
 ---

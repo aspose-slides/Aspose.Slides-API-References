@@ -16,32 +16,32 @@ url: /aspose.slides/linecapstyle/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Round](#Round) | 0 |  |
-[Square](#Square) | 1 |  |
-[Flat](#Flat) | 2 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined line cap style. |
+[Round](#Round) | 0 | Round line cap style. |
+[Square](#Square) | 1 | Square line cap style. |
+[Flat](#Flat) | 2 | Flat line cap style. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined line cap style.
 
 ---
 
 ### Round {#Round}
-
+Round line cap style.
 
 ---
 
 ### Square {#Square}
-
+Square line cap style.
 
 ---
 
 ### Flat {#Flat}
-
+Flat line cap style.
 
 ---
 

@@ -30,6 +30,13 @@ VbaReferenceFactory
 | --- | --- |
 | createOleTypeLibReference (String, String) | Creates new OLE Automation type library reference. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| name | String | The name. |
+| libid | String | The libid. |
+
  **Returns:**
 [VbaReferenceOleTypeLib](../vbareferenceoletypelib)
 

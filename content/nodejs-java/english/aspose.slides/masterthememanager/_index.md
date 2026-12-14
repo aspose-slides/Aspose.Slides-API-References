@@ -21,7 +21,7 @@ url: /aspose.slides/masterthememanager/
 
 | Name | Type | Description |
 | --- | --- | --- |
-| scheme | [ExtraColorScheme](../extracolorscheme) | IExtraColorScheme object. |
+| scheme | [ExtraColorScheme](../extracolorscheme) | The scheme. |
 
 
 ---

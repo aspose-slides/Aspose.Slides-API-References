@@ -17,6 +17,12 @@ url: /aspose.slides/trendlinecollection/
 | --- | --- |
 | add (int) | Adds the new Trendline at the end of a collection and return it. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| trendlineType | int | The trendline type. |
+
  **Returns:**
 [Trendline](../trendline)
 
@@ -42,6 +48,12 @@ int
 | Name | Description |
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. Read-only Trendline. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
 
  **Returns:**
 [Trendline](../trendline)
@@ -81,6 +93,12 @@ int
 | Name | Description |
 | --- | --- |
 | remove ([Trendline](../trendline)) | Removes the specified value. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| value | [Trendline](../trendline) | The value. |
 
 
 ---

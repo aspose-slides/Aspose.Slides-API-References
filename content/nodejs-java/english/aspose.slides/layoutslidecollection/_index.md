@@ -49,6 +49,12 @@ Object
 | --- | --- |
 | get_Item (int) | Returns the layout slide by index. Read-only LayoutSlide. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [LayoutSlide](../layoutslide)
 

@@ -16,20 +16,20 @@ url: /aspose.slides/transitionleftrightdirectiontype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[Left](#Left) | 0 |  |
-[Right](#Right) | 1 |  |
+[Left](#Left) | 0 | Left transition right direction type. |
+[Right](#Right) | 1 | Right transition left direction type. |
 
 
 ---
 
 
 ### Left {#Left}
-
+Left transition right direction type.
 
 ---
 
 ### Right {#Right}
-
+Right transition left direction type.
 
 ---
 

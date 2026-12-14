@@ -16,38 +16,38 @@ url: /aspose.slides/transitioncornerandcenterdirectiontype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[LeftDown](#LeftDown) | 0 |  |
-[LeftUp](#LeftUp) | 1 |  |
-[RightDown](#RightDown) | 2 |  |
-[RightUp](#RightUp) | 3 |  |
-[Center](#Center) | 4 |  |
+[LeftDown](#LeftDown) | 0 | Left Down transition corner and center direction type. |
+[LeftUp](#LeftUp) | 1 | Left Up transition corner and center direction type. |
+[RightDown](#RightDown) | 2 | Right Down transition corner and center direction type. |
+[RightUp](#RightUp) | 3 | Right Up transition corner and center direction type. |
+[Center](#Center) | 4 | Center transition corner and direction type. |
 
 
 ---
 
 
 ### LeftDown {#LeftDown}
-
+Left Down transition corner and center direction type.
 
 ---
 
 ### LeftUp {#LeftUp}
-
+Left Up transition corner and center direction type.
 
 ---
 
 ### RightDown {#RightDown}
-
+Right Down transition corner and center direction type.
 
 ---
 
 ### RightUp {#RightUp}
-
+Right Up transition corner and center direction type.
 
 ---
 
 ### Center {#Center}
-
+Center transition corner and direction type.
 
 ---
 

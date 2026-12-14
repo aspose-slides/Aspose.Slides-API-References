@@ -30,6 +30,12 @@ Portion
 | --- | --- |
 | Portion(String) | Initializes a new instance of the Portion class. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| str | String | The str. |
+
  **Returns:**
 Portion
 
@@ -43,6 +49,12 @@ Portion
 | --- | --- |
 | Portion([Portion](../portion)) | Initializes a new instance of the Portion class. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| portion | [Portion](../portion) | The portion. |
+
  **Returns:**
 Portion
 
@@ -55,6 +67,12 @@ Portion
 | Name | Description |
 | --- | --- |
 | addField ([FieldType](../fieldtype)) | Converts this portion to the automaticaly updated field. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| fieldType | [FieldType](../fieldtype) | The field type. |
 
 
 ---
@@ -148,7 +166,7 @@ Rectangle2D.Float
 | getSlide () | Returns the parent slide of a text. Read-only BaseSlide. |
 
  **Returns:**
-[MasterNotesSlide](../masternotesslide), [MasterHandoutSlide](../masterhandoutslide), [Slide](../slide), [NotesSlide](../notesslide), [MasterSlide](../masterslide), [BaseSlide](../baseslide), [LayoutSlide](../layoutslide)
+[BaseSlide](../baseslide), [NotesSlide](../notesslide), [Slide](../slide), [MasterSlide](../masterslide), [MasterHandoutSlide](../masterhandoutslide), [LayoutSlide](../layoutslide), [MasterNotesSlide](../masternotesslide)
 
 
 ---

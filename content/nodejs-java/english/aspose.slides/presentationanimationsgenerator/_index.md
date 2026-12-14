@@ -136,6 +136,12 @@ boolean
 | --- | --- |
 | run (com.aspose.ms.System.Collections.Generic.IGenericEnumerable<com.aspose.slides. ISlide>) | Run the animation events generation for each slide. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| slides | com.aspose.ms.System.Collections.Generic.IGenericEnumerable<com.aspose.slides.ISlide> | The slides. |
+
 
 ---
 
@@ -145,6 +151,14 @@ boolean
 | Name | Description |
 | --- | --- |
 | run (com.aspose.ms.System.Collections.Generic.IGenericEnumerable<com.aspose.slides. ISlide>, int, [PresentationPlayer.FrameTick](../presentationplayer.frametick)) | Run the animation events generation for each slide. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| slides | com.aspose.ms.System.Collections.Generic.IGenericEnumerable<com.aspose.slides.ISlide> | The slides. |
+| fps | int | The fps. |
+| onFrame | [PresentationPlayer.FrameTick](../presentationplayer.frametick) | The on frame. |
 
 
 ---

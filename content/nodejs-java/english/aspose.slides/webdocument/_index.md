@@ -60,7 +60,7 @@ Input
 
 | Name | Description |
 | --- | --- |
-| getOutput () | Returns collection of output elements of the document. Read-only Output( #getOutput). |
+| getOutput () | Returns collection of output elements of the document. Read-only #getOutput. |
 
  **Returns:**
 Output

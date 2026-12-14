@@ -28,7 +28,13 @@ Images
 
 | Name | Description |
 | --- | --- |
-| fromData (byte[]) | Create an image from byte array. |
+| fromData (byte[]) | Create an image from the byte array . |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| imageData | byte[] | The byte array. |
 
  **Returns:**
 SlidesImage
@@ -41,7 +47,13 @@ SlidesImage
 
 | Name | Description |
 | --- | --- |
-| fromFile (String) | Create an image from the file. |
+| fromFile (String) | Create an image from the file |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| filename | String | The file name.. |
 
  **Returns:**
 SlidesImage
@@ -55,6 +67,14 @@ SlidesImage
 | Name | Description |
 | --- | --- |
 | fromStreamFromStream  (Images, ReadStream, Function) | Create an image from the stream. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| images | Images  | link to self |
+| stream | ReadStream | The stream. |
+| callback | Function | callback(error, Returns) - Callback to be called when the method has completed |
 
  **Returns:**
 SlidesImage

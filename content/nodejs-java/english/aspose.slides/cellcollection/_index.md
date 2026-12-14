@@ -31,7 +31,7 @@ url: /aspose.slides/cellcollection/
 | getSlide () | Returns the parent slide of a CellCollection. Read-only IBaseSlide. |
 
  **Returns:**
-[MasterNotesSlide](../masternotesslide), [MasterHandoutSlide](../masterhandoutslide), [Slide](../slide), [NotesSlide](../notesslide), [MasterSlide](../masterslide), [BaseSlide](../baseslide), [LayoutSlide](../layoutslide)
+[BaseSlide](../baseslide), [NotesSlide](../notesslide), [Slide](../slide), [MasterSlide](../masterslide), [MasterHandoutSlide](../masterhandoutslide), [LayoutSlide](../layoutslide), [MasterNotesSlide](../masternotesslide)
 
 
 ---
@@ -54,7 +54,13 @@ Object
 
 | Name | Description |
 | --- | --- |
-| get_Item (int) | Returns a cell by it's position. Read-only Cell. One Cell object can be returned for several indexes in case cell is merged. |
+| get_Item (int) | Returns a cell by it's position. Read-only Cell. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. One Cell object can be returned for several indexes in case cell is merged. |
 
  **Returns:**
 [Cell](../cell)

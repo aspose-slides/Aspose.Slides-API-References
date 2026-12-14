@@ -99,6 +99,12 @@ Object
 | --- | --- |
 | get_Item (int) | Gets the element at the specified index. Read-only ISection. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [Section](../section)
 

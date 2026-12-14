@@ -30,7 +30,7 @@ url: /aspose.slides/customxmlpartcollection/
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentException | xmlString is empty or xml-data is invalid. |
+ | ArgumentException | xmlString is empty or xml-data is invalid. |
 
 
 ---
@@ -55,7 +55,7 @@ url: /aspose.slides/customxmlpartcollection/
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentException | xmlData is empty or invalid. |
+ | ArgumentException | xmlData is empty or invalid. |
 
 
 ---
@@ -82,7 +82,7 @@ url: /aspose.slides/customxmlpartcollection/
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentException | Data in inputStream is empty or invalid. |
+ | ArgumentException | Data in inputStream is empty or invalid. |
 
 
 ---
@@ -121,7 +121,7 @@ Object
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the element to get. |
+| index | int | The zero-based index of the element to get. Value: The element at the specified index. |
 
  **Returns:**
 [CustomXmlPart](../customxmlpart)
@@ -130,7 +130,7 @@ Object
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentOutOfRangeException | index is less than 0.-or-index is equal to or greater than Count |
+ | ArgumentOutOfRangeException | index is less than 0.-or-index is equal to or greater than Count |
 
 
 ---
@@ -194,7 +194,7 @@ boolean
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentNullException | item is null. |
+ | ArgumentNullException | item is null. |
 
 
 ---
@@ -216,7 +216,7 @@ boolean
 
 | Error | Condition |
 | --- | --- |
- | com.aspose.ms.System.ArgumentOutOfRangeException | index is less than 0.-or-index is equal to or greater than Count |
+ | ArgumentOutOfRangeException | index is less than 0.-or-index is equal to or greater than Count |
 
 
 ---

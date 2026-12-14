@@ -16,32 +16,32 @@ url: /aspose.slides/linearrowheadwidth/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Narrow](#Narrow) | 0 |  |
-[Medium](#Medium) | 1 |  |
-[Wide](#Wide) | 2 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined line arrowhead width. |
+[Narrow](#Narrow) | 0 | Narrow line arrowhead width. |
+[Medium](#Medium) | 1 | Medium line arrowhead width. |
+[Wide](#Wide) | 2 | Wide line arrowhead width. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined line arrowhead width.
 
 ---
 
 ### Narrow {#Narrow}
-
+Narrow line arrowhead width.
 
 ---
 
 ### Medium {#Medium}
-
+Medium line arrowhead width.
 
 ---
 
 ### Wide {#Wide}
-
+Wide line arrowhead width.
 
 ---
 

@@ -16,7 +16,7 @@ url: /aspose.slides/videoplaymodepreset/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[Mixed](#Mixed) | -1 |  |
+[Mixed](#Mixed) | -1 | Mixed video play mode. |
 [Auto](#Auto) | 0 | Play automatically. |
 [OnClick](#OnClick) | 1 | Play only when the video frame is clicked on. |
 [AllSlides](#AllSlides) | 2 | Play on all slides. |
@@ -27,7 +27,7 @@ url: /aspose.slides/videoplaymodepreset/
 
 
 ### Mixed {#Mixed}
-
+Mixed video play mode.
 
 ---
 

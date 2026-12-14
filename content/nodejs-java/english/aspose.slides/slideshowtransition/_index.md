@@ -186,7 +186,7 @@ int
 | getValue () | Slide show transition value. Read-only ITransitionValueBase. |
 
  **Returns:**
-[FlyThroughTransition](../flythroughtransition), [EightDirectionTransition](../eightdirectiontransition), [SplitTransition](../splittransition), [WheelTransition](../wheeltransition), [MorphTransition](../morphtransition), [EmptyTransition](../emptytransition), [RevealTransition](../revealtransition), [GlitterTransition](../glittertransition), [TransitionValueBase](../transitionvaluebase), [ShredTransition](../shredtransition), [LeftRightDirectionTransition](../leftrightdirectiontransition), [OrientationTransition](../orientationtransition), [CornerDirectionTransition](../cornerdirectiontransition), [SideDirectionTransition](../sidedirectiontransition), [RippleTransition](../rippletransition), [InOutTransition](../inouttransition), [OptionalBlackTransition](../optionalblacktransition)
+[EmptyTransition](../emptytransition), [OptionalBlackTransition](../optionalblacktransition), [WheelTransition](../wheeltransition), [RippleTransition](../rippletransition), [ShredTransition](../shredtransition), [OrientationTransition](../orientationtransition), [EightDirectionTransition](../eightdirectiontransition), [InOutTransition](../inouttransition), [SideDirectionTransition](../sidedirectiontransition), [FlyThroughTransition](../flythroughtransition), [GlitterTransition](../glittertransition), [LeftRightDirectionTransition](../leftrightdirectiontransition), [SplitTransition](../splittransition), [RevealTransition](../revealtransition), [MorphTransition](../morphtransition), [TransitionValueBase](../transitionvaluebase), [CornerDirectionTransition](../cornerdirectiontransition)
 
 
 ---

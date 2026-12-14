@@ -675,7 +675,13 @@ int
 
 | Name | Description |
 | --- | --- |
-| get_Item (String) | Returns or sets the custom property associated with a specified name. Read/write Object. Value can be int, float, String, boolean or Date. |
+| get_Item (String) | Returns or sets the custom property associated with a specified name. Read/write Object. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| name | String | The name. Value can be int, float, String, boolean or Date. |
 
  **Returns:**
 Object
@@ -1049,7 +1055,13 @@ boolean
 
 | Name | Description |
 | --- | --- |
-| set_Item (String, Object) | Returns or sets the custom property associated with a specified name. Read/write Object. Value can be int, float, String, boolean or Date. |
+| set_Item (String, Object) | Returns or sets the custom property associated with a specified name. Read/write Object. |
+
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| name | String | The name. Value can be int, float, String, boolean or Date. |
 
 
 ---

@@ -16,26 +16,26 @@ url: /aspose.slides/behavioraccumulatetype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Always](#Always) | 0 |  |
-[None](#None) | 1 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined behavior accumulate type. |
+[Always](#Always) | 0 | Always behavior accumulate type. |
+[None](#None) | 1 | None behavior accumulate type. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined behavior accumulate type.
 
 ---
 
 ### Always {#Always}
-
+Always behavior accumulate type.
 
 ---
 
 ### None {#None}
-
+None behavior accumulate type.
 
 ---
 

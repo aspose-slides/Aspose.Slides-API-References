@@ -34,9 +34,9 @@ Point
 
 | Name | Type | Description |
 | --- | --- | --- |
-| time | float | Time value. |
-| value | Object | Point value. |
-| formula | String | Formula. |
+| time | float | The time. |
+| value | Object | The value. |
+| formula | String | The formula. |
 
  **Returns:**
 Point

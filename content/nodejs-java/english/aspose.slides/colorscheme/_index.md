@@ -95,6 +95,12 @@ url: /aspose.slides/colorscheme/
 | --- | --- |
 | getByColorSchemeIndex (byte) | Gets the element at the specified index. Read-only IColorFormat. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | byte | The zero-based index. |
+
  **Returns:**
 [ColorFormat](../colorformat)
 
@@ -200,7 +206,7 @@ url: /aspose.slides/colorscheme/
 | getSlide () | Returns the parent slide. Read-only IBaseSlide. |
 
  **Returns:**
-[MasterNotesSlide](../masternotesslide), [MasterHandoutSlide](../masterhandoutslide), [Slide](../slide), [NotesSlide](../notesslide), [MasterSlide](../masterslide), [BaseSlide](../baseslide), [LayoutSlide](../layoutslide)
+[BaseSlide](../baseslide), [NotesSlide](../notesslide), [Slide](../slide), [MasterSlide](../masterslide), [MasterHandoutSlide](../masterhandoutslide), [LayoutSlide](../layoutslide), [MasterNotesSlide](../masternotesslide)
 
 
 ---

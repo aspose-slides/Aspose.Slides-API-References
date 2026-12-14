@@ -16,7 +16,7 @@ url: /aspose.slides/markerstyletype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined marker style type. |
 [Circle](#Circle) | 0 | Specifies a circle shall be drawn at each data point. |
 [Dash](#Dash) | 1 | Specifies a dash shall be drawn at each data point. |
 [Diamond](#Diamond) | 2 | Specifies a diamond shall be drawn at each data point. |
@@ -34,7 +34,7 @@ url: /aspose.slides/markerstyletype/
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined marker style type.
 
 ---
 

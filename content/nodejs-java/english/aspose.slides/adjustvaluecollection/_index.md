@@ -34,7 +34,7 @@ Object
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | adjustment's index. |
+| index | int | adjustment's index. Value: AdjustValue. |
 
  **Returns:**
 [AdjustValue](../adjustvalue)

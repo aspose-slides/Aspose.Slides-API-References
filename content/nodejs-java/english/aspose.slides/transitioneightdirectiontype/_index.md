@@ -16,56 +16,56 @@ url: /aspose.slides/transitioneightdirectiontype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[LeftDown](#LeftDown) | 0 |  |
-[LeftUp](#LeftUp) | 1 |  |
-[RightDown](#RightDown) | 2 |  |
-[RightUp](#RightUp) | 3 |  |
-[Left](#Left) | 4 |  |
-[Up](#Up) | 5 |  |
-[Down](#Down) | 6 |  |
-[Right](#Right) | 7 |  |
+[LeftDown](#LeftDown) | 0 | Left Down transition direction. |
+[LeftUp](#LeftUp) | 1 | Left Up transition direction. |
+[RightDown](#RightDown) | 2 | Right Down transition direction. |
+[RightUp](#RightUp) | 3 | Right Up transition direction. |
+[Left](#Left) | 4 | Left transition direction. |
+[Up](#Up) | 5 | Up transition direction. |
+[Down](#Down) | 6 | Down transition direction. |
+[Right](#Right) | 7 | Right transition direction. |
 
 
 ---
 
 
 ### LeftDown {#LeftDown}
-
+Left Down transition direction.
 
 ---
 
 ### LeftUp {#LeftUp}
-
+Left Up transition direction.
 
 ---
 
 ### RightDown {#RightDown}
-
+Right Down transition direction.
 
 ---
 
 ### RightUp {#RightUp}
-
+Right Up transition direction.
 
 ---
 
 ### Left {#Left}
-
+Left transition direction.
 
 ---
 
 ### Up {#Up}
-
+Up transition direction.
 
 ---
 
 ### Down {#Down}
-
+Down transition direction.
 
 ---
 
 ### Right {#Right}
-
+Right transition direction.
 
 ---
 

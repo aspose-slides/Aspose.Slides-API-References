@@ -77,6 +77,12 @@ int
 | --- | --- |
 | get_Item (int) | Returns the drawing guide by index. Read-only IDrawingGuide. |
 
+ **Parameters:**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| index | int | The zero-based index. |
+
  **Returns:**
 [DrawingGuide](../drawingguide)
 

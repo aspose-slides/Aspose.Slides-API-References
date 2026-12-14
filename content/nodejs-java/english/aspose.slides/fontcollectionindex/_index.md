@@ -16,26 +16,26 @@ url: /aspose.slides/fontcollectionindex/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[None](#None) | 0 |  |
-[Minor](#Minor) | 1 |  |
-[Major](#Major) | 2 |  |
+[None](#None) | 0 | None font collection index. |
+[Minor](#Minor) | 1 | Minor font collection index. |
+[Major](#Major) | 2 | Major font collection index. |
 
 
 ---
 
 
 ### None {#None}
-
+None font collection index.
 
 ---
 
 ### Minor {#Minor}
-
+Minor font collection index.
 
 ---
 
 ### Major {#Major}
-
+Major font collection index.
 
 ---
 

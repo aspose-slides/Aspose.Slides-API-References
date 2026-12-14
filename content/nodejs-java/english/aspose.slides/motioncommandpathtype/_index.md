@@ -16,38 +16,38 @@ url: /aspose.slides/motioncommandpathtype/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[MoveTo](#MoveTo) | 0 |  |
-[LineTo](#LineTo) | 1 |  |
-[CurveTo](#CurveTo) | 2 |  |
-[CloseLoop](#CloseLoop) | 3 |  |
-[End](#End) | 4 |  |
+[MoveTo](#MoveTo) | 0 | Move To motion command path type. |
+[LineTo](#LineTo) | 1 | Line To motion command path type. |
+[CurveTo](#CurveTo) | 2 | Curve To motion command path type. |
+[CloseLoop](#CloseLoop) | 3 | Close Loop motion command path type. |
+[End](#End) | 4 | End motion command path type. |
 
 
 ---
 
 
 ### MoveTo {#MoveTo}
-
+Move To motion command path type.
 
 ---
 
 ### LineTo {#LineTo}
-
+Line To motion command path type.
 
 ---
 
 ### CurveTo {#CurveTo}
-
+Curve To motion command path type.
 
 ---
 
 ### CloseLoop {#CloseLoop}
-
+Close Loop motion command path type.
 
 ---
 
 ### End {#End}
-
+End motion command path type.
 
 ---
 

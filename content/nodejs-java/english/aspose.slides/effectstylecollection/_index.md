@@ -34,7 +34,7 @@ Object
 
 | Name | Type | Description |
 | --- | --- | --- |
-| index | int | Position of element. |
+| index | int | Position of element. Value: Element at specified position. |
 
  **Returns:**
 [EffectStyle](../effectstyle)
@@ -86,7 +86,7 @@ boolean
 
 | Name | Description |
 | --- | --- |
-| size () | Returns a number of elements in the collection. Read-only int, Read-only int. |
+| size () | Returns a number of elements in the collection. Read-only int. |
 
  **Returns:**
 int

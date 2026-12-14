@@ -16,26 +16,26 @@ url: /aspose.slides/linealignment/
 
 | Name | Value | Description |
 | --- | --- | --- |
-[NotDefined](#NotDefined) | -1 |  |
-[Center](#Center) | 0 |  |
-[Inset](#Inset) | 1 |  |
+[NotDefined](#NotDefined) | -1 | Not Defined line alignment. |
+[Center](#Center) | 0 | Center line alignment. |
+[Inset](#Inset) | 1 | Inset line alignment. |
 
 
 ---
 
 
 ### NotDefined {#NotDefined}
-
+Not Defined line alignment.
 
 ---
 
 ### Center {#Center}
-
+Center line alignment.
 
 ---
 
 ### Inset {#Inset}
-
+Inset line alignment.
 
 ---
 
