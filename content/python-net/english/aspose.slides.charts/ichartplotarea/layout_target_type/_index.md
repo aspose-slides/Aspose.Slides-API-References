@@ -12,7 +12,7 @@ weight: 140
 If layout of the plot area defined manually this property specifies whether 
              to layout the plot area by its inside (not including axis and axis labels) or outside
              (including axis and axis labels).
-             Read/write [`IChartPlotArea.layout_target_type`](/slides/python-net/aspose.slides.charts/ichartplotarea/layout_target_type).
+             Read/write [`LayoutTargetType`](/slides/python-net/aspose.slides.charts/layouttargettype).
 
 ### Definition:
 ```python
@@ -28,6 +28,7 @@ def layout_target_type(self, value):
 
 ### See Also
 * class [`IChartPlotArea`](/slides/python-net/aspose.slides.charts/ichartplotarea)
+* enumeration [`LayoutTargetType`](/slides/python-net/aspose.slides.charts/layouttargettype)
 * module [`aspose.slides.charts`](/slides/python-net/aspose.slides.charts)
 * library [`Aspose.Slides`](/slides/python-net)
 

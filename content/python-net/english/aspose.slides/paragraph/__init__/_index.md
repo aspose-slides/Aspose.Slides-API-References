@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
+## \_\_init\_\_(self) {#}
 Initializes a new instance of the Paragraph class with default properties.
 
 
@@ -19,7 +19,7 @@ def __init__(self):
 
 
 
-## __init__(self, para) {#paragraph}
+## \_\_init\_\_(self, para) {#paragraph}
 Copy constructor that initializes a new instance of a Paragraph class.
 
 

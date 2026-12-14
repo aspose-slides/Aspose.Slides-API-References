@@ -14,7 +14,7 @@ Gets or sets a value indicating whether the base element is displayed.
 
 ### Remarks
 
-When `false`, the base element is hidden but may still occupy space depending 
+When `False`, the base element is hidden but may still occupy space depending 
             on other phantom settings. Corresponds to the OMML attribute `m:show`.
 
 ### Definition:

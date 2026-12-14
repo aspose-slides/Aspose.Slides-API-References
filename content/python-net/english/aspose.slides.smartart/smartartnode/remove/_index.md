@@ -13,7 +13,7 @@ Remove current node.
 
 ### Returns
 
-`True` if removed succesfully, otherwise `false`
+`True` if removed succesfully, otherwise `False`
 
 
 

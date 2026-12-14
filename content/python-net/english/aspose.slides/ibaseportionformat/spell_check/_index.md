@@ -12,7 +12,7 @@ weight: 220
 Gets or sets a value indicating whether spell checking is enabled for the text portion.
             When this property is set to false, spelling checks for text elements are suppressed.
             When set to true, spell checking is allowed.
-            Default value is `false`.
+            Default value is `False`.
 
 ### Definition:
 ```python

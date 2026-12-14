@@ -16,7 +16,7 @@ Gets or sets the visibility of comments that do not have an author. If true then
 
 ### Remarks
 
-Default value is **false** .
+Default value is **False**.
 
 ### Definition:
 ```python

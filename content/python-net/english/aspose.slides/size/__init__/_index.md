@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, width=0, height=0) {#int-int}
+## \_\_init\_\_(self, width=0, height=0) {#int-int}
 Creates a size with the specified width and height. Float values are truncated to integers.
 
 

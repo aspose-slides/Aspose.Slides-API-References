@@ -17,10 +17,10 @@ The ISwfOptions type exposes the following members:
 
 | Property | Description |
 | :- | :- |
-| [`compressed`](/slides/python-net/aspose.slides.export/iswfoptions/compressed/) | Specifies whether the generated SWF document should be compressed or not.<br/>            Default is `true`. |
-| [`viewer_included`](/slides/python-net/aspose.slides.export/iswfoptions/viewer_included/) | Specifies whether the generated SWF document should include the integrated document viewer or not.<br/>            Default is `true`. |
+| [`compressed`](/slides/python-net/aspose.slides.export/iswfoptions/compressed/) | Specifies whether the generated SWF document should be compressed or not.<br/>            Default is `True`. |
+| [`viewer_included`](/slides/python-net/aspose.slides.export/iswfoptions/viewer_included/) | Specifies whether the generated SWF document should include the integrated document viewer or not.<br/>            Default is `True`. |
 | [`show_page_border`](/slides/python-net/aspose.slides.export/iswfoptions/show_page_border/) | Specifies whether border around pages should be shown. Default is true. |
-| [`show_hidden_slides`](/slides/python-net/aspose.slides.export/iswfoptions/show_hidden_slides/) | Specifies whether the generated document should include hidden slides or not.<br/>            Default is `false`. |
+| [`show_hidden_slides`](/slides/python-net/aspose.slides.export/iswfoptions/show_hidden_slides/) | Specifies whether the generated document should include hidden slides or not.<br/>            Default is `False`. |
 | [`show_full_screen`](/slides/python-net/aspose.slides.export/iswfoptions/show_full_screen/) | Show/hide fullscreen button. Can be overridden in flashvars. Default is true. |
 | [`show_page_stepper`](/slides/python-net/aspose.slides.export/iswfoptions/show_page_stepper/) | Show/hide page stepper. Can be overridden in flashvars. Default is true. |
 | [`show_search`](/slides/python-net/aspose.slides.export/iswfoptions/show_search/) | Show/hide search section. Can be overridden in flashvars. Default is true. |

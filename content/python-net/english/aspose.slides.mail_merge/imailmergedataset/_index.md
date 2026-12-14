@@ -34,7 +34,7 @@ A placeholder whose field is not present in the data set is left unchanged.
              A field with an empty value replaces its placeholder with an empty string.
 
 
-Instances are created by **Aspose.Slides.MailMerge.IMailMergeDataSource.AddDataSet**.
+Instances are created by [`IMailMergeDataSource.add_data_set`](/slides/python-net/aspose.slides.mail_merge/imailmergedatasource/add_data_set).
 
 
 ### See Also

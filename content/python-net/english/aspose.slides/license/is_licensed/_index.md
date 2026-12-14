@@ -13,7 +13,7 @@ Check if licence is applied to component
 
 ### Returns
 
-`True` if component is licensed, otherwise `false`
+`True` if component is licensed, otherwise `False`
 
 
 

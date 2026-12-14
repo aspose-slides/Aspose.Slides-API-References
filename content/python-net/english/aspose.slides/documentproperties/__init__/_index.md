@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
+## \_\_init\_\_(self) {#}
 Initializes new instance of class [`DocumentProperties`](/slides/python-net/aspose.slides/documentproperties).
 
 

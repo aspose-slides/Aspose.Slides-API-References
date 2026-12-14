@@ -10,8 +10,8 @@ weight: 350
 
 ## scale_crop property
 Indicates the display mode of the document thumbnail. 
-            Set this element to **true**  to enable scaling of the document thumbnail to the display. 
-            Set this element to **false**  to enable cropping of the document thumbnail to show only sections that fits the display.
+            Set this element to **True** to enable scaling of the document thumbnail to the display. 
+            Set this element to **False** to enable cropping of the document thumbnail to show only sections that fits the display.
             Read/write **bool**.
 
 ### Definition:

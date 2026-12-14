@@ -10,8 +10,8 @@ weight: 300
 
 ## links_up_to_date property
 Indicates whether hyperlinks in a document are up-to-date. 
-            Set this element to **true**  to indicate that hyperlinks are updated. 
-            Set this element to **false**  to indicate that hyperlinks are outdated.
+            Set this element to **True** to indicate that hyperlinks are updated. 
+            Set this element to **False** to indicate that hyperlinks are outdated.
             Read/write **bool**.
 
 ### Definition:

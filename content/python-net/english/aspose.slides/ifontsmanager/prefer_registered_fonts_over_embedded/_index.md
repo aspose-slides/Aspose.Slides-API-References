@@ -15,7 +15,7 @@ Specifies whether registered fonts should be preferred over embedded fonts with 
 
 ### Remarks
 
-Default is **false** .
+Default is **False**.
 
 ### Definition:
 ```python

@@ -14,7 +14,7 @@ Gets or sets the position of the comments on the page.
 
 ### Remarks
 
-Default is **CommentsPositions.None** .
+Default is **CommentsPositions.None**.
 
 ### Definition:
 ```python

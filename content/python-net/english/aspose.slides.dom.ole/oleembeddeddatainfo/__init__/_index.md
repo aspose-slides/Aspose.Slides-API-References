@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
+## \_\_init\_\_(self) {#}
 Creates new embedded data info for OLE object.
 
 
@@ -19,7 +19,7 @@ def __init__(self):
 
 
 
-## __init__(self, embedded_file_data, embedded_file_extension) {#bytes-str}
+## \_\_init\_\_(self, embedded_file_data, embedded_file_extension) {#bytes-str}
 Creates a new instance of an embedded data info for OLE object.
 
 

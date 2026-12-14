@@ -14,7 +14,7 @@ Gets or sets the position of the notes on the page.
 
 ### Remarks
 
-Default is **NotesPositions.None** .
+Default is **NotesPositions.None**.
 
 ### Definition:
 ```python

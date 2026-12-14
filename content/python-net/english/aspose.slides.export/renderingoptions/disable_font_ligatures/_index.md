@@ -10,7 +10,7 @@ weight: 40
 
 ## disable_font_ligatures property
 Gets or sets a value indicating whether text is rendered without using ligatures.
-            When set to `true`, ligatures will be disabled in the rendered output. By default, this property is set to `false`.
+            When set to `True`, ligatures will be disabled in the rendered output. By default, this property is set to `False`.
 
 ### Definition:
 ```python

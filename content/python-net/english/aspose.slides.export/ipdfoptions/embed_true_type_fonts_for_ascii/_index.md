@@ -16,7 +16,7 @@ True to embed true type fonts for ASCII characters 32-127.
 
 ### Remarks
 
-Default is **true** .
+Default is **True**.
 
 ### Definition:
 ```python

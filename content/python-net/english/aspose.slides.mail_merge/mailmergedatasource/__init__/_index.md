@@ -8,9 +8,9 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
-Initializes a new empty instance of the **MailMergeDataSource** class.
-             Use **Aspose.Slides.MailMerge.MailMergeDataSource.AddDataSet** to add data sets.
+## \_\_init\_\_(self) {#}
+Initializes a new empty instance of the [`MailMergeDataSource`](/slides/python-net/aspose.slides.mail_merge/mailmergedatasource) class.
+             Use [`MailMergeDataSource.add_data_set`](/slides/python-net/aspose.slides.mail_merge/mailmergedatasource/add_data_set) to add data sets.
 
 
 ```python

@@ -10,7 +10,7 @@ weight: 40
 
 ## size property
 Gets the width and height, in pixels, of the Image.
-            Read-only [`ImageWrapper.size`](/slides/python-net/aspose.slides/imagewrapper/size).
+            Read-only [`Size`](/slides/python-net/aspose.slides/size).
 
 ### Definition:
 ```python
@@ -22,6 +22,7 @@ def size(self):
 
 ### See Also
 * class [`ImageWrapper`](/slides/python-net/aspose.slides/imagewrapper)
+* class [`Size`](/slides/python-net/aspose.slides/size)
 * module [`aspose.slides`](/slides/python-net/aspose.slides)
 * library [`Aspose.Slides`](/slides/python-net)
 

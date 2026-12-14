@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
+## \_\_init\_\_(self) {#}
 Initializes a new instance of the MathBlock class.
 
 
@@ -19,7 +19,7 @@ def __init__(self):
 
 
 
-## __init__(self, math_element) {#imathelement}
+## \_\_init\_\_(self, math_element) {#imathelement}
 Creates a new mathematical block and puts specified element in it
 
 
@@ -34,7 +34,7 @@ def __init__(self, math_element):
 | math_element | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | The mathematical element to put in the block |
 
 
-## __init__(self, math_elements) {#iterableimathelement}
+## \_\_init\_\_(self, math_elements) {#iterableimathelement}
 
 
 

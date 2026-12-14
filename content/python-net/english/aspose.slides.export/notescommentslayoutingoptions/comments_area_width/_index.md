@@ -15,7 +15,7 @@ Gets or sets the width of the comment output area in pixels
 
 ### Remarks
 
-Minimal and default value is **150** .
+Minimal and default value is **150**.
 
 ### Definition:
 ```python

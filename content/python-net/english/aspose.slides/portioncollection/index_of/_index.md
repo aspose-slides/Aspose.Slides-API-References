@@ -9,7 +9,7 @@ weight: 50
 
 
 ## index_of(self, item) {#iportion}
-Determines the index of a specific item in the **System.Collections.Generic.IList`1**.
+Determines the index of a specific item in the **System.Collections.Generic.IList**.
 
 ### Returns
 
@@ -25,7 +25,7 @@ def index_of(self, item):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| item | [`IPortion`](/slides/python-net/aspose.slides/iportion) | The object to locate in the **System.Collections.Generic.IList`1**. |
+| item | [`IPortion`](/slides/python-net/aspose.slides/iportion) | The object to locate in the **System.Collections.Generic.IList**. |
 
 
 

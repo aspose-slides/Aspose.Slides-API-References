@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, op) {#colortransformoperation}
+## \_\_init\_\_(self, op) {#colortransformoperation}
 Creates new color transform operation.
 
 
@@ -23,7 +23,7 @@ def __init__(self, op):
 | op | [`ColorTransformOperation`](/slides/python-net/aspose.slides/colortransformoperation) | Operation type. |
 
 
-## __init__(self, op, parameter) {#colortransformoperation-float}
+## \_\_init\_\_(self, op, parameter) {#colortransformoperation-float}
 Creates new color transform operation.
 
 

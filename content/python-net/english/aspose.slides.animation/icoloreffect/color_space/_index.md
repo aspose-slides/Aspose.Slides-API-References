@@ -10,7 +10,7 @@ weight: 50
 
 ## color_space property
 Represent color space of behavior.
-            Read/write [`IColorEffect.color_space`](/slides/python-net/aspose.slides.animation/icoloreffect/color_space).
+            Read/write [`ColorSpace`](/slides/python-net/aspose.slides.animation/colorspace).
 
 ### Definition:
 ```python
@@ -25,6 +25,7 @@ def color_space(self, value):
 
 
 ### See Also
+* enumeration [`ColorSpace`](/slides/python-net/aspose.slides.animation/colorspace)
 * class [`IColorEffect`](/slides/python-net/aspose.slides.animation/icoloreffect)
 * module [`aspose.slides.animation`](/slides/python-net/aspose.slides.animation)
 * library [`Aspose.Slides`](/slides/python-net)

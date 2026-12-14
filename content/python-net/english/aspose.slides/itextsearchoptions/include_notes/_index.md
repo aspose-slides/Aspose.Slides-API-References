@@ -9,9 +9,9 @@ weight: 20
 
 
 ## include_notes property
-Set `true` to include text contained in slide notes 
+Set `True` to include text contained in slide notes 
             when performing text search, replacement, or highlighting operations.
-            The default value is `false`.
+            The default value is `False`.
 
 ### Definition:
 ```python

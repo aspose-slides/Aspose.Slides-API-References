@@ -13,8 +13,8 @@ Determines whether the two LineFormat instances are equal.
 
 ### Returns
 
-**true**  if the specified LineFormat is equal to the current LineFormat; 
-            otherwise, **false** .
+**True** if the specified LineFormat is equal to the current LineFormat; 
+            otherwise, **False**.
 
 
 

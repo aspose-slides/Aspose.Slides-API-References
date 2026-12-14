@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
+## \_\_init\_\_(self) {#}
 Creates new instance
 
 
@@ -19,7 +19,7 @@ def __init__(self):
 
 
 
-## __init__(self, controller) {#ihtmlformattingcontroller}
+## \_\_init\_\_(self, controller) {#ihtmlformattingcontroller}
 Creates new instance
 
 

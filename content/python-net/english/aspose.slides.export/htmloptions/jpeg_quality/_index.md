@@ -22,7 +22,7 @@ Use this property to get or set the quality of the images inside a document when
             The value may vary from 0 to 100 where 0 means worst quality but maximum compression and 100 means best quality but minimum compression.
 
 
-The default value is **95** .
+The default value is **95**.
 
 ### Definition:
 ```python

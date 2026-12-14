@@ -22,7 +22,7 @@ def set_blur_effect(self, radius, grow):
 | Parameter | Type | Description |
 | :- | :- | :- |
 | radius | **float** | The blur radius, in points. |
-| grow | **bool** | `true` to allow the blur to extend beyond the object's original bounds,<br/><br/>            or `false` to keep it within those bounds. |
+| grow | **bool** | `True` to allow the blur to extend beyond the object's original bounds,<br/><br/>            or `False` to keep it within those bounds. |
 
 ### Exceptions
 

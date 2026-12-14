@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, base_arg, limit) {#imathelement-imathelement}
+## \_\_init\_\_(self, base_arg, limit) {#imathelement-imathelement}
 Initializes a new instance of the MathLimit class with lower limit
 
 
@@ -24,7 +24,7 @@ def __init__(self, base_arg, limit):
 | limit | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | The limit. |
 
 
-## __init__(self, base_arg, limit, upper_limit) {#imathelement-imathelement-bool}
+## \_\_init\_\_(self, base_arg, limit, upper_limit) {#imathelement-imathelement-bool}
 Initializes a new instance of the MathLimit class.
 
 

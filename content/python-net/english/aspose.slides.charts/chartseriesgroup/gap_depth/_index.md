@@ -17,7 +17,7 @@ Gets or sets the distance between data series in a 3D chart, as a percentage of 
 ### Remarks
 
 This property applies to series of the following types:
-            3D bar and column subtypes (see also **Aspose.Slides.Charts.ChartTypeCharacterizer.IsBar3DChart(Aspose.Slides.Chart** method), 
+            3D bar and column subtypes (see also [`ChartTypeCharacterizer.is_bar_3d_chart`](/slides/python-net/aspose.slides.charts/charttypecharacterizer/is_bar_3d_chart) method), 
             [`ChartType.LINE_3D`](/slides/python-net/aspose.slides.charts/charttype/LINE_3D),
             [`ChartType.AREA_3D`](/slides/python-net/aspose.slides.charts/charttype/AREA_3D),
             [`ChartType.STACKED_AREA_3D`](/slides/python-net/aspose.slides.charts/charttype/STACKED_AREA_3D),

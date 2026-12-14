@@ -10,7 +10,7 @@ weight: 140
 
 ## show_slide_number property
 Specifies whether the generated document should show number of each slide or not.
-            Default is `false`.
+            Default is `False`.
 
 ### Definition:
 ```python

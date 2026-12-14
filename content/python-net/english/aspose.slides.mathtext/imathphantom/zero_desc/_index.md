@@ -15,7 +15,7 @@ Gets or sets a value indicating whether the descent (depth below baseline)
 
 ### Remarks
 
-When `true`, the phantom does not lower the baseline of the surrounding 
+When `True`, the phantom does not lower the baseline of the surrounding 
             math line. Corresponds to the OMML attribute `m:zeroDesc`.
 
 ### Definition:

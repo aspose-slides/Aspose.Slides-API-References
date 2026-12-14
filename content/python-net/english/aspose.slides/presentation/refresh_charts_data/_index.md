@@ -20,7 +20,7 @@ def refresh_charts_data(self, skip_failed_charts):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| skip_failed_charts | **bool** | Determines whether the refresh process continues if a chart fails to update.<br/><br/>            If `true`, charts that cause an exception are skipped; otherwise the exception is propagated. |
+| skip_failed_charts | **bool** | Determines whether the refresh process continues if a chart fails to update.<br/><br/>            If `True`, charts that cause an exception are skipped; otherwise the exception is propagated. |
 
 
 

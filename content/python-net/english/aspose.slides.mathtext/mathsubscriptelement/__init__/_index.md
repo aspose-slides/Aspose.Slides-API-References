@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, base_arg, sub_script) {#imathelement-imathelement}
+## \_\_init\_\_(self, base_arg, sub_script) {#imathelement-imathelement}
 Initializes a new instance of the MathSubscriptElement class.
 
 

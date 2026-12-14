@@ -9,7 +9,7 @@ weight: 40
 
 
 ## copy_to(self, array, array_index) {#listiportion-int}
-Copies the elements of the **System.Collections.Generic.ICollection`1** to an **System.Array**, starting at a particular **System.Array** index.
+Copies the elements of the **System.Collections.Generic.ICollection** to an **System.Array**, starting at a particular **System.Array** index.
 
 
 ```python
@@ -20,7 +20,7 @@ def copy_to(self, array, array_index):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| array | **List[IPortion]** | The one-dimensional **System.Array** that is the destination of the elements copied from **System.Collections.Generic.ICollection`1**. The **System.Array** must have zero-based indexing. |
+| array | **List[IPortion]** | The one-dimensional **System.Array** that is the destination of the elements copied from **System.Collections.Generic.ICollection**. The **System.Array** must have zero-based indexing. |
 | array_index | **int** | The zero-based index in `array` at which copying begins. |
 
 ### Exceptions
@@ -29,7 +29,7 @@ def copy_to(self, array, array_index):
 | :- | :- |
 | **RuntimeError(Proxy error(ArgumentNullException))** | `array` is None. |
 | **RuntimeError(Proxy error(ArgumentOutOfRangeException))** | `array_index` is less than 0. |
-| **RuntimeError(Proxy error(ArgumentException))** | The number of elements in the source **System.Collections.Generic.ICollection`1** is greater than the available space from `array_index` to the end of the destination `array`. |
+| **RuntimeError(Proxy error(ArgumentException))** | The number of elements in the source **System.Collections.Generic.ICollection** is greater than the available space from `array_index` to the end of the destination `array`. |
 
 
 

@@ -13,7 +13,7 @@ Determines whether the two ILineFormatEffectiveData instances are equal.
 
 ### Returns
 
-**true**  if the specified ILineFormatEffectiveData is equal to the current ILineFormatEffectiveData; otherwise, **false** .
+**True** if the specified ILineFormatEffectiveData is equal to the current ILineFormatEffectiveData; otherwise, **False**.
 
 
 

@@ -9,9 +9,9 @@ weight: 30
 
 
 ## include_notes property
-Set `true` to include text contained in slide notes ([`NotesSlide`](/slides/python-net/aspose.slides/notesslide)) 
+Set `True` to include text contained in slide notes ([`NotesSlide`](/slides/python-net/aspose.slides/notesslide)) 
             when performing text search, replacement, or highlighting operations.
-            The default value is `false`.
+            The default value is `False`.
 
 ### Definition:
 ```python

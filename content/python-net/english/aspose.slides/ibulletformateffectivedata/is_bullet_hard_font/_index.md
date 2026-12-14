@@ -10,7 +10,7 @@ weight: 70
 
 ## is_bullet_hard_font property
 Determines whether the bullet has own font or inherits it from the first portion in the paragraph.
-            Returns **true**  if bullet has own font and **true**  if bullet inherits font from the first portion in the paragraph.
+            Returns **True** if bullet has own font and **True** if bullet inherits font from the first portion in the paragraph.
             Read-only **bool**.
 
 ### Definition:

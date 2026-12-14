@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
+## \_\_init\_\_(self) {#}
 Initializes a new instance of [`ParagraphFormat`](/slides/python-net/aspose.slides/paragraphformat) class.
 
 

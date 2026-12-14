@@ -9,8 +9,8 @@ weight: 110
 
 
 ## remove_empty_lines property
-If set to `true`, removes empty or whitespace-only lines from the final Markdown output.
-            Default is `false`.
+If set to `True`, removes empty or whitespace-only lines from the final Markdown output.
+            Default is `False`.
 
 ### Definition:
 ```python

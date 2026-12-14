@@ -13,7 +13,7 @@ Removes the first occurrence of a specific object from the collection.
 
 ### Returns
 
-`true` if item is successfully removed; otherwise, `false`.
+`True` if item is successfully removed; otherwise, `False`.
 
 
 

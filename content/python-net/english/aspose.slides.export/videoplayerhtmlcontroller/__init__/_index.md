@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, path, file_name, base_uri) {#str-str-str}
+## \_\_init\_\_(self, path, file_name, base_uri) {#str-str-str}
 Creates a new instance of controller
 
 

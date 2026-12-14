@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, presentation) {#presentation}
+## \_\_init\_\_(self, presentation) {#presentation}
 Creates a new instance of the [`PresentationAnimationsGenerator`](/slides/python-net/aspose.slides.export/presentationanimationsgenerator).
 
 
@@ -23,7 +23,7 @@ def __init__(self, presentation):
 | presentation | [`Presentation`](/slides/python-net/aspose.slides/presentation) | The frame size will be set with accordance to the [`Presentation.slide_size`](/slides/python-net/aspose.slides/presentation/slide_size) |
 
 
-## __init__(self, frame_size) {#asposeslidessize}
+## \_\_init\_\_(self, frame_size) {#asposeslidessize}
 Creates a new instance of the [`PresentationAnimationsGenerator`](/slides/python-net/aspose.slides.export/presentationanimationsgenerator).
 
 

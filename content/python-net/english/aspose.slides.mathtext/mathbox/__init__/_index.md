@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, element) {#imathelement}
+## \_\_init\_\_(self, element) {#imathelement}
 Initializes MathBox with the specified element as an argument
 
 

@@ -10,15 +10,15 @@ weight: 190
 
 ## skip_java_script_links property
 Specifies whether to skip hyperlinks with JavaScript calls when saving the presentation. 
-            Read/write **bool**. The default value is **false** .
+            Read/write **bool**. The default value is **False**.
 
 
 ### Remarks
 
-When this property is set to **true** , hyperlinks with JavaScript calls will be ignored while saving.
+When this property is set to **True**, hyperlinks with JavaScript calls will be ignored while saving.
 
 
-When this property is set to **false** , all hyperlinks will be saved.
+When this property is set to **False**, all hyperlinks will be saved.
 
 ### Definition:
 ```python

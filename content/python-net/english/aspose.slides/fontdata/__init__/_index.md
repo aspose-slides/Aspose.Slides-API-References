@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, font_name) {#str}
+## \_\_init\_\_(self, font_name) {#str}
 Creates a new FontData object with the specified font name.
 
 

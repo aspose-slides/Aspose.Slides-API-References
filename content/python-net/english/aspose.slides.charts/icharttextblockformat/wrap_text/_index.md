@@ -9,7 +9,7 @@ weight: 100
 
 
 ## wrap_text property
-**True**  if text is wrapped at TextFrame's margins.
+**True** if text is wrapped at TextFrame's margins.
             Changing of this property can produce a certain influence only for these chart parts: 
             DataLabel and DataLabelFormat (full suport in PowerPoint 2007/2013).
             Read/write [`NullableBool`](/slides/python-net/aspose.slides/nullablebool).

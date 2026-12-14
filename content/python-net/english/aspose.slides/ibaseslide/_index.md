@@ -26,7 +26,7 @@ The IBaseSlide type exposes the following members:
 | [`slide_show_transition`](/slides/python-net/aspose.slides/ibaseslide/slide_show_transition/) | Returns the TransitionEx object which contains information about<br/>            how the specified slide advances during a slide show.<br/>            Read-only [`ISlideShowTransition`](/slides/python-net/aspose.slides/islideshowtransition). |
 | [`background`](/slides/python-net/aspose.slides/ibaseslide/background/) | Returns slide's background.<br/>            Read-only [`IBackground`](/slides/python-net/aspose.slides/ibackground). |
 | [`hyperlink_queries`](/slides/python-net/aspose.slides/ibaseslide/hyperlink_queries/) | Provides easy access to contained hyperlinks.<br/>            Read-only [`IHyperlinkQueries`](/slides/python-net/aspose.slides/ihyperlinkqueries). |
-| [`show_master_shapes`](/slides/python-net/aspose.slides/ibaseslide/show_master_shapes/) | Specifies if shapes on the master slide should be shown on slides or not.<br/>            For master slide itself this property always returns `false`.<br/>            Read/write **bool**. |
+| [`show_master_shapes`](/slides/python-net/aspose.slides/ibaseslide/show_master_shapes/) | Specifies if shapes on the master slide should be shown on slides or not.<br/>            For master slide itself this property always returns `False`.<br/>            Read/write **bool**. |
 | [`slide`](/slides/python-net/aspose.slides/ibaseslide/slide/) |  |
 | [`presentation`](/slides/python-net/aspose.slides/ibaseslide/presentation/) |  |
 

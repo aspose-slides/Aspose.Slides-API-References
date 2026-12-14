@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, model, api_key, organization_id) {#str-str-str}
+## \_\_init\_\_(self, model, api_key, organization_id) {#str-str-str}
 Creates an instance of the OpenAI web client.
 
 

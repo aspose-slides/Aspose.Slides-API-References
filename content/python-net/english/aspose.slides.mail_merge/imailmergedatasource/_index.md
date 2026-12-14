@@ -38,16 +38,17 @@ Gets the data set at the specified index.
 ### Remarks
 
 The order of the data sets defines the order of the result: the order of the slide
-             groups in **Aspose.Slides.MailMerge.IMailMergeProcessor.MergeToSinglePresentation(Aspose.Slides.IPresentation,Aspose.Slides.MailMerg**
+             groups in [`IMailMergeProcessor.merge_to_single_presentation`](/slides/python-net/aspose.slides.mail_merge/imailmergeprocessor/merge_to_single_presentation/#ipresentation-imailmergedatasource)
              and the order of the presentations passed to the handler in
-             **Aspose.Slides.MailMerge.IMailMergeProcessor.MergeToMultiplePresentations(Aspose.Slides.IPresentation,Aspose.Slides.MailMerge.IMailMergeDataSource,Aspose.Slides.MailMerg**.
+             **IMailMergeProcessor.merge_to_multiple_presentations**.
 
 
 Use this type to build the data in code. To merge data from a CSV, XLSX, JSON or XML file,
-             pass the file path or a stream to **IMailMergeProcessor** instead.
+             pass the file path or a stream to [`IMailMergeProcessor`](/slides/python-net/aspose.slides.mail_merge/imailmergeprocessor) instead.
 
 
 ### See Also
+* class [`IMailMergeProcessor`](/slides/python-net/aspose.slides.mail_merge/imailmergeprocessor)
 * module [`aspose.slides.mail_merge`](/slides/python-net/aspose.slides.mail_merge)
 * library [`Aspose.Slides`](/slides/python-net)
 

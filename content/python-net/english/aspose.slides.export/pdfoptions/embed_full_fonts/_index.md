@@ -15,7 +15,7 @@ Determines if all characters of font should be embedded or only used subset.
 
 ### Remarks
 
-Default is **false** .
+Default is **False**.
 
 ### Definition:
 ```python

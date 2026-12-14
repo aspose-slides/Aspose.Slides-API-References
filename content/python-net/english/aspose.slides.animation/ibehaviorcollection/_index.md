@@ -32,12 +32,12 @@ Returns a behavior at the specified index.
 | Method | Description |
 | :- | :- |
 | [`add(self, item)`](/slides/python-net/aspose.slides.animation/ibehaviorcollection/add/#ibehavior) | Add new behavior to a collection. |
-| [`index_of(self, item)`](/slides/python-net/aspose.slides.animation/ibehaviorcollection/index_of/#ibehavior) | Determines the index of a specific item in the **System.Collections.Generic.IList`1**. |
+| [`index_of(self, item)`](/slides/python-net/aspose.slides.animation/ibehaviorcollection/index_of/#ibehavior) | Determines the index of a specific item in the **System.Collections.Generic.IList**. |
 | [`insert(self, index, item)`](/slides/python-net/aspose.slides.animation/ibehaviorcollection/insert/#int-ibehavior) | Inserts new behavior to a collection at the specified index. |
 | [`remove(self, item)`](/slides/python-net/aspose.slides.animation/ibehaviorcollection/remove/#ibehavior) | Removes specified behavior from a collection. |
 | [`remove_at(self, index)`](/slides/python-net/aspose.slides.animation/ibehaviorcollection/remove_at/#int) | Removes behavior from a collection at the specified index. |
 | [`clear(self)`](/slides/python-net/aspose.slides.animation/ibehaviorcollection/clear/#) | Removes all behaviors from a collection. |
-| [`contains(self, item)`](/slides/python-net/aspose.slides.animation/ibehaviorcollection/contains/#ibehavior) | Determines whether the **System.Collections.Generic.ICollection`1** contains a specific value. |
+| [`contains(self, item)`](/slides/python-net/aspose.slides.animation/ibehaviorcollection/contains/#ibehavior) | Determines whether the **System.Collections.Generic.ICollection** contains a specific value. |
 
 
 ### See Also

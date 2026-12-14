@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, r=0, g=0, b=0, a=255) {#int-int-int-int}
+## \_\_init\_\_(self, r=0, g=0, b=0, a=255) {#int-int-int-int}
 Creates a color from the specified red, green, blue and alpha component values.
 
 

@@ -8,8 +8,8 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
-Initializes a new instance of the **MailMergeProcessor** class.
+## \_\_init\_\_(self) {#}
+Initializes a new instance of the [`MailMergeProcessor`](/slides/python-net/aspose.slides.mail_merge/mailmergeprocessor) class.
 
 
 ```python

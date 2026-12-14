@@ -15,7 +15,7 @@ Gets or sets a value indicating whether the width of the base element
 
 ### Remarks
 
-When `true`, the phantom does not reserve horizontal space 
+When `True`, the phantom does not reserve horizontal space 
             for its base. Corresponds to the OMML attribute `m:zeroWid`.
 
 ### Definition:

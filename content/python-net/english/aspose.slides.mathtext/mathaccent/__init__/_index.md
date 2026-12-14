@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, element) {#imathelement}
+## \_\_init\_\_(self, element) {#imathelement}
 Creates a math accent applying to a specified math element with the default accent character value
 
 
@@ -23,7 +23,7 @@ def __init__(self, element):
 | element | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | a math element to apply accent |
 
 
-## __init__(self, element, accent_character) {#imathelement-char}
+## \_\_init\_\_(self, element, accent_character) {#imathelement-char}
 Creates a math accent applying to a specified math element
 
 

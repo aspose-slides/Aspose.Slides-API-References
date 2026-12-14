@@ -10,7 +10,7 @@ weight: 210
 
 ## show_hidden_slides property
 Specifies whether the generated document should include hidden slides or not.
-            Default is `false`.
+            Default is `False`.
 
 ### Definition:
 ```python

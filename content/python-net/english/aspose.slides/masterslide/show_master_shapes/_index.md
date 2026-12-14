@@ -10,7 +10,7 @@ weight: 250
 
 ## show_master_shapes property
 Specifies if shapes on the master slide should be shown on slides or not.
-            For master slide itself this property always returns `false`.
+            For master slide itself this property always returns `False`.
             Read/write **bool**.
 
 ### Definition:

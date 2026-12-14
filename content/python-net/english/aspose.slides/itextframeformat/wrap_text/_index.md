@@ -9,7 +9,7 @@ weight: 170
 
 
 ## wrap_text property
-**True**  if text is wrapped at TextFrame's margins.
+**True** if text is wrapped at TextFrame's margins.
             Read/write [`NullableBool`](/slides/python-net/aspose.slides/nullablebool).
 
 ### Definition:

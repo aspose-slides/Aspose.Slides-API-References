@@ -8,10 +8,10 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
+## \_\_init\_\_(self) {#}
 Creates an instance of the Aspose AI web client that connects to the default Aspose LLM endpoint.
-            This is the client used by the parameterless **SlidesAIAgent.#ctor** constructor, so creating
-            it explicitly is only required when passing the client to the **Aspose.Slides.AI.SlidesAIAgent.#ctor(Aspose.Slides.A**
+            This is the client used by the parameterless [`SlidesAIAgent.__init__`](/slides/python-net/aspose.slides.ai/slidesaiagent/__init__) constructor, so creating
+            it explicitly is only required when passing the client to the [`SlidesAIAgent.__init__`](/slides/python-net/aspose.slides.ai/slidesaiagent/__init__/#iaiwebclient)
             constructor directly.
 
 
@@ -22,10 +22,10 @@ def __init__(self):
 
 
 
-## __init__(self, url) {#str}
+## \_\_init\_\_(self, url) {#str}
 Creates an instance of the Aspose AI web client that connects to a custom endpoint URL. Use this
             overload when you have a URL provided by the Aspose.Slides team; otherwise, use the
-            **AsposeAIWebClient.#ctor** overload with the default URL.
+            [`AsposeAIWebClient.__init__`](/slides/python-net/aspose.slides.ai/asposeaiwebclient/__init__) overload with the default URL.
 
 
 ```python

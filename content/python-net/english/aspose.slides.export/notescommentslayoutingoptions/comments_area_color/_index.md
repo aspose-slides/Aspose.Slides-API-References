@@ -15,7 +15,7 @@ Gets or sets the color of comments area
 
 ### Remarks
 
-Default is **Color.SkyBlue** .
+Default is **Color.SkyBlue**.
 
 ### Definition:
 ```python

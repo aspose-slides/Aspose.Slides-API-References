@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, b_is_top_bevel) {#bool}
+## \_\_init\_\_(self, b_is_top_bevel) {#bool}
 Creates new instance.
 
 

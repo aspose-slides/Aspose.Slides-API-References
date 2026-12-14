@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, x=0, y=0, width=0, height=0) {#int-int-int-int}
+## \_\_init\_\_(self, x=0, y=0, width=0, height=0) {#int-int-int-int}
 Creates a rectangle with the specified location and size. Float values are truncated to integers.
 
 

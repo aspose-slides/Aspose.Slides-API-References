@@ -17,7 +17,7 @@ The ITextAnimation type exposes the following members:
 
 | Property | Description |
 | :- | :- |
-| [`build_type`](/slides/python-net/aspose.slides.animation/itextanimation/build_type/) | List of build type (for exp. Paragraph 1,2,3, All at Once) of text animation.<br/>            Read/write [`ITextAnimation.build_type`](/slides/python-net/aspose.slides.animation/itextanimation/build_type). |
+| [`build_type`](/slides/python-net/aspose.slides.animation/itextanimation/build_type/) | List of build type (for exp. Paragraph 1,2,3, All at Once) of text animation.<br/>            Read/write [`BuildType`](/slides/python-net/aspose.slides.animation/buildtype). |
 | [`effect_animate_background_shape`](/slides/python-net/aspose.slides.animation/itextanimation/effect_animate_background_shape/) | Linked shape effect with group or not (None)<br/>            Read/write [`IEffect`](/slides/python-net/aspose.slides.animation/ieffect). |
 
 ## Methods

@@ -9,7 +9,7 @@ weight: 10
 
 
 ## get_frame(self) {#}
-Get the frame for the current time position previously set with the **Aspose.Slides.Export.IPresentationAnimationPlayer.SetTimePosition(Syste** method.
+Get the frame for the current time position previously set with the [`IPresentationAnimationPlayer.set_time_position`](/slides/python-net/aspose.slides.export/ipresentationanimationplayer/set_time_position) method.
 
 ### Returns
 

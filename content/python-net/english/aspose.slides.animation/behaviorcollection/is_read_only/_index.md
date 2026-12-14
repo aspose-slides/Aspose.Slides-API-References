@@ -9,7 +9,7 @@ weight: 120
 
 
 ## is_read_only property
-Gets a value indicating whether the **System.Collections.Generic.ICollection`1** is read-only.
+Gets a value indicating whether the **System.Collections.Generic.ICollection** is read-only.
             Read-only **bool**.
 
 ### Definition:

@@ -17,7 +17,7 @@ Determines if Aspose.Slides will embed common fonts for ASCII (33..127 code rang
 
 ### Remarks
 
-Default is **true** .
+Default is **True**.
 
 ### Definition:
 ```python

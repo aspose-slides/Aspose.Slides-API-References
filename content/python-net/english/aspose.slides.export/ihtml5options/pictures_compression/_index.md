@@ -10,7 +10,7 @@ weight: 90
 
 ## pictures_compression property
 Represents the pictures compression level
-            Read/write [`IHtml5Options.pictures_compression`](/slides/python-net/aspose.slides.export/ihtml5options/pictures_compression).
+            Read/write [`PicturesCompression`](/slides/python-net/aspose.slides.export/picturescompression).
 
 ### Definition:
 ```python
@@ -26,6 +26,7 @@ def pictures_compression(self, value):
 
 ### See Also
 * class [`IHtml5Options`](/slides/python-net/aspose.slides.export/ihtml5options)
+* enumeration [`PicturesCompression`](/slides/python-net/aspose.slides.export/picturescompression)
 * module [`aspose.slides.export`](/slides/python-net/aspose.slides.export)
 * library [`Aspose.Slides`](/slides/python-net)
 

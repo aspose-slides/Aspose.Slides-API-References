@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, presentation, fps) {#presentation-float}
+## \_\_init\_\_(self, presentation, fps) {#presentation-float}
 Creates new instance of the [`PresentationPlayer`](/slides/python-net/aspose.slides.export/presentationplayer).
 
 
@@ -24,7 +24,7 @@ def __init__(self, presentation, fps):
 | fps | **float** | Frames per second (FPS) |
 
 
-## __init__(self, frame_size, fps) {#asposeslidessize-float}
+## \_\_init\_\_(self, frame_size, fps) {#asposeslidessize-float}
 Creates new instance of the [`PresentationPlayer`](/slides/python-net/aspose.slides.export/presentationplayer).
 
 

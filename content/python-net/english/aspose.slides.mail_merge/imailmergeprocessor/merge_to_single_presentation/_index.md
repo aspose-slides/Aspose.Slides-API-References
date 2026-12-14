@@ -41,7 +41,7 @@ def merge_to_single_presentation(self, template, source):
 ## merge_to_single_presentation(self, template, data) {#ipresentation-iorawiobase}
 Reads the data from a stream and creates a single presentation in which the slides of the template
             are repeated for every data set and filled with its data. The supported data formats are described
-            in **IMailMergeProcessor**.
+            in [`IMailMergeProcessor`](/slides/python-net/aspose.slides.mail_merge/imailmergeprocessor).
 
 ### Returns
 
@@ -74,7 +74,7 @@ def merge_to_single_presentation(self, template, data):
 ## merge_to_single_presentation(self, template, data_path) {#ipresentation-str}
 Reads the data from a file and creates a single presentation in which the slides of the template
             are repeated for every data set and filled with its data. The supported data formats are described
-            in **IMailMergeProcessor**.
+            in [`IMailMergeProcessor`](/slides/python-net/aspose.slides.mail_merge/imailmergeprocessor).
 
 ### Returns
 

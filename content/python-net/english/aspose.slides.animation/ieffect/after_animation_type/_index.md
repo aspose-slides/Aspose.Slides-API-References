@@ -10,7 +10,7 @@ weight: 20
 
 ## after_animation_type property
 Defined an after animation type for effect.
-            Read/write [`IEffect.after_animation_type`](/slides/python-net/aspose.slides.animation/ieffect/after_animation_type).
+            Read/write [`AfterAnimationType`](/slides/python-net/aspose.slides.animation/afteranimationtype).
 
 ### Definition:
 ```python
@@ -25,6 +25,7 @@ def after_animation_type(self, value):
 
 
 ### See Also
+* enumeration [`AfterAnimationType`](/slides/python-net/aspose.slides.animation/afteranimationtype)
 * class [`IEffect`](/slides/python-net/aspose.slides.animation/ieffect)
 * module [`aspose.slides.animation`](/slides/python-net/aspose.slides.animation)
 * library [`Aspose.Slides`](/slides/python-net)

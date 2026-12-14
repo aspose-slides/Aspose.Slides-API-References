@@ -15,7 +15,7 @@ True to draw black frame around each slide.
 
 ### Remarks
 
-Default is **false** .
+Default is **False**.
 
 ### Definition:
 ```python

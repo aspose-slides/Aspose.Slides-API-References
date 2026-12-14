@@ -17,8 +17,8 @@ Gets or sets the space between bar or column clusters, as a percentage of the ba
 ### Remarks
 
 This property applies to series of the following types:
-            Bar subtypes (see also **Aspose.Slides.Charts.ChartTypeCharacterizer.IsChartTypeBar(Aspose.Slides.Chart** method), 
-            Column subtypes (see also **Aspose.Slides.Charts.ChartTypeCharacterizer.IsChartTypeColumn(Aspose.Slides.Chart** method), 
+            Bar subtypes (see also [`ChartTypeCharacterizer.is_chart_type_bar`](/slides/python-net/aspose.slides.charts/charttypecharacterizer/is_chart_type_bar) method), 
+            Column subtypes (see also [`ChartTypeCharacterizer.is_chart_type_column`](/slides/python-net/aspose.slides.charts/charttypecharacterizer/is_chart_type_column) method), 
             [`ChartType.BAR_OF_PIE`](/slides/python-net/aspose.slides.charts/charttype/BAR_OF_PIE),
             [`ChartType.PIE_OF_PIE`](/slides/python-net/aspose.slides.charts/charttype/PIE_OF_PIE),
             [`ChartType.BOX_AND_WHISKER`](/slides/python-net/aspose.slides.charts/charttype/BOX_AND_WHISKER),

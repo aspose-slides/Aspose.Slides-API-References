@@ -15,8 +15,8 @@ Gets or sets a value indicating whether the phantom is transparent
 
 ### Remarks
 
-When `true`, operators and symbols inside the phantom still affect 
-            mathematical spacing around the phantom (as if visible). When `false`, 
+When `True`, operators and symbols inside the phantom still affect 
+            mathematical spacing around the phantom (as if visible). When `False`, 
             class-based spacing is ignored. Corresponds to the OMML attribute `m:transp`.
 
 ### Definition:

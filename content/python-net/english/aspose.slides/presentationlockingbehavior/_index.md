@@ -26,8 +26,8 @@ The PresentationLockingBehavior type exposes the following members:
 
 The source is the parameter passed to the [`IPresentation`](/slides/python-net/aspose.slides/ipresentation) constructor. In the 
             example below, the source is the "pres.pptx" file:
-            
-            For this example, the source ("pres.pptx" file) will be locked for a [`IPresentation`](/slides/python-net/aspose.slides/ipresentation) 
+
+For this example, the source ("pres.pptx" file) will be locked for a [`IPresentation`](/slides/python-net/aspose.slides/ipresentation) 
             instance lifetime, i.e. can't be changed or deleted by the other process.
 
 

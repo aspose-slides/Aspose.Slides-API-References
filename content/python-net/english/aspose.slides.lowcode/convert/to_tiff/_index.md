@@ -35,9 +35,9 @@ def to_tiff(pres, output_file_name):
 
 ## to_tiff(pres, output_file_name, options, multipage) {#presentation-str-asposeslidesexportitiffoptions-bool}
 Converts the input presentation to TIFF format with custom options.
-             If the output file name is given as "myPath/myFilename.tiff" and `multipage` is `false`, 
+             If the output file name is given as "myPath/myFilename.tiff" and `multipage` is `False`, 
              the result will be saved as a set of "myPath/myFilename_N.tiff" files, where N is a slide number.
-             Otherwise, if `multipage` is `true`, the result will be a multi-page "myPath/myFilename.tiff" document.
+             Otherwise, if `multipage` is `True`, the result will be a multi-page "myPath/myFilename.tiff" document.
 
 
 ```python

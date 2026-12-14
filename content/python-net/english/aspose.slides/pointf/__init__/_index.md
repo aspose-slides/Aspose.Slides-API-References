@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, x=0.0, y=0.0) {#float-float}
+## \_\_init\_\_(self, x=0.0, y=0.0) {#float-float}
 Creates a point with the specified coordinates.
 
 

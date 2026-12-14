@@ -10,7 +10,7 @@ weight: 120
 
 ## show_comments property
 Specifies whether the generated document should show comments or not.
-            Default is `false`.
+            Default is `False`.
 
 ### Definition:
 ```python

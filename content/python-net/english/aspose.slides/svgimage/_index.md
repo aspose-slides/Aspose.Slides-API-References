@@ -29,7 +29,7 @@ The SvgImage type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [`svg_data`](/slides/python-net/aspose.slides/svgimage/svg_data/) | Returns SVG data.<br/>            Read-only **int**[]. |
-| [`external_resource_resolver`](/slides/python-net/aspose.slides/svgimage/external_resource_resolver/) | Return callback interface used to resolve external resources during Svg documents import.<br/>            Read-only **IExternalResourceResolver**. |
+| [`external_resource_resolver`](/slides/python-net/aspose.slides/svgimage/external_resource_resolver/) | Return callback interface used to resolve external resources during Svg documents import.<br/>            Read-only [`IExternalResourceResolver`](/slides/python-net/aspose.slides.importing/iexternalresourceresolver). |
 | [`base_uri`](/slides/python-net/aspose.slides/svgimage/base_uri/) | Returns base URI of the specified Svg. Used to resolve relative links.<br/>            Read-only **str**. |
 | [`svg_content`](/slides/python-net/aspose.slides/svgimage/svg_content/) | Returns SVG content.<br/>            Read-only **str**. |
 

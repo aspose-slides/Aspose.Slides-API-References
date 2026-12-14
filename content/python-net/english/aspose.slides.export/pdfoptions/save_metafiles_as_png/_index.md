@@ -15,7 +15,7 @@ True to convert all metafiles used in a presentation to the PNG images.
 
 ### Remarks
 
-Default is **true** .
+Default is **True**.
             Pdf document can contain vector graphics and raster images. 
             If SaveMetafilesAsPng is set to true then source Metafile 
             image is converted to Png format and saved to Pdf as a raster 

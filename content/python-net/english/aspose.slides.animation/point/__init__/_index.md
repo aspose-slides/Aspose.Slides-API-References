@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
+## \_\_init\_\_(self) {#}
 Default constructor.
 
 
@@ -19,7 +19,7 @@ def __init__(self):
 
 
 
-## __init__(self, time, value, formula) {#float-any-str}
+## \_\_init\_\_(self, time, value, formula) {#float-any-str}
 Create animation point with time, value and formula.
 
 

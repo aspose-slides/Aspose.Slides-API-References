@@ -10,7 +10,7 @@ weight: 30
 
 ## compressed property
 Specifies whether the generated SWF document should be compressed or not.
-            Default is `true`.
+            Default is `True`.
 
 ### Definition:
 ```python

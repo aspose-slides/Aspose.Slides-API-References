@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, func_name, base_argument) {#imathelement-imathelement}
+## \_\_init\_\_(self, func_name, base_argument) {#imathelement-imathelement}
 Initializes a new instance of the MathFunction class.
 
 
@@ -24,7 +24,7 @@ def __init__(self, func_name, base_argument):
 | base_argument | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | The base argument. |
 
 
-## __init__(self, func_name, base_argument) {#str-imathelement}
+## \_\_init\_\_(self, func_name, base_argument) {#str-imathelement}
 Initializes a new instance of the MathFunction class.
 
 

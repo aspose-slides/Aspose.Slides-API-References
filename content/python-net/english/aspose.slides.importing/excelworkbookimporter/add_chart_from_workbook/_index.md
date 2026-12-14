@@ -31,8 +31,8 @@ def add_chart_from_workbook(shapes, x, y, workbook, worksheet_name, chart_index,
 | y | **float** | The Y coordinate for positioning the chart. |
 | workbook | [`IExcelDataWorkbook`](/slides/python-net/aspose.slides.excel/iexceldataworkbook) | The Excel workbook. |
 | worksheet_name | **str** | The name of the worksheet that contains the chart. |
-| chart_index | **int** | The zero-based index of the chart shape to insert. <br/><br/>            This index can be obtained using the **Aspose.Slides.Excel.IExcelDataWorkbook.GetChartsFromWorksheet(Syste** method. |
-| embed_all_workbook | **bool** | If `true`, the entire workbook will be embedded in the chart; <br/><br/>            if `false`, only the chart data will be embedded. |
+| chart_index | **int** | The zero-based index of the chart shape to insert. <br/><br/>            This index can be obtained using the [`IExcelDataWorkbook.get_charts_from_worksheet`](/slides/python-net/aspose.slides.excel/iexceldataworkbook/get_charts_from_worksheet) method. |
+| embed_all_workbook | **bool** | If `True`, the entire workbook will be embedded in the chart; <br/><br/>            if `False`, only the chart data will be embedded. |
 
 ### Exceptions
 
@@ -65,7 +65,7 @@ def add_chart_from_workbook(shapes, x, y, workbook, worksheet_name, chart_name, 
 | workbook | [`IExcelDataWorkbook`](/slides/python-net/aspose.slides.excel/iexceldataworkbook) | The Excel workbook. |
 | worksheet_name | **str** | The name of the worksheet that contains the chart. |
 | chart_name | **str** | The name of the chart to be added. |
-| embed_all_workbook | **bool** | If `true`, the entire workbook will be embedded in the chart; <br/><br/>            if `false`, only the chart data will be embedded. |
+| embed_all_workbook | **bool** | If `True`, the entire workbook will be embedded in the chart; <br/><br/>            if `False`, only the chart data will be embedded. |
 
 ### Exceptions
 
@@ -98,7 +98,7 @@ def add_chart_from_workbook(shapes, x, y, workbook_stream, worksheet_name, chart
 | workbook_stream | **io.RawIOBase** | A stream containing the workbook data. |
 | worksheet_name | **str** | The name of the worksheet that contains the chart. |
 | chart_name | **str** | The name of the chart to be added. |
-| embed_all_workbook | **bool** | If `true`, the entire workbook will be embedded in the chart; <br/><br/>            if `false`, only the chart data will be embedded. |
+| embed_all_workbook | **bool** | If `True`, the entire workbook will be embedded in the chart; <br/><br/>            if `False`, only the chart data will be embedded. |
 
 ### Exceptions
 
@@ -132,7 +132,7 @@ def add_chart_from_workbook(shapes, x, y, workbook_path, worksheet_name, chart_n
 | workbook_path | **str** | The file path to the workbook containing the chart. |
 | worksheet_name | **str** | The name of the worksheet that contains the chart. |
 | chart_name | **str** | The name of the chart to be added. |
-| embed_workbook | **bool** | If `true`, the workbook will be embedded in the chart; <br/><br/>            if `false`, the chart will link to the external workbook. |
+| embed_workbook | **bool** | If `True`, the workbook will be embedded in the chart; <br/><br/>            if `False`, the chart will link to the external workbook. |
 
 ### Exceptions
 

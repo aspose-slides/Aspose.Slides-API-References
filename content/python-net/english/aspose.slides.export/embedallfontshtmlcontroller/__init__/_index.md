@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
+## \_\_init\_\_(self) {#}
 Creates new instance
 
 
@@ -19,7 +19,7 @@ def __init__(self):
 
 
 
-## __init__(self, font_name_exclude_list) {#liststr}
+## \_\_init\_\_(self, font_name_exclude_list) {#liststr}
 Creates new instance
 
 

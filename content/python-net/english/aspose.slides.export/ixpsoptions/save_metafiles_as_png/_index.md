@@ -15,7 +15,7 @@ True to convert all metafiles used in a presentation to the PNG images.
 
 ### Remarks
 
-Default is **true** .
+Default is **True**.
 
 ### Definition:
 ```python

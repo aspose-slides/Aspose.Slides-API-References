@@ -26,12 +26,12 @@ def generate_presentation(self, description, presentation_content_amount):
 ### Remarks
 
 The example below uses the default [`AsposeAIWebClient`](/slides/python-net/aspose.slides.ai/asposeaiwebclient), which is created by the
-             parameterless **SlidesAIAgent.#ctor** constructor and connects to Aspose's own LLM.
+             parameterless [`SlidesAIAgent.__init__`](/slides/python-net/aspose.slides.ai/slidesaiagent/__init__) constructor and connects to Aspose's own LLM.
              To use a different AI provider, supply your own LLM, or customize the connection
              (for example, by providing your own `HttpClient`), pass an [`IAIWebClient`](/slides/python-net/aspose.slides.ai/iaiwebclient)
-             implementation to the **Aspose.Slides.AI.SlidesAIAgent.#ctor(Aspose.Slides.A** constructor. Available
+             implementation to the [`SlidesAIAgent.__init__`](/slides/python-net/aspose.slides.ai/slidesaiagent/__init__/#iaiwebclient) constructor. Available
              implementations include:
-             
+
 * [`AsposeAIWebClient`](/slides/python-net/aspose.slides.ai/asposeaiwebclient)
 * [`OpenAIWebClient`](/slides/python-net/aspose.slides.ai/openaiwebclient)
 * [`OpenAICompatibleWebClient`](/slides/python-net/aspose.slides.ai/openaicompatiblewebclient)
@@ -62,12 +62,12 @@ def generate_presentation(self, description, presentation_content_amount, presen
 ### Remarks
 
 The example below uses the default [`AsposeAIWebClient`](/slides/python-net/aspose.slides.ai/asposeaiwebclient), which is created by the
-            parameterless **SlidesAIAgent.#ctor** constructor and connects to Aspose's own LLM.
+            parameterless [`SlidesAIAgent.__init__`](/slides/python-net/aspose.slides.ai/slidesaiagent/__init__) constructor and connects to Aspose's own LLM.
             To use a different AI provider, supply your own LLM, or customize the connection
             (for example, by providing your own `HttpClient`), pass an [`IAIWebClient`](/slides/python-net/aspose.slides.ai/iaiwebclient)
-            implementation to the **Aspose.Slides.AI.SlidesAIAgent.#ctor(Aspose.Slides.A** constructor. Available
+            implementation to the [`SlidesAIAgent.__init__`](/slides/python-net/aspose.slides.ai/slidesaiagent/__init__/#iaiwebclient) constructor. Available
             implementations include:
-            
+
 * [`AsposeAIWebClient`](/slides/python-net/aspose.slides.ai/asposeaiwebclient)
 * [`OpenAIWebClient`](/slides/python-net/aspose.slides.ai/openaiwebclient)
 * [`OpenAICompatibleWebClient`](/slides/python-net/aspose.slides.ai/openaicompatiblewebclient)

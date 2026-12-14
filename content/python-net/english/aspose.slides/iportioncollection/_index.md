@@ -35,8 +35,8 @@ Gets the element at the specified index.
 | [`index_of(self, item)`](/slides/python-net/aspose.slides/iportioncollection/index_of/#iportion) | Determines the index of a specific portion in collection. |
 | [`insert(self, index, value)`](/slides/python-net/aspose.slides/iportioncollection/insert/#int-iportion) | Inserts a Portion into the collection at the specified index. |
 | [`clear(self)`](/slides/python-net/aspose.slides/iportioncollection/clear/#) | Removes all elements from the collection. |
-| [`contains(self, item)`](/slides/python-net/aspose.slides/iportioncollection/contains/#iportion) | Determines whether the **System.Collections.Generic.ICollection`1** contains a specific value. |
-| [`remove(self, item)`](/slides/python-net/aspose.slides/iportioncollection/remove/#iportion) | Removes the first occurrence of a specific object from the **System.Collections.Generic.ICollection`1**. |
+| [`contains(self, item)`](/slides/python-net/aspose.slides/iportioncollection/contains/#iportion) | Determines whether the **System.Collections.Generic.ICollection** contains a specific value. |
+| [`remove(self, item)`](/slides/python-net/aspose.slides/iportioncollection/remove/#iportion) | Removes the first occurrence of a specific object from the **System.Collections.Generic.ICollection**. |
 | [`remove_at(self, index)`](/slides/python-net/aspose.slides/iportioncollection/remove_at/#int) | Removes the element at the specified index of the collection. |
 
 

@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, generator, fps) {#presentationanimationsgenerator-float}
+## \_\_init\_\_(self, generator, fps) {#presentationanimationsgenerator-float}
 Creates new instance of the [`PresentationPlayer`](/slides/python-net/aspose.slides.export/presentationplayer).
 
 

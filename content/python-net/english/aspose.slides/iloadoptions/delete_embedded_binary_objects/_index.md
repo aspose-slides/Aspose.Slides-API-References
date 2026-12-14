@@ -10,7 +10,7 @@ weight: 60
 
 ## delete_embedded_binary_objects property
 Determines if Aspose.Slides will delete all embedded binary objects while presentation loading.
-            
+
 The types of the embedded binary objects:
 
 
@@ -19,12 +19,12 @@ The types of the embedded binary objects:
 * ActiveX Control binary data [`IControl.active_x_control_binary`](/slides/python-net/aspose.slides/icontrol/active_x_control_binary)
 
 
-            Read/write **bool**.
+Read/write **bool**.
 
 
 ### Remarks
 
-Default is **false** .
+Default is **False**.
 
 ### Definition:
 ```python

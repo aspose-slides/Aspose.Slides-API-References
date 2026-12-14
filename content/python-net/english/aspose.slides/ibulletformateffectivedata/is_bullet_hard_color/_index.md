@@ -10,7 +10,7 @@ weight: 60
 
 ## is_bullet_hard_color property
 Determines whether the bullet has own color or inherits it from the first portion in the paragraph.
-            Returns **true**  if bullet has own color and **false**  if bullet inherits color from the first portion in the paragraph.
+            Returns **True** if bullet has own color and **False** if bullet inherits color from the first portion in the paragraph.
             Read-only **bool**.
 
 ### Definition:

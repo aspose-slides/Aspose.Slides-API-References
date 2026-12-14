@@ -15,8 +15,8 @@ Determines whether the two IBaseSlide instances are equal.
 
 ### Returns
 
-**true**  if the specified IBaseSlide is equal to the current IBaseSlide; 
-            otherwise, **false** .
+**True** if the specified IBaseSlide is equal to the current IBaseSlide; 
+            otherwise, **False**.
 
 
 

@@ -10,8 +10,8 @@ url: /aspose.slides.mail_merge/imailmergedpresentationargs/
 ## IMailMergedPresentationArgs class
 
 Provides information about a presentation created by
-            **Aspose.Slides.MailMerge.IMailMergeProcessor.MergeToMultiplePresentations(Aspose.Slides.IPresentation,Aspose.Slides.MailMerge.IMailMergeDataSource,Aspose.Slides.MailMerg**
-            and passed to **Aspose.Slides.MailMerge.MailMergedPresentationHandler**.
+            **IMailMergeProcessor.merge_to_multiple_presentations**
+            and passed to **MailMergedPresentationHandler**.
 
 The IMailMergedPresentationArgs type exposes the following members:
 

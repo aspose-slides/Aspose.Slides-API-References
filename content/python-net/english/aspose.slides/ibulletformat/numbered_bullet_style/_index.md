@@ -10,7 +10,7 @@ weight: 100
 
 ## numbered_bullet_style property
 Returns or sets the style of a numbered bullet with no inheritance.
-            Read/write [`IBulletFormat.numbered_bullet_style`](/slides/python-net/aspose.slides/ibulletformat/numbered_bullet_style).
+            Read/write [`NumberedBulletStyle`](/slides/python-net/aspose.slides/numberedbulletstyle).
 
 ### Definition:
 ```python
@@ -26,6 +26,7 @@ def numbered_bullet_style(self, value):
 
 ### See Also
 * class [`IBulletFormat`](/slides/python-net/aspose.slides/ibulletformat)
+* enumeration [`NumberedBulletStyle`](/slides/python-net/aspose.slides/numberedbulletstyle)
 * module [`aspose.slides`](/slides/python-net/aspose.slides)
 * library [`Aspose.Slides`](/slides/python-net)
 

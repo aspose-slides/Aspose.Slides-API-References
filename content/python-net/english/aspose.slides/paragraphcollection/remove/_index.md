@@ -9,11 +9,11 @@ weight: 90
 
 
 ## remove(self, item) {#iparagraph}
-Removes the first occurrence of a specific object from the **System.Collections.Generic.ICollection`1**.
+Removes the first occurrence of a specific object from the **System.Collections.Generic.ICollection**.
 
 ### Returns
 
-true if `item` was successfully removed from the **System.Collections.Generic.ICollection`1**; otherwise, false. This method also returns false if `item` is not found in the original **System.Collections.Generic.ICollection`1**.
+true if `item` was successfully removed from the **System.Collections.Generic.ICollection**; otherwise, false. This method also returns false if `item` is not found in the original **System.Collections.Generic.ICollection**.
 
 
 
@@ -25,13 +25,13 @@ def remove(self, item):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| item | [`IParagraph`](/slides/python-net/aspose.slides/iparagraph) | The object to remove from the **System.Collections.Generic.ICollection`1**. |
+| item | [`IParagraph`](/slides/python-net/aspose.slides/iparagraph) | The object to remove from the **System.Collections.Generic.ICollection**. |
 
 ### Exceptions
 
 | Exception | Description |
 | :- | :- |
-| **RuntimeError(Proxy error(NotSupportedException))** | The **System.Collections.Generic.ICollection`1** is read-only. |
+| **RuntimeError(Proxy error(NotSupportedException))** | The **System.Collections.Generic.ICollection** is read-only. |
 
 
 

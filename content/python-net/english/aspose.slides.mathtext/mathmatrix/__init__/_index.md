@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, row_count, column_count) {#int-int}
+## \_\_init\_\_(self, row_count, column_count) {#int-int}
 Initializes a new instance of the MathMatrix class.
 
 

@@ -16,7 +16,7 @@ Indicates whether text should be rasterized as a bitmap and saved to PDF when th
 
 ### Remarks
 
-Default is **false** .
+Default is **False**.
 
 ### Definition:
 ```python

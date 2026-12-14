@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, position, align) {#float-tabalignment}
+## \_\_init\_\_(self, position, align) {#float-tabalignment}
 Creates new Tab
 
 

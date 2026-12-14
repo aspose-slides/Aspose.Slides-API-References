@@ -9,7 +9,7 @@ weight: 40
 
 
 ## index_of(self, item) {#ibehavior}
-Determines the index of a specific item in the **System.Collections.Generic.IList`1**.
+Determines the index of a specific item in the **System.Collections.Generic.IList**.
 
 ### Returns
 
@@ -25,7 +25,7 @@ def index_of(self, item):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| item | [`IBehavior`](/slides/python-net/aspose.slides.animation/ibehavior) | The object to locate in the **System.Collections.Generic.IList`1**. |
+| item | [`IBehavior`](/slides/python-net/aspose.slides.animation/ibehavior) | The object to locate in the **System.Collections.Generic.IList**. |
 
 
 

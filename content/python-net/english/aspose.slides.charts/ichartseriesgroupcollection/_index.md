@@ -31,8 +31,8 @@ Gets the series group by index.
             on primary axes or on secondary axes (not both cases in one group).
             So, principle of series grouping is a grouping by type groups mentioned 
             above and by primary/secondary plotting type.
-            
-            2) Group of series contains some series properties which is common for 
+
+2) Group of series contains some series properties which is common for 
             each series in group ("series group properties").
             "Series group properties" in ChartSeriesGroup class is read/write.
             Each of "series group properties" can have a read-only projection in ChartSeries class.

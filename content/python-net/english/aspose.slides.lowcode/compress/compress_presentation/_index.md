@@ -10,11 +10,11 @@ weight: 30
 
 ## compress_presentation(presentation) {#presentation}
 Reduces the size of a presentation by applying all available compression steps:
-            
-* Removes unused master slides **Aspose.Slides.LowCode.Compress.RemoveUnusedMasterSlides(Aspose.Slide**.
-* Removes unused layout slides **Aspose.Slides.LowCode.Compress.RemoveUnusedLayoutSlides(Aspose.Slide**.
-* Keeps only the glyphs actually used in embedded fonts **Aspose.Slides.LowCode.Compress.CompressEmbeddedFonts(Aspose.Slide**.
-* Reduces picture resolution to 150 DPI and deletes cropped areas of pictures **Aspose.Slides.LowCode.Compress.CompressImages(Aspose.Slides.IPresentation,Aspose.Slides.Expor**.
+
+* Removes unused master slides [`Compress.remove_unused_master_slides`](/slides/python-net/aspose.slides.lowcode/compress/remove_unused_master_slides).
+* Removes unused layout slides [`Compress.remove_unused_layout_slides`](/slides/python-net/aspose.slides.lowcode/compress/remove_unused_layout_slides).
+* Keeps only the glyphs actually used in embedded fonts [`Compress.compress_embedded_fonts`](/slides/python-net/aspose.slides.lowcode/compress/compress_embedded_fonts).
+* Reduces picture resolution to 150 DPI and deletes cropped areas of pictures [`Compress.compress_images`](/slides/python-net/aspose.slides.lowcode/compress/compress_images).
 
 
 ```python

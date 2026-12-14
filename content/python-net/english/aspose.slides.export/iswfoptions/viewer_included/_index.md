@@ -10,7 +10,7 @@ weight: 210
 
 ## viewer_included property
 Specifies whether the generated SWF document should include the integrated document viewer or not.
-            Default is `true`.
+            Default is `True`.
 
 ### Definition:
 ```python

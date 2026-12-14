@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self) {#}
+## \_\_init\_\_(self) {#}
 Initializes a new instance of the Portion class.
 
 
@@ -19,7 +19,7 @@ def __init__(self):
 
 
 
-## __init__(self, str) {#str}
+## \_\_init\_\_(self, str) {#str}
 Initializes a new instance of the Portion class.
 
 
@@ -34,7 +34,7 @@ def __init__(self, str):
 | str | **str** | The str. |
 
 
-## __init__(self, portion) {#portion}
+## \_\_init\_\_(self, portion) {#portion}
 Initializes a new instance of the Portion class.
 
 

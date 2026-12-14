@@ -9,11 +9,11 @@ weight: 30
 
 
 ## contains(self, item) {#iportion}
-Determines whether the **System.Collections.Generic.ICollection`1** contains a specific value.
+Determines whether the **System.Collections.Generic.ICollection** contains a specific value.
 
 ### Returns
 
-true if `item` is found in the **System.Collections.Generic.ICollection`1**; otherwise, false.
+true if `item` is found in the **System.Collections.Generic.ICollection**; otherwise, false.
 
 
 
@@ -25,7 +25,7 @@ def contains(self, item):
 
 | Parameter | Type | Description |
 | :- | :- | :- |
-| item | [`IPortion`](/slides/python-net/aspose.slides/iportion) | The object to locate in the **System.Collections.Generic.ICollection`1**. |
+| item | [`IPortion`](/slides/python-net/aspose.slides/iportion) | The object to locate in the **System.Collections.Generic.ICollection**. |
 
 
 

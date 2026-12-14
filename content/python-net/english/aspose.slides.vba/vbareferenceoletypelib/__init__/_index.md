@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, name, libid) {#str-str}
+## \_\_init\_\_(self, name, libid) {#str-str}
 This constructor creates new OLE Automation type library reference.
 
 

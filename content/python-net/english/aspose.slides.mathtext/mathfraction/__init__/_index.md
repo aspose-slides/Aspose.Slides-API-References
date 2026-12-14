@@ -8,7 +8,7 @@ weight: 10
 ---
 
 
-## __init__(self, numerator, denominator) {#imathelement-imathelement}
+## \_\_init\_\_(self, numerator, denominator) {#imathelement-imathelement}
 Initializes a MathFraction of type 'Bar' with the specified numerator and denominator
 
 
@@ -24,7 +24,7 @@ def __init__(self, numerator, denominator):
 | denominator | [`IMathElement`](/slides/python-net/aspose.slides.mathtext/imathelement) | Denominator |
 
 
-## __init__(self, numerator, denominator, fraction_type) {#imathelement-imathelement-mathfractiontypes}
+## \_\_init\_\_(self, numerator, denominator, fraction_type) {#imathelement-imathelement-mathfractiontypes}
 Initializes MathFraction with the specified numerator, denominator and type
 
 

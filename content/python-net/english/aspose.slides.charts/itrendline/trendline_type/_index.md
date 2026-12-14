@@ -10,7 +10,7 @@ weight: 220
 
 ## trendline_type property
 Gets or sets type of trend line. 
-            Read/write [`ITrendline.trendline_type`](/slides/python-net/aspose.slides.charts/itrendline/trendline_type).
+            Read/write [`TrendlineType`](/slides/python-net/aspose.slides.charts/trendlinetype).
 
 ### Definition:
 ```python
@@ -26,6 +26,7 @@ def trendline_type(self, value):
 
 ### See Also
 * class [`ITrendline`](/slides/python-net/aspose.slides.charts/itrendline)
+* enumeration [`TrendlineType`](/slides/python-net/aspose.slides.charts/trendlinetype)
 * module [`aspose.slides.charts`](/slides/python-net/aspose.slides.charts)
 * library [`Aspose.Slides`](/slides/python-net)
 

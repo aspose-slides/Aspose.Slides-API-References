@@ -18,7 +18,7 @@ The BehaviorCollection type exposes the following members:
 | Property | Description |
 | :- | :- |
 | [`count`](/slides/python-net/aspose.slides.animation/behaviorcollection/count/) | Returns the number of behaviors in a collection.<br/>            Read-only **int**. |
-| [`is_read_only`](/slides/python-net/aspose.slides.animation/behaviorcollection/is_read_only/) | Gets a value indicating whether the **System.Collections.Generic.ICollection`1** is read-only.<br/>            Read-only **bool**. |
+| [`is_read_only`](/slides/python-net/aspose.slides.animation/behaviorcollection/is_read_only/) | Gets a value indicating whether the **System.Collections.Generic.ICollection** is read-only.<br/>            Read-only **bool**. |
 
 Retirns a behavior at the specified index.
 
@@ -33,13 +33,13 @@ Retirns a behavior at the specified index.
 | Method | Description |
 | :- | :- |
 | [`add(self, item)`](/slides/python-net/aspose.slides.animation/behaviorcollection/add/#ibehavior) | Add new behavior to a collection. |
-| [`index_of(self, item)`](/slides/python-net/aspose.slides.animation/behaviorcollection/index_of/#ibehavior) | Determines the index of a specific item in the **System.Collections.Generic.IList`1**. |
+| [`index_of(self, item)`](/slides/python-net/aspose.slides.animation/behaviorcollection/index_of/#ibehavior) | Determines the index of a specific item in the **System.Collections.Generic.IList**. |
 | [`insert(self, index, item)`](/slides/python-net/aspose.slides.animation/behaviorcollection/insert/#int-ibehavior) | Inserts new behavior to a collection at the specified index. |
-| [`copy_to(self, array, array_index)`](/slides/python-net/aspose.slides.animation/behaviorcollection/copy_to/#listibehavior-int) | Copies the elements of the **System.Collections.Generic.ICollection`1** to an **System.Array**, starting at a particular **System.Array** index. |
+| [`copy_to(self, array, array_index)`](/slides/python-net/aspose.slides.animation/behaviorcollection/copy_to/#listibehavior-int) | Copies the elements of the **System.Collections.Generic.ICollection** to an **System.Array**, starting at a particular **System.Array** index. |
 | [`remove(self, item)`](/slides/python-net/aspose.slides.animation/behaviorcollection/remove/#ibehavior) | Removes specified behavior from a collection. |
 | [`remove_at(self, index)`](/slides/python-net/aspose.slides.animation/behaviorcollection/remove_at/#int) | Removes behavior from a collection at the specified index. |
 | [`clear(self)`](/slides/python-net/aspose.slides.animation/behaviorcollection/clear/#) | Removes all behaviors from a collection. |
-| [`contains(self, item)`](/slides/python-net/aspose.slides.animation/behaviorcollection/contains/#ibehavior) | Determines whether the **System.Collections.Generic.ICollection`1** contains a specific value. |
+| [`contains(self, item)`](/slides/python-net/aspose.slides.animation/behaviorcollection/contains/#ibehavior) | Determines whether the **System.Collections.Generic.ICollection** contains a specific value. |
 
 
 ### See Also

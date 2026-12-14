@@ -13,7 +13,7 @@ Determines whether the two Hyperlink instances are equal.
 
 ### Returns
 
-**true**  if the specified Hyperlink is equal to the current Hyperlink; otherwise, **false** .
+**True** if the specified Hyperlink is equal to the current Hyperlink; otherwise, **False**.
 
 
 

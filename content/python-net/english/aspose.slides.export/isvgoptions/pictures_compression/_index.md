@@ -10,7 +10,7 @@ weight: 130
 
 ## pictures_compression property
 Represents the pictures compression level
-            Read/write [`ISVGOptions.pictures_compression`](/slides/python-net/aspose.slides.export/isvgoptions/pictures_compression).
+            Read/write [`PicturesCompression`](/slides/python-net/aspose.slides.export/picturescompression).
 
 ### Definition:
 ```python
@@ -26,6 +26,7 @@ def pictures_compression(self, value):
 
 ### See Also
 * class [`ISVGOptions`](/slides/python-net/aspose.slides.export/isvgoptions)
+* enumeration [`PicturesCompression`](/slides/python-net/aspose.slides.export/picturescompression)
 * module [`aspose.slides.export`](/slides/python-net/aspose.slides.export)
 * library [`Aspose.Slides`](/slides/python-net)
 

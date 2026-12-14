@@ -15,7 +15,7 @@ True to convert all OLE data from the presentation to embedded files in the resu
 
 ### Remarks
 
-Default is **false** .
+Default is **False**.
 
 ### Definition:
 ```python
