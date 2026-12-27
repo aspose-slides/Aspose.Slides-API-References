@@ -13,7 +13,7 @@ Represents an Alpha Floor effect. Alpha (opacity) values less than 100% are chan
 
 ```cpp
 class IAlphaFloor : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                    public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IAlphaFloorEffectiveData>>
+                    public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IAlphaFloorEffectiveData>>
 ```
 
 ## Methods

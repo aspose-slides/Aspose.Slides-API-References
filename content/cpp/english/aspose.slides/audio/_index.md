@@ -12,7 +12,7 @@ url: /aspose.slides/audio/
 Represents an embedded audio file.
 
 ```cpp
-class Audio : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::AudioCollection>>,
+class Audio : public Aspose::Slides::DomObject<System::SharedPtr<AudioCollection>>,
               public Aspose::Slides::IAudio
 ```
 

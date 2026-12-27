@@ -3,7 +3,7 @@ title: "System::Text::Json::Serialization"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Text::Json::Serialization namespace"
 type: docs
-weight: 1106
+weight: 1132
 url: /system.text.json.serialization/
 ---
 

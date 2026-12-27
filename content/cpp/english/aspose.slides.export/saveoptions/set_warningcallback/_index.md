@@ -6,13 +6,13 @@ type: docs
 weight: 14
 url: /aspose.slides.export/saveoptions/set_warningcallback/
 ---
-## SaveOptions::set_WarningCallback(System::SharedPtr\<Aspose::Slides::Warnings::IWarningCallback\>) method
+## SaveOptions::set_WarningCallback(System::SharedPtr\<Warnings::IWarningCallback\>) method
 
 
 Returns of sets an object which receives warnings and decides whether loading process will continue or will be aborted. Write [Aspose::Slides::Warnings::IWarningCallback](../../../aspose.slides.warnings/iwarningcallback/).
 
 ```cpp
-void Aspose::Slides::Export::SaveOptions::set_WarningCallback(System::SharedPtr<Aspose::Slides::Warnings::IWarningCallback> value) override
+void Aspose::Slides::Export::SaveOptions::set_WarningCallback(System::SharedPtr<Warnings::IWarningCallback> value) override
 ```
 
 ## See Also

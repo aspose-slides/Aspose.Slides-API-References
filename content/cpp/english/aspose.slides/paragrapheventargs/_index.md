@@ -1,7 +1,7 @@
 ---
 title: ParagraphEventArgs
 second_title: Aspose.Slides for C++ API Reference
-description: Event arguments class for paragraph-related events.
+description: ParagraphEventArgs class
 type: docs
 weight: 4642
 url: /aspose.slides/paragrapheventargs/
@@ -9,7 +9,7 @@ url: /aspose.slides/paragrapheventargs/
 ## ParagraphEventArgs class
 
 
-Event arguments class for paragraph-related events.
+
 
 ```cpp
 class ParagraphEventArgs : public System::EventArgs

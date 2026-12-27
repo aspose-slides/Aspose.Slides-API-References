@@ -37,9 +37,6 @@ System::SharedPtr<IImage> paragraphImage = paragraph->GetImage();
 paragraphImage->Save(u"paragraph.png");
 ```
 
-
-
-
 ## IParagraph::GetImage(float, float) method
 
 

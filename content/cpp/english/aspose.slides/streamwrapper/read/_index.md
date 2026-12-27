@@ -15,6 +15,15 @@ Reads a sequence of bytes from the current stream and advances the position with
 void Aspose::Slides::StreamWrapper::Read(System::ArrayPtr<uint8_t> buffer, int32_t offset, int32_t count) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| buffer | [System::ArrayPtr](../../../system/arrayptr/)\<**uint8_t**\> | The buffer. |
+| offset | **int32_t** | The offset. |
+| count | **int32_t** | The number of elements. |
+
 ## See Also
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

@@ -19,15 +19,15 @@ enum class MotionPathPointsType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| None | 0 |  |
-| Auto | 1 |  |
-| Corner | 2 |  |
-| Straight | 3 |  |
-| Smooth | 4 |  |
-| CurveAuto | 5 |  |
-| CurveCorner | 6 |  |
-| CurveStraight | 7 |  |
-| CurveSmooth | 8 |  |
+| None | 0 | None motion path point type. |
+| Auto | 1 | Auto motion path point type. |
+| Corner | 2 | Corner motion path point type. |
+| Straight | 3 | Straight motion path point type. |
+| Smooth | 4 | Smooth motion path point type. |
+| CurveAuto | 5 | Curve Auto motion path point type. |
+| CurveCorner | 6 | Curve Corner motion path point type. |
+| CurveStraight | 7 | Curve Straight motion path point type. |
+| CurveSmooth | 8 | Curve Smooth motion path point type. |
 
 ## See Also
 

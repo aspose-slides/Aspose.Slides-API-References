@@ -3,7 +3,7 @@ title: "System::Text::Json::JsonCollectionExtensions"
 second_title: Aspose.Slides for C++ API Reference
 description: Collection extension helpers used by the JSON serializer implementation.
 type: docs
-weight: 1080
+weight: 1093
 url: /system.text.json.jsoncollectionextensions/
 ---
 

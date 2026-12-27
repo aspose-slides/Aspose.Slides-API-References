@@ -1,7 +1,7 @@
 ---
 title: set_ColorSpace()
 second_title: Aspose.Slides for C++ API Reference
-description: Represent color space of behavior. Write ColorSpace.
+description: "Represent color space of behavior. Write IColorEffect::ColorSpace."
 type: docs
 weight: 92
 url: /aspose.slides.animation/icoloreffect/set_colorspace/
@@ -9,7 +9,7 @@ url: /aspose.slides.animation/icoloreffect/set_colorspace/
 ## IColorEffect::set_ColorSpace(Aspose::Slides::Animation::ColorSpace) method
 
 
-Represent color space of behavior. Write [ColorSpace](../../colorspace/).
+Represent color space of behavior. Write [IColorEffect::ColorSpace](../).
 
 ```cpp
 virtual void Aspose::Slides::Animation::IColorEffect::set_ColorSpace(Aspose::Slides::Animation::ColorSpace value)=0

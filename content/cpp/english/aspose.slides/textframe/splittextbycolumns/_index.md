@@ -1,7 +1,7 @@
 ---
 title: SplitTextByColumns()
 second_title: Aspose.Slides for C++ API Reference
-description: Splits the text content of the ITextFrame into an array of strings,  where each element corresponds to a separate text column within the frame.
+description: Splits the text content of the ITextFrame into an array of strings, where each element corresponds to a separate text column within the frame.
 type: docs
 weight: 144
 url: /aspose.slides/textframe/splittextbycolumns/
@@ -9,9 +9,7 @@ url: /aspose.slides/textframe/splittextbycolumns/
 ## TextFrame::SplitTextByColumns() method
 
 
-Splits the text content of the [ITextFrame](../../itextframe/) into an array of strings, 
-
- where each element corresponds to a separate text column within the frame.
+Splits the text content of the [ITextFrame](../../itextframe/) into an array of strings, where each element corresponds to a separate text column within the frame.
 
 ```cpp
 System::ArrayPtr<System::String> Aspose::Slides::TextFrame::SplitTextByColumns() override
@@ -20,18 +18,12 @@ System::ArrayPtr<System::String> Aspose::Slides::TextFrame::SplitTextByColumns()
 
 ### Return Value
 
-An array of strings, where each string represents the text content of a specific column 
-
- in the [ITextFrame](../../itextframe/).
+An array of strings, where each string represents the text content of a specific column in the [ITextFrame](../../itextframe/).
 ## Remarks
 
 
 
-If the text frame does not contain multiple columns, the returned array will have a single element 
-
- containing the full text. 
-
- Empty columns will be represented as empty strings in the array. 
+If the text frame does not contain multiple columns, the returned array will have a single element containing the full text. Empty columns will be represented as empty strings in the array. 
 
 The following example demonstrates how to use [TextFrame::SplitTextByColumns](./): 
 ```cpp

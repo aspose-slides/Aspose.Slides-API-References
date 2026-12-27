@@ -25,9 +25,6 @@ System::SharedPtr<IExcelDataCell> cell = wb->GetCell(1, 1, 1);
 System::Console::WriteLine(cell->get_Row());
 ```
 
-
-
-
 ## See Also
 
 * Class [IExcelDataCell](../)

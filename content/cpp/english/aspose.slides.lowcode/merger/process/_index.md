@@ -27,7 +27,7 @@ static void Aspose::Slides::LowCode::Merger::Process(System::ArrayPtr<System::St
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when input file names are invalid or formats do not match. |
+| ArgumentException | Thrown when input file names are invalid or formats do not match. |
 
 ## Remarks
 
@@ -38,13 +38,13 @@ static void Aspose::Slides::LowCode::Merger::Process(System::ArrayPtr<System::St
 Merger::Process(System::MakeArray<System::String>({u"pres1.ppt", u"pres2.ppt"}), u"merged.ppt");
 ```
 
-## Merger::Process(System::ArrayPtr\<System::String\>, System::String, System::SharedPtr\<Aspose::Slides::Export::ISaveOptions\>) method
+## Merger::Process(System::ArrayPtr\<System::String\>, System::String, System::SharedPtr\<Export::ISaveOptions\>) method
 
 
 Merges multiple PowerPoint presentations of the same format into a single presentation file.
 
 ```cpp
-static void Aspose::Slides::LowCode::Merger::Process(System::ArrayPtr<System::String> inputFileNames, System::String outputFileName, System::SharedPtr<Aspose::Slides::Export::ISaveOptions> options)
+static void Aspose::Slides::LowCode::Merger::Process(System::ArrayPtr<System::String> inputFileNames, System::String outputFileName, System::SharedPtr<Export::ISaveOptions> options)
 ```
 
 
@@ -54,13 +54,13 @@ static void Aspose::Slides::LowCode::Merger::Process(System::ArrayPtr<System::St
 | --- | --- | --- |
 | inputFileNames | [System::ArrayPtr](../../../system/arrayptr/)\<[System::String](../../../system/string/)\> | An array of the input presentation file names. |
 | outputFileName | [System::String](../../../system/string/) | The output file name of the resulting merged presentation file. |
-| options | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::Export::ISaveOptions](../../../aspose.slides.export/isaveoptions/)\> | The additional options that define how the merged presentation is saved. |
+| options | [System::SharedPtr](../../../system/sharedptr/)\<[Export::ISaveOptions](../../../aspose.slides.export/isaveoptions/)\> | The additional options that define how the merged presentation is saved. |
 
 ### Exceptions
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when input file names are invalid or formats do not match. |
+| ArgumentException | Thrown when input file names are invalid or formats do not match. |
 
 ## Remarks
 
@@ -94,7 +94,7 @@ static void Aspose::Slides::LowCode::Merger::Process(System::ArrayPtr<System::St
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when input file names are invalid or formats do not match. |
+| ArgumentException | Thrown when input file names are invalid or formats do not match. |
 
 ## Remarks
 
@@ -106,13 +106,13 @@ auto stream = System::MakeObject<System::IO::MemoryStream>();
 Merger::Process(System::MakeArray<System::String>({u"pres1.ppt", u"pres2.ppt"}), stream);
 ```
 
-## Merger::Process(System::ArrayPtr\<System::String\>, System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Aspose::Slides::Export::ISaveOptions\>) method
+## Merger::Process(System::ArrayPtr\<System::String\>, System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Export::ISaveOptions\>) method
 
 
 Merges multiple PowerPoint presentations of the same format into a single presentation file.
 
 ```cpp
-static void Aspose::Slides::LowCode::Merger::Process(System::ArrayPtr<System::String> inputFileNames, System::SharedPtr<System::IO::Stream> outputStream, System::SharedPtr<Aspose::Slides::Export::ISaveOptions> options)
+static void Aspose::Slides::LowCode::Merger::Process(System::ArrayPtr<System::String> inputFileNames, System::SharedPtr<System::IO::Stream> outputStream, System::SharedPtr<Export::ISaveOptions> options)
 ```
 
 
@@ -122,13 +122,13 @@ static void Aspose::Slides::LowCode::Merger::Process(System::ArrayPtr<System::St
 | --- | --- | --- |
 | inputFileNames | [System::ArrayPtr](../../../system/arrayptr/)\<[System::String](../../../system/string/)\> | An array of the input presentation file names. |
 | outputStream | [System::SharedPtr](../../../system/sharedptr/)\<[System::IO::Stream](../../../system.io/stream/)\> | The output stream. |
-| options | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::Export::ISaveOptions](../../../aspose.slides.export/isaveoptions/)\> | The additional options that define how the merged presentation is saved. |
+| options | [System::SharedPtr](../../../system/sharedptr/)\<[Export::ISaveOptions](../../../aspose.slides.export/isaveoptions/)\> | The additional options that define how the merged presentation is saved. |
 
 ### Exceptions
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when input file names are invalid or formats do not match. |
+| ArgumentException | Thrown when input file names are invalid or formats do not match. |
 
 ## Remarks
 

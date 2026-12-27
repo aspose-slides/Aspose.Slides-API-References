@@ -20,8 +20,6 @@ System::SharedPtr<System::Collections::Generic::IEnumerator<System::SharedPtr<IS
 
 A [IEnumerator](../../../system.collections.generic/ienumerator/) that can be used to iterate through the collection.
 
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

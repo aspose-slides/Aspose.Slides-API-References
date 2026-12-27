@@ -1,7 +1,7 @@
 ---
 title: get_Version()
 second_title: Aspose.Slides for C++ API Reference
-description: Version. Read-only uint32_t.
+description: "IPVIObject::get_Version() method"
 type: docs
 weight: 14
 url: /aspose.slides/ipviobject/get_version/
@@ -9,7 +9,7 @@ url: /aspose.slides/ipviobject/get_version/
 ## IPVIObject::get_Version() method
 
 
-Version. Read-only **uint32_t**.
+
 
 ```cpp
 virtual ASPOSE_SLIDES_LOCAL_API uint32_t Aspose::Slides::IPVIObject::get_Version()=0

@@ -19,15 +19,15 @@ enum class LightingDirection
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| TopLeft | 0 |  |
-| Top | 1 |  |
-| TopRight | 2 |  |
-| Right | 3 |  |
-| BottomRight | 4 |  |
-| Bottom | 5 |  |
-| BottomLeft | 6 |  |
-| Left | 7 |  |
+| NotDefined | -1 | Not Defined lighting direction. |
+| TopLeft | 0 | Top Left lighting direction. |
+| Top | 1 | Top lighting direction. |
+| TopRight | 2 | Top Right lighting direction. |
+| Right | 3 | Right lighting direction. |
+| BottomRight | 4 | Bottom Right lighting direction. |
+| Bottom | 5 | Bottom lighting direction. |
+| BottomLeft | 6 | Bottom Left lighting direction. |
+| Left | 7 | Left lighting direction. |
 
 ## See Also
 

@@ -15,6 +15,11 @@ Returns string value data. Return null if DataSourceType is false and no string 
 System::String Aspose::Slides::Charts::StringChartValue::ToString() const override
 ```
 
+
+### Return Value
+
+The string value.
+
 ## See Also
 
 * Class [String](../../../system/string/)

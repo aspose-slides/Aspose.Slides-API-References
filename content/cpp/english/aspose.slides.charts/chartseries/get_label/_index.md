@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chartseries/get_label/
 Returns data label for the data point of this series at the specified index.
 
 ```cpp
-System::SharedPtr<IDataLabel> Aspose::Slides::Charts::ChartSeries::get_Label(int32_t index) override
+System::SharedPtr<IDataLabel> Aspose::Slides::Charts::ChartSeries::get_Label(int32_t index)
 ```
 
 ## See Also

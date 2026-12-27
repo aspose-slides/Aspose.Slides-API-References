@@ -12,7 +12,7 @@ url: /aspose.slides.theme/iformatscheme/get_fillstyle/
 Returns the theme-defined fill style at the specified index. Read-only [Aspose::Slides::IFillFormat](../../../aspose.slides/ifillformat/).
 
 ```cpp
-virtual System::SharedPtr<IFillFormat> Aspose::Slides::Theme::IFormatScheme::get_FillStyle(int32_t index)=0
+System::SharedPtr<IFillFormat> Aspose::Slides::Theme::IFormatScheme::get_FillStyle(int32_t index)
 ```
 
 ## See Also

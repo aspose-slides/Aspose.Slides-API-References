@@ -1,7 +1,7 @@
 ---
 title: get_FillOverlayEffect()
 second_title: Aspose.Slides for C++ API Reference
-description: "Fill overlay effect. Read Effects::IFillOverlay."
+description: "Fill overlay effect. Read Aspose::Slides::Effects::IFillOverlay."
 type: docs
 weight: 40
 url: /aspose.slides/ieffectformat/get_filloverlayeffect/
@@ -9,7 +9,7 @@ url: /aspose.slides/ieffectformat/get_filloverlayeffect/
 ## IEffectFormat::get_FillOverlayEffect() method
 
 
-Fill overlay effect. Read [Effects::IFillOverlay](../../../aspose.slides.effects/ifilloverlay/).
+Fill overlay effect. Read [Aspose::Slides::Effects::IFillOverlay](../../../aspose.slides.effects/ifilloverlay/).
 
 ```cpp
 virtual System::SharedPtr<Effects::IFillOverlay> Aspose::Slides::IEffectFormat::get_FillOverlayEffect()=0

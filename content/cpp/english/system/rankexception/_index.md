@@ -3,7 +3,7 @@ title: RankException
 second_title: Aspose.Slides for C++ API Reference
 description: RankException typedef
 type: docs
-weight: 4148
+weight: 4161
 url: /system/rankexception/
 ---
 ## RankException typedef

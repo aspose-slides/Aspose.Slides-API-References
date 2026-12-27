@@ -18,7 +18,7 @@ virtual double Aspose::Slides::Charts::ICachedChartValue::ToDouble()=0
 
 ### Return Value
 
-The numeric representation, or [std::numeric_limits\<double\>::quiet_NaN()](../) if [ICachedChartValue::get_Data](../get_data/) is null or cannot be converted to a double.
+The numeric representation, or [double::NaN](../) if [ICachedChartValue::get_Data](../get_data/) is null or cannot be converted to a double.
 
 ## See Also
 

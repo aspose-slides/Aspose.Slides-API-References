@@ -12,7 +12,7 @@ url: /aspose.slides/itabeffectivedata/
 Immutable object which contains effective text's tabulation stop properties.
 
 ```cpp
-class ITabEffectiveData : public System::IComparable<System::SharedPtr<Aspose::Slides::ITab>>
+class ITabEffectiveData : public System::IComparable<System::SharedPtr<ITab>>
 ```
 
 ## Methods

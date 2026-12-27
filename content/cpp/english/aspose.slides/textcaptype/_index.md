@@ -19,10 +19,10 @@ enum class TextCapType : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| None | 0 |  |
-| Small | 1 |  |
-| All | 2 |  |
+| NotDefined | -1 | Not Defined text cap type. |
+| None | 0 | None text cap type. |
+| Small | 1 | Small text cap type. |
+| All | 2 | All text cap type. |
 
 ## See Also
 

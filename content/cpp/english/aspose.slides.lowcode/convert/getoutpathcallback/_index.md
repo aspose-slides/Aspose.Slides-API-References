@@ -12,7 +12,7 @@ url: /aspose.slides.lowcode/convert/getoutpathcallback/
 Callback that will be invoked for each [Slide](../../../aspose.slides/slide/), the output path expected to be returned.
 
 ```cpp
-using Aspose::Slides::LowCode::Convert::GetOutPathCallback =  System::MulticastDelegate<System::String(System::SharedPtr<Slide>, int32_t)>
+using Aspose::Slides::LowCode::Convert::GetOutPathCallback =  System::MulticastDelegate<System::String(System::SharedPtr<Aspose::Slides::Slide>, int32_t)>
 ```
 
 

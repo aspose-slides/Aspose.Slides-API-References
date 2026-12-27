@@ -26,7 +26,7 @@ void Aspose::Slides::SmartArt::SmartArtNodeCollection::RemoveNode(int32_t index)
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | index is less than 0. -or- index is equal to or greater than siblings count |
+| ArgumentOutOfRangeException | index is less than 0. -or- index is equal to or greater than siblings count |
 
 
 ## SmartArtNodeCollection::RemoveNode(System::SharedPtr\<ISmartArtNode\>) method

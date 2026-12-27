@@ -20,7 +20,7 @@ void Aspose::Slides::NormalViewRestoredProperties::set_DimensionSize(float value
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Throws when value less than 0 ar greater than 100. |
+| ArgumentOutOfRangeException | Throws when value less than 0 ar greater than 100. |
 
 
 ## See Also

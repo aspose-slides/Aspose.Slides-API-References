@@ -36,7 +36,7 @@ The chart that was added to the shape collection.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when any required parameter is null, empty, or if the chart cannot be found in the workbook. |
+| ArgumentException | Thrown when any required parameter is null, empty, or if the chart cannot be found in the workbook. |
 
 ## Remarks
 
@@ -80,7 +80,7 @@ The chart that was added to the shape collection.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when any required parameter is null, empty, or if the chart cannot be found in the workbook. |
+| ArgumentException | Thrown when any required parameter is null, empty, or if the chart cannot be found in the workbook. |
 
 ## Remarks
 
@@ -131,8 +131,8 @@ The chart that was added to the shape collection.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when any required parameter is null, empty, or if the chart cannot be found in the workbook. |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when the input data is in an unsupported format. |
+| ArgumentException | Thrown when any required parameter is null, empty, or if the chart cannot be found in the workbook. |
+| InvalidOperationException | Thrown when the input data is in an unsupported format. |
 
 ## Remarks
 
@@ -176,9 +176,9 @@ The chart that was added to the shape collection.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when any required parameter is null, empty, or if the chart cannot be found in the workbook. |
-| [System::IO::IOException](../../../system.io/ioexception/) | Thrown when an I/O error occurs while accessing the file. |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when the input data is in an unsupported format. |
+| ArgumentException | Thrown when any required parameter is null, empty, or if the chart cannot be found in the workbook. |
+| IOException | Thrown when an I/O error occurs while accessing the file. |
+| InvalidOperationException | Thrown when the input data is in an unsupported format. |
 
 ## Remarks
 

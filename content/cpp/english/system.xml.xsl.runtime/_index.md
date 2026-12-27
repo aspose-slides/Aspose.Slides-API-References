@@ -3,7 +3,7 @@ title: "System::Xml::Xsl::Runtime"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Xml::Xsl::Runtime namespace"
 type: docs
-weight: 1379
+weight: 1405
 url: /system.xml.xsl.runtime/
 ---
 

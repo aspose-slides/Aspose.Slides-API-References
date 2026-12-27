@@ -15,6 +15,17 @@ Create an image from the file .
 static System::SharedPtr<IImage> Aspose::Slides::Images::FromFile(System::String filename)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filename | [System::String](../../../system/string/) | The file name. |
+
+### Return Value
+
+The image.
+
 ## Images::FromFile(System::String, bool) method
 
 
@@ -23,6 +34,18 @@ Create an image from the file
 ```cpp
 static System::SharedPtr<IImage> Aspose::Slides::Images::FromFile(System::String filename, bool useEmbeddedColorManagement)
 ```
+
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filename | [System::String](../../../system/string/) | The file name. |
+| useEmbeddedColorManagement | **bool** | A value indicating whether the use embedded color management flag is set. |
+
+### Return Value
+
+The image.
 
 ## See Also
 

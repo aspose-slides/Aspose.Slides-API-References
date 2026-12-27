@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chart/get_thememanager/
 Returns theme manager. Read-only [Aspose::Slides::Theme::IOverrideThemeManager](../../../aspose.slides.theme/ioverridethememanager/).
 
 ```cpp
-System::SharedPtr<Aspose::Slides::Theme::IOverrideThemeManager> Aspose::Slides::Charts::Chart::get_ThemeManager() override
+System::SharedPtr<Theme::IOverrideThemeManager> Aspose::Slides::Charts::Chart::get_ThemeManager() override
 ```
 
 ## See Also

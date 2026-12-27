@@ -18,7 +18,7 @@ virtual bool Aspose::Slides::Charts::IDataLabelCollection::get_IsVisible()=0
 ## Remarks
 
 
-If data label is visible by default you can make it hidden by default with [Hide()](../hide/) method. But if data label is not visible by default (IsVisible is false) you can make data label "visible 
+If data label is visible by default you can make it hidden by default with [Hide()](../hide/) method. But if data label is not visible by default (IsVisible is false) you can make data label "visible
 by default" with setting Show\*-flags (ShowValue, ...) of the DefaultDataLabelFormat property to true state. 
 ## See Also
 

@@ -26,7 +26,7 @@ void Aspose::Slides::Charts::PieSplitCustomPointCollection::Add(const int32_t &d
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Point with the given index was not found". |
+| ArgumentException | Point with the given index was not found". |
 
 
 ## PieSplitCustomPointCollection::Add(const System::SharedPtr\<IChartDataPoint\>&) method

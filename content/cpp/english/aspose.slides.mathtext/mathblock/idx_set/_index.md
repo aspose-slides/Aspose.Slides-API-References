@@ -21,10 +21,11 @@ void Aspose::Slides::MathText::MathBlock::idx_set(int32_t index, System::SharedP
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | The zero-based index of the item |
-| value | [System::SharedPtr](../../../system/sharedptr/)\<[IMathElement](../../imathelement/)\> | The mathematical element. |
 ## Remarks
 
 
+
+The mathematical element.
 
 Example: 
 ```cpp

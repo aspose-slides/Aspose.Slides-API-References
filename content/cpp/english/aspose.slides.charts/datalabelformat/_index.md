@@ -30,8 +30,8 @@ class DataLabelFormat : public Aspose::Slides::PVIObject,
 | [System::SharedPtr](../../system/sharedptr/)\<[IFormat](../iformat/)\> [get_Format](./get_format/)() override | Represents the format of the data label. Read-only [IFormat](../iformat/). |
 | **bool** [get_IsNumberFormatLinkedToSource](./get_isnumberformatlinkedtosource/)() override | Read **bool**. |
 | [System::String](../../system/string/) [get_NumberFormat](./get_numberformat/)() override | Represents the format string for the DataLabels object. Read [System::String](../../system/string/). |
-| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IDOMObject](../../aspose.slides/idomobject/)\> [get_Parent_Immediate](../../aspose.slides/idomobject/get_parent_immediate/)() | Returns Parent_Immediate object. Read-only [IDOMObject](../../aspose.slides/idomobject/). |
-| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../../aspose.slides/ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../../aspose.slides/ipviobject/get_parent_ipresentationcomponent/)() | Returns parent [IPresentationComponent](../../aspose.slides/ipresentationcomponent/). Read-only [IPresentationComponent](../../aspose.slides/ipresentationcomponent/). |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IDOMObject](../../aspose.slides/idomobject/)\> [get_Parent_Immediate](../../aspose.slides/idomobject/get_parent_immediate/)() |  |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../../aspose.slides/ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../../aspose.slides/ipviobject/get_parent_ipresentationcomponent/)() |  |
 | [LegendDataLabelPosition](../legenddatalabelposition/) [get_Position](./get_position/)() override | Represents the position of the data label. Read [LegendDataLabelPosition](../legenddatalabelposition/). |
 | [System::String](../../system/string/) [get_Separator](./get_separator/)() override | Sets or returns a Variant representing the separator used for the data labels on a chart. Read [System::String](../../system/string/). |
 | **bool** [get_ShowBubbleSize](./get_showbubblesize/)() override | Represents a specified chart's data label bubble size value display behavior. True displays the bubble size value. False to hide. Read **bool**. |
@@ -81,7 +81,6 @@ class DataLabelFormat : public Aspose::Slides::PVIObject,
 | void [Unlock](../../system/object/unlock/)() | Implements C# lock() statement unlocking. Call directly or use [LockContext](../../system/lockcontext/) sentry object. |
 | Detail::SmartPtrCounter \* [WeakRefAdded](../../system/object/weakrefadded/)() | Increments weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 | void [WeakRefRemoved](../../system/object/weakrefremoved/)() | Decrements weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
-| ASPOSE_SLIDES_LOCAL_API void [WrapperLazyInitialization](../../aspose.slides/pviobject/wrapperlazyinitialization/)() const |  |
 | virtual  [~Object](../../system/object/~object/)() | Destroys object. Frees all internal data structures. |
 ## See Also
 

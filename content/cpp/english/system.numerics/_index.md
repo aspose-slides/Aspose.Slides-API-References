@@ -3,7 +3,7 @@ title: "System::Numerics"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Numerics namespace"
 type: docs
-weight: 781
+weight: 794
 url: /system.numerics/
 ---
 

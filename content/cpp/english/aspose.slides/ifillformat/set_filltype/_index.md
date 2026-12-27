@@ -1,7 +1,7 @@
 ---
 title: set_FillType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the type of filling. Write Slides::FillType."
+description: "Sets the type of filling. Write Aspose::Slides::FillType."
 type: docs
 weight: 14
 url: /aspose.slides/ifillformat/set_filltype/
@@ -9,7 +9,7 @@ url: /aspose.slides/ifillformat/set_filltype/
 ## IFillFormat::set_FillType(Aspose::Slides::FillType) method
 
 
-Sets the type of filling. Write [Slides::FillType](../../filltype/).
+Sets the type of filling. Write [Aspose::Slides::FillType](../../filltype/).
 
 ```cpp
 virtual void Aspose::Slides::IFillFormat::set_FillType(Aspose::Slides::FillType value)=0

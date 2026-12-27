@@ -3,7 +3,7 @@ title: Predicate
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a pointer to a predicate - an invokable entity that accepts a single argument and returns a bool value.
 type: docs
-weight: 4330
+weight: 4343
 url: /system/predicate/
 ---
 ## Predicate typedef

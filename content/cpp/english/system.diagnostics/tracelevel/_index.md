@@ -3,7 +3,7 @@ title: TraceLevel
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies what messages to output for the System.Diagnostics.Debug, System.Diagnostics.Trace and System.Diagnostics.TraceSwitch classes.
 type: docs
-weight: 170
+weight: 183
 url: /system.diagnostics/tracelevel/
 ---
 ## TraceLevel enum

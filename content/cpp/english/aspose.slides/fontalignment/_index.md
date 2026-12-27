@@ -19,12 +19,12 @@ enum class FontAlignment
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Default | -1 |  |
-| Automatic | 0 |  |
-| Top | 1 |  |
-| Center | 2 |  |
-| Bottom | 3 |  |
-| Baseline | 4 |  |
+| Default | -1 | Default font alignment. |
+| Automatic | 0 | Automatic font alignment. |
+| Top | 1 | Top font alignment. |
+| Center | 2 | Center font alignment. |
+| Bottom | 3 | Bottom font alignment. |
+| Baseline | 4 | Baseline font alignment. |
 
 ## See Also
 

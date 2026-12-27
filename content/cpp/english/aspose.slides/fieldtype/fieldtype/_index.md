@@ -15,6 +15,13 @@ Initializes a new instance of [FieldType](../) class.
 Aspose::Slides::FieldType::FieldType(System::String str)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| str | [System::String](../../../system/string/) | The str. |
+
 ## See Also
 
 * Class [String](../../../system/string/)

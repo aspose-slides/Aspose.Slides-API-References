@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chartdatapoint/get_datapointlevel/
 Returns a data point level at the specified index. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based.
 
 ```cpp
-System::SharedPtr<IChartDataPointLevel> Aspose::Slides::Charts::ChartDataPoint::get_DataPointLevel(int32_t level) override
+System::SharedPtr<IChartDataPointLevel> Aspose::Slides::Charts::ChartDataPoint::get_DataPointLevel(int32_t level)
 ```
 
 ## See Also

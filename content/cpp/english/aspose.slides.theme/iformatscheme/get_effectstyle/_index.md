@@ -12,7 +12,7 @@ url: /aspose.slides.theme/iformatscheme/get_effectstyle/
 Returns the theme-defined effect style at the specified index. Read-only [Aspose::Slides::Theme::IEffectStyle](../../ieffectstyle/).
 
 ```cpp
-virtual System::SharedPtr<IEffectStyle> Aspose::Slides::Theme::IFormatScheme::get_EffectStyle(int32_t index)=0
+System::SharedPtr<IEffectStyle> Aspose::Slides::Theme::IFormatScheme::get_EffectStyle(int32_t index)
 ```
 
 ## See Also

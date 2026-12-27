@@ -3,7 +3,7 @@ title: FormatException
 second_title: Aspose.Slides for C++ API Reference
 description: FormatException typedef
 type: docs
-weight: 4057
+weight: 4070
 url: /system/formatexception/
 ---
 ## FormatException typedef

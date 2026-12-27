@@ -3,7 +3,7 @@ title: Debug
 second_title: Aspose.Slides for C++ API Reference
 description: Collection of debug methods allowing it sending debug information to registered listeners. All output functions work in Debug only. This is a static type with no instance services. You should never create instances of it by any means.
 type: docs
-weight: 105
+weight: 118
 url: /system.diagnostics/debug/
 ---
 ## Debug struct

@@ -33,7 +33,7 @@ The newly created [ISummaryZoomFrame](../../isummaryzoomframe/).
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if there are no sections in the presentation, or if the target slide does not belong to any section. |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if there are no sections in the presentation, or if the target slide does not belong to any section. |
 
 ## Remarks
 

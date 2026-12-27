@@ -38,9 +38,6 @@ auto callback = std::function<void(SharedPtr<Slide> slide, int32_t index)>([](Sh
 ForEach::Slide(pres, callback);
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

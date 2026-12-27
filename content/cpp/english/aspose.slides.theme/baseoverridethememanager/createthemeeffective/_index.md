@@ -15,6 +15,11 @@ Returns the theme object.
 System::SharedPtr<IThemeEffectiveData> Aspose::Slides::Theme::BaseOverrideThemeManager::CreateThemeEffective() override
 ```
 
+
+### Return Value
+
+The created theme effective.
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

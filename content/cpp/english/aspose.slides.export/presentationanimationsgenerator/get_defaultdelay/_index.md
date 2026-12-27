@@ -29,9 +29,6 @@ animationsGenerator->set_DefaultDelay(1000); // 1s
 animationsGenerator->Run(presentation->get_Slides());
 ```
 
-
-
-
 ## See Also
 
 * Class [PresentationAnimationsGenerator](../)

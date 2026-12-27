@@ -3,7 +3,7 @@ title: "System::Net::Sockets"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Net::Sockets namespace"
 type: docs
-weight: 768
+weight: 781
 url: /system.net.sockets/
 ---
 

@@ -3,7 +3,7 @@ title: Details_SynchronizationLockException
 second_title: Aspose.Slides for C++ API Reference
 description: Details_SynchronizationLockException class
 type: docs
-weight: 66
+weight: 92
 url: /system.threading/details_synchronizationlockexception/
 ---
 ## Details_SynchronizationLockException class

@@ -20,7 +20,7 @@ void Aspose::Slides::SlideShow::SlideShowTransition::set_SoundName(System::Strin
 
 | Exception | Description |
 | --- | --- |
-| PptxException | When [ISlideShowTransition::set_Sound](../../../aspose.slides/islideshowtransition/set_sound/) is not assigned. |
+| [Aspose::Slides::PptxException](../../../aspose.slides/pptxexception/) | When [ISlideShowTransition::set_Sound](../../../aspose.slides/islideshowtransition/set_sound/) is not assigned. |
 
 ## Remarks
 

@@ -3,7 +3,7 @@ title: PlatformNotSupportedException
 second_title: Aspose.Slides for C++ API Reference
 description: PlatformNotSupportedException typedef
 type: docs
-weight: 4005
+weight: 4018
 url: /system/platformnotsupportedexception/
 ---
 ## PlatformNotSupportedException typedef

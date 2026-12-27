@@ -3,7 +3,7 @@ title: ObjectDisposedException
 second_title: Aspose.Slides for C++ API Reference
 description: ObjectDisposedException typedef
 type: docs
-weight: 3966
+weight: 3979
 url: /system/objectdisposedexception/
 ---
 ## ObjectDisposedException typedef

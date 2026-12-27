@@ -16,6 +16,10 @@ System::ArrayPtr<System::SharedPtr<IMathElement>> Aspose::Slides::MathText::Math
 ```
 
 
+### Return Value
+
+An array of math element items.
+
 ## See Also
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

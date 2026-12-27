@@ -36,9 +36,6 @@ pres->get_Slides()->AddFromPdf(u"document.pdf");
 pres->Save(u"fromPdfDocument.pptx", SaveFormat::Pptx);
 ```
 
-
-
-
 ## ISlideCollection::AddFromPdf(System::String, System::SharedPtr\<Import::PdfImportOptions\>) method
 
 
@@ -73,9 +70,6 @@ options->set_DetectTables(true);
 pres->get_Slides()->AddFromPdf(u"document.pdf", options);
 pres->Save(u"fromPdfDocument.pptx", SaveFormat::Pptx);
 ```
-
-
-
 
 ## ISlideCollection::AddFromPdf(System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Import::PdfImportOptions\>) method
 
@@ -116,9 +110,6 @@ pres->get_Slides()->AddFromPdf(stream, options);
 pres->Save(u"fromPdfDocument.pptx", SaveFormat::Pptx);
 ```
 
-
-
-
 ## ISlideCollection::AddFromPdf(System::SharedPtr\<System::IO::Stream\>) method
 
 
@@ -149,9 +140,6 @@ auto stream = MakeObject<IO::FileStream>(u"document.pdf", IO::FileMode::Open, IO
 pres->get_Slides()->AddFromPdf(stream);
 pres->Save(u"fromPdfDocument.pptx", SaveFormat::Pptx);
 ```
-
-
-
 
 ## See Also
 

@@ -12,7 +12,7 @@ url: /aspose.slides.theme/formatscheme/get_linestyle/
 Returns the theme-defined line style at the specified index. Read-only [Aspose::Slides::ILineFormat](../../../aspose.slides/ilineformat/).
 
 ```cpp
-System::SharedPtr<ILineFormat> Aspose::Slides::Theme::FormatScheme::get_LineStyle(int32_t index) override
+System::SharedPtr<ILineFormat> Aspose::Slides::Theme::FormatScheme::get_LineStyle(int32_t index)
 ```
 
 ## See Also

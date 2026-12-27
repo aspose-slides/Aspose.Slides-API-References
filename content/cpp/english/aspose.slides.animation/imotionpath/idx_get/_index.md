@@ -20,12 +20,12 @@ virtual System::SharedPtr<IMotionCmdPath> Aspose::Slides::Animation::IMotionPath
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | **int32_t** |  |
+| index | **int32_t** | The zero-based index. |
+## Remarks
 
-### Return Value
+
 
 Command at specified index [IMotionCmdPath](../../imotioncmdpath/)
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

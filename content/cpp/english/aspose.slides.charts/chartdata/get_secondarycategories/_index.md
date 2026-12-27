@@ -20,7 +20,7 @@ System::SharedPtr<IChartCategoryCollection> Aspose::Slides::Charts::ChartData::g
 
 If [ChartData::set_UseSecondaryCategories](../set_usesecondarycategories/) is set to false then [ChartData::get_SecondaryCategories](./) returns null and data in [ChartData::get_Categories](../get_categories/) is used both for primary and secondary series. If [ChartData::set_UseSecondaryCategories](../set_usesecondarycategories/) is set to true then data in [ChartData::get_SecondaryCategories](./) is used for secondary series and data in [ChartData::get_Categories](../get_categories/) is used for primary series. 
 
-Example. What categories are related to series - [ChartData::get_Categories](../get_categories/) or [ChartData::get_SecondaryCategories](./)? 
+Example. What categories are related to series - ChartData.Categories or ChartData.SecondaryCategories? 
 ```cpp
 if (series->get_PlotOnSecondAxis() && series->get_Chart()->get_ChartData()->get_UseSecondaryCategories())
 {

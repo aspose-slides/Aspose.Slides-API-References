@@ -1,7 +1,7 @@
 ---
 title: set_Height()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the bullet height of a paragraph with no inheritance. Value std::numeric_limits<float>::quiet_NaN() determines that bullet inherits height from the first portion in the paragraph. Write float."
+description: Sets the bullet height of a paragraph with no inheritance. Value float.NaN determines that bullet inherits height from the first portion in the paragraph. Write float.
 type: docs
 weight: 92
 url: /aspose.slides/ibulletformat/set_height/
@@ -9,7 +9,7 @@ url: /aspose.slides/ibulletformat/set_height/
 ## IBulletFormat::set_Height(float) method
 
 
-Sets the bullet height of a paragraph with no inheritance. Value std::numeric_limits\<float\>::quiet_NaN() determines that bullet inherits height from the first portion in the paragraph. Write **float**.
+Sets the bullet height of a paragraph with no inheritance. Value float.NaN determines that bullet inherits height from the first portion in the paragraph. Write **float**.
 
 ```cpp
 virtual void Aspose::Slides::IBulletFormat::set_Height(float value)=0

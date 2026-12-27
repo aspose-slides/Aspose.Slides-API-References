@@ -24,6 +24,13 @@ This constructor loads VBA project from binary representation of OLE container.
 Aspose::Slides::Vba::VbaProject::VbaProject(System::ArrayPtr<uint8_t> data)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| data | [System::ArrayPtr](../../../system/arrayptr/)\<**uint8_t**\> | The data. |
+
 ## See Also
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

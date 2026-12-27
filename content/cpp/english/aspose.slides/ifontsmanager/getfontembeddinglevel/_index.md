@@ -31,7 +31,7 @@ The embedding level of the specified font.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | Thrown when *fontBytes*  is null. |
+| ArgumentNullException | Thrown when *fontBytes*  is null. |
 
 ## Remarks
 

@@ -1,7 +1,7 @@
 ---
 title: IEffectiveData
 second_title: Aspose.Slides for C++ API Reference
-description: Represents immutable object which contains effective data.
+description: IEffectiveData class
 type: docs
 weight: 2055
 url: /aspose.slides/ieffectivedata/
@@ -9,7 +9,7 @@ url: /aspose.slides/ieffectivedata/
 ## IEffectiveData class
 
 
-Represents immutable object which contains effective data.
+
 
 ```cpp
 class IEffectiveData : public virtual System::Object

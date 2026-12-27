@@ -20,7 +20,7 @@ void Aspose::Slides::Theme::OverrideTheme::InitFormatSchemeFromInherited() overr
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown if the [FormatScheme](../../formatscheme/) is already initialized (not null). |
+| InvalidOperationException | Thrown if the [FormatScheme](../../formatscheme/) is already initialized (not null). |
 
 
 ## See Also

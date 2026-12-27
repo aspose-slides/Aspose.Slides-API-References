@@ -1,7 +1,7 @@
 ---
 title: get_FillFormat()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns a FillFormat for BackgroundType::OwnBackground fill. Read-only IFillFormat."
+description: Returns a FillFormat for BackgroundType.OwnBackground fill. Read-only IFillFormat.
 type: docs
 weight: 27
 url: /aspose.slides/ibackground/get_fillformat/
@@ -9,7 +9,7 @@ url: /aspose.slides/ibackground/get_fillformat/
 ## IBackground::get_FillFormat() method
 
 
-Returns a [FillFormat](../../fillformat/) for [BackgroundType::OwnBackground](../../backgroundtype/) fill. Read-only [IFillFormat](../../ifillformat/).
+Returns a [FillFormat](../../fillformat/) for [BackgroundType.OwnBackground](../../backgroundtype/) fill. Read-only [IFillFormat](../../ifillformat/).
 
 ```cpp
 virtual System::SharedPtr<IFillFormat> Aspose::Slides::IBackground::get_FillFormat()=0

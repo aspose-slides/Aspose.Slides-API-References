@@ -12,7 +12,7 @@ url: /aspose.slides.charts/stringchartvalue/get_ascell/
 Returns a chart cell at the specified index.
 
 ```cpp
-System::SharedPtr<IChartDataCell> Aspose::Slides::Charts::StringChartValue::get_AsCell(int32_t index) override
+System::SharedPtr<IChartDataCell> Aspose::Slides::Charts::StringChartValue::get_AsCell(int32_t index)
 ```
 
 ## See Also

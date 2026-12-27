@@ -1,7 +1,7 @@
 ---
 title: IHasControlCharacterProperties
 second_title: Aspose.Slides for C++ API Reference
-description: IMathElement with Control Character Properties
+description: IHasControlCharacterProperties class
 type: docs
 weight: 14
 url: /aspose.slides.mathtext/ihascontrolcharacterproperties/
@@ -9,7 +9,7 @@ url: /aspose.slides.mathtext/ihascontrolcharacterproperties/
 ## IHasControlCharacterProperties class
 
 
-[IMathElement](../imathelement/) with [Control](../../aspose.slides/control/) Character Properties
+
 
 ```cpp
 class IHasControlCharacterProperties : public virtual System::Object
@@ -25,6 +25,7 @@ class IHasControlCharacterProperties : public virtual System::Object
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<UnsupportedProps::PPTXUnsupportedProps::OmmlControlCharacterPPTXUnsupportedProps\> [get_ControlCharacterProperties](./get_controlcharacterproperties/)() |  |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |

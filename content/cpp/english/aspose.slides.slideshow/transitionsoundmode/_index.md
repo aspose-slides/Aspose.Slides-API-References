@@ -19,9 +19,9 @@ enum class TransitionSoundMode
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| StartSound | 0 |  |
-| StopPrevoiusSound | 1 |  |
+| NotDefined | -1 | Not Defined transition sound mode. |
+| StartSound | 0 | Start Sound transition mode. |
+| StopPrevoiusSound | 1 | Stop Prevoius Sound transition mode. |
 
 ## See Also
 

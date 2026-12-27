@@ -1,7 +1,7 @@
 ---
 title: set_FontAlignment()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets a font alignment in a paragraph with no inheritance. Write Slides::FontAlignment."
+description: "Sets a font alignment in a paragraph with no inheritance. Write Aspose::Slides::FontAlignment."
 type: docs
 weight: 378
 url: /aspose.slides/iparagraphformat/set_fontalignment/
@@ -9,7 +9,7 @@ url: /aspose.slides/iparagraphformat/set_fontalignment/
 ## IParagraphFormat::set_FontAlignment(Aspose::Slides::FontAlignment) method
 
 
-Sets a font alignment in a paragraph with no inheritance. Write [Slides::FontAlignment](../../fontalignment/).
+Sets a font alignment in a paragraph with no inheritance. Write [Aspose::Slides::FontAlignment](../../fontalignment/).
 
 ```cpp
 virtual void Aspose::Slides::IParagraphFormat::set_FontAlignment(Aspose::Slides::FontAlignment value)=0

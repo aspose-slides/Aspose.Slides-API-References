@@ -12,7 +12,7 @@ url: /aspose.slides/ishapeframe/
 Represents shape frame's properties.
 
 ```cpp
-class IShapeFrame : public Aspose::Slides::IGenericCloneable<System::SharedPtr<Aspose::Slides::IShapeFrame>>
+class IShapeFrame : public Aspose::Slides::IGenericCloneable<System::SharedPtr<IShapeFrame>>
 ```
 
 ## Methods

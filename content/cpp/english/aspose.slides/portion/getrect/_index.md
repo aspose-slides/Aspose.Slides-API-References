@@ -15,7 +15,12 @@ Get coordinates of rect that bounds portion. The rect includes all the lines of 
 System::Drawing::RectangleF Aspose::Slides::Portion::GetRect() override
 ```
 
+
+### Return Value
+
+The rect.
 ## Remarks
+
 
 
 Example: 

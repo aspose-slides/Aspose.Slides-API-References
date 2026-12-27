@@ -3,7 +3,7 @@ title: "System::Web::Services::Protocols"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Web::Services::Protocols namespace"
 type: docs
-weight: 1262
+weight: 1288
 url: /system.web.services.protocols/
 ---
 

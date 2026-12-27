@@ -15,9 +15,6 @@ Represents the formatting properties. Write [IFormat](../../iformat/).
 virtual void Aspose::Slides::Charts::IChartDataPoint::set_Format(System::SharedPtr<IFormat> value)=0
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -63,9 +63,6 @@ pres->get_SlideShowSettings()->set_SlideShowType(System::MakeObject<BrowsedByInd
 pres->Save(u"pres.pptx", Aspose::Slides::Export::SaveFormat::Pptx);
 ```
 
-
-
-
 ## See Also
 
 * Class [SlideShowType](../slideshowtype/)

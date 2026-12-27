@@ -3,7 +3,7 @@ title: Monitor
 second_title: Aspose.Slides for C++ API Reference
 description: Class Monitor provides a mechanism that synchronizes access to objects.
 type: docs
-weight: 157
+weight: 196
 url: /system.threading/monitor/
 ---
 ## Monitor class

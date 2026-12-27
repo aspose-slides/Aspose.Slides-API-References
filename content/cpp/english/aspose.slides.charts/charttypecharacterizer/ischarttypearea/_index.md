@@ -15,6 +15,23 @@ Return true if chartType is one of Area subtypes. Subtypes set corresponds to th
 static bool Aspose::Slides::Charts::ChartTypeCharacterizer::IsChartTypeArea(ChartType chartType)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| chartType | [ChartType](../../charttype/) | The chart type. |
+
+### Return Value
+
+**true**
+## Remarks
+
+
+
+if the condition is met; otherwise, **false**
+
+.
 ## See Also
 
 * Enum [ChartType](../../charttype/)

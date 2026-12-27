@@ -15,6 +15,11 @@ Returns the fonts embedded in the presentation
 System::ArrayPtr<System::SharedPtr<Aspose::Slides::IFontData>> Aspose::Slides::FontsManager::GetEmbeddedFonts() override
 ```
 
+
+### Return Value
+
+An array of font data items.
+
 ## See Also
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

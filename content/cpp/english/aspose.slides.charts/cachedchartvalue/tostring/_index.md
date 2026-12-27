@@ -15,6 +15,11 @@ Returns a string representation of the cached value.
 System::String Aspose::Slides::Charts::CachedChartValue::ToString() const override
 ```
 
+
+### Return Value
+
+The string value.
+
 ## See Also
 
 * Class [String](../../../system/string/)

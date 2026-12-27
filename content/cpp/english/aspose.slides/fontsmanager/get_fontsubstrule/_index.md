@@ -12,7 +12,7 @@ url: /aspose.slides/fontsmanager/get_fontsubstrule/
 Returns font substitution rule at the specified index to use when rendering.
 
 ```cpp
-System::SharedPtr<Aspose::Slides::IFontSubstRule> Aspose::Slides::FontsManager::get_FontSubstRule(int32_t index) override
+System::SharedPtr<Aspose::Slides::IFontSubstRule> Aspose::Slides::FontsManager::get_FontSubstRule(int32_t index)
 ```
 
 ## See Also

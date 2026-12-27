@@ -35,8 +35,8 @@ The table that was added to the shape collection.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when any required parameter is null or empty, or when the specified worksheet or cell range is invalid. |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when the input data is in an unsupported format. |
+| ArgumentException | Thrown when any required parameter is null or empty, or when the specified worksheet or cell range is invalid. |
+| InvalidOperationException | Thrown when the input data is in an unsupported format. |
 
 ## Remarks
 
@@ -78,9 +78,9 @@ The table that was added to the shape collection.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when any required parameter is null or empty, or when the specified worksheet or cell range is invalid. |
-| [System::IO::IOException](../../../system.io/ioexception/) | Thrown when an I/O error occurs while accessing the workbook file. |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when the input data is in an unsupported format. |
+| ArgumentException | Thrown when any required parameter is null or empty, or when the specified worksheet or cell range is invalid. |
+| IOException | Thrown when an I/O error occurs while accessing the workbook file. |
+| InvalidOperationException | Thrown when the input data is in an unsupported format. |
 
 ## Remarks
 
@@ -122,8 +122,8 @@ The table that was added to the shape collection.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when any required parameter is null or empty, or when the specified worksheet or cell range is invalid. |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when the input data is in an unsupported format. |
+| ArgumentException | Thrown when any required parameter is null or empty, or when the specified worksheet or cell range is invalid. |
+| InvalidOperationException | Thrown when the input data is in an unsupported format. |
 
 ## Remarks
 

@@ -3,7 +3,7 @@ title: "System::Collections::Generic::Details::CastRules"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Collections::Generic::Details::CastRules namespace"
 type: docs
-weight: 391
+weight: 404
 url: /system.collections.generic.details.castrules/
 ---
 

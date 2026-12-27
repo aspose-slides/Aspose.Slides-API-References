@@ -3,7 +3,7 @@ title: OperationCanceledException
 second_title: Aspose.Slides for C++ API Reference
 description: OperationCanceledException typedef
 type: docs
-weight: 4226
+weight: 4239
 url: /system/operationcanceledexception/
 ---
 ## OperationCanceledException typedef

@@ -30,19 +30,19 @@ class ParagraphFormat : public Aspose::Slides::PVIObject,
 | [TextAlignment](../textalignment/) [get_Alignment](./get_alignment/)() override | Returns the text alignment in a paragraph with no inheritance. Read [TextAlignment](../textalignment/). |
 | **float** [get_DefaultTabSize](./get_defaulttabsize/)() override | Returns default tabulation size with no inheritance. Read **float**. |
 | [NullableBool](../nullablebool/) [get_EastAsianLineBreak](./get_eastasianlinebreak/)() override | Determines whether the East Asian line break is used in a paragraph. No inheritance applied. Read [NullableBool](../nullablebool/). |
-| [Aspose::Slides::FontAlignment](../fontalignment/) [get_FontAlignment](./get_fontalignment/)() override | Returns a font alignment in a paragraph with no inheritance. Read [Slides::FontAlignment](../fontalignment/). |
+| [Aspose::Slides::FontAlignment](../fontalignment/) [get_FontAlignment](./get_fontalignment/)() override | Returns a font alignment in a paragraph with no inheritance. Read [Aspose::Slides::FontAlignment](../fontalignment/). |
 | [NullableBool](../nullablebool/) [get_HangingPunctuation](./get_hangingpunctuation/)() override | Determines whether the hanging punctuation is used in a paragraph. No inheritance applied. Read [NullableBool](../nullablebool/). |
 | **float** [get_Indent](./get_indent/)() override | Returns paragraph First Line Indent/Hanging Indent with no inheritance. Hanging Indent can be defined with negative values. Read **float**. |
 | [NullableBool](../nullablebool/) [get_LatinLineBreak](./get_latinlinebreak/)() override | Determines whether the Latin line break is used in a paragraph. No inheritance applied. Read [NullableBool](../nullablebool/). |
 | **float** [get_MarginLeft](./get_marginleft/)() override | Returns the left margin in a paragraph with no inheritance. Read **float**. |
 | **float** [get_MarginRight](./get_marginright/)() override | Returns the right margin in a paragraph with no inheritance. Read **float**. |
-| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IDOMObject](../idomobject/)\> [get_Parent_Immediate](../idomobject/get_parent_immediate/)() | Returns Parent_Immediate object. Read-only [IDOMObject](../idomobject/). |
-| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../ipviobject/get_parent_ipresentationcomponent/)() | Returns parent [IPresentationComponent](../ipresentationcomponent/). Read-only [IPresentationComponent](../ipresentationcomponent/). |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IDOMObject](../idomobject/)\> [get_Parent_Immediate](../idomobject/get_parent_immediate/)() |  |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../ipviobject/get_parent_ipresentationcomponent/)() |  |
 | [NullableBool](../nullablebool/) [get_RightToLeft](./get_righttoleft/)() override | Determines whether the Right to Left writing is used in a paragraph. No inheritance applied. Read [NullableBool](../nullablebool/). |
 | **float** [get_SpaceAfter](./get_spaceafter/)() override | Returns the amount of space after the last line in a paragraph with no inheritance. A positive value specifies the percentage of the font size that the white space should be. A negative value specifies the size of the white space in point size. Read **float**. |
 | **float** [get_SpaceBefore](./get_spacebefore/)() override | Returns the amount of space before the first line in a paragraph with no inheritance. A positive value specifies the percentage of the font size that the white space should be. A negative value specifies the size of the white space in point size. Read **float**. |
 | **float** [get_SpaceWithin](./get_spacewithin/)() override | Returns the amount of space between base lines in a paragraph. Positive value means percentage, negative - size in points. No inheritance applied. Read **float**. |
-| [System::SharedPtr](../../system/sharedptr/)\<[ITab](../itab/)\> [get_Tab](./get_tab/)(**int32_t**) override | Returns the tabulation of a paragraph at the specified index. No inheritance applied. Read-only [Aspose::Slides::ITab](../itab/) |
+| [System::SharedPtr](../../system/sharedptr/)\<[ITab](../itab/)\> [get_Tab](./get_tab/)(**int32_t**) | Returns the tabulation of a paragraph at the specified index. No inheritance applied. Read-only [Aspose::Slides::ITab](../itab/) |
 | [System::SharedPtr](../../system/sharedptr/)\<[ITabCollection](../itabcollection/)\> [get_Tabs](./get_tabs/)() override | Returns tabulations of a paragraph. No inheritance applied. Read-only [ITabCollection](../itabcollection/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IParagraphFormatEffectiveData](../iparagraphformateffectivedata/)\> [GetEffective](./geteffective/)() override | Gets effective paragraph formatting data with the inheritance applied. |
@@ -64,7 +64,7 @@ class ParagraphFormat : public Aspose::Slides::PVIObject,
 | void [set_Alignment](./set_alignment/)([TextAlignment](../textalignment/)) override | Sets the text alignment in a paragraph with no inheritance. Write [TextAlignment](../textalignment/). |
 | void [set_DefaultTabSize](./set_defaulttabsize/)(**float**) override | Sets default tabulation size with no inheritance. Write **float**. |
 | void [set_EastAsianLineBreak](./set_eastasianlinebreak/)([NullableBool](../nullablebool/)) override | Determines whether the East Asian line break is used in a paragraph. No inheritance applied. Write [NullableBool](../nullablebool/). |
-| void [set_FontAlignment](./set_fontalignment/)([Aspose::Slides::FontAlignment](../fontalignment/)) override | Sets a font alignment in a paragraph with no inheritance. Write [Slides::FontAlignment](../fontalignment/). |
+| void [set_FontAlignment](./set_fontalignment/)([Aspose::Slides::FontAlignment](../fontalignment/)) override | Sets a font alignment in a paragraph with no inheritance. Write [Aspose::Slides::FontAlignment](../fontalignment/). |
 | void [set_HangingPunctuation](./set_hangingpunctuation/)([NullableBool](../nullablebool/)) override | Determines whether the hanging punctuation is used in a paragraph. No inheritance applied. Write [NullableBool](../nullablebool/). |
 | void [set_Indent](./set_indent/)(**float**) override | Sets paragraph First Line Indent/Hanging Indent with no inheritance. Hanging Indent can be defined with negative values. Write **float**. |
 | void [set_LatinLineBreak](./set_latinlinebreak/)([NullableBool](../nullablebool/)) override | Determines whether the Latin line break is used in a paragraph. No inheritance applied. Write [NullableBool](../nullablebool/). |
@@ -83,7 +83,6 @@ class ParagraphFormat : public Aspose::Slides::PVIObject,
 | void [Unlock](../../system/object/unlock/)() | Implements C# lock() statement unlocking. Call directly or use [LockContext](../../system/lockcontext/) sentry object. |
 | Detail::SmartPtrCounter \* [WeakRefAdded](../../system/object/weakrefadded/)() | Increments weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 | void [WeakRefRemoved](../../system/object/weakrefremoved/)() | Decrements weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
-| ASPOSE_SLIDES_LOCAL_API void [WrapperLazyInitialization](../pviobject/wrapperlazyinitialization/)() const |  |
 | virtual  [~Object](../../system/object/~object/)() | Destroys object. Frees all internal data structures. |
 ## Remarks
 

@@ -27,9 +27,6 @@ gifOptions->set_DefaultDelay(2000);
 pres->Save(u"pres.gif", SaveFormat::Gif, gifOptions);
 ```
 
-
-
-
 ## See Also
 
 * Class [IGifOptions](../)

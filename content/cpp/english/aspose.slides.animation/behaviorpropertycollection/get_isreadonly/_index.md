@@ -15,11 +15,10 @@ Gets a value indicating whether the [ICollection](../../../system.collections.ge
 bool Aspose::Slides::Animation::BehaviorPropertyCollection::get_IsReadOnly() const override
 ```
 
+## Remarks
 
-### Return Value
 
-true if the [ICollection](../../../system.collections.generic/icollection/) is read-only; otherwise, false.
-
+true if the [ICollection](../../../system.collections.generic/icollection/) is read-only; otherwise, false. 
 ## See Also
 
 * Class [BehaviorPropertyCollection](../)

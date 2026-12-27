@@ -26,7 +26,7 @@ virtual void Aspose::Slides::IOleObjectFrame::SetEmbeddedData(System::SharedPtr<
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | When embeddedData parameter is null. |
+| ArgumentNullException | When embeddedData parameter is null. |
 
 ## Remarks
 

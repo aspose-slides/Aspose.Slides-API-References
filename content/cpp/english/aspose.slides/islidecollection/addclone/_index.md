@@ -55,8 +55,8 @@ New slide.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) |  |
-| [Aspose::Slides::PptxEditException](../../pptxeditexception/) |  |
+| ArgumentNullException | Thrown when the argument is **null**<br>. |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown when the presentation cannot be edited. |
 
 ## Remarks
 

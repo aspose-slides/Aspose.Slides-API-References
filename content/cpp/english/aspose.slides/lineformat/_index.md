@@ -32,7 +32,7 @@ class LineFormat : public Aspose::Slides::PVIObject,
 | [LineArrowheadStyle](../linearrowheadstyle/) [get_BeginArrowheadStyle](./get_beginarrowheadstyle/)() override | Returns the arrowhead style at the beginning of a line. Read [LineArrowheadStyle](../linearrowheadstyle/). |
 | [LineArrowheadWidth](../linearrowheadwidth/) [get_BeginArrowheadWidth](./get_beginarrowheadwidth/)() override | Returns the arrowhead width at the beginning of a line. Read [LineArrowheadWidth](../linearrowheadwidth/). |
 | [LineCapStyle](../linecapstyle/) [get_CapStyle](./get_capstyle/)() override | Returns the line cap style. Read [LineCapStyle](../linecapstyle/). |
-| [System::ArrayPtr](../../system/arrayptr/)\<**float**\> [get_CustomDashPattern](./get_customdashpattern/)() override | Returns the custom dash pattern. Read **float**\[\]. |
+| [System::ArrayPtr](../../system/arrayptr/)\<**float**\> [get_CustomDashPattern](./get_customdashpattern/)() override | Returns the custom dash pattern. Each element represents the length of a dash or gap as a multiple of the line width. For example, 0.5 represents 50% of the line width, and 1.0 represents 100%. The maximum supported value for each element is approximately 21,474.84 times the line width. Read **float**\[\]. |
 | [LineDashStyle](../linedashstyle/) [get_DashStyle](./get_dashstyle/)() override | Returns the line dash style. Read [LineDashStyle](../linedashstyle/). |
 | [LineArrowheadLength](../linearrowheadlength/) [get_EndArrowheadLength](./get_endarrowheadlength/)() override | Returns the arrowhead length at the end of a line. Read [LineArrowheadLength](../linearrowheadlength/). |
 | [LineArrowheadStyle](../linearrowheadstyle/) [get_EndArrowheadStyle](./get_endarrowheadstyle/)() override | Returns the arrowhead style at the end of a line. Read [LineArrowheadStyle](../linearrowheadstyle/). |
@@ -41,8 +41,8 @@ class LineFormat : public Aspose::Slides::PVIObject,
 | **bool** [get_IsFormatNotDefined](./get_isformatnotdefined/)() override | Returns true if line format is not defined (as just created, default). Read-only **bool**. |
 | [LineJoinStyle](../linejoinstyle/) [get_JoinStyle](./get_joinstyle/)() override | Returns the lines join style. Read [LineJoinStyle](../linejoinstyle/). |
 | **float** [get_MiterLimit](./get_miterlimit/)() override | Returns the miter limit of a line. Read **float**. |
-| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IDOMObject](../idomobject/)\> [get_Parent_Immediate](../idomobject/get_parent_immediate/)() | Returns Parent_Immediate object. Read-only [IDOMObject](../idomobject/). |
-| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../ipviobject/get_parent_ipresentationcomponent/)() | Returns parent [IPresentationComponent](../ipresentationcomponent/). Read-only [IPresentationComponent](../ipresentationcomponent/). |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IDOMObject](../idomobject/)\> [get_Parent_Immediate](../idomobject/get_parent_immediate/)() |  |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../ipviobject/get_parent_ipresentationcomponent/)() |  |
 | [System::SharedPtr](../../system/sharedptr/)\<[ISketchFormat](../isketchformat/)\> [get_SketchFormat](./get_sketchformat/)() override | Returns the sketch format of a line. Read-only [ILineFillFormat](../ilinefillformat/). |
 | [LineStyle](../linestyle/) [get_Style](./get_style/)() override | Returns the line style. Read [LineStyle](../linestyle/). |
 | **double** [get_Width](./get_width/)() override | Returns the width of a line. Read **double**. |
@@ -67,7 +67,7 @@ class LineFormat : public Aspose::Slides::PVIObject,
 | void [set_BeginArrowheadStyle](./set_beginarrowheadstyle/)([LineArrowheadStyle](../linearrowheadstyle/)) override | Sets the arrowhead style at the beginning of a line. Write [LineArrowheadStyle](../linearrowheadstyle/). |
 | void [set_BeginArrowheadWidth](./set_beginarrowheadwidth/)([LineArrowheadWidth](../linearrowheadwidth/)) override | Sets the arrowhead width at the beginning of a line. Write [LineArrowheadWidth](../linearrowheadwidth/). |
 | void [set_CapStyle](./set_capstyle/)([LineCapStyle](../linecapstyle/)) override | Sets the line cap style. Write [LineCapStyle](../linecapstyle/). |
-| void [set_CustomDashPattern](./set_customdashpattern/)([System::ArrayPtr](../../system/arrayptr/)\<**float**\>) override | Sets the custom dash pattern. Write **float**\[\]. |
+| void [set_CustomDashPattern](./set_customdashpattern/)([System::ArrayPtr](../../system/arrayptr/)\<**float**\>) override | Sets the custom dash pattern. Each element represents the length of a dash or gap as a multiple of the line width. For example, 0.5 represents 50% of the line width, and 1.0 represents 100%. The maximum supported value for each element is approximately 21,474.84 times the line width. Write **float**\[\]. |
 | void [set_DashStyle](./set_dashstyle/)([LineDashStyle](../linedashstyle/)) override | Sets the line dash style. Write [LineDashStyle](../linedashstyle/). |
 | void [set_EndArrowheadLength](./set_endarrowheadlength/)([LineArrowheadLength](../linearrowheadlength/)) override | Sets the arrowhead length at the end of a line. Write [LineArrowheadLength](../linearrowheadlength/). |
 | void [set_EndArrowheadStyle](./set_endarrowheadstyle/)([LineArrowheadStyle](../linearrowheadstyle/)) override | Sets the arrowhead style at the end of a line. Write [LineArrowheadStyle](../linearrowheadstyle/). |
@@ -85,7 +85,6 @@ class LineFormat : public Aspose::Slides::PVIObject,
 | void [Unlock](../../system/object/unlock/)() | Implements C# lock() statement unlocking. Call directly or use [LockContext](../../system/lockcontext/) sentry object. |
 | Detail::SmartPtrCounter \* [WeakRefAdded](../../system/object/weakrefadded/)() | Increments weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 | void [WeakRefRemoved](../../system/object/weakrefremoved/)() | Decrements weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
-| ASPOSE_SLIDES_LOCAL_API void [WrapperLazyInitialization](../pviobject/wrapperlazyinitialization/)() const |  |
 | virtual  [~Object](../../system/object/~object/)() | Destroys object. Frees all internal data structures. |
 ## See Also
 

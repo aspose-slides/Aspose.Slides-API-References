@@ -3,7 +3,7 @@ title: "System::Text::Json"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Text::Json namespace"
 type: docs
-weight: 1067
+weight: 1080
 url: /system.text.json/
 ---
 

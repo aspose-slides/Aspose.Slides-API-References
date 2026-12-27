@@ -13,7 +13,7 @@ Represents a Soft Edge effect. The edges of the shape are blurred, while the fil
 
 ```cpp
 class ISoftEdge : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                  public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::ISoftEdgeEffectiveData>>
+                  public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<ISoftEdgeEffectiveData>>
 ```
 
 ## Methods

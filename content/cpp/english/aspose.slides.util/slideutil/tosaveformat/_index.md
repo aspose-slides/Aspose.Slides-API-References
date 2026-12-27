@@ -3,7 +3,7 @@ title: ToSaveFormat()
 second_title: Aspose.Slides for C++ API Reference
 description: "Converts a source file format to the corresponding Aspose::Slides::Export::SaveFormat."
 type: docs
-weight: 92
+weight: 79
 url: /aspose.slides.util/slideutil/tosaveformat/
 ---
 ## SlideUtil::ToSaveFormat(SourceFormat) method
@@ -12,7 +12,7 @@ url: /aspose.slides.util/slideutil/tosaveformat/
 Converts a source file format to the corresponding [Aspose::Slides::Export::SaveFormat](../../../aspose.slides.export/saveformat/).
 
 ```cpp
-static Aspose::Slides::Export::SaveFormat Aspose::Slides::Util::SlideUtil::ToSaveFormat(SourceFormat format)
+static Export::SaveFormat Aspose::Slides::Util::SlideUtil::ToSaveFormat(SourceFormat format)
 ```
 
 
@@ -30,7 +30,7 @@ The corresponding [Aspose::Slides::Export::SaveFormat](../../../aspose.slides.ex
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) |  |
+| ArgumentException | Thrown when the argument is invalid. |
 
 
 ## See Also

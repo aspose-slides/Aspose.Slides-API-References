@@ -1,7 +1,7 @@
 ---
 title: get_TextAnimationCollection()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns collection of text animations. Read-only Animation::ITextAnimationCollection."
+description: Returns collection of text animations. Read-only ITextAnimationCollection.
 type: docs
 weight: 27
 url: /aspose.slides/ianimationtimeline/get_textanimationcollection/
@@ -9,7 +9,7 @@ url: /aspose.slides/ianimationtimeline/get_textanimationcollection/
 ## IAnimationTimeLine::get_TextAnimationCollection() method
 
 
-Returns collection of text animations. Read-only [Animation::ITextAnimationCollection](../../../aspose.slides.animation/itextanimationcollection/).
+Returns collection of text animations. Read-only [ITextAnimationCollection](../).
 
 ```cpp
 virtual System::SharedPtr<Animation::ITextAnimationCollection> Aspose::Slides::IAnimationTimeLine::get_TextAnimationCollection()=0

@@ -15,6 +15,14 @@ Returns the cell at the specified column and row indexes. Read-only [Cell](../..
 System::SharedPtr<ICell> Aspose::Slides::Table::idx_get(int32_t columnIndex, int32_t rowIndex) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| columnIndex | **int32_t** | The column index. |
+| rowIndex | **int32_t** | The row index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

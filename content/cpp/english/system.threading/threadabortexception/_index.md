@@ -3,7 +3,7 @@ title: ThreadAbortException
 second_title: Aspose.Slides for C++ API Reference
 description: ThreadAbortException typedef
 type: docs
-weight: 378
+weight: 417
 url: /system.threading/threadabortexception/
 ---
 ## ThreadAbortException typedef

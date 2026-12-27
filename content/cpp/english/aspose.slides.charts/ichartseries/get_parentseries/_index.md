@@ -12,7 +12,7 @@ url: /aspose.slides.charts/ichartseries/get_parentseries/
 Returns chart series in the parent series group at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IChartSeries> Aspose::Slides::Charts::IChartSeries::get_ParentSeries(int32_t index)=0
+System::SharedPtr<IChartSeries> Aspose::Slides::Charts::IChartSeries::get_ParentSeries(int32_t index)
 ```
 
 ## See Also

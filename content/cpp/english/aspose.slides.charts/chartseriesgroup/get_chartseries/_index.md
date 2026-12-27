@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chartseriesgroup/get_chartseries/
 Returns the chart series in the group at the specified index.
 
 ```cpp
-System::SharedPtr<IChartSeries> Aspose::Slides::Charts::ChartSeriesGroup::get_ChartSeries(int32_t index) override
+System::SharedPtr<IChartSeries> Aspose::Slides::Charts::ChartSeriesGroup::get_ChartSeries(int32_t index)
 ```
 
 ## See Also

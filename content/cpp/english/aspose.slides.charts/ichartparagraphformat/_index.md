@@ -28,7 +28,7 @@ class IChartParagraphFormat : public virtual System::Object
 | virtual [TextAlignment](../../aspose.slides/textalignment/) [get_Alignment](./get_alignment/)() | Returns the text alignment in a paragraph. Read [TextAlignment](../../aspose.slides/textalignment/). |
 | virtual **float** [get_DefaultTabSize](./get_defaulttabsize/)() | Returns default tabulation size. Read **float**. |
 | virtual [NullableBool](../../aspose.slides/nullablebool/) [get_EastAsianLineBreak](./get_eastasianlinebreak/)() | Determines whether the East Asian line break is used in a paragraph. Read [NullableBool](../../aspose.slides/nullablebool/). |
-| virtual [Aspose::Slides::FontAlignment](../../aspose.slides/fontalignment/) [get_FontAlignment](./get_fontalignment/)() | Returns a font alignment in a paragraph. Read [Slides::FontAlignment](../../aspose.slides/fontalignment/). |
+| virtual [Aspose::Slides::FontAlignment](../../aspose.slides/fontalignment/) [get_FontAlignment](./get_fontalignment/)() | Returns a font alignment in a paragraph. Read [Aspose::Slides::FontAlignment](../../aspose.slides/fontalignment/). |
 | virtual [NullableBool](../../aspose.slides/nullablebool/) [get_HangingPunctuation](./get_hangingpunctuation/)() | Determines whether the hanging punctuation is used in a paragraph. Read [NullableBool](../../aspose.slides/nullablebool/). |
 | virtual **float** [get_Indent](./get_indent/)() | Returns paragraph First Line Indent/Hanging Indent. Hanging Indent can be defined with negative values. Read **float**. |
 | virtual [NullableBool](../../aspose.slides/nullablebool/) [get_LatinLineBreak](./get_latinlinebreak/)() | Determines whether the Latin line break is used in a paragraph. Read [NullableBool](../../aspose.slides/nullablebool/). |
@@ -38,7 +38,7 @@ class IChartParagraphFormat : public virtual System::Object
 | virtual **float** [get_SpaceAfter](./get_spaceafter/)() | Returns the amount of space after the last line in a paragraph. Read **float**. |
 | virtual **float** [get_SpaceBefore](./get_spacebefore/)() | Returns the amount of space before the first line in a paragraph. Read **float**. |
 | virtual **float** [get_SpaceWithin](./get_spacewithin/)() | Returns the amount of space between base lines in a paragraph. Read **float**. |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[ITab](../../aspose.slides/itab/)\> [get_Tab](./get_tab/)(**int32_t**) | Returns the tabulation of a paragraph at the specified index. Read-only [Aspose::Slides::ITab](../../aspose.slides/itab/) |
+| [System::SharedPtr](../../system/sharedptr/)\<[ITab](../../aspose.slides/itab/)\> [get_Tab](./get_tab/)(**int32_t**) | Returns the tabulation of a paragraph at the specified index. Read-only [Aspose::Slides::ITab](../../aspose.slides/itab/) |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[ITabCollection](../../aspose.slides/itabcollection/)\> [get_Tabs](./get_tabs/)() | Returns tabulations of a paragraph. Read-only [ITabCollection](../../aspose.slides/itabcollection/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
@@ -58,7 +58,7 @@ class IChartParagraphFormat : public virtual System::Object
 | virtual void [set_Alignment](./set_alignment/)([TextAlignment](../../aspose.slides/textalignment/)) | Sets the text alignment in a paragraph. Write [TextAlignment](../../aspose.slides/textalignment/). |
 | virtual void [set_DefaultTabSize](./set_defaulttabsize/)(**float**) | Sets default tabulation size. Write **float**. |
 | virtual void [set_EastAsianLineBreak](./set_eastasianlinebreak/)([NullableBool](../../aspose.slides/nullablebool/)) | Determines whether the East Asian line break is used in a paragraph. Write [NullableBool](../../aspose.slides/nullablebool/). |
-| virtual void [set_FontAlignment](./set_fontalignment/)([Aspose::Slides::FontAlignment](../../aspose.slides/fontalignment/)) | Sets a font alignment in a paragraph. Write [Slides::FontAlignment](../../aspose.slides/fontalignment/). |
+| virtual void [set_FontAlignment](./set_fontalignment/)([Aspose::Slides::FontAlignment](../../aspose.slides/fontalignment/)) | Sets a font alignment in a paragraph. Write [Aspose::Slides::FontAlignment](../../aspose.slides/fontalignment/). |
 | virtual void [set_HangingPunctuation](./set_hangingpunctuation/)([NullableBool](../../aspose.slides/nullablebool/)) | Determines whether the hanging punctuation is used in a paragraph. Write [NullableBool](../../aspose.slides/nullablebool/). |
 | virtual void [set_Indent](./set_indent/)(**float**) | Sets paragraph First Line Indent/Hanging Indent. Hanging Indent can be defined with negative values. Write **float**. |
 | virtual void [set_LatinLineBreak](./set_latinlinebreak/)([NullableBool](../../aspose.slides/nullablebool/)) | Determines whether the Latin line break is used in a paragraph. Write [NullableBool](../../aspose.slides/nullablebool/). |

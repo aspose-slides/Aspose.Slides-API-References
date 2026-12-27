@@ -12,7 +12,7 @@ url: /aspose.slides/icolorformat/get_coloroperation/
 Returns color transformation operation applied to color at the specified index. Read/write [Aspose::Slides::IColorOperation](../../icoloroperation/)
 
 ```cpp
-virtual System::SharedPtr<IColorOperation> Aspose::Slides::IColorFormat::get_ColorOperation(int32_t index)=0
+System::SharedPtr<IColorOperation> Aspose::Slides::IColorFormat::get_ColorOperation(int32_t index)
 ```
 
 ## See Also

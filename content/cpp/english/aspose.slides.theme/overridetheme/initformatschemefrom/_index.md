@@ -26,8 +26,8 @@ void Aspose::Slides::Theme::OverrideTheme::InitFormatSchemeFrom(System::SharedPt
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown if the [FormatScheme](../../formatscheme/) is already initialized (not null). |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | Thrown if the formatScheme parameter is null. |
+| InvalidOperationException | Thrown if the [FormatScheme](../../formatscheme/) is already initialized (not null). |
+| ArgumentNullException | Thrown if the formatScheme parameter is null. |
 
 
 ## See Also

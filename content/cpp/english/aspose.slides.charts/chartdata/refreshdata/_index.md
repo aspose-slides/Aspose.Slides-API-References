@@ -20,7 +20,7 @@ void Aspose::Slides::Charts::ChartData::RefreshData() override
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when the workbook format is not supported, or when [ChartData::get_DataSourceType](../get_datasourcetype/) is [ChartDataSourceType::ExternalWorkbook](../../chartdatasourcetype/) and the external workbook cannot be accessed or loaded. |
+| InvalidOperationException | Thrown when the workbook format is not supported, or when [ChartData::get_DataSourceType](../get_datasourcetype/) is [ChartDataSourceType::ExternalWorkbook](../../chartdatasourcetype/) and the external workbook cannot be accessed or loaded. |
 
 ## Remarks
 

@@ -29,9 +29,9 @@ Aspose::Slides::Animation::Point::Point(float time, System::SharedPtr<System::Ob
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| time | **float** |  |
-| value | [System::SharedPtr](../../../system/sharedptr/)\<[System::Object](../../../system/object/)\> |  |
-| formula | [System::String](../../../system/string/) |  |
+| time | **float** | The time. |
+| value | [System::SharedPtr](../../../system/sharedptr/)\<[System::Object](../../../system/object/)\> | The value. |
+| formula | [System::String](../../../system/string/) | The formula. |
 
 ## See Also
 

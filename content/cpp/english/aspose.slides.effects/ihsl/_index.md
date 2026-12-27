@@ -13,7 +13,7 @@ Represents a Hue/Saturation/Luminance effect. The hue, saturation, and luminance
 
 ```cpp
 class IHSL : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-             public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IHSLEffectiveData>>
+             public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IHSLEffectiveData>>
 ```
 
 ## Methods

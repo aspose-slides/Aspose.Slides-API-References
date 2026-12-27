@@ -18,7 +18,7 @@ bool Aspose::Slides::Charts::ChartCategory::get_UseCell() override
 ## Remarks
 
 
-For change value of this property (for all categories in collection) set new value to ChartCategoryCollection::get(set)_UseCells property. 
+For change value of this property (for all categories in collection) set new value to ChartCategoryCollection.UseCells property. 
 ## See Also
 
 * Class [ChartCategory](../)

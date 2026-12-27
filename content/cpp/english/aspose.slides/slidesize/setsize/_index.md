@@ -47,7 +47,7 @@ void Aspose::Slides::SlideSize::SetSize(float width, float height, SlideSizeScal
 ## Remarks
 
 
-This resets the [SlideSize::get_Type](../get_type/) property to [SlideSizeType::Custom](../../slidesizetype/) and sets the [Orientation](../../orientation/). 
+This resets the [SlideSize::get_Type](../get_type/) property to [SlideSizeType::Custom](../../slidesizetype/) and sets the [SlideSize::Orientation](../). 
 
 ## See Also
 

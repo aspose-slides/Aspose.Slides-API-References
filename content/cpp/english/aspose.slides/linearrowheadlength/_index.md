@@ -19,10 +19,10 @@ enum class LineArrowheadLength : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Short | 0 |  |
-| Medium | 1 |  |
-| Long | 2 |  |
+| NotDefined | -1 | Not Defined line arrowhead length. |
+| Short | 0 | Short line arrowhead length. |
+| Medium | 1 | Medium line arrowhead length. |
+| Long | 2 | Long line arrowhead length. |
 
 ## See Also
 

@@ -20,7 +20,7 @@ int8_t Aspose::Slides::Charts::ChartSeriesGroup::get_Overlap() override
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Thrown when the value is set outside the valid range of -100 to 100. |
+| ArgumentOutOfRangeException | Thrown when the value is set outside the valid range of -100 to 100. |
 
 ## Remarks
 

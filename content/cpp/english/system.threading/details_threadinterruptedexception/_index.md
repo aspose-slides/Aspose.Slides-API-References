@@ -3,7 +3,7 @@ title: Details_ThreadInterruptedException
 second_title: Aspose.Slides for C++ API Reference
 description: Details_ThreadInterruptedException class
 type: docs
-weight: 92
+weight: 118
 url: /system.threading/details_threadinterruptedexception/
 ---
 ## Details_ThreadInterruptedException class

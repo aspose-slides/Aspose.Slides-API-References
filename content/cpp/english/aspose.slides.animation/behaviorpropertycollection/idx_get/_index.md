@@ -21,11 +21,11 @@ System::SharedPtr<IBehaviorProperty> Aspose::Slides::Animation::BehaviorProperty
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index of a property to return. |
+## Remarks
 
-### Return Value
+
 
 [Animation](../../) behavior property.
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

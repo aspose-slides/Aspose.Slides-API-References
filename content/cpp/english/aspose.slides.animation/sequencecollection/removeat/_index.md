@@ -20,7 +20,7 @@ void Aspose::Slides::Animation::SequenceCollection::RemoveAt(int32_t index) over
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | **int32_t** |  |
+| index | **int32_t** | The zero-based index. |
 
 ## See Also
 

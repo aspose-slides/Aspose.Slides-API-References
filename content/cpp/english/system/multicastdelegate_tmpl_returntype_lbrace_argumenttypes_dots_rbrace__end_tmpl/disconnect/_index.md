@@ -102,6 +102,32 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::dis
 
 A reference to the self
 
+## MulticastDelegate\< ReturnType(ArgumentTypes...)\>::disconnect(T&&) method
+
+
+Removes the delegates of the specified temporary MulticastDelegate object from the delegate collection.
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::disconnect(T &&other)
+```
+
+
+### Template parameters
+
+| Parameter | Description |
+| --- | --- |
+| T | Must be exactly MulticastDelegate (rvalue only); constrained so other callables still resolve to [disconnect(Callback)](./) |
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| other | T&& | A temporary instance of the MulticastDelegate class to remove from the delegate collection |
+
+### Return Value
+
+A reference to the self
+
 ## See Also
 
 * Typedef [Callback](../callback/)

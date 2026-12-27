@@ -12,7 +12,7 @@ url: /aspose.slides/commonslideviewproperties/get_drawingguide/
 Returns drawing guide at the specified index. Read-only [Aspose::Slides::IDrawingGuide](../../idrawingguide/)
 
 ```cpp
-System::SharedPtr<IDrawingGuide> Aspose::Slides::CommonSlideViewProperties::get_DrawingGuide(int32_t index) override
+System::SharedPtr<IDrawingGuide> Aspose::Slides::CommonSlideViewProperties::get_DrawingGuide(int32_t index)
 ```
 
 ## See Also

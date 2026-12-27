@@ -12,7 +12,7 @@ url: /aspose.slides.charts/ichartcategory/get_groupinglevel/
 Returns a chart category grouping level at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IChartDataCell> Aspose::Slides::Charts::IChartCategory::get_GroupingLevel(int32_t level)=0
+System::SharedPtr<IChartDataCell> Aspose::Slides::Charts::IChartCategory::get_GroupingLevel(int32_t level)
 ```
 
 ## See Also

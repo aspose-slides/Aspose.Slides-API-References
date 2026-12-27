@@ -3,7 +3,7 @@ title: SemaphoreFullException
 second_title: Aspose.Slides for C++ API Reference
 description: SemaphoreFullException typedef
 type: docs
-weight: 352
+weight: 391
 url: /system.threading/semaphorefullexception/
 ---
 ## SemaphoreFullException typedef

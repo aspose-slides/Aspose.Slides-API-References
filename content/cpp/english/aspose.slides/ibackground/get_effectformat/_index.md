@@ -1,7 +1,7 @@
 ---
 title: get_EffectFormat()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns a EffectFormat for BackgroundType::OwnBackground fill. Read-only IEffectFormat."
+description: Returns a EffectFormat for BackgroundType.OwnBackground fill. Read-only IEffectFormat.
 type: docs
 weight: 40
 url: /aspose.slides/ibackground/get_effectformat/
@@ -9,7 +9,7 @@ url: /aspose.slides/ibackground/get_effectformat/
 ## IBackground::get_EffectFormat() method
 
 
-Returns a [EffectFormat](../../effectformat/) for [BackgroundType::OwnBackground](../../backgroundtype/) fill. Read-only [IEffectFormat](../../ieffectformat/).
+Returns a [EffectFormat](../../effectformat/) for [BackgroundType.OwnBackground](../../backgroundtype/) fill. Read-only [IEffectFormat](../../ieffectformat/).
 
 ```cpp
 virtual System::SharedPtr<IEffectFormat> Aspose::Slides::IBackground::get_EffectFormat()=0

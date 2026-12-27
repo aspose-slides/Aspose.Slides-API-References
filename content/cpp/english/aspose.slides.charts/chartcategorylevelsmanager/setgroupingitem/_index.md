@@ -15,6 +15,14 @@ Sets grouping item for defined level.
 void Aspose::Slides::Charts::ChartCategoryLevelsManager::SetGroupingItem(int32_t level, System::SharedPtr<System::Object> value) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| level | **int32_t** | The level. |
+| value | [System::SharedPtr](../../../system/sharedptr/)\<[System::Object](../../../system/object/)\> | The value. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

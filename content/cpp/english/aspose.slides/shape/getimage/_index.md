@@ -1,7 +1,7 @@
 ---
 title: GetImage()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns shape thumbnail. ShapeThumbnailBounds::Shape shape thumbnail bounds type is used by default."
+description: Returns shape thumbnail. ShapeThumbnailBounds.Shape shape thumbnail bounds type is used by default.
 type: docs
 weight: 651
 url: /aspose.slides/shape/getimage/
@@ -9,7 +9,7 @@ url: /aspose.slides/shape/getimage/
 ## Shape::GetImage() method
 
 
-Returns shape thumbnail. [ShapeThumbnailBounds::Shape](../../shapethumbnailbounds/) shape thumbnail bounds type is used by default.
+Returns shape thumbnail. [ShapeThumbnailBounds.Shape](../../shapethumbnailbounds/) shape thumbnail bounds type is used by default.
 
 ```cpp
 System::SharedPtr<IImage> Aspose::Slides::Shape::GetImage() override
@@ -40,7 +40,7 @@ System::SharedPtr<IImage> Aspose::Slides::Shape::GetImage(ShapeThumbnailBounds b
 
 ### Return Value
 
-[Shape](../) thumbnail or null in case when [ShapeThumbnailBounds::Appearance](../../shapethumbnailbounds/) is used and a shape doesn't have visible elements.
+[Shape](../) thumbnail or null in case when [ShapeThumbnailBounds.Appearance](../../shapethumbnailbounds/) is used and a shape doesn't have visible elements.
 
 ## See Also
 

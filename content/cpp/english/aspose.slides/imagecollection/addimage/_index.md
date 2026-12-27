@@ -163,7 +163,7 @@ Added image.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | When svgImage parameter is null. |
+| ArgumentNullException | When svgImage parameter is null. |
 
 
 ## See Also

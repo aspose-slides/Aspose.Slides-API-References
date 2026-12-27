@@ -18,7 +18,7 @@ HandoutType Aspose::Slides::Export::HandoutLayoutingOptions::get_Handout() const
 ## Remarks
 
 
-Default value is **[HandoutType::Handouts6Horizontal](../../handouttype/)**. 
+Default value is **[HandoutType.Handouts6Horizontal](../../handouttype/)**. 
 
 Example: 
 ```cpp

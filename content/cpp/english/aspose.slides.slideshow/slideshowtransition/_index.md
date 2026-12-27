@@ -12,7 +12,7 @@ url: /aspose.slides.slideshow/slideshowtransition/
 Represents slide show transition.
 
 ```cpp
-class SlideShowTransition : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::BaseSlide>>,
+class SlideShowTransition : public Aspose::Slides::DomObject<System::SharedPtr<BaseSlide>>,
                             public Aspose::Slides::ISlideShowTransition
 ```
 

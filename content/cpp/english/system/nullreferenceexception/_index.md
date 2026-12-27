@@ -3,7 +3,7 @@ title: NullReferenceException
 second_title: Aspose.Slides for C++ API Reference
 description: NullReferenceException typedef
 type: docs
-weight: 4174
+weight: 4187
 url: /system/nullreferenceexception/
 ---
 ## NullReferenceException typedef

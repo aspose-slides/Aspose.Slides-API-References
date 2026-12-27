@@ -12,7 +12,7 @@ url: /aspose.slides.smartart/smartartnode/get_childnode/
 Returns a child node of this node at the specified index. Read-only [Aspose::Slides::SmartArt::ISmartArtNode](../../ismartartnode/)
 
 ```cpp
-System::SharedPtr<ISmartArtNode> Aspose::Slides::SmartArt::SmartArtNode::get_ChildNode(int32_t index) override
+System::SharedPtr<ISmartArtNode> Aspose::Slides::SmartArt::SmartArtNode::get_ChildNode(int32_t index)
 ```
 
 ## See Also

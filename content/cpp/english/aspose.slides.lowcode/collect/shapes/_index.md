@@ -49,9 +49,6 @@ for (auto& shape : Collect::Shapes(pres))
 pres->Save(u"pres-out.pptx", SaveFormat::Pptx);
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

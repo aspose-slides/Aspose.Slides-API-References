@@ -19,10 +19,10 @@ enum class TransitionSideDirectionType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Left | 0 |  |
-| Up | 1 |  |
-| Down | 2 |  |
-| Right | 3 |  |
+| Left | 0 | Left transition side direction type. |
+| Up | 1 | Up transition side direction type. |
+| Down | 2 | Down transition side direction type. |
+| Right | 3 | Right transition side direction type. |
 
 ## See Also
 

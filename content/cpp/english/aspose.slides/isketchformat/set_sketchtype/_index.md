@@ -1,7 +1,7 @@
 ---
 title: set_SketchType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the sketch type. Write Slides::LineSketchType."
+description: Sets the sketch type. Write LineSketchType.
 type: docs
 weight: 14
 url: /aspose.slides/isketchformat/set_sketchtype/
@@ -9,7 +9,7 @@ url: /aspose.slides/isketchformat/set_sketchtype/
 ## ISketchFormat::set_SketchType(LineSketchType) method
 
 
-Sets the sketch type. Write [Slides::LineSketchType](../../linesketchtype/).
+Sets the sketch type. Write [LineSketchType](../../linesketchtype/).
 
 ```cpp
 virtual void Aspose::Slides::ISketchFormat::set_SketchType(LineSketchType value)=0

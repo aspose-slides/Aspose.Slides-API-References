@@ -1,7 +1,7 @@
 ---
 title: get_MasterTheme()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns master theme. Read-only Theme::IMasterTheme."
+description: Returns master theme. Read-only IMasterTheme.
 type: docs
 weight: 404
 url: /aspose.slides/presentation/get_mastertheme/
@@ -9,7 +9,7 @@ url: /aspose.slides/presentation/get_mastertheme/
 ## Presentation::get_MasterTheme() method
 
 
-Returns master theme. Read-only [Theme::IMasterTheme](../../../aspose.slides.theme/imastertheme/).
+Returns master theme. Read-only [IMasterTheme](../).
 
 ```cpp
 System::SharedPtr<Theme::IMasterTheme> Aspose::Slides::Presentation::get_MasterTheme() override

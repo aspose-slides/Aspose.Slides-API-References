@@ -24,7 +24,7 @@ A [System::Drawing::RectangleF](../../../system.drawing/rectanglef/) that define
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | The text frame is not associated with a geometry shape. |
+| InvalidOperationException | The text frame is not associated with a geometry shape. |
 
 ## Remarks
 

@@ -3,7 +3,7 @@ title: "System::Text::Encodings::Web"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Text::Encodings::Web namespace"
 type: docs
-weight: 1054
+weight: 1067
 url: /system.text.encodings.web/
 ---
 

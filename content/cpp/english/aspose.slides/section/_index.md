@@ -12,7 +12,7 @@ url: /aspose.slides/section/
 Represents section of slides.
 
 ```cpp
-class Section : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::SectionCollection>>,
+class Section : public Aspose::Slides::DomObject<System::SharedPtr<SectionCollection>>,
                 public Aspose::Slides::ISection
 ```
 

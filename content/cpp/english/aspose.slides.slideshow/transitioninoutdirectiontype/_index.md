@@ -19,8 +19,8 @@ enum class TransitionInOutDirectionType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| In | 0 |  |
-| Out | 1 |  |
+| In | 0 | In transition out direction type. |
+| Out | 1 | Out transition in direction type. |
 
 ## See Also
 

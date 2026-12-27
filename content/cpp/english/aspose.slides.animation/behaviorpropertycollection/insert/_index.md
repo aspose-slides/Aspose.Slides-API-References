@@ -23,13 +23,13 @@ void Aspose::Slides::Animation::BehaviorPropertyCollection::Insert(int32_t index
 | index | **int32_t** | Index where a new property should be inserted. |
 | item | const [System::SharedPtr](../../../system/sharedptr/)\<[IBehaviorProperty](../../ibehaviorproperty/)\>& | Property to add. |
 
-## BehaviorPropertyCollection::Insert(int32_t, System::String) method
+## BehaviorPropertyCollection::Insert(int32_t, const System::String&) method
 
 
 Inserts a new property (with the specified property value) to the collection at the specified index.
 
 ```cpp
-void Aspose::Slides::Animation::BehaviorPropertyCollection::Insert(int32_t index, System::String propertyValue) override
+void Aspose::Slides::Animation::BehaviorPropertyCollection::Insert(int32_t index, const System::String &propertyValue) override
 ```
 
 
@@ -38,7 +38,7 @@ void Aspose::Slides::Animation::BehaviorPropertyCollection::Insert(int32_t index
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index where a new property should be inserted. |
-| propertyValue | [System::String](../../../system/string/) | Value of the property to add. |
+| propertyValue | const [System::String](../../../system/string/)& | Value of the property to add. |
 
 ## See Also
 

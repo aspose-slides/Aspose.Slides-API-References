@@ -1,7 +1,7 @@
 ---
 title: get_CompressionLevel()
 second_title: Aspose.Slides for C++ API Reference
-description: "Specifies the compression level used when saving the presentation document. The default value is CompressionLevel::Level6."
+description: "Specifies the compression level used when saving the presentation document. The default value is Aspose::Slides::Export::CompressionLevel::Level6."
 type: docs
 weight: 79
 url: /aspose.slides.export/ipptxoptions/get_compressionlevel/
@@ -9,7 +9,7 @@ url: /aspose.slides.export/ipptxoptions/get_compressionlevel/
 ## IPptxOptions::get_CompressionLevel() method
 
 
-Specifies the compression level used when saving the presentation document. The default value is [CompressionLevel::Level6](../../compressionlevel/).
+Specifies the compression level used when saving the presentation document. The default value is [Aspose::Slides::Export::CompressionLevel::Level6](../../compressionlevel/).
 
 ```cpp
 virtual Aspose::Slides::Export::CompressionLevel Aspose::Slides::Export::IPptxOptions::get_CompressionLevel()=0

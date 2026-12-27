@@ -24,7 +24,7 @@ This property defines whether consecutive spaces are:* preserved as regular spac
 
 
 
-The default value is [HandleRepeatedSpaces::AlternateSpacesToNbsp](../../handlerepeatedspaces/). 
+The default value is [Aspose::Slides::Export::HandleRepeatedSpaces::AlternateSpacesToNbsp](../../handlerepeatedspaces/). 
 ## See Also
 
 * Enum [HandleRepeatedSpaces](../../handlerepeatedspaces/)

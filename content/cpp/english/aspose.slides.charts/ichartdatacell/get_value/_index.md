@@ -24,9 +24,6 @@ workbook->GetCell(0, u"F2")->set_Value(System::ObjectExt::Box<double>(-2.5));
 workbook->GetCell(0, u"G3")->set_Value(System::ObjectExt::Box<double>(6.3));
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -21,11 +21,11 @@ System::SharedPtr<ISmartArtNode> Aspose::Slides::SmartArt::SmartArtNodeCollectio
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | The zero-based index of the element |
+## Remarks
 
-### Return Value
+
 
 The [SmartArt](../../smartart/) node
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

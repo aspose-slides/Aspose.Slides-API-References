@@ -3,7 +3,7 @@ title: "System::Buffers::Text"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Buffers::Text namespace"
 type: docs
-weight: 313
+weight: 326
 url: /system.buffers.text/
 ---
 

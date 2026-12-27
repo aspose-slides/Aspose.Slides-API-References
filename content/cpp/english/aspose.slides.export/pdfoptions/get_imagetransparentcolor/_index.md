@@ -1,7 +1,7 @@
 ---
 title: get_ImageTransparentColor()
 second_title: Aspose.Slides for C++ API Reference
-description: Gets the image transparent color.
+description: "Gets the RGB color assigned to fully transparent pixels when PdfOptions::ApplyImageTransparent is enabled."
 type: docs
 weight: 404
 url: /aspose.slides.export/pdfoptions/get_imagetransparentcolor/
@@ -9,16 +9,12 @@ url: /aspose.slides.export/pdfoptions/get_imagetransparentcolor/
 ## PdfOptions::get_ImageTransparentColor() method
 
 
-Gets the image transparent color.
+Gets the RGB color assigned to fully transparent pixels when [PdfOptions::ApplyImageTransparent](../) is enabled.
 
 ```cpp
 System::Drawing::Color Aspose::Slides::Export::PdfOptions::get_ImageTransparentColor() override
 ```
 
-## Remarks
-
-
-The color of the image transparent. 
 ## See Also
 
 * Class [Color](../../../system.drawing/color/)

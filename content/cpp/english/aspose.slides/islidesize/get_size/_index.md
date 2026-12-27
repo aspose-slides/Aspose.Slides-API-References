@@ -18,7 +18,7 @@ virtual System::Drawing::SizeF Aspose::Slides::ISlideSize::get_Size()=0
 ## Remarks
 
 
-Assigning a new value resets the [ISlideSize::get_Type](../get_type/) property to [SlideSizeType::Custom](../../slidesizetype/) and sets the [Orientation](../../orientation/). 
+Assigning a new value resets the [ISlideSize::get_Type](../get_type/) property to [SlideSizeType::Custom](../../slidesizetype/) and sets the [ISlideSize::Orientation](../). 
 ## See Also
 
 * Class [SizeF](../../../system.drawing/sizef/)

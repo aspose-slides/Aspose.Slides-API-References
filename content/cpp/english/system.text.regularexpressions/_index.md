@@ -3,7 +3,7 @@ title: "System::Text::RegularExpressions"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Text::RegularExpressions namespace"
 type: docs
-weight: 1158
+weight: 1184
 url: /system.text.regularexpressions/
 ---
 

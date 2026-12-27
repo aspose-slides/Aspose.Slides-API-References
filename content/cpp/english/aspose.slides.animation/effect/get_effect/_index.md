@@ -12,7 +12,7 @@ url: /aspose.slides.animation/effect/get_effect/
 Returns an affect of a sequence at the specified index.
 
 ```cpp
-System::SharedPtr<IEffect> Aspose::Slides::Animation::Effect::get_Effect(int32_t index) override
+System::SharedPtr<IEffect> Aspose::Slides::Animation::Effect::get_Effect(int32_t index)
 ```
 
 ## See Also

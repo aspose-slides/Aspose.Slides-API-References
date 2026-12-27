@@ -3,7 +3,7 @@ title: "System::Reflection"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Reflection namespace"
 type: docs
-weight: 807
+weight: 820
 url: /system.reflection/
 ---
 

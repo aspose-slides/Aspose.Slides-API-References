@@ -1,7 +1,7 @@
 ---
 title: get_ActualMinValue()
 second_title: Aspose.Slides for C++ API Reference
-description: "Specifies actual minimum value on the axis. Call method IChart::ValidateChartLayout previously to get actual value."
+description: Specifies actual minimum value on the axis. Call method IChart.ValidateChartLayout() previously to get actual value.
 type: docs
 weight: 131
 url: /aspose.slides.charts/axis/get_actualminvalue/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/axis/get_actualminvalue/
 ## Axis::get_ActualMinValue() method
 
 
-Specifies actual minimum value on the axis. Call method [IChart::ValidateChartLayout](../../ichart/validatechartlayout/) previously to get actual value.
+Specifies actual minimum value on the axis. Call method [IChart.ValidateChartLayout()](../../ichart/validatechartlayout/) previously to get actual value.
 
 ```cpp
 double Aspose::Slides::Charts::Axis::get_ActualMinValue() override

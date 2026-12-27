@@ -20,7 +20,7 @@ virtual System::SharedPtr<IPortionFormat> Aspose::Slides::IPortion::get_PortionF
 
 The formatting object contains the formatting parameters defined for the current portion only, inherited data is not applied.
 
-In order to get the effective values including inherited ones use [IPortionFormat::GetEffective](../../iportionformat/geteffective/) method.
+In order to get the effective values including inherited ones use [IPortionFormat::GetEffective()](../../iportionformat/geteffective/) method.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -3,7 +3,7 @@ title: "System::Windows::Forms"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Windows::Forms namespace"
 type: docs
-weight: 1288
+weight: 1314
 url: /system.windows.forms/
 ---
 

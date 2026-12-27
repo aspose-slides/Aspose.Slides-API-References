@@ -30,7 +30,7 @@ New themed [MasterSlide](../).
 
 | Exception | Description |
 | --- | --- |
-| PptxReadException | When external theme cannot be applied. |
+| [Aspose::Slides::PptxReadException](../../pptxreadexception/) | When external theme cannot be applied. |
 
 
 ## See Also

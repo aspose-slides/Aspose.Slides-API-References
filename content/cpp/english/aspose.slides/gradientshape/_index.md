@@ -19,11 +19,11 @@ enum class GradientShape : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Linear | 0 |  |
-| Rectangle | 1 |  |
-| Radial | 2 |  |
-| Path | 3 |  |
+| NotDefined | -1 | Not Defined gradient shape. |
+| Linear | 0 | Linear gradient shape. |
+| Rectangle | 1 | Rectangle gradient shape. |
+| Radial | 2 | Radial gradient shape. |
+| Path | 3 | Path gradient shape. |
 
 ## See Also
 

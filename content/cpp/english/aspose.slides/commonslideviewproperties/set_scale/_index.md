@@ -20,7 +20,7 @@ void Aspose::Slides::CommonSlideViewProperties::set_Scale(int32_t value) overrid
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Throws when value less than zero. |
+| ArgumentOutOfRangeException | Throws when value less than zero. |
 
 
 ## See Also

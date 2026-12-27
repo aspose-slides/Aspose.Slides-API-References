@@ -1,7 +1,7 @@
 ---
 title: set_TileFlip()
 second_title: Aspose.Slides for C++ API Reference
-description: "Flips the texture tile around its horizontal, vertical or both axis. Write Slides::TileFlip."
+description: "Flips the texture tile around its horizontal, vertical or both axis. Write Aspose::Slides::TileFlip."
 type: docs
 weight: 417
 url: /aspose.slides/picturefillformat/set_tileflip/
@@ -9,7 +9,7 @@ url: /aspose.slides/picturefillformat/set_tileflip/
 ## PictureFillFormat::set_TileFlip(Aspose::Slides::TileFlip) method
 
 
-Flips the texture tile around its horizontal, vertical or both axis. Write [Slides::TileFlip](../../tileflip/).
+Flips the texture tile around its horizontal, vertical or both axis. Write [Aspose::Slides::TileFlip](../../tileflip/).
 
 ```cpp
 void Aspose::Slides::PictureFillFormat::set_TileFlip(Aspose::Slides::TileFlip value) override
@@ -18,7 +18,7 @@ void Aspose::Slides::PictureFillFormat::set_TileFlip(Aspose::Slides::TileFlip va
 ## Remarks
 
 
-Default is [TileFlip::NoFlip](../../tileflip/). 
+Default is [Aspose::Slides::TileFlip::NoFlip](../../tileflip/). 
 
 
 ```cpp

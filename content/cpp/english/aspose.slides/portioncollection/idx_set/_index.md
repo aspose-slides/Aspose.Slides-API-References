@@ -15,6 +15,13 @@ Gets the element at the specified index.
 void Aspose::Slides::PortionCollection::idx_set(int32_t index, System::SharedPtr<IPortion> value)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

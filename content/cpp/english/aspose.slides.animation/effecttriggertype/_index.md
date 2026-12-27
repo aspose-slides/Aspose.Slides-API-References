@@ -19,9 +19,9 @@ enum class EffectTriggerType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| AfterPrevious | 0 |  |
-| OnClick | 1 |  |
-| WithPrevious | 2 |  |
+| AfterPrevious | 0 | After Previous effect trigger type. |
+| OnClick | 1 | On Click effect trigger type. |
+| WithPrevious | 2 | With Previous effect trigger type. |
 
 ## See Also
 

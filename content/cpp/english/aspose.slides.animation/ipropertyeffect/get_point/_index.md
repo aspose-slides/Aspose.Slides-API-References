@@ -12,7 +12,7 @@ url: /aspose.slides.animation/ipropertyeffect/get_point/
 Returns a point of the animation at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IPoint> Aspose::Slides::Animation::IPropertyEffect::get_Point(int32_t index)=0
+System::SharedPtr<IPoint> Aspose::Slides::Animation::IPropertyEffect::get_Point(int32_t index)
 ```
 
 ## See Also

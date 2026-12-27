@@ -12,7 +12,7 @@ url: /aspose.slides.charts/errorbarsformat/
 Represents error bars of chart series. ErrorBars custom values are in [IChartDataPointCollection](../ichartdatapointcollection/) (in [IChartDataPoint::get_ErrorBarsCustomValues()](../ichartdatapoint/get_errorbarscustomvalues/) property).
 
 ```cpp
-class ErrorBarsFormat : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::ChartSeries>>,
+class ErrorBarsFormat : public Aspose::Slides::DomObject<System::SharedPtr<ChartSeries>>,
                         public Aspose::Slides::Charts::IErrorBarsFormat
 ```
 
@@ -32,7 +32,7 @@ class ErrorBarsFormat : public Aspose::Slides::DomObject<System::SharedPtr<Aspos
 | **bool** [get_IsVisible](./get_isvisible/)() override | Gets Error Bars visibility . Read **bool**. |
 | [ErrorBarType](../errorbartype/) [get_Type](./get_type/)() override | Gets type of error bars. Read [ErrorBarType](../errorbartype/). |
 | **float** [get_Value](./get_value/)() override | Gets value which is used with Fixed, Percentage and StandardDeviation value types to determine the length of the error bars. In any other case will return NaN. Read **float**. |
-| [ErrorBarValueType](../errorbarvaluetype/) [get_ValueType](./get_valuetype/)() override | Represents possible ways to determine the length of the error bars. In case of custom value type to specify value use [IChartDataPoint::get_ErrorBarsCustomValues()](../ichartdatapoint/get_errorbarscustomvalues/) property of specific data point in DataPoints collection of series. In case of Fixed, Percentage or StandardDeviation value type use Value property to specify value.<br>Read [ErrorBarValueType](../errorbarvaluetype/). |
+| [ErrorBarValueType](../errorbarvaluetype/) [get_ValueType](./get_valuetype/)() override | Represents possible ways to determine the length of the error bars. In case of custom value type to specify value use [IChartDataPoint::get_ErrorBarsCustomValues()](../ichartdatapoint/get_errorbarscustomvalues/) property of specific data point in DataPoints collection of series. In case of Fixed, Percentage or StandardDeviation value type use Value property to specify value. Read [ErrorBarValueType](../errorbarvaluetype/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |
@@ -53,7 +53,7 @@ class ErrorBarsFormat : public Aspose::Slides::DomObject<System::SharedPtr<Aspos
 | void [set_IsVisible](./set_isvisible/)(**bool**) override | Sets Error Bars visibility . Write **bool**. |
 | void [set_Type](./set_type/)([ErrorBarType](../errorbartype/)) override | Sets type of error bars. Write [ErrorBarType](../errorbartype/). |
 | void [set_Value](./set_value/)(**float**) override | Sets value which is used with Fixed, Percentage and StandardDeviation value types to determine the length of the error bars. In any other case will return NaN. Write **float**. |
-| void [set_ValueType](./set_valuetype/)([ErrorBarValueType](../errorbarvaluetype/)) override | Represents possible ways to determine the length of the error bars. In case of custom value type to specify value use [IChartDataPoint::get_ErrorBarsCustomValues()](../ichartdatapoint/get_errorbarscustomvalues/) property of specific data point in DataPoints collection of series. In case of Fixed, Percentage or StandardDeviation value type use Value property to specify value.<br>Write [ErrorBarValueType](../errorbarvaluetype/). |
+| void [set_ValueType](./set_valuetype/)([ErrorBarValueType](../errorbarvaluetype/)) override | Represents possible ways to determine the length of the error bars. In case of custom value type to specify value use [IChartDataPoint::get_ErrorBarsCustomValues()](../ichartdatapoint/get_errorbarscustomvalues/) property of specific data point in DataPoints collection of series. In case of Fixed, Percentage or StandardDeviation value type use Value property to specify value. Write [ErrorBarValueType](../errorbarvaluetype/). |
 | void [SetTemplateWeakPtr](./settemplateweakptr/)(**uint32_t**) override | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

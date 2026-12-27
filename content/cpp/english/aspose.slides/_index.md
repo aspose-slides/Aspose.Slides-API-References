@@ -171,7 +171,7 @@ url: /aspose.slides/
 | [IDrawingGuidesCollection](./idrawingguidescollection/) | Represents a collection of the adjustable drawing guides. |
 | [IEffectFormat](./ieffectformat/) | Represents effect properties of shape. |
 | [IEffectFormatEffectiveData](./ieffectformateffectivedata/) | Imutable object which contains effective effect formatting properties. |
-| [IEffectiveData](./ieffectivedata/) | Represents immutable object which contains effective data. |
+| [IEffectiveData](./ieffectivedata/) |  |
 | [IEffectParamSource](./ieffectparamsource/) | Auxiliary effect parameters interface. |
 | [IField](./ifield/) | Represents a field. |
 | [IFieldType](./ifieldtype/) | Represents a type of field. This value determines which text will be set to the field portion when it will be updated. |
@@ -370,7 +370,7 @@ url: /aspose.slides/
 | [OleObjectFrame](./oleobjectframe/) | Represents an OLE object on a slide. |
 | [Paragraph](./paragraph/) | Represents a paragraph of text. |
 | [ParagraphCollection](./paragraphcollection/) | Represents a collection of a paragraphs. |
-| [ParagraphEventArgs](./paragrapheventargs/) | Event arguments class for paragraph-related events. |
+| [ParagraphEventArgs](./paragrapheventargs/) |  |
 | [ParagraphFactory](./paragraphfactory/) | Allows to create paragraphs |
 | [ParagraphFormat](./paragraphformat/) | This class contains the paragraph formatting properties. Unlike [IParagraphFormatEffectiveData](./iparagraphformateffectivedata/), all properties of this class are writeable. |
 | [PathSegment](./pathsegment/) | Represents segment of graphics path of [GeometryShape](./geometryshape/) |
@@ -448,10 +448,10 @@ url: /aspose.slides/
 
 | Function | Description |
 | --- | --- |
-| **bool** [operator==](./operator_equal_equal/)([System::SharedPtr](../system/sharedptr/)\<[FieldType](./fieldtype/)\>, [System::SharedPtr](../system/sharedptr/)\<[FieldType](./fieldtype/)\>) |  |
-| **bool** [operator==](./operator_equal_equal/)([System::SharedPtr](../system/sharedptr/)\<[Hyperlink](./hyperlink/)\>, [System::SharedPtr](../system/sharedptr/)\<[Hyperlink](./hyperlink/)\>) |  |
-| **bool** [operator!=](./operator_not_equal/)([System::SharedPtr](../system/sharedptr/)\<[FieldType](./fieldtype/)\>, [System::SharedPtr](../system/sharedptr/)\<[FieldType](./fieldtype/)\>) |  |
-| **bool** [operator!=](./operator_not_equal/)([System::SharedPtr](../system/sharedptr/)\<[Hyperlink](./hyperlink/)\>, [System::SharedPtr](../system/sharedptr/)\<[Hyperlink](./hyperlink/)\>) |  |
+| **bool** [operator==](./operator_equal_equal/)([System::SharedPtr](../system/sharedptr/)\<[FieldType](./fieldtype/)\>, [System::SharedPtr](../system/sharedptr/)\<[FieldType](./fieldtype/)\>) | Checks if two [FieldType](./fieldtype/) objects is equal. |
+| **bool** [operator==](./operator_equal_equal/)([System::SharedPtr](../system/sharedptr/)\<[Hyperlink](./hyperlink/)\>, [System::SharedPtr](../system/sharedptr/)\<[Hyperlink](./hyperlink/)\>) | Tests two hyperlinks for equality. |
+| **bool** [operator!=](./operator_not_equal/)([System::SharedPtr](../system/sharedptr/)\<[FieldType](./fieldtype/)\>, [System::SharedPtr](../system/sharedptr/)\<[FieldType](./fieldtype/)\>) | Checks if two [FieldType](./fieldtype/) objects is inequal. |
+| **bool** [operator!=](./operator_not_equal/)([System::SharedPtr](../system/sharedptr/)\<[Hyperlink](./hyperlink/)\>, [System::SharedPtr](../system/sharedptr/)\<[Hyperlink](./hyperlink/)\>) | Tests two hyperlinks for inequality. |
 ## Enums
 
 | Enum | Description |
@@ -505,7 +505,7 @@ url: /aspose.slides/
 | [PlaceholderType](./placeholdertype/) | Represents the type of a placeholder. |
 | [PresetColor](./presetcolor/) | Represents predefined color presets. |
 | [PresetShadowType](./presetshadowtype/) | Represents a preset for a shadow effect. |
-| [PVICachingMode](./pvicachingmode/) | Represents different levels of caching for PVI effective objects. |
+| [PVICachingMode](./pvicachingmode/) |  |
 | [RectangleAlignment](./rectanglealignment/) | Defines 2-dimension allignment. |
 | [SchemeColor](./schemecolor/) | Represents colors in a color scheme. |
 | [SensitivityLabelAssignmentType](./sensitivitylabelassignmenttype/) | Represents the assignment method for the sensitivity label. |

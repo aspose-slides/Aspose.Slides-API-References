@@ -19,19 +19,19 @@ enum class LineDashStyle : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Solid | 0 |  |
-| Dot | 1 |  |
-| Dash | 2 |  |
-| LargeDash | 3 |  |
-| DashDot | 4 |  |
-| LargeDashDot | 5 |  |
-| LargeDashDotDot | 6 |  |
-| SystemDash | 7 |  |
-| SystemDot | 8 |  |
-| SystemDashDot | 9 |  |
-| SystemDashDotDot | 10 |  |
-| Custom | 11 |  |
+| NotDefined | -1 | Not Defined line style. |
+| Solid | 0 | Solid line style. |
+| Dot | 1 | Dot line style. |
+| Dash | 2 | Dash line style. |
+| LargeDash | 3 | Large Dash line style. |
+| DashDot | 4 | Dash Dot line style. |
+| LargeDashDot | 5 | Large Dash Dot line style. |
+| LargeDashDotDot | 6 | Large Dash Dot Dot line style. |
+| SystemDash | 7 | [System](../../system/) Dash line style. |
+| SystemDot | 8 | [System](../../system/) Dot line style. |
+| SystemDashDot | 9 | [System](../../system/) Dash Dot line style. |
+| SystemDashDotDot | 10 | [System](../../system/) Dash Dot Dot line style. |
+| Custom | 11 | Custom line style. |
 
 ## See Also
 

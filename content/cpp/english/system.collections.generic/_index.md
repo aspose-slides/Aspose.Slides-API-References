@@ -3,7 +3,7 @@ title: "System::Collections::Generic"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Collections::Generic namespace"
 type: docs
-weight: 352
+weight: 365
 url: /system.collections.generic/
 ---
 

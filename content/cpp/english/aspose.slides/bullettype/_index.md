@@ -19,8 +19,8 @@ enum class BulletType : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| None | 0 |  |
+| NotDefined | -1 | Not Defined bullet type. |
+| None | 0 | None bullet type. |
 | Symbol | 1 | Sysmbol bullets. |
 | Numbered | 2 | Numbered bullets. |
 | Picture | 3 | [Picture](../picture/) bullets. |

@@ -13,7 +13,7 @@ Represents a [Glow](../glow/) effect, in which a color blurred outline is added 
 
 ```cpp
 class IGlow : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-              public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IGlowEffectiveData>>
+              public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IGlowEffectiveData>>
 ```
 
 ## Methods

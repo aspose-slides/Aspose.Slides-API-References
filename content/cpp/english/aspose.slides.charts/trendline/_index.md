@@ -12,7 +12,7 @@ url: /aspose.slides.charts/trendline/
 Class represents trend line of chart series
 
 ```cpp
-class Trendline : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::TrendlineCollection>>,
+class Trendline : public Aspose::Slides::DomObject<System::SharedPtr<TrendlineCollection>>,
                   public Aspose::Slides::Charts::ITrendline
 ```
 
@@ -40,7 +40,7 @@ class Trendline : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Sli
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartTextFormat](../icharttextformat/)\> [get_TextFormat](./get_textformat/)() override | Returns text format. Read-only [IChartTextFormat](../icharttextformat/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[ITextFrame](../../aspose.slides/itextframe/)\> [get_TextFrameForOverriding](./get_textframeforoverriding/)() override | Can contain a rich formatted text. If this property is not null then this formatted text value overrides auto-generated text of data label. Auto-generated text of data label means text that is managed by ShowSeriesName, ShowValue, ... properties and is formatted with the TextFormatManager.TextFormat property. Read-only [ITextFrame](../../aspose.slides/itextframe/). |
 | [System::String](../../system/string/) [get_TrendlineName](./get_trendlinename/)() override | Gets name of the trendline. Read [System::String](../../system/string/). |
-| [Aspose::Slides::Charts::TrendlineType](../trendlinetype/) [get_TrendlineType](./get_trendlinetype/)() override | Gets type of trend line. Read [Charts::TrendlineType](../trendlinetype/). |
+| [Aspose::Slides::Charts::TrendlineType](../trendlinetype/) [get_TrendlineType](./get_trendlinetype/)() override | Gets type of trend line. Read [Aspose::Slides::Charts::TrendlineType](../trendlinetype/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |
@@ -65,7 +65,7 @@ class Trendline : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Sli
 | void [set_Order](./set_order/)(**uint8_t**) override | Specifies the order of the polynomial trend line. It is ignored for other trend line types. Value must be between 2 and 6. Write **uint8_t**. |
 | void [set_Period](./set_period/)(**uint8_t**) override | Specifies the period of the trend line for a moving average trend line. It is ignored for other trend line variants. Value must be between 2 and 255. Write **uint8_t**. |
 | void [set_TrendlineName](./set_trendlinename/)([System::String](../../system/string/)) override | Sets name of the trendline. Write [System::String](../../system/string/). |
-| void [set_TrendlineType](./set_trendlinetype/)([Aspose::Slides::Charts::TrendlineType](../trendlinetype/)) override | Sets type of trend line. Write [Charts::TrendlineType](../trendlinetype/). |
+| void [set_TrendlineType](./set_trendlinetype/)([Aspose::Slides::Charts::TrendlineType](../trendlinetype/)) override | Sets type of trend line. Write [Aspose::Slides::Charts::TrendlineType](../trendlinetype/). |
 | void [SetTemplateWeakPtr](./settemplateweakptr/)(**uint32_t**) override | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

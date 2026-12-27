@@ -46,9 +46,9 @@ class Cell : public Aspose::Slides::IDOMObject,
 | **int32_t** [get_RowSpan](./get_rowspan/)() override | Returns the number of rows that a merged cell spans. This is used in combination with the vMerge attribute on other cells in order to specify the beginning cell of a horizontal merge. Read-only **int32_t**. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IBaseSlide](../ibaseslide/)\> [get_Slide](./get_slide/)() override | Returns the parent slide of a cell. Read-only [IBaseSlide](../ibaseslide/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[ITable](../itable/)\> [get_Table](./get_table/)() override | Returns the parent [Table](../table/) object for a cell. Read-only [ITable](../itable/). |
-| [Aspose::Slides::TextAnchorType](../textanchortype/) [get_TextAnchorType](./get_textanchortype/)() override | Returns the text anchor type. Read [Slides::TextAnchorType](../textanchortype/). |
+| [Aspose::Slides::TextAnchorType](../textanchortype/) [get_TextAnchorType](./get_textanchortype/)() override | Returns the text anchor type. Read [Aspose::Slides::TextAnchorType](../textanchortype/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[ITextFrame](../itextframe/)\> [get_TextFrame](./get_textframe/)() override | Returns the text frame of a cell. Read-only [ITextFrame](../itextframe/). |
-| [Aspose::Slides::TextVerticalType](../textverticaltype/) [get_TextVerticalType](./get_textverticaltype/)() override | Returns the type of vertical text. Read [Slides::TextVerticalType](../textverticaltype/). |
+| [Aspose::Slides::TextVerticalType](../textverticaltype/) [get_TextVerticalType](./get_textverticaltype/)() override | Returns the type of vertical text. Read [Aspose::Slides::TextVerticalType](../textverticaltype/). |
 | **double** [get_Width](./get_width/)() override | Returns the width of the cell. Read-only **double**. |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
@@ -70,8 +70,8 @@ class Cell : public Aspose::Slides::IDOMObject,
 | void [set_MarginLeft](./set_marginleft/)(**double**) override | Sets the left margin in a [TextFrame](../textframe/). Write **double**. |
 | void [set_MarginRight](./set_marginright/)(**double**) override | Sets the right margin in a [TextFrame](../textframe/). Write **double**. |
 | void [set_MarginTop](./set_margintop/)(**double**) override | Sets the top margin in a [TextFrame](../textframe/). Write **double**. |
-| void [set_TextAnchorType](./set_textanchortype/)([Aspose::Slides::TextAnchorType](../textanchortype/)) override | Sets the text anchor type. Write [Slides::TextAnchorType](../textanchortype/). |
-| void [set_TextVerticalType](./set_textverticaltype/)([Aspose::Slides::TextVerticalType](../textverticaltype/)) override | Sets the type of vertical text. Write [Slides::TextVerticalType](../textverticaltype/). |
+| void [set_TextAnchorType](./set_textanchortype/)([Aspose::Slides::TextAnchorType](../textanchortype/)) override | Sets the text anchor type. Write [Aspose::Slides::TextAnchorType](../textanchortype/). |
+| void [set_TextVerticalType](./set_textverticaltype/)([Aspose::Slides::TextVerticalType](../textverticaltype/)) override | Sets the type of vertical text. Write [Aspose::Slides::TextVerticalType](../textverticaltype/). |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

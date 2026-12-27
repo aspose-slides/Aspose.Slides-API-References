@@ -6,13 +6,13 @@ type: docs
 weight: 53
 url: /aspose.slides.lowcode/compress/compressimages/
 ---
-## Compress::CompressImages(System::SharedPtr\<IPresentation\>, Aspose::Slides::Export::PicturesCompression) method
+## Compress::CompressImages(System::SharedPtr\<IPresentation\>, Export::PicturesCompression) method
 
 
 Reduces the resolution of pictures in the presentation and deletes their cropped areas, similar to PowerPoint's "Compress Pictures" applied to all pictures. Pictures on slides, layout slides and master slides are processed, including pictures inside group shapes and picture fills of shapes.
 
 ```cpp
-static void Aspose::Slides::LowCode::Compress::CompressImages(System::SharedPtr<IPresentation> presentation, Aspose::Slides::Export::PicturesCompression resolution)
+static void Aspose::Slides::LowCode::Compress::CompressImages(System::SharedPtr<IPresentation> presentation, Export::PicturesCompression resolution)
 ```
 
 
@@ -21,13 +21,13 @@ static void Aspose::Slides::LowCode::Compress::CompressImages(System::SharedPtr<
 | Parameter | Type | Description |
 | --- | --- | --- |
 | presentation | [System::SharedPtr](../../../system/sharedptr/)\<[IPresentation](../../../aspose.slides/ipresentation/)\> | The presentation to process. |
-| resolution | [Aspose::Slides::Export::PicturesCompression](../../../aspose.slides.export/picturescompression/) | Target resolution relative to the size at which each picture is displayed. [PicturesCompression::DocumentResolution](../) leaves pictures unchanged. |
+| resolution | [Export::PicturesCompression](../../../aspose.slides.export/picturescompression/) | Target resolution relative to the size at which each picture is displayed. [Aspose::Slides::Export::PicturesCompression::DocumentResolution](../../../aspose.slides.export/picturescompression/) leaves pictures unchanged. |
 
 ### Exceptions
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | *presentation*  is **null**. |
+| ArgumentNullException | *presentation*  is **null**. |
 
 ## Remarks
 

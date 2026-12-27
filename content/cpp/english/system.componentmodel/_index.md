@@ -3,7 +3,7 @@ title: "System::ComponentModel"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::ComponentModel namespace"
 type: docs
-weight: 443
+weight: 456
 url: /system.componentmodel/
 ---
 

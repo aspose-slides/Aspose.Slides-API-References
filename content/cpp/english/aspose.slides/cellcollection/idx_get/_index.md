@@ -15,7 +15,14 @@ Returns a cell by it's position. Read-only [Cell](../../cell/).
 System::SharedPtr<ICell> Aspose::Slides::CellCollection::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
 ## Remarks
+
 
 
 One [Cell](../../cell/) object can be returned for several indexes in case cell is merged. 

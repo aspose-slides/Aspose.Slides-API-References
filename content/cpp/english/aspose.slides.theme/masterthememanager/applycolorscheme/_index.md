@@ -20,7 +20,7 @@ void Aspose::Slides::Theme::MasterThemeManager::ApplyColorScheme(System::SharedP
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| scheme | [System::SharedPtr](../../../system/sharedptr/)\<[IExtraColorScheme](../../iextracolorscheme/)\> |  |
+| scheme | [System::SharedPtr](../../../system/sharedptr/)\<[IExtraColorScheme](../../iextracolorscheme/)\> | The scheme. |
 
 ## See Also
 

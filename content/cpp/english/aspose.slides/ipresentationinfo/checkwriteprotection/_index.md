@@ -30,7 +30,7 @@ True if the presentation is write protected and the password is correct. False o
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) |  |
+| InvalidOperationException | Thrown when the operation is not valid in the current state. |
 
 ## Remarks
 

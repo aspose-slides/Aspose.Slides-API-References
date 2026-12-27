@@ -32,7 +32,7 @@ class IControl : public Aspose::Slides::ISlideComponent
 | virtual [PersistenceType](../persistencetype/) [get_Persistence](./get_persistence/)() | Gets the method used to store properties of the ActiveX control. Read only [PersistenceType](../persistencetype/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IPresentation](../ipresentation/)\> [get_Presentation](../ipresentationcomponent/get_presentation/)() | Returns the presentation. Read-only [IPresentation](../ipresentation/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IControlPropertiesCollection](../icontrolpropertiescollection/)\> [get_Properties](./get_properties/)() | Returns a collection of ActiveX properties. Read-only [IControlPropertiesCollection](../icontrolpropertiescollection/). |
-| virtual [System::String](../../system/string/) [get_Property](./get_property/)([System::String](../../system/string/)) | Returns an ActiveX property at the specified index. |
+| [System::String](../../system/string/) [get_Property](./get_property/)([System::String](../../system/string/)) | Returns an ActiveX property at the specified index. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IBaseSlide](../ibaseslide/)\> [get_Slide](../islidecomponent/get_slide/)() | Returns the base slide. Read-only [IBaseSlide](../ibaseslide/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IPictureFillFormat](../ipicturefillformat/)\> [get_SubstitutePictureFormat](./get_substitutepictureformat/)() | Returns ControlEx image fill properties object. Read-only [IPictureFillFormat](../ipicturefillformat/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
@@ -52,7 +52,7 @@ class IControl : public Aspose::Slides::ISlideComponent
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | virtual void [set_Frame](./set_frame/)([System::SharedPtr](../../system/sharedptr/)\<[IShapeFrame](../ishapeframe/)\>) | Sets control's frame. Write [IShapeFrame](../ishapeframe/). |
 | virtual void [set_Name](./set_name/)([System::String](../../system/string/)) | Returns the name of this control. Write [System::String](../../system/string/). |
-| virtual void [set_Property](./set_property/)([System::String](../../system/string/), [System::String](../../system/string/)) | Set an ActiveX property at the specified index. |
+| void [set_Property](./set_property/)([System::String](../../system/string/), [System::String](../../system/string/)) | Set an ActiveX property at the specified index. |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

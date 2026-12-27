@@ -26,8 +26,8 @@ void Aspose::Slides::CommentAuthorCollection::Remove(System::SharedPtr<ICommentA
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | Author is **null** |
-| PptxEditException | Thrown if author is already removed. |
+| ArgumentNullException | Author is **null** |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if author is already removed. |
 
 
 ## See Also

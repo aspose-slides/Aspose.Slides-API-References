@@ -1,7 +1,7 @@
 ---
 title: set_GradientShape()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the shape of a gradient. Write Slides::GradientShape."
+description: "Sets the shape of a gradient. Write Aspose::Slides::GradientShape."
 type: docs
 weight: 118
 url: /aspose.slides/igradientformat/set_gradientshape/
@@ -9,7 +9,7 @@ url: /aspose.slides/igradientformat/set_gradientshape/
 ## IGradientFormat::set_GradientShape(Aspose::Slides::GradientShape) method
 
 
-Sets the shape of a gradient. Write [Slides::GradientShape](../../gradientshape/).
+Sets the shape of a gradient. Write [Aspose::Slides::GradientShape](../../gradientshape/).
 
 ```cpp
 virtual void Aspose::Slides::IGradientFormat::set_GradientShape(Aspose::Slides::GradientShape value)=0

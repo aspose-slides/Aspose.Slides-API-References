@@ -3,7 +3,7 @@ title: "System::TestPredicates::Details::TupleAsserts"
 second_title: Aspose.Slides for C++ API Reference
 description: namespace SharedPtrAssserts
 type: docs
-weight: 1015
+weight: 1028
 url: /system.testpredicates.details.tupleasserts/
 ---
 

@@ -18,7 +18,7 @@ double Aspose::Slides::Charts::CachedChartValue::ToDouble() override
 
 ### Return Value
 
-The numeric representation, or [std::numeric_limits\<double\>::quiet_NaN()](../) if [Data](../) is null or cannot be converted to a double.
+The numeric representation, or [double::NaN](../) if [CachedChartValue::Data](../) is null or cannot be converted to a double.
 
 ## See Also
 

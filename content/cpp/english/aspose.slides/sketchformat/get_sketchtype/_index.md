@@ -1,7 +1,7 @@
 ---
 title: get_SketchType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns the sketch type. Read Slides::LineSketchType."
+description: Returns the sketch type. Read LineSketchType.
 type: docs
 weight: 1
 url: /aspose.slides/sketchformat/get_sketchtype/
@@ -9,7 +9,7 @@ url: /aspose.slides/sketchformat/get_sketchtype/
 ## SketchFormat::get_SketchType() method
 
 
-Returns the sketch type. Read [Slides::LineSketchType](../../linesketchtype/).
+Returns the sketch type. Read [LineSketchType](../../linesketchtype/).
 
 ```cpp
 LineSketchType Aspose::Slides::SketchFormat::get_SketchType() override

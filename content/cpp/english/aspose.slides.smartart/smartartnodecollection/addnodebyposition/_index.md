@@ -30,7 +30,7 @@ Added node
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | position is less than 0 |
+| ArgumentOutOfRangeException | position is less than 0 |
 
 
 ## See Also

@@ -16,6 +16,13 @@ System::SharedPtr<ITab> Aspose::Slides::TabCollection::Add(double position, TabA
 ```
 
 
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| position | **double** | The position. |
+| align | [TabAlignment](../../tabalignment/) | The align. |
+
 ### Return Value
 
 Added tab.

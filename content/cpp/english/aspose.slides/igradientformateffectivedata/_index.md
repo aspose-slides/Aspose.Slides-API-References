@@ -25,13 +25,13 @@ class IGradientFormatEffectiveData : public Aspose::Slides::IFillParamSource
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
-| virtual [Aspose::Slides::GradientDirection](../gradientdirection/) [get_GradientDirection](./get_gradientdirection/)() | Returns the style of a gradient. Read-only [Slides::GradientDirection](../gradientdirection/). |
-| virtual [Aspose::Slides::GradientShape](../gradientshape/) [get_GradientShape](./get_gradientshape/)() | Returns the shape of a gradient. Read-only [Slides::GradientShape](../gradientshape/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IGradientStopEffectiveData](../igradientstopeffectivedata/)\> [get_GradientStop](./get_gradientstop/)(**int32_t**) | Returns a gradient stop at the specified index. |
+| virtual [Aspose::Slides::GradientDirection](../gradientdirection/) [get_GradientDirection](./get_gradientdirection/)() | Returns the style of a gradient. Read-only [Aspose::Slides::GradientDirection](../gradientdirection/). |
+| virtual [Aspose::Slides::GradientShape](../gradientshape/) [get_GradientShape](./get_gradientshape/)() | Returns the shape of a gradient. Read-only [Aspose::Slides::GradientShape](../gradientshape/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[IGradientStopEffectiveData](../igradientstopeffectivedata/)\> [get_GradientStop](./get_gradientstop/)(**int32_t**) | Returns a gradient stop at the specified index. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IGradientStopCollectionEffectiveData](../igradientstopcollectioneffectivedata/)\> [get_GradientStops](./get_gradientstops/)() | Returns the collection of gradient stops. Read-only [IGradientStopCollectionEffectiveData](../igradientstopcollectioneffectivedata/). |
 | virtual **float** [get_LinearGradientAngle](./get_lineargradientangle/)() | Returns the angle of a gradient. Read-only **float**. |
 | virtual **bool** [get_LinearGradientScaled](./get_lineargradientscaled/)() | Determines whether a gradient is scaled. Read-only **bool**. |
-| virtual [Aspose::Slides::TileFlip](../tileflip/) [get_TileFlip](./get_tileflip/)() | Returns the flipping mode for a gradient. Read-only [Slides::TileFlip](../tileflip/). |
+| virtual [Aspose::Slides::TileFlip](../tileflip/) [get_TileFlip](./get_tileflip/)() | Returns the flipping mode for a gradient. Read-only [Aspose::Slides::TileFlip](../tileflip/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |

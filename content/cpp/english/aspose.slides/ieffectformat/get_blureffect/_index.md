@@ -1,7 +1,7 @@
 ---
 title: get_BlurEffect()
 second_title: Aspose.Slides for C++ API Reference
-description: "Blur effect. Read Effects::IBlur."
+description: "Blur effect. Read Aspose::Slides::Effects::IBlur."
 type: docs
 weight: 14
 url: /aspose.slides/ieffectformat/get_blureffect/
@@ -9,7 +9,7 @@ url: /aspose.slides/ieffectformat/get_blureffect/
 ## IEffectFormat::get_BlurEffect() method
 
 
-Blur effect. Read [Effects::IBlur](../../../aspose.slides.effects/iblur/).
+Blur effect. Read [Aspose::Slides::Effects::IBlur](../../../aspose.slides.effects/iblur/).
 
 ```cpp
 virtual System::SharedPtr<Effects::IBlur> Aspose::Slides::IEffectFormat::get_BlurEffect()=0

@@ -1,7 +1,7 @@
 ---
 title: set_GradientDirection()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the style of a gradient. Write Slides::GradientDirection."
+description: "Sets the style of a gradient. Write Aspose::Slides::GradientDirection."
 type: docs
 weight: 40
 url: /aspose.slides/gradientformat/set_gradientdirection/
@@ -9,7 +9,7 @@ url: /aspose.slides/gradientformat/set_gradientdirection/
 ## GradientFormat::set_GradientDirection(Aspose::Slides::GradientDirection) method
 
 
-Sets the style of a gradient. Write [Slides::GradientDirection](../../gradientdirection/).
+Sets the style of a gradient. Write [Aspose::Slides::GradientDirection](../../gradientdirection/).
 
 ```cpp
 void Aspose::Slides::GradientFormat::set_GradientDirection(Aspose::Slides::GradientDirection value) override

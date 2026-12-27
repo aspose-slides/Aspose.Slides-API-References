@@ -19,10 +19,10 @@ enum class TransitionCornerDirectionType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| LeftDown | 0 |  |
-| LeftUp | 1 |  |
-| RightDown | 2 |  |
-| RightUp | 3 |  |
+| LeftDown | 0 | Left Down transition corner direction type. |
+| LeftUp | 1 | Left Up transition corner direction type. |
+| RightDown | 2 | Right Down transition corner direction type. |
+| RightUp | 3 | Right Up transition corner direction type. |
 
 ## See Also
 

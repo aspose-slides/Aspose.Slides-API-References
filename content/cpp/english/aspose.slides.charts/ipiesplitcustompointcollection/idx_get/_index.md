@@ -21,11 +21,11 @@ virtual System::SharedPtr<IChartDataPoint> Aspose::Slides::Charts::IPieSplitCust
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index of data-point. |
+## Remarks
 
-### Return Value
+
 
 [Chart](../../chart/) data point.
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

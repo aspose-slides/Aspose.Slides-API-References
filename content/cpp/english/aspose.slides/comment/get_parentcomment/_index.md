@@ -20,7 +20,7 @@ System::SharedPtr<IComment> Aspose::Slides::Comment::get_ParentComment() overrid
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown when setting the value leads to a circular reference |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown when setting the value leads to a circular reference |
 
 
 ## See Also

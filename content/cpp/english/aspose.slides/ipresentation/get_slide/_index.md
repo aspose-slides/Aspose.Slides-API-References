@@ -12,7 +12,7 @@ url: /aspose.slides/ipresentation/get_slide/
 Returns a slide defined in the presentation at the specified index. Read-only [Aspose::Slides::ISlide](../../islide/).
 
 ```cpp
-virtual System::SharedPtr<ISlide> Aspose::Slides::IPresentation::get_Slide(int32_t index)=0
+System::SharedPtr<ISlide> Aspose::Slides::IPresentation::get_Slide(int32_t index)
 ```
 
 ## See Also

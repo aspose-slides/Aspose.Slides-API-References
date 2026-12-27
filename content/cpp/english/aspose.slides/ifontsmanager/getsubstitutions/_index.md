@@ -33,9 +33,6 @@ for (auto&& fontSubstitution : pres->get_FontsManager()->GetSubstitutions())
 }
 ```
 
-
-
-
 ## IFontsManager::GetSubstitutions(System::ArrayPtr\<int32_t\>) method
 
 

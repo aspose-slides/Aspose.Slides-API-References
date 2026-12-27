@@ -1,5 +1,5 @@
 ---
-title: Aspose.Slides for C++ API Reference (version 26.11)
+title: Aspose.Slides for C++ API Reference (version 26.12)
 type: docs
 weight: 12
 url: /
@@ -21,6 +21,7 @@ is_root: true
 - [Aspose::Slides::Import](./aspose.slides.import/)
 - [Aspose::Slides::Ink](./aspose.slides.ink/)
 - [Aspose::Slides::LowCode](./aspose.slides.lowcode/)
+- [Aspose::Slides::MailMerge](./aspose.slides.mailmerge/)
 - [Aspose::Slides::MathText](./aspose.slides.mathtext/)
 - [Aspose::Slides::MathText::Rendering](./aspose.slides.mathtext.rendering/)
 - [Aspose::Slides::SlideShow](./aspose.slides.slideshow/)
@@ -94,6 +95,7 @@ is_root: true
 - [System::Text::Json](./system.text.json/)
 - [System::Text::Json::JsonCollectionExtensions](./system.text.json.jsoncollectionextensions/)
 - [System::Text::Json::Nodes](./system.text.json.nodes/)
+- [System::Text::Json::Nodes::Details](./system.text.json.nodes.details/)
 - [System::Text::Json::Serialization](./system.text.json.serialization/)
 - [System::Text::Json::Serialization::Converters](./system.text.json.serialization.converters/)
 - [System::Text::Json::Serialization::Details](./system.text.json.serialization.details/)

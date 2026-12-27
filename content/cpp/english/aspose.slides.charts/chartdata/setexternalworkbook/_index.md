@@ -26,7 +26,7 @@ void Aspose::Slides::Charts::ChartData::SetExternalWorkbook(System::String workb
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | External workbook is not available or can't be loaded. |
+| InvalidOperationException | External workbook is not available or can't be loaded. |
 
 ## Remarks
 
@@ -61,7 +61,7 @@ void Aspose::Slides::Charts::ChartData::SetExternalWorkbook(System::String workb
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | External workbook is not available or can't be loaded. |
+| InvalidOperationException | External workbook is not available or can't be loaded. |
 
 ## Remarks
 

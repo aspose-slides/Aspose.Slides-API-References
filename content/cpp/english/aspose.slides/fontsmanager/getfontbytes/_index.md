@@ -20,8 +20,8 @@ System::ArrayPtr<uint8_t> Aspose::Slides::FontsManager::GetFontBytes(System::Sha
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontData | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::IFontData](../../ifontdata/)\> | The font data object containing the information about the font [IFontData](../../ifontdata/). |
-| fontStyle | [Aspose::Slides::FontStyleType](../../fontstyletype/) | The style of the font for which the data is to be retrieved [FontStyleType](../../fontstyletype/). |
+| fontData | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::IFontData](../../ifontdata/)\> | The font data object containing the information about the font [Aspose::Slides::IFontData](../../ifontdata/). |
+| fontStyle | [Aspose::Slides::FontStyleType](../../fontstyletype/) | The style of the font for which the data is to be retrieved [Aspose::Slides::FontStyleType](../../fontstyletype/). |
 
 ### Return Value
 

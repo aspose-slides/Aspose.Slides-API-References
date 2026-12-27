@@ -15,6 +15,11 @@ Returns a hash code for this object.
 int32_t Aspose::Slides::ShapeFrame::GetHashCode() const override
 ```
 
+
+### Return Value
+
+The hash code for the object.
+
 ## See Also
 
 * Class [ShapeFrame](../)

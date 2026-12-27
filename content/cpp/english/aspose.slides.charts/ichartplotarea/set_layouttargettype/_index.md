@@ -1,7 +1,7 @@
 ---
 title: set_LayoutTargetType()
 second_title: Aspose.Slides for C++ API Reference
-description: If layout of the plot area defined manually this property specifies whether to layout the plot area by its inside (not including axis and axis labels) or outside (including axis and axis labels). Write LayoutTargetType.
+description: "If layout of the plot area defined manually this property specifies whether to layout the plot area by its inside (not including axis and axis labels) or outside (including axis and axis labels). Write IChartPlotArea::LayoutTargetType."
 type: docs
 weight: 27
 url: /aspose.slides.charts/ichartplotarea/set_layouttargettype/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/ichartplotarea/set_layouttargettype/
 ## IChartPlotArea::set_LayoutTargetType(Aspose::Slides::Charts::LayoutTargetType) method
 
 
-If layout of the plot area defined manually this property specifies whether to layout the plot area by its inside (not including axis and axis labels) or outside (including axis and axis labels). Write [LayoutTargetType](../../layouttargettype/).
+If layout of the plot area defined manually this property specifies whether to layout the plot area by its inside (not including axis and axis labels) or outside (including axis and axis labels). Write [IChartPlotArea::LayoutTargetType](../).
 
 ```cpp
 virtual void Aspose::Slides::Charts::IChartPlotArea::set_LayoutTargetType(Aspose::Slides::Charts::LayoutTargetType value)=0

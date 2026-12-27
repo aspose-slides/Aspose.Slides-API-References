@@ -12,7 +12,7 @@ url: /aspose.slides.charts/ichartseries/get_trendline/
 Returns trend line at the specified index.
 
 ```cpp
-virtual System::SharedPtr<ITrendline> Aspose::Slides::Charts::IChartSeries::get_TrendLine(int32_t index)=0
+System::SharedPtr<ITrendline> Aspose::Slides::Charts::IChartSeries::get_TrendLine(int32_t index)
 ```
 
 ## See Also

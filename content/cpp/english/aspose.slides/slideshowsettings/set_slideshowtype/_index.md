@@ -1,7 +1,7 @@
 ---
 title: set_SlideShowType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the slide show type. Represented by the following SlideShowType ancestors: BrowsedAtKiosk, PresentedBySpeaker and BrowsedByIndividual"
+description: "Sets the slide show type. Represented by the following SlideShowSettings::SlideShowType ancestors: BrowsedAtKiosk, PresentedBySpeaker and BrowsedByIndividual"
 type: docs
 weight: 14
 url: /aspose.slides/slideshowsettings/set_slideshowtype/
@@ -9,7 +9,7 @@ url: /aspose.slides/slideshowsettings/set_slideshowtype/
 ## SlideShowSettings::set_SlideShowType(System::SharedPtr\<Aspose::Slides::SlideShowType\>) method
 
 
-Sets the slide show type. Represented by the following [SlideShowType](../../slideshowtype/) ancestors: [BrowsedAtKiosk](../../browsedatkiosk/), [PresentedBySpeaker](../../presentedbyspeaker/) and [BrowsedByIndividual](../../browsedbyindividual/)
+Sets the slide show type. Represented by the following [SlideShowSettings::SlideShowType](../) ancestors: [BrowsedAtKiosk](../../browsedatkiosk/), [PresentedBySpeaker](../../presentedbyspeaker/) and [BrowsedByIndividual](../../browsedbyindividual/)
 
 ```cpp
 void Aspose::Slides::SlideShowSettings::set_SlideShowType(System::SharedPtr<Aspose::Slides::SlideShowType> value)

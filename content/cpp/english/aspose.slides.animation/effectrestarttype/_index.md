@@ -19,10 +19,10 @@ enum class EffectRestartType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Always | 0 |  |
-| WhenNotActive | 1 |  |
-| Never | 2 |  |
+| NotDefined | -1 | Not Defined effect restart type. |
+| Always | 0 | Always effect restart type. |
+| WhenNotActive | 1 | When Not Active effect restart type. |
+| Never | 2 | Never effect restart type. |
 
 ## See Also
 

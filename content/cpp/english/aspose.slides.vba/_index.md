@@ -3,7 +3,7 @@ title: "Aspose::Slides::Vba"
 second_title: Aspose.Slides for C++ API Reference
 description: "Aspose::Slides::Vba namespace"
 type: docs
-weight: 248
+weight: 261
 url: /aspose.slides.vba/
 ---
 

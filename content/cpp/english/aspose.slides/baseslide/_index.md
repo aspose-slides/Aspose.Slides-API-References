@@ -30,13 +30,13 @@ class BaseSlide : public virtual Aspose::Slides::IBaseSlide,
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IShape](../ishape/)\> [FindShapeByAltText](./findshapebyalttext/)([System::String](../../system/string/)) override | Finds first occurrence of a shape with the specified alternative text. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IBackground](../ibackground/)\> [get_Background](./get_background/)() override | Returns slide's background. Read-only [IBackground](../ibackground/). |
-| [System::SharedPtr](../../system/sharedptr/)\<[IControl](../icontrol/)\> [get_Control](./get_control/)(**int32_t**) override | Returns the ActiveX control at the specified index. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IControl](../icontrol/)\> [get_Control](./get_control/)(**int32_t**) | Returns the ActiveX control at the specified index. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IControlCollection](../icontrolcollection/)\> [get_Controls](./get_controls/)() override | Returns the collection of ActiveX controls on a slide. Read-only [IControlCollection](../icontrolcollection/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[ICustomData](../icustomdata/)\> [get_CustomData](./get_customdata/)() override | Returns the slide's custom data. Read-only [ICustomData](../icustomdata/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IHyperlinkQueries](../ihyperlinkqueries/)\> [get_HyperlinkQueries](./get_hyperlinkqueries/)() override | Provides easy access to contained hyperlinks. Read-only [IHyperlinkQueries](../ihyperlinkqueries/). |
 | [System::String](../../system/string/) [get_Name](./get_name/)() override | Returns the name of a slide. Read [System::String](../../system/string/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IPresentation](../ipresentation/)\> [get_Presentation](./get_presentation/)() override | Returns [IPresentation](../ipresentation/) interface. Read-only [IPresentation](../ipresentation/). |
-| [System::SharedPtr](../../system/sharedptr/)\<[IShape](../ishape/)\> [get_Shape](./get_shape/)(**int32_t**) override | Returns the shape at the specified index. Read-only [Aspose::Slides::IShape](../ishape/) |
+| [System::SharedPtr](../../system/sharedptr/)\<[IShape](../ishape/)\> [get_Shape](./get_shape/)(**int32_t**) | Returns the shape at the specified index. Read-only [Aspose::Slides::IShape](../ishape/) |
 | [System::SharedPtr](../../system/sharedptr/)\<[IShapeCollection](../ishapecollection/)\> [get_Shapes](./get_shapes/)() override | Returns the shapes of a slide. Read-only [IShapeCollection](../ishapecollection/). |
 | virtual **bool** [get_ShowMasterShapes](./get_showmastershapes/)() | Specifies if shapes on the master slide should be shown on slides or not. For master slide itself this property always returns **false**. Read **bool**. |
 | **uint32_t** [get_SlideId](./get_slideid/)() override | Returns the ID of a slide. Read-only **uint32_t**. |

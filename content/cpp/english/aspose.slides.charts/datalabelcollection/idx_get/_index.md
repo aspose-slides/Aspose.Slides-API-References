@@ -15,7 +15,14 @@ Gets the data label for the data point with the specified index.
 System::SharedPtr<IDataLabel> Aspose::Slides::Charts::DataLabelCollection::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
 ## Remarks
+
 
 
 Alternate way to access data label is:* SeriesEx.DataPoints\[i\].Label - manage label properties.

@@ -84,9 +84,6 @@ void SaveFrames()
 }
 ```
 
-
-
-
 ## See Also
 
 * Class [IDisposable](../../system/idisposable/)

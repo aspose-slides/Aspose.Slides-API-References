@@ -12,7 +12,7 @@ url: /aspose.slides.mathtext/imathdelimiter/get_argument/
 Returns mathematical element at the specified index of the array. Read-only [Aspose::Slides::MathText::IMathElement](../../imathelement/).
 
 ```cpp
-virtual System::SharedPtr<IMathElement> Aspose::Slides::MathText::IMathDelimiter::get_Argument(int32_t index)=0
+System::SharedPtr<IMathElement> Aspose::Slides::MathText::IMathDelimiter::get_Argument(int32_t index)
 ```
 
 ## See Also

@@ -1,7 +1,7 @@
 ---
 title: get_AsLiteralDouble()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns literal double value if DataSourceType = Charts::DataSourceType::DoubleLiterals. Read double."
+description: Returns literal double value if DataSourceType = Charts.DataSourceType.DoubleLiterals. Read double.
 type: docs
 weight: 1
 url: /aspose.slides.charts/idoublechartvalue/get_asliteraldouble/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/idoublechartvalue/get_asliteraldouble/
 ## IDoubleChartValue::get_AsLiteralDouble() method
 
 
-Returns literal double value if DataSourceType = [Charts::DataSourceType::DoubleLiterals](../../datasourcetype/). Read **double**.
+Returns literal double value if DataSourceType = [Charts.DataSourceType.DoubleLiterals](../../datasourcetype/). Read **double**.
 
 ```cpp
 virtual double Aspose::Slides::Charts::IDoubleChartValue::get_AsLiteralDouble()=0

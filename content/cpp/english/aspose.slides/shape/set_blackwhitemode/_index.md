@@ -1,7 +1,7 @@
 ---
 title: set_BlackWhiteMode()
 second_title: Aspose.Slides for C++ API Reference
-description: "Property specifies how a shape will render in black-and-white display mode.. Write Slides::BlackWhiteMode."
+description: "Property specifies how a shape will render in black-and-white display mode.. Write Aspose::Slides::BlackWhiteMode."
 type: docs
 weight: 404
 url: /aspose.slides/shape/set_blackwhitemode/
@@ -9,7 +9,7 @@ url: /aspose.slides/shape/set_blackwhitemode/
 ## Shape::set_BlackWhiteMode(Aspose::Slides::BlackWhiteMode) method
 
 
-Property specifies how a shape will render in black-and-white display mode.. Write [Slides::BlackWhiteMode](../../blackwhitemode/).
+Property specifies how a shape will render in black-and-white display mode.. Write [Aspose::Slides::BlackWhiteMode](../../blackwhitemode/).
 
 ```cpp
 void Aspose::Slides::Shape::set_BlackWhiteMode(Aspose::Slides::BlackWhiteMode value) override

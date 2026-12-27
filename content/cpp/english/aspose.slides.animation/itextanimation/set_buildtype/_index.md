@@ -1,7 +1,7 @@
 ---
 title: set_BuildType()
 second_title: Aspose.Slides for C++ API Reference
-description: List of build type (for exp. Paragraph 1,2,3, All at Once) of text animation. Write BuildType.
+description: "List of build type (for exp. Paragraph 1,2,3, All at Once) of text animation. Write ITextAnimation::BuildType."
 type: docs
 weight: 14
 url: /aspose.slides.animation/itextanimation/set_buildtype/
@@ -9,7 +9,7 @@ url: /aspose.slides.animation/itextanimation/set_buildtype/
 ## ITextAnimation::set_BuildType(Aspose::Slides::Animation::BuildType) method
 
 
-List of build type (for exp. [Paragraph](../../../aspose.slides/paragraph/) 1,2,3, All at Once) of text animation. Write [BuildType](../../buildtype/).
+List of build type (for exp. [Paragraph](../../../aspose.slides/paragraph/) 1,2,3, All at Once) of text animation. Write [ITextAnimation::BuildType](../).
 
 ```cpp
 virtual void Aspose::Slides::Animation::ITextAnimation::set_BuildType(Aspose::Slides::Animation::BuildType value)=0

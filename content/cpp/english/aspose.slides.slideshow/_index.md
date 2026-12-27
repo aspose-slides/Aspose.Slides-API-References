@@ -3,7 +3,7 @@ title: "Aspose::Slides::SlideShow"
 second_title: Aspose.Slides for C++ API Reference
 description: "Aspose::Slides::SlideShow namespace"
 type: docs
-weight: 183
+weight: 196
 url: /aspose.slides.slideshow/
 ---
 

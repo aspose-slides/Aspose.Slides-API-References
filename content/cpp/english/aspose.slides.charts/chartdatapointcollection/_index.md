@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chartdatapointcollection/
 Represents collection of a series data point.
 
 ```cpp
-class ChartDataPointCollection : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::ChartSeries>>,
+class ChartDataPointCollection : public Aspose::Slides::DomObject<System::SharedPtr<ChartSeries>>,
                                  public Aspose::Slides::Charts::IChartDataPointCollection
 ```
 
@@ -67,6 +67,7 @@ class ChartDataPointCollection : public Aspose::Slides::DomObject<System::Shared
 | [const_iterator](./const_iterator/) [cend](./cend/)() const | Gets iterator pointing right after the last const-qualified element (if any) of the collection. |
 | void [Clear](./clear/)() override | Removes all elements from the collection. |
 | void [CopyTo](./copyto/)([System::ArrayPtr](../../system/arrayptr/)\<[System::SharedPtr](../../system/sharedptr/)\<[IChartDataPoint](../ichartdatapoint/)\>\>, **int32_t**) override | Copy to specified array. |
+| virtual void [CopyTo](../../aspose.slides/igenericcollection/copyto/)([System::ArrayPtr](../../system/arrayptr/)\<T\>, **int32_t**) | Copies all elements from the collection into the specified array. |
 | [iterator](./iterator/) [end](./end/)() | Gets iterator pointing right after the last element (if any) of the collection. |
 | [const_iterator](./const_iterator/) [end](./end/)() const | Gets iterator pointing right after the last element (if any) of the const-qualified instance of the collection. |
 | virtual **bool** [Equals](../../system/object/equals/)([ptr](../../system/object/ptr/)) | Compares objects using C# [Object.Equals](../../system/object/equals/) semantics. |
@@ -77,7 +78,7 @@ class ChartDataPointCollection : public Aspose::Slides::DomObject<System::Shared
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | **int32_t** [get_Count](./get_count/)() override | Gets the number of elements actually contained in the collection. Read-only **int32_t**. |
 | [DataSourceType](../datasourcetype/) [get_DataSourceTypeForBubbleSizes](./get_datasourcetypeforbubblesizes/)() override | Specifies whether AsCell or AsLiteralString or AsLiteralDouble property is actual in data points BubbleSize property object. In other words it specifies the type of value of ChartDataPoint.BubbleSize.Data property. Read [DataSourceType](../datasourcetype/). |
-| [System::SharedPtr](../../system/sharedptr/)\<[IDataSourceTypeForErrorBarsCustomValues](../idatasourcetypeforerrorbarscustomvalues/)\> [get_DataSourceTypeForErrorBarsCustomValues](./get_datasourcetypeforerrorbarscustomvalues/)() override | Specifies types of values in [ChartDataPoint::get_ErrorBarsCustomValues](../chartdatapoint/get_errorbarscustomvalues/) properties list. Read-only [IDataSourceTypeForErrorBarsCustomValues](../idatasourcetypeforerrorbarscustomvalues/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[IDataSourceTypeForErrorBarsCustomValues](../idatasourcetypeforerrorbarscustomvalues/)\> [get_DataSourceTypeForErrorBarsCustomValues](./get_datasourcetypeforerrorbarscustomvalues/)() override | Specifies types of values in ChartDataPoint.ErrorBarsCustomValues properties list. Read-only [IDataSourceTypeForErrorBarsCustomValues](../idatasourcetypeforerrorbarscustomvalues/). |
 | [DataSourceType](../datasourcetype/) [get_DataSourceTypeForValues](./get_datasourcetypeforvalues/)() override | Specifies whether AsCell or AsLiteralString or AsLiteralDouble property is actual in data points Value property object. In other words it specifies the type of value of ChartDataPoint.Value.Data property. Read [DataSourceType](../datasourcetype/). |
 | [DataSourceType](../datasourcetype/) [get_DataSourceTypeForXValues](./get_datasourcetypeforxvalues/)() override | Specifies whether AsCell or AsLiteralString or AsLiteralDouble property is actual in data points XValue property object. In other words it specifies the type of value of ChartDataPoint.XValue.Data property. Read [DataSourceType](../datasourcetype/). |
 | [DataSourceType](../datasourcetype/) [get_DataSourceTypeForYValues](./get_datasourcetypeforyvalues/)() override | Specifies whether AsCell or AsLiteralString or AsLiteralDouble property is actual in data points YValue property object. In other words it specifies the type of value of ChartDataPoint.YValue.Data property. Read [DataSourceType](../datasourcetype/). |
@@ -144,6 +145,8 @@ class ChartDataPointCollection : public Aspose::Slides::DomObject<System::Shared
 | T [LINQ_SingleOrDefault](../../system.collections.generic/ienumerable/linq_singleordefault/)(const [Func](../../system/func/)\<T, **bool**\>&) | Returns the single elemet of the sequence that satisfies a condition or default value if there are zero or more than one such elements. |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\> [LINQ_Skip](../../system.collections.generic/ienumerable/linq_skip/)(**int32_t**) | Skip a specified number of contiguous elements from the start of a sequence and returns rest. |
 | T [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)() | Computes the sum of all elelments in the sequence. |
+| ResultType [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)(const [Func](../../system/func/)\<T, ResultType\>&) | Computes the sum of all elelments in the sequence. |
+| ResultType [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)(const [Func](../../system/func/)\<Source, ResultType\>&) |  |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\> [LINQ_Take](../../system.collections.generic/ienumerable/linq_take/)(**int32_t**) | Returns a specified number of contiguous elements from the start of a sequence. |
 | [System::ArrayPtr](../../system/arrayptr/)\<T\> [LINQ_ToArray](../../system.collections.generic/ienumerable/linq_toarray/)() | Creates an array from a sequence. |
 | [SharedPtr](../../system/sharedptr/)\<[List](../../system.collections.generic/list/)\<T\>\> [LINQ_ToList](../../system.collections.generic/ienumerable/linq_tolist/)() | Creates a List\<T\> from a sequence. |

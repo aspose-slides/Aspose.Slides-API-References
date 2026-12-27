@@ -20,7 +20,7 @@ void Aspose::Slides::Theme::OverrideTheme::InitFontSchemeFromInherited() overrid
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown if the [FontScheme](../../fontscheme/) is already initialized (not null). |
+| InvalidOperationException | Thrown if the [FontScheme](../../fontscheme/) is already initialized (not null). |
 
 
 ## See Also

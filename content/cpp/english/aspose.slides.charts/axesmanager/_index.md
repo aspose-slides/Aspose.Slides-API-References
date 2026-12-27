@@ -12,7 +12,7 @@ url: /aspose.slides.charts/axesmanager/
 Provides access to chart axes.
 
 ```cpp
-class AxesManager : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::Chart>>,
+class AxesManager : public Aspose::Slides::DomObject<System::SharedPtr<Chart>>,
                     public Aspose::Slides::Charts::IAxesManager
 ```
 

@@ -1,7 +1,7 @@
 ---
 title: get_AfterAnimationType()
 second_title: Aspose.Slides for C++ API Reference
-description: Defined an after animation type for effect. Read AfterAnimationType.
+description: "Defined an after animation type for effect. Read IEffect::AfterAnimationType."
 type: docs
 weight: 222
 url: /aspose.slides.animation/ieffect/get_afteranimationtype/
@@ -9,7 +9,7 @@ url: /aspose.slides.animation/ieffect/get_afteranimationtype/
 ## IEffect::get_AfterAnimationType() method
 
 
-Defined an after animation type for effect. Read [AfterAnimationType](../../afteranimationtype/).
+Defined an after animation type for effect. Read [IEffect::AfterAnimationType](../).
 
 ```cpp
 virtual Aspose::Slides::Animation::AfterAnimationType Aspose::Slides::Animation::IEffect::get_AfterAnimationType()=0

@@ -20,7 +20,7 @@ void Aspose::Slides::Connector::set_StartShapeConnectionSiteIndex(uint32_t value
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when value is less than [get_StartShapeConnectedTo()](../get_startshapeconnectedto/)-\>[get_ConnectionSiteCount()](../../shape/get_connectionsitecount/) |
+| ArgumentException | Thrown when value is less than StartShapeConnectedTo.ConnectionSiteCount |
 
 
 ## See Also

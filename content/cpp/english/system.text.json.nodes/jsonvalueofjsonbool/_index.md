@@ -172,6 +172,7 @@ class JsonValueOfJsonBool : public System::Text::Json::Nodes::JsonValueBase
 | [String](../../system/string/) [ToJsonString](../jsonnode/tojsonstring/)([System::SharedPtr](../../system/sharedptr/)\<[JsonSerializerOptions](../../system.text.json/jsonserializeroptions/)\>) |  |
 | [String](../../system/string/) [ToString](../jsonnode/tostring/)() const override | Analog of C# [Object.ToString()](../../system/object/tostring/) method. Enables converting custom objects to string. |
 | **bool** [TryGetValue](./trygetvalue/)(T&) |  |
+| **bool** [TryGetValueCore](./trygetvaluecore/)(const [System::TypeInfo](../../system/typeinfo/)&, void \*) override | Type-erased accessor used by [GetValue\<T\>()](./getvalue/); overridden by value nodes. |
 | static const [TypeInfo](../../system/typeinfo/)& [Type](../../system/object/type/)() | Implements C# typeof([System.Object](../../system/object/)) construct. |
 | void [Unlock](../../system/object/unlock/)() | Implements C# lock() statement unlocking. Call directly or use [LockContext](../../system/lockcontext/) sentry object. |
 | Detail::SmartPtrCounter \* [WeakRefAdded](../../system/object/weakrefadded/)() | Increments weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

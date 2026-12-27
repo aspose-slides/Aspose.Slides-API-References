@@ -15,6 +15,13 @@ Removes the embedded font
 void Aspose::Slides::FontsManager::RemoveEmbeddedFont(System::SharedPtr<Aspose::Slides::IFontData> fontData) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontData | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::IFontData](../../ifontdata/)\> | The font data. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

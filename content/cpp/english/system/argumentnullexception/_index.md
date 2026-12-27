@@ -3,7 +3,7 @@ title: ArgumentNullException
 second_title: Aspose.Slides for C++ API Reference
 description: ArgumentNullException typedef
 type: docs
-weight: 4031
+weight: 4044
 url: /system/argumentnullexception/
 ---
 ## ArgumentNullException typedef

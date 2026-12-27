@@ -19,12 +19,12 @@ enum class LineStyle : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Single | 0 |  |
-| ThinThin | 1 |  |
-| ThickThin | 2 |  |
-| ThinThick | 3 |  |
-| ThickBetweenThin | 4 |  |
+| NotDefined | -1 | Not Defined line style. |
+| Single | 0 | Single line style. |
+| ThinThin | 1 | Thin Thin line style. |
+| ThickThin | 2 | Thick Thin line style. |
+| ThinThick | 3 | Thin Thick line style. |
+| ThickBetweenThin | 4 | Thick Between Thin line style. |
 
 ## See Also
 

@@ -12,7 +12,7 @@ url: /aspose.slides/paragraphformat/get_tab/
 Returns the tabulation of a paragraph at the specified index. No inheritance applied. Read-only [Aspose::Slides::ITab](../../itab/)
 
 ```cpp
-System::SharedPtr<ITab> Aspose::Slides::ParagraphFormat::get_Tab(int32_t index) override
+System::SharedPtr<ITab> Aspose::Slides::ParagraphFormat::get_Tab(int32_t index)
 ```
 
 ## See Also

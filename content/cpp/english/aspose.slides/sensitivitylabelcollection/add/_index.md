@@ -25,6 +25,10 @@ System::SharedPtr<ISensitivityLabel> Aspose::Slides::SensitivityLabelCollection:
 | isEnabled | **bool** | Flag indicates whether the sensitivity label is enabled. |
 | methodType | [SensitivityLabelAssignmentType](../../sensitivitylabelassignmenttype/) | The assignment method for the sensitivity label. |
 
+### Return Value
+
+The sensitivity label.
+
 ## SensitivityLabelCollection::Add(System::SharedPtr\<ISensitivityLabel\>) method
 
 
@@ -49,7 +53,7 @@ The index at which the [SensitivityLabel](../../sensitivitylabel/) was added.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when the sensitivity label with the same Id has already been added. |
+| ArgumentException | Thrown when the sensitivity label with the same Id has already been added. |
 
 
 ## See Also

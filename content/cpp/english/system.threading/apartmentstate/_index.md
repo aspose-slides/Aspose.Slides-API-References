@@ -3,7 +3,7 @@ title: ApartmentState
 second_title: Aspose.Slides for C++ API Reference
 description: Sets apartment state of the thread.
 type: docs
-weight: 300
+weight: 339
 url: /system.threading/apartmentstate/
 ---
 ## ApartmentState enum

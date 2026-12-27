@@ -20,7 +20,7 @@ System::SharedPtr<IParagraphFormat> Aspose::Slides::Paragraph::get_ParagraphForm
 
 The formatting object contains the formatting parameters defined for the current paragraph only, inherited data is not applied.
 
-In order to get the effective values including inherited ones use the [ParagraphFormat::GetEffective](../../paragraphformat/geteffective/) method.
+In order to get the effective values including inherited ones use the [Aspose::Slides::ParagraphFormat::GetEffective](../../paragraphformat/geteffective/) method.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

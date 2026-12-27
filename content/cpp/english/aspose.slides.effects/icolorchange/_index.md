@@ -13,7 +13,7 @@ Represents a Color Change effect. Instances of FromColor are replaced with insta
 
 ```cpp
 class IColorChange : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                     public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IColorChangeEffectiveData>>
+                     public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IColorChangeEffectiveData>>
 ```
 
 ## Methods

@@ -3,7 +3,7 @@ title: ThreadStateException
 second_title: Aspose.Slides for C++ API Reference
 description: ThreadStateException typedef
 type: docs
-weight: 339
+weight: 378
 url: /system.threading/threadstateexception/
 ---
 ## ThreadStateException typedef

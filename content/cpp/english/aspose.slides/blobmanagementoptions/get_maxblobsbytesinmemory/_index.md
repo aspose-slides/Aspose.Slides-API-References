@@ -18,11 +18,11 @@ uint64_t Aspose::Slides::BlobManagementOptions::get_MaxBlobsBytesInMemory() over
 ## Remarks
 
 
-This value is ignored if [BlobManagementOptions::set_IsTemporaryFilesAllowed](../set_istemporaryfilesallowed/) is set to false, since memory is then the only storage location available and limiting in-memory BLOB usage has no effect. 
+This property is ignored if [BlobManagementOptions::set_IsTemporaryFilesAllowed](../set_istemporaryfilesallowed/) is set to false, since memory is then the only storage location available and limiting in-memory BLOB usage has no effect. 
 
-The default value is 629,145,600 bytes (600 MB). 
+The default value is 629,145,600 bytes (600 MB).
 
-You may set this property to zero, but a small minimum amount of memory will still be reserved. 
+You may set this property to zero, but a small minimum amount of memory will still be reserved.
 ## See Also
 
 * Class [BlobManagementOptions](../)

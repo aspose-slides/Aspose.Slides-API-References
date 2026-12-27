@@ -16,6 +16,13 @@ void Aspose::Slides::FontsManager::AddEmbeddedFont(System::SharedPtr<Aspose::Sli
 ```
 
 
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontData | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::IFontData](../../ifontdata/)\> | The font data. |
+| embedFontRule | [Aspose::Slides::Export::EmbedFontCharacters](../../../aspose.slides.export/embedfontcharacters/) | The embed font rule. |
+
 ### Exceptions
 
 | Exception | Description |
@@ -26,6 +33,7 @@ void Aspose::Slides::FontsManager::AddEmbeddedFont(System::SharedPtr<Aspose::Sli
 
 
 Keep in mind when copying any fonts that most fonts are copyrighted. First locate the license of a font before hand and verify they can be freely transferred to another machine.
+
 
 ## FontsManager::AddEmbeddedFont(System::ArrayPtr\<uint8_t\>, Aspose::Slides::Export::EmbedFontCharacters) method
 
@@ -37,6 +45,13 @@ void Aspose::Slides::FontsManager::AddEmbeddedFont(System::ArrayPtr<uint8_t> fon
 ```
 
 
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontData | [System::ArrayPtr](../../../system/arrayptr/)\<**uint8_t**\> | The array of byte items. |
+| embedFontRule | [Aspose::Slides::Export::EmbedFontCharacters](../../../aspose.slides.export/embedfontcharacters/) | The embed font rule. |
+
 ### Exceptions
 
 | Exception | Description |
@@ -47,6 +62,7 @@ void Aspose::Slides::FontsManager::AddEmbeddedFont(System::ArrayPtr<uint8_t> fon
 
 
 Keep in mind when copying any fonts that most fonts are copyrighted. First locate the license of a font before hand and verify they can be freely transferred to another machine.
+
 
 ## See Also
 

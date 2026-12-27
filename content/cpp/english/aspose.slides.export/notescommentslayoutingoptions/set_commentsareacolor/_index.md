@@ -18,7 +18,7 @@ void Aspose::Slides::Export::NotesCommentsLayoutingOptions::set_CommentsAreaColo
 ## Remarks
 
 
-Default is **Color::get_SkyBlue**. 
+Default is **Color.SkyBlue**. 
 ## See Also
 
 * Class [Color](../../../system.drawing/color/)

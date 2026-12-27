@@ -3,7 +3,7 @@ title: ApplicationException
 second_title: Aspose.Slides for C++ API Reference
 description: ApplicationException typedef
 type: docs
-weight: 3901
+weight: 3914
 url: /system/applicationexception/
 ---
 ## ApplicationException typedef

@@ -21,8 +21,11 @@ virtual void Aspose::Slides::Animation::IBehaviorCollection::idx_set(int32_t ind
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index of a behavior to return. |
-| value | [System::SharedPtr](../../../system/sharedptr/)\<[IBehavior](../../ibehavior/)\> | [Animation](../../) begavior. |
+## Remarks
 
+
+
+[Animation](../../) begavior.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

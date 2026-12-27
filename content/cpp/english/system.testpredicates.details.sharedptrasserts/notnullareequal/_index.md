@@ -3,7 +3,7 @@ title: NotNullAreEqual()
 second_title: Aspose.Slides for C++ API Reference
 description: Equal-compares dictionaries of value types.
 type: docs
-weight: 53
+weight: 79
 url: /system.testpredicates.details.sharedptrasserts/notnullareequal/
 ---
 ## System::TestPredicates::Details::SharedPtrAsserts::NotNullAreEqual(const char \*, const char \*, const SharedPtr\<System::Collections::Generic::Dictionary\<K, V\>\>&, const SharedPtr\<System::Collections::Generic::Dictionary\<K, V\>\>&) function

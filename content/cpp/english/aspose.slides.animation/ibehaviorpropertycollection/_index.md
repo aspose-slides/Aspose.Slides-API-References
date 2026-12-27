@@ -12,7 +12,7 @@ url: /aspose.slides.animation/ibehaviorpropertycollection/
 Represents timing properties for the effect behavior.
 
 ```cpp
-class IBehaviorPropertyCollection : public System::Collections::Generic::IList<System::SharedPtr<Aspose::Slides::Animation::IBehaviorProperty>>
+class IBehaviorPropertyCollection : public System::Collections::Generic::IList<System::SharedPtr<IBehaviorProperty>>
 ```
 
 ## Methods
@@ -53,7 +53,7 @@ class IBehaviorPropertyCollection : public System::Collections::Generic::IList<S
 | virtual void [idx_set](../../system.collections.generic/ilist/idx_set/)(int, T) | Sets element at specified index. |
 | virtual **int32_t** [IndexOf](./indexof/)(const [System::String](../../system/string/)&) const | Determines the index of a specific item by property value in the [IList](../../system.collections.generic/ilist/). |
 | virtual int [IndexOf](../../system.collections.generic/ilist/indexof/)(const T&) const | Gets index of first appearance of item in container. |
-| virtual void [Insert](./insert/)(**int32_t**, [System::String](../../system/string/)) | Inserts a new property (with the specified property value) to the collection at the specified index. |
+| virtual void [Insert](./insert/)(**int32_t**, const [System::String](../../system/string/)&) | Inserts a new property (with the specified property value) to the collection at the specified index. |
 | virtual void [Insert](../../system.collections.generic/ilist/insert/)(int, const T&) | Inserts element into specified position, shifting other elements. |
 | virtual **bool** [Is](../../system/object/is/)(const [TypeInfo](../../system/typeinfo/)&) const | Check if object represents an instance of type described by targetType. Analog of C# 'is' operator. |
 | T [LINQ_Aggregate](../../system.collections.generic/ienumerable/linq_aggregate/)(const [Func](../../system/func/)\<T, T, T\>&) | Applies an accumulator function over a sequence. |
@@ -109,6 +109,8 @@ class IBehaviorPropertyCollection : public System::Collections::Generic::IList<S
 | T [LINQ_SingleOrDefault](../../system.collections.generic/ienumerable/linq_singleordefault/)(const [Func](../../system/func/)\<T, **bool**\>&) | Returns the single elemet of the sequence that satisfies a condition or default value if there are zero or more than one such elements. |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\> [LINQ_Skip](../../system.collections.generic/ienumerable/linq_skip/)(**int32_t**) | Skip a specified number of contiguous elements from the start of a sequence and returns rest. |
 | T [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)() | Computes the sum of all elelments in the sequence. |
+| ResultType [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)(const [Func](../../system/func/)\<T, ResultType\>&) | Computes the sum of all elelments in the sequence. |
+| ResultType [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)(const [Func](../../system/func/)\<Source, ResultType\>&) |  |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\> [LINQ_Take](../../system.collections.generic/ienumerable/linq_take/)(**int32_t**) | Returns a specified number of contiguous elements from the start of a sequence. |
 | [System::ArrayPtr](../../system/arrayptr/)\<T\> [LINQ_ToArray](../../system.collections.generic/ienumerable/linq_toarray/)() | Creates an array from a sequence. |
 | [SharedPtr](../../system/sharedptr/)\<[List](../../system.collections.generic/list/)\<T\>\> [LINQ_ToList](../../system.collections.generic/ienumerable/linq_tolist/)() | Creates a List\<T\> from a sequence. |

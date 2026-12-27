@@ -3,7 +3,7 @@ title: "System::StringExtra"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::StringExtra namespace"
 type: docs
-weight: 963
+weight: 976
 url: /system.stringextra/
 ---
 

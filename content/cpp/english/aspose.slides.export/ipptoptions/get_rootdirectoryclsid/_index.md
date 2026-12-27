@@ -29,9 +29,6 @@ pptOptions->set_RootDirectoryClsid(System::Guid(u"64818D10-4F9B-11CF-86EA-00AA00
 pres->Save(u"pres.ppt", Aspose::Slides::Export::SaveFormat::Ppt, pptOptions);
 ```
 
-
-
-
 ## See Also
 
 * Class [Guid](../../../system/guid/)

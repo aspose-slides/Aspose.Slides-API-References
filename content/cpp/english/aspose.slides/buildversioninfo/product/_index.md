@@ -12,7 +12,7 @@ url: /aspose.slides/buildversioninfo/product/
 Product name of [Aspose.Slides](../../)
 
 ```cpp
-static const System::String & Aspose::Slides::BuildVersionInfo::Product()
+static System::String & Aspose::Slides::BuildVersionInfo::Product()
 ```
 
 ## See Also

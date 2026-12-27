@@ -15,6 +15,13 @@ Adds the new font substitution rule to the collection
 void Aspose::Slides::FontSubstRuleCollection::Add(System::SharedPtr<IFontSubstRule> value) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [System::SharedPtr](../../../system/sharedptr/)\<[IFontSubstRule](../../ifontsubstrule/)\> | The value. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -15,7 +15,12 @@ Gets an array of sensitivity labels from the custom document properties (Microso
 virtual System::ArrayPtr<System::SharedPtr<ISensitivityLabel>> Aspose::Slides::IDocumentProperties::GetSensitivityLabels()=0
 ```
 
+
+### Return Value
+
+An array of sensitivity label items.
 ## Remarks
+
 
 
 The following code shows how to move the sensitivity labels information from the custom document properties to the modern SensitivityLabels collection: 

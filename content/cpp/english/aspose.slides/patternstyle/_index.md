@@ -19,62 +19,62 @@ enum class PatternStyle : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Unknown | 0 |  |
-| Percent05 | 1 |  |
-| Percent10 | 2 |  |
-| Percent20 | 3 |  |
-| Percent25 | 4 |  |
-| Percent30 | 5 |  |
-| Percent40 | 6 |  |
-| Percent50 | 7 |  |
-| Percent60 | 8 |  |
-| Percent70 | 9 |  |
-| Percent75 | 10 |  |
-| Percent80 | 11 |  |
-| Percent90 | 12 |  |
-| DarkHorizontal | 13 |  |
-| DarkVertical | 14 |  |
-| DarkDownwardDiagonal | 15 |  |
-| DarkUpwardDiagonal | 16 |  |
-| SmallCheckerBoard | 17 |  |
-| Trellis | 18 |  |
-| LightHorizontal | 19 |  |
-| LightVertical | 20 |  |
-| LightDownwardDiagonal | 21 |  |
-| LightUpwardDiagonal | 22 |  |
-| SmallGrid | 23 |  |
-| DottedDiamond | 24 |  |
-| WideDownwardDiagonal | 25 |  |
-| WideUpwardDiagonal | 26 |  |
-| DashedDownwardDiagonal | 27 |  |
-| DashedUpwardDiagonal | 28 |  |
-| NarrowVertical | 29 |  |
-| NarrowHorizontal | 30 |  |
-| DashedVertical | 31 |  |
-| DashedHorizontal | 32 |  |
-| LargeConfetti | 33 |  |
-| LargeGrid | 34 |  |
-| HorizontalBrick | 35 |  |
-| LargeCheckerBoard | 36 |  |
-| SmallConfetti | 37 |  |
-| Zigzag | 38 |  |
-| SolidDiamond | 39 |  |
-| DiagonalBrick | 40 |  |
-| OutlinedDiamond | 41 |  |
-| Plaid | 42 |  |
-| Sphere | 43 |  |
-| Weave | 44 |  |
-| DottedGrid | 45 |  |
-| Divot | 46 |  |
-| Shingle | 47 |  |
-| Wave | 48 |  |
-| Horizontal | 49 |  |
-| Vertical | 50 |  |
-| Cross | 51 |  |
-| DownwardDiagonal | 52 |  |
-| UpwardDiagonal | 53 |  |
-| DiagonalCross | 54 |  |
+| NotDefined | -1 | Not Defined pattern style. |
+| Unknown | 0 | Unknown pattern style. |
+| Percent05 | 1 | 05 percent pattern style. |
+| Percent10 | 2 | 10 percent pattern style. |
+| Percent20 | 3 | 20 percent pattern style. |
+| Percent25 | 4 | 25 percent pattern style. |
+| Percent30 | 5 | 30 percent pattern style. |
+| Percent40 | 6 | 40 percent pattern style. |
+| Percent50 | 7 | 50 percent pattern style. |
+| Percent60 | 8 | 60 percent pattern style. |
+| Percent70 | 9 | 70 percent pattern style. |
+| Percent75 | 10 | 75 percent pattern style. |
+| Percent80 | 11 | 80 percent pattern style. |
+| Percent90 | 12 | 90 percent pattern style. |
+| DarkHorizontal | 13 | Dark Horizontal pattern style. |
+| DarkVertical | 14 | Dark Vertical pattern style. |
+| DarkDownwardDiagonal | 15 | Dark Downward Diagonal pattern style. |
+| DarkUpwardDiagonal | 16 | Dark Upward Diagonal pattern style. |
+| SmallCheckerBoard | 17 | Small Checker Board pattern style. |
+| Trellis | 18 | Trellis pattern style. |
+| LightHorizontal | 19 | Light Horizontal pattern style. |
+| LightVertical | 20 | Light Vertical pattern style. |
+| LightDownwardDiagonal | 21 | Light Downward Diagonal pattern style. |
+| LightUpwardDiagonal | 22 | Light Upward Diagonal pattern style. |
+| SmallGrid | 23 | Small Grid pattern style. |
+| DottedDiamond | 24 | Dotted Diamond pattern style. |
+| WideDownwardDiagonal | 25 | Wide Downward Diagonal pattern style. |
+| WideUpwardDiagonal | 26 | Wide Upward Diagonal pattern style. |
+| DashedDownwardDiagonal | 27 | Dashed Downward Diagonal pattern style. |
+| DashedUpwardDiagonal | 28 | Dashed Upward Diagonal pattern style. |
+| NarrowVertical | 29 | Narrow Vertical pattern style. |
+| NarrowHorizontal | 30 | Narrow Horizontal pattern style. |
+| DashedVertical | 31 | Dashed Vertical pattern style. |
+| DashedHorizontal | 32 | Dashed Horizontal pattern style. |
+| LargeConfetti | 33 | Large Confetti pattern style. |
+| LargeGrid | 34 | Large Grid pattern style. |
+| HorizontalBrick | 35 | Horizontal Brick pattern style. |
+| LargeCheckerBoard | 36 | Large Checker Board pattern style. |
+| SmallConfetti | 37 | Small Confetti pattern style. |
+| Zigzag | 38 | Zigzag pattern style. |
+| SolidDiamond | 39 | Solid Diamond pattern style. |
+| DiagonalBrick | 40 | Diagonal Brick pattern style. |
+| OutlinedDiamond | 41 | Outlined Diamond pattern style. |
+| Plaid | 42 | Plaid pattern style. |
+| Sphere | 43 | Sphere pattern style. |
+| Weave | 44 | Weave pattern style. |
+| DottedGrid | 45 | Dotted Grid pattern style. |
+| Divot | 46 | Divot pattern style. |
+| Shingle | 47 | Shingle pattern style. |
+| Wave | 48 | Wave pattern style. |
+| Horizontal | 49 | Horizontal pattern style. |
+| Vertical | 50 | Vertical pattern style. |
+| Cross | 51 | Cross pattern style. |
+| DownwardDiagonal | 52 | Downward Diagonal pattern style. |
+| UpwardDiagonal | 53 | Upward Diagonal pattern style. |
+| DiagonalCross | 54 | Diagonal Cross pattern style. |
 
 ## See Also
 

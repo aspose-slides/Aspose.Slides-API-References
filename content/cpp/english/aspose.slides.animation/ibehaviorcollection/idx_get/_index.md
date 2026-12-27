@@ -21,11 +21,11 @@ virtual System::SharedPtr<IBehavior> Aspose::Slides::Animation::IBehaviorCollect
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index of a behavior to return. |
+## Remarks
 
-### Return Value
+
 
 [Animation](../../) begavior.
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

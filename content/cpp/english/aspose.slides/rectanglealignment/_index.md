@@ -19,16 +19,16 @@ enum class RectangleAlignment : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| TopLeft | 0 |  |
-| Top | 1 |  |
-| TopRight | 2 |  |
-| Left | 3 |  |
-| Center | 4 |  |
-| Right | 5 |  |
-| BottomLeft | 6 |  |
-| Bottom | 7 |  |
-| BottomRight | 8 |  |
+| NotDefined | -1 | Not Defined rectangle alignment. |
+| TopLeft | 0 | Top Left rectangle alignment. |
+| Top | 1 | Top rectangle alignment. |
+| TopRight | 2 | Top Right rectangle alignment. |
+| Left | 3 | Left rectangle alignment. |
+| Center | 4 | Center rectangle alignment. |
+| Right | 5 | Right rectangle alignment. |
+| BottomLeft | 6 | Bottom Left rectangle alignment. |
+| Bottom | 7 | Bottom rectangle alignment. |
+| BottomRight | 8 | Bottom Right rectangle alignment. |
 
 ## See Also
 

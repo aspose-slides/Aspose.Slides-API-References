@@ -18,7 +18,7 @@ void Aspose::Slides::Charts::DataLabelCollection::Hide() override
 ## Remarks
 
 
-If data label is not visible by default (IsVisible is false) you can make data label "visible 
+If data label is not visible by default (IsVisible is false) you can make data label "visible
 by default" with setting Show\*-flags (ShowValue, ...) of the DefaultDataLabelFormat property to true state. 
 ## See Also
 

@@ -1,7 +1,7 @@
 ---
 title: get_ThemeManager()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns the overriding theme manager. Read-only Theme::IOverrideThemeManager."
+description: Returns the overriding theme manager. Read-only IOverrideThemeManager.
 type: docs
 weight: 53
 url: /aspose.slides/layoutslide/get_thememanager/
@@ -9,7 +9,7 @@ url: /aspose.slides/layoutslide/get_thememanager/
 ## LayoutSlide::get_ThemeManager() method
 
 
-Returns the overriding theme manager. Read-only [Theme::IOverrideThemeManager](../../../aspose.slides.theme/ioverridethememanager/).
+Returns the overriding theme manager. Read-only [IOverrideThemeManager](../).
 
 ```cpp
 System::SharedPtr<Theme::IOverrideThemeManager> Aspose::Slides::LayoutSlide::get_ThemeManager() override

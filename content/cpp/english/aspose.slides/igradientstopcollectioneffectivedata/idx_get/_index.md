@@ -15,6 +15,13 @@ Returns the gradient stop by index.
 virtual System::SharedPtr<IGradientStopEffectiveData> Aspose::Slides::IGradientStopCollectionEffectiveData::idx_get(int32_t index)=0
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

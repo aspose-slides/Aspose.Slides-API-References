@@ -3,7 +3,7 @@ title: CancellationToken
 second_title: Aspose.Slides for C++ API Reference
 description: Propagates notification that operations should be canceled. This class provides a mechanism for cooperative cancellation between threads, allowing one thread to notify others that an operation should be canceled.
 type: docs
-weight: 14
+weight: 27
 url: /system.threading/cancellationtoken/
 ---
 ## CancellationToken class

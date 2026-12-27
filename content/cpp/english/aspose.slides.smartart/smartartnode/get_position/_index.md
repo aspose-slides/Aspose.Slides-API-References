@@ -20,7 +20,7 @@ int32_t Aspose::Slides::SmartArt::SmartArtNode::get_Position() override
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | value is less than 0. -or- value is equal to or greater than siblings count |
+| ArgumentOutOfRangeException | value is less than 0. -or- value is equal to or greater than siblings count |
 
 
 ## See Also

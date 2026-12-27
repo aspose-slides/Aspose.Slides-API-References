@@ -1,7 +1,7 @@
 ---
 title: Vector2d64d()
 second_title: Aspose.Slides for C++ API Reference
-description: Constructor
+description: "Vector2d64d::Vector2d64d() constructor"
 type: docs
 weight: 27
 url: /aspose.slides.drawing/vector2d64d/vector2d64d/
@@ -9,24 +9,16 @@ url: /aspose.slides.drawing/vector2d64d/vector2d64d/
 ## Vector2d64d::Vector2d64d(double, double) constructor
 
 
-Constructor
+
 
 ```cpp
 Aspose::Slides::Drawing::Vector2d64d::Vector2d64d(double x, double y)
 ```
 
-
-### Arguments
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| x | **double** |  |
-| y | **double** |  |
-
 ## Vector2d64d::Vector2d64d(System::Drawing::PointF) constructor
 
 
-Constructor
+
 
 ```cpp
 Aspose::Slides::Drawing::Vector2d64d::Vector2d64d(System::Drawing::PointF p)

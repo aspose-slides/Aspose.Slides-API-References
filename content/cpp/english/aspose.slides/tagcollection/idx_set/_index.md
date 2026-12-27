@@ -21,8 +21,11 @@ void Aspose::Slides::TagCollection::idx_set(System::String name, System::String 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | name | [System::String](../../../system/string/) | Key of a tag. |
-| value | [System::String](../../../system/string/) | Value of a tag. |
+## Remarks
 
+
+
+Value of a tag.
 ## See Also
 
 * Class [String](../../../system/string/)

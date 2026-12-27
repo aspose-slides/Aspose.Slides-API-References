@@ -3,7 +3,7 @@ title: ArgumentException
 second_title: Aspose.Slides for C++ API Reference
 description: ArgumentException typedef
 type: docs
-weight: 4018
+weight: 4031
 url: /system/argumentexception/
 ---
 ## ArgumentException typedef

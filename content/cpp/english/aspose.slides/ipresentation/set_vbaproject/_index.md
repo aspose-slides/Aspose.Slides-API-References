@@ -1,7 +1,7 @@
 ---
 title: set_VbaProject()
 second_title: Aspose.Slides for C++ API Reference
-description: "Gets VBA project with presentation macros. Write Vba::IVbaProject."
+description: "Gets VBA project with presentation macros. Write Aspose::Slides::Vba::IVbaProject."
 type: docs
 weight: 274
 url: /aspose.slides/ipresentation/set_vbaproject/
@@ -9,7 +9,7 @@ url: /aspose.slides/ipresentation/set_vbaproject/
 ## IPresentation::set_VbaProject(System::SharedPtr\<Vba::IVbaProject\>) method
 
 
-Gets VBA project with presentation macros. Write [Vba::IVbaProject](../../../aspose.slides.vba/ivbaproject/).
+Gets VBA project with presentation macros. Write [Aspose::Slides::Vba::IVbaProject](../../../aspose.slides.vba/ivbaproject/).
 
 ```cpp
 virtual void Aspose::Slides::IPresentation::set_VbaProject(System::SharedPtr<Vba::IVbaProject> value)=0

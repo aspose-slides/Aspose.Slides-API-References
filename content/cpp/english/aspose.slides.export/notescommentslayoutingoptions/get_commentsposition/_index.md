@@ -18,7 +18,7 @@ CommentsPositions Aspose::Slides::Export::NotesCommentsLayoutingOptions::get_Com
 ## Remarks
 
 
-Default is **[CommentsPositions::None](../../commentspositions/)**. 
+Default is **[CommentsPositions.None](../../commentspositions/)**. 
 ## See Also
 
 * Enum [CommentsPositions](../../commentspositions/)

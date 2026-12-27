@@ -1,7 +1,7 @@
 ---
 title: get_ColorType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns the color definition method. Read Slides::ColorType."
+description: "Returns the color definition method. Read Aspose::Slides::ColorType."
 type: docs
 weight: 1
 url: /aspose.slides/icolorformat/get_colortype/
@@ -9,7 +9,7 @@ url: /aspose.slides/icolorformat/get_colortype/
 ## IColorFormat::get_ColorType() method
 
 
-Returns the color definition method. Read [Slides::ColorType](../../colortype/).
+Returns the color definition method. Read [Aspose::Slides::ColorType](../../colortype/).
 
 ```cpp
 virtual Aspose::Slides::ColorType Aspose::Slides::IColorFormat::get_ColorType()=0

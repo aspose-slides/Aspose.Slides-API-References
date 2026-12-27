@@ -12,7 +12,7 @@ url: /aspose.slides.charts/updownbarsmanager/
 Provide access to up/down bars of Line- or Stock-chart.
 
 ```cpp
-class UpDownBarsManager : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::ChartSeriesGroup>>,
+class UpDownBarsManager : public Aspose::Slides::DomObject<System::SharedPtr<ChartSeriesGroup>>,
                           public Aspose::Slides::Charts::IUpDownBarsManager
 ```
 

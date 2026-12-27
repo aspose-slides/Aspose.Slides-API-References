@@ -15,6 +15,11 @@ Returns an automatic color of data point based on series index, data point index
 System::Drawing::Color Aspose::Slides::Charts::ChartDataPoint::GetAutomaticDataPointColor() override
 ```
 
+
+### Return Value
+
+The automatic data point color.
+
 ## See Also
 
 * Class [Color](../../../system.drawing/color/)

@@ -23,6 +23,10 @@ System::SharedPtr<IChartCellCollection> Aspose::Slides::Charts::ChartDataWorkboo
 | formula | [System::String](../../../system/string/) | [Excel](../../../aspose.slides.excel/) formula like "Sheet1!$A$2:$A$5". |
 | skipHiddenCells | **bool** | If true then method returns collection without hidden cells. |
 
+### Return Value
+
+The cell collection.
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -15,6 +15,13 @@ Returns the signature by index.
 System::SharedPtr<IDigitalSignature> Aspose::Slides::DigitalSignatureCollection::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

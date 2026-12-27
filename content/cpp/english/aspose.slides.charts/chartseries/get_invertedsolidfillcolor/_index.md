@@ -1,7 +1,7 @@
 ---
 title: get_InvertedSolidFillColor()
 second_title: Aspose.Slides for C++ API Reference
-description: "Specifies invert solid color for series. To apply color setting set series format FillType to FillType::Solid. Read ColorFormat."
+description: Specifies invert solid color for series. To apply color setting set series format FillType to FillType.Solid. Read ColorFormat.
 type: docs
 weight: 430
 url: /aspose.slides.charts/chartseries/get_invertedsolidfillcolor/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/chartseries/get_invertedsolidfillcolor/
 ## ChartSeries::get_InvertedSolidFillColor() method
 
 
-Specifies invert solid color for series. To apply color setting set series format FillType to [FillType::Solid](../../../aspose.slides/filltype/). Read [ColorFormat](../../../aspose.slides/colorformat/).
+Specifies invert solid color for series. To apply color setting set series format FillType to [FillType.Solid](../../../aspose.slides/filltype/). Read [ColorFormat](../../../aspose.slides/colorformat/).
 
 ```cpp
 System::SharedPtr<IColorFormat> Aspose::Slides::Charts::ChartSeries::get_InvertedSolidFillColor() override

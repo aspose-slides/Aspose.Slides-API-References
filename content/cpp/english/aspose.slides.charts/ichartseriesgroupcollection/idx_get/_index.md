@@ -15,6 +15,13 @@ Gets the series group by series.
 virtual System::SharedPtr<IChartSeriesGroup> Aspose::Slides::Charts::IChartSeriesGroupCollection::idx_get(System::SharedPtr<IChartSeries> ofSeries)=0
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| ofSeries | [System::SharedPtr](../../../system/sharedptr/)\<[IChartSeries](../../ichartseries/)\> | The of series. |
+
 ## IChartSeriesGroupCollection::idx_get(int32_t) method
 
 
@@ -23,6 +30,13 @@ Gets the series group by index.
 ```cpp
 virtual System::SharedPtr<IChartSeriesGroup> Aspose::Slides::Charts::IChartSeriesGroupCollection::idx_get(int32_t index)=0
 ```
+
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
 
 ## See Also
 

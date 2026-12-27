@@ -3,7 +3,7 @@ title: "System::Drawing::Drawing2D"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Drawing::Drawing2D namespace"
 type: docs
-weight: 534
+weight: 547
 url: /system.drawing.drawing2d/
 ---
 

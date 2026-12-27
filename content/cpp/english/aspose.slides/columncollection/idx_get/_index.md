@@ -15,6 +15,13 @@ Returns the column at the specified index. Read-only [Column](../../column/).
 System::SharedPtr<IColumn> Aspose::Slides::ColumnCollection::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

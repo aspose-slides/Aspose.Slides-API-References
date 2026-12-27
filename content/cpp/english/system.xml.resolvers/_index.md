@@ -3,7 +3,7 @@ title: "System::Xml::Resolvers"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Xml::Resolvers namespace"
 type: docs
-weight: 1314
+weight: 1340
 url: /system.xml.resolvers/
 ---
 

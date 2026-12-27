@@ -13,7 +13,7 @@ Represents base [IImageTransformOperation](../iimagetransformoperation/) interfa
 
 ```cpp
 class IBiLevel : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                 public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IBiLevelEffectiveData>>
+                 public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IBiLevelEffectiveData>>
 ```
 
 ## Methods

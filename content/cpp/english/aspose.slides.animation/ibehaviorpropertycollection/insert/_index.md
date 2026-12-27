@@ -6,13 +6,13 @@ type: docs
 weight: 27
 url: /aspose.slides.animation/ibehaviorpropertycollection/insert/
 ---
-## IBehaviorPropertyCollection::Insert(int32_t, System::String) method
+## IBehaviorPropertyCollection::Insert(int32_t, const System::String&) method
 
 
 Inserts a new property (with the specified property value) to the collection at the specified index.
 
 ```cpp
-virtual void Aspose::Slides::Animation::IBehaviorPropertyCollection::Insert(int32_t index, System::String propertyValue)=0
+virtual void Aspose::Slides::Animation::IBehaviorPropertyCollection::Insert(int32_t index, const System::String &propertyValue)=0
 ```
 
 
@@ -21,7 +21,7 @@ virtual void Aspose::Slides::Animation::IBehaviorPropertyCollection::Insert(int3
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index where a new property should be inserted. |
-| propertyValue | [System::String](../../../system/string/) | Value of the property to add. |
+| propertyValue | const [System::String](../../../system/string/)& | Value of the property to add. |
 
 ## See Also
 

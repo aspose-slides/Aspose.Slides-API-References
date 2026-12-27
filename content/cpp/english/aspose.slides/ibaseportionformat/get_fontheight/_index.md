@@ -1,7 +1,7 @@
 ---
 title: get_FontHeight()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns the font height of a portion. std::numeric_limits<float>::quiet_NaN() means height is undefined and should be inherited from the Master. Read float."
+description: Returns the font height of a portion. float.NaN means height is undefined and should be inherited from the Master. Read float.
 type: docs
 weight: 339
 url: /aspose.slides/ibaseportionformat/get_fontheight/
@@ -9,7 +9,7 @@ url: /aspose.slides/ibaseportionformat/get_fontheight/
 ## IBasePortionFormat::get_FontHeight() method
 
 
-Returns the font height of a portion. **std::numeric_limits\<float\>::quiet_NaN()** means height is undefined and should be inherited from the Master. Read **float**.
+Returns the font height of a portion. **float.NaN** means height is undefined and should be inherited from the Master. Read **float**.
 
 ```cpp
 virtual float Aspose::Slides::IBasePortionFormat::get_FontHeight()=0

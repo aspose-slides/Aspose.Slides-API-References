@@ -28,7 +28,7 @@ class Paragraph : public Aspose::Slides::IParagraph,
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IPortionFormat](../iportionformat/)\> [get_EndParagraphPortionFormat](./get_endparagraphportionformat/)() override | Specifies the portion properties that are to be used if another portion is inserted after the last one. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IParagraphFormat](../iparagraphformat/)\> [get_ParagraphFormat](./get_paragraphformat/)() override | Returns the formatting object for this paragraph. Read-only [IParagraphFormat](../iparagraphformat/). |
-| [System::SharedPtr](../../system/sharedptr/)\<[IPortion](../iportion/)\> [get_Portion](./get_portion/)(**int32_t**) override | Returns a text portion at the specified index. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IPortion](../iportion/)\> [get_Portion](./get_portion/)(**int32_t**) | Returns a text portion at the specified index. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IPortionCollection](../iportioncollection/)\> [get_Portions](./get_portions/)() override | Returns the collection of a text portions. Read-only [IPortionCollection](../iportioncollection/). |
 | [System::String](../../system/string/) [get_Text](./get_text/)() override | Gets the the plain text of a paragraph. Read [System::String](../../system/string/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |

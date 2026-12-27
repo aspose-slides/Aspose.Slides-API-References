@@ -1,7 +1,7 @@
 ---
 title: set_ShapeType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the geometry preset type. Note: on value changing all adjustment values will reset to their default values. Write Slides::ShapeType."
+description: "Sets the geometry preset type. Note: on value changing all adjustment values will reset to their default values. Write Aspose::Slides::ShapeType."
 type: docs
 weight: 27
 url: /aspose.slides/geometryshape/set_shapetype/
@@ -9,7 +9,7 @@ url: /aspose.slides/geometryshape/set_shapetype/
 ## GeometryShape::set_ShapeType(Aspose::Slides::ShapeType) method
 
 
-Sets the geometry preset type. Note: on value changing all adjustment values will reset to their default values. Write [Slides::ShapeType](../../shapetype/).
+Sets the geometry preset type. Note: on value changing all adjustment values will reset to their default values. Write [Aspose::Slides::ShapeType](../../shapetype/).
 
 ```cpp
 void Aspose::Slides::GeometryShape::set_ShapeType(Aspose::Slides::ShapeType value) override

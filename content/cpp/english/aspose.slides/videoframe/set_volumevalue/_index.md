@@ -1,7 +1,7 @@
 ---
 title: set_VolumeValue()
 second_title: Aspose.Slides for C++ API Reference
-description: Sets the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the Volume property. Write float.
+description: "Sets the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the VideoFrame::Volume property. Write float."
 type: docs
 weight: 118
 url: /aspose.slides/videoframe/set_volumevalue/
@@ -9,7 +9,7 @@ url: /aspose.slides/videoframe/set_volumevalue/
 ## VideoFrame::set_VolumeValue(float) method
 
 
-Sets the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the [Volume](../) property. Write **float**.
+Sets the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the [VideoFrame::Volume](../) property. Write **float**.
 
 ```cpp
 void Aspose::Slides::VideoFrame::set_VolumeValue(float value) override

@@ -73,6 +73,32 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::con
 
 A reference to the self
 
+## MulticastDelegate\< ReturnType(ArgumentTypes...)\>::connect(T&&) method
+
+
+Adds the delegates of the specified temporary MulticastDelegate object to the delegate collection. Allows connecting the result of a cast to the event's delegate type, e.g. connect(static_cast\<Handler\>(lambda)), which is what C# code like 'event += ((a, b) =\> ...)' is translated to.
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(T &&other)
+```
+
+
+### Template parameters
+
+| Parameter | Description |
+| --- | --- |
+| T | Must be exactly MulticastDelegate (rvalue only); constrained so other callables still resolve to [connect(Callback)](./) |
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| other | T&& | A temporary instance of the MulticastDelegate class to add to the delegate collection |
+
+### Return Value
+
+A reference to the self
+
 ## MulticastDelegate\< ReturnType(ArgumentTypes...)\>::connect(MemberType ClassType::\*, ClassType \*) method
 
 

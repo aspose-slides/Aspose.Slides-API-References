@@ -12,7 +12,7 @@ url: /aspose.slides/paragraph/get_portion/
 Returns a text portion at the specified index.
 
 ```cpp
-System::SharedPtr<IPortion> Aspose::Slides::Paragraph::get_Portion(int32_t index) override
+System::SharedPtr<IPortion> Aspose::Slides::Paragraph::get_Portion(int32_t index)
 ```
 
 ## See Also

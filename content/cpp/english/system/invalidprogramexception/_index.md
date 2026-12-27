@@ -3,7 +3,7 @@ title: InvalidProgramException
 second_title: Aspose.Slides for C++ API Reference
 description: InvalidProgramException typedef
 type: docs
-weight: 3927
+weight: 3940
 url: /system/invalidprogramexception/
 ---
 ## InvalidProgramException typedef

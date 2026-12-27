@@ -15,6 +15,13 @@ Returns the operation at the specified index. Read [ColorOperation](../../coloro
 System::SharedPtr<IColorOperation> Aspose::Slides::ColorOperationCollection::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

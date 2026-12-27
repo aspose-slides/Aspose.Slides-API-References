@@ -3,7 +3,7 @@ title: "System::Globalization::Details"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Globalization::Details namespace"
 type: docs
-weight: 599
+weight: 612
 url: /system.globalization.details/
 ---
 

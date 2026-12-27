@@ -26,7 +26,7 @@ void Aspose::Slides::MasterSlideCollection::RemoveAt(int32_t index) override
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if the master to remove is used in presentation (its HasDependingSlides property is true). |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if the master to remove is used in presentation (its HasDependingSlides property is true). |
 
 ## Remarks
 

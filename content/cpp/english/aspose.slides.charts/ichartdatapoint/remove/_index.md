@@ -20,7 +20,7 @@ virtual void Aspose::Slides::Charts::IChartDataPoint::Remove()=0
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if data point is already removed from chart series. |
+| [Aspose::Slides::PptxEditException](../../../aspose.slides/pptxeditexception/) | Thrown if data point is already removed from chart series. |
 
 
 ## See Also

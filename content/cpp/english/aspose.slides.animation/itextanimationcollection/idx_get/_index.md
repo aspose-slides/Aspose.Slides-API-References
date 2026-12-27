@@ -15,6 +15,13 @@ Returns element by index.
 virtual System::SharedPtr<ITextAnimation> Aspose::Slides::Animation::ITextAnimationCollection::idx_get(int32_t index)=0
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## ITextAnimationCollection::idx_get(System::SharedPtr\<IShape\>) method
 
 
@@ -29,8 +36,12 @@ virtual System::ArrayPtr<System::SharedPtr<ITextAnimation>> Aspose::Slides::Anim
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| shape | [System::SharedPtr](../../../system/sharedptr/)\<[IShape](../../../aspose.slides/ishape/)\> |  |
+| shape | [System::SharedPtr](../../../system/sharedptr/)\<[IShape](../../../aspose.slides/ishape/)\> | The shape. |
+## Remarks
 
+
+
+The element at the specified index.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

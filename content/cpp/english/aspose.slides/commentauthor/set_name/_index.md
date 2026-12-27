@@ -15,6 +15,14 @@ Sets the author's name. Write [System::String](../../../system/string/).
 void Aspose::Slides::CommentAuthor::set_Name(System::String value) override
 ```
 
+
+### Exceptions
+
+| Exception | Description |
+| --- | --- |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown when an author with the supplied name and the current initials already exists in the collection. |
+
+
 ## See Also
 
 * Class [String](../../../system/string/)

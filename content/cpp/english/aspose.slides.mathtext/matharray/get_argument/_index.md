@@ -12,7 +12,7 @@ url: /aspose.slides.mathtext/matharray/get_argument/
 Returns item at the specified index of the array. Read-only [Aspose::Slides::MathText::IMathElement](../../imathelement/).
 
 ```cpp
-System::SharedPtr<IMathElement> Aspose::Slides::MathText::MathArray::get_Argument(int32_t index) override
+System::SharedPtr<IMathElement> Aspose::Slides::MathText::MathArray::get_Argument(int32_t index)
 ```
 
 ## See Also

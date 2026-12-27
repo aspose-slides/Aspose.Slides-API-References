@@ -15,6 +15,11 @@ Serves as a hash function for a particular type, suitable for use in hashing alg
 int32_t Aspose::Slides::ColorOperation::GetHashCode() const override
 ```
 
+
+### Return Value
+
+The hash code for the object.
+
 ## See Also
 
 * Class [ColorOperation](../)

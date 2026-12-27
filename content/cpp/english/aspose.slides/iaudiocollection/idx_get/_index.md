@@ -15,6 +15,13 @@ Gets the element at the specified index. Read-only [IAudio](../../iaudio/).
 virtual System::SharedPtr<IAudio> Aspose::Slides::IAudioCollection::idx_get(int32_t index)=0
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

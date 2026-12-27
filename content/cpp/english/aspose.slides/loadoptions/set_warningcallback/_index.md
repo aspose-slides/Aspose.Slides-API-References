@@ -1,7 +1,7 @@
 ---
 title: set_WarningCallback()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets an object which receives warnings and decides whether loading process will continue or will be aborted. Write Warnings::IWarningCallback."
+description: "Sets an object which receives warnings and decides whether loading process will continue or will be aborted. Write Aspose::Slides::Warnings::IWarningCallback."
 type: docs
 weight: 170
 url: /aspose.slides/loadoptions/set_warningcallback/
@@ -9,7 +9,7 @@ url: /aspose.slides/loadoptions/set_warningcallback/
 ## LoadOptions::set_WarningCallback(System::SharedPtr\<Warnings::IWarningCallback\>) method
 
 
-Sets an object which receives warnings and decides whether loading process will continue or will be aborted. Write [Warnings::IWarningCallback](../../../aspose.slides.warnings/iwarningcallback/).
+Sets an object which receives warnings and decides whether loading process will continue or will be aborted. Write [Aspose::Slides::Warnings::IWarningCallback](../../../aspose.slides.warnings/iwarningcallback/).
 
 ```cpp
 void Aspose::Slides::LoadOptions::set_WarningCallback(System::SharedPtr<Warnings::IWarningCallback> value) override

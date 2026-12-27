@@ -1,7 +1,7 @@
 ---
 title: set_ColorType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the color definition method. Write Slides::ColorType."
+description: "Sets the color definition method. Write Aspose::Slides::ColorType."
 type: docs
 weight: 14
 url: /aspose.slides/colorformat/set_colortype/
@@ -9,7 +9,7 @@ url: /aspose.slides/colorformat/set_colortype/
 ## ColorFormat::set_ColorType(Aspose::Slides::ColorType) method
 
 
-Sets the color definition method. Write [Slides::ColorType](../../colortype/).
+Sets the color definition method. Write [Aspose::Slides::ColorType](../../colortype/).
 
 ```cpp
 void Aspose::Slides::ColorFormat::set_ColorType(Aspose::Slides::ColorType value) override

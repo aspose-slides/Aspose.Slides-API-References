@@ -3,7 +3,7 @@ title: "System::Runtime::InteropServices"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Runtime::InteropServices namespace"
 type: docs
-weight: 833
+weight: 846
 url: /system.runtime.interopservices/
 ---
 

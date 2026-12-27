@@ -12,7 +12,7 @@ url: /aspose.slides/customdata/get_tag/
 Returns the Customer Data Tag specified at the index.
 
 ```cpp
-System::String Aspose::Slides::CustomData::get_Tag(System::String name) override
+System::String Aspose::Slides::CustomData::get_Tag(System::String name)
 ```
 
 ## See Also

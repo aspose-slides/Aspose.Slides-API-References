@@ -3,7 +3,7 @@ title: "System::Text"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Text namespace"
 type: docs
-weight: 1041
+weight: 1054
 url: /system.text/
 ---
 

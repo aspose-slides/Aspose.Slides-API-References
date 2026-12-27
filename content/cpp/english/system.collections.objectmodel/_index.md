@@ -3,7 +3,7 @@ title: "System::Collections::ObjectModel"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Collections::ObjectModel namespace"
 type: docs
-weight: 404
+weight: 417
 url: /system.collections.objectmodel/
 ---
 

@@ -51,8 +51,6 @@ Added chart series or series that already is in collection.
 
 If chart series careted from same cell already in collection then method adds nothing and returns it's index.
 
-
-
 ## ChartSeriesCollection::Add(System::SharedPtr\<IChartCellCollection\>, ChartType) method
 
 
@@ -78,8 +76,6 @@ Added chart series or series that already is in collection.
 
 If chart series careted from same cell already in collection then method adds nothing and returns it's index.
 
-
-
 ## ChartSeriesCollection::Add(System::String, ChartType) method
 
 
@@ -100,8 +96,6 @@ System::SharedPtr<IChartSeries> Aspose::Slides::Charts::ChartSeriesCollection::A
 ### Return Value
 
 Added chart series.
-
-
 
 ## See Also
 

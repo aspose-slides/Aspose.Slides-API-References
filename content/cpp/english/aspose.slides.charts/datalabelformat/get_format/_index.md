@@ -19,9 +19,6 @@ System::SharedPtr<IFormat> Aspose::Slides::Charts::DataLabelFormat::get_Format()
 
 
 If parent of this [DataLabelFormat](../) object is a [DataLabelCollection](../../datalabelcollection/) collection of data labels then this property represents the default format for the new data labels in the [DataLabelCollection](../../datalabelcollection/) collection. 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

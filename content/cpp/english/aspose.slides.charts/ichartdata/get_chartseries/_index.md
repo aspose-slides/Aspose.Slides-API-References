@@ -12,7 +12,7 @@ url: /aspose.slides.charts/ichartdata/get_chartseries/
 Returns the series at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IChartSeries> Aspose::Slides::Charts::IChartData::get_ChartSeries(int32_t index)=0
+System::SharedPtr<IChartSeries> Aspose::Slides::Charts::IChartData::get_ChartSeries(int32_t index)
 ```
 
 

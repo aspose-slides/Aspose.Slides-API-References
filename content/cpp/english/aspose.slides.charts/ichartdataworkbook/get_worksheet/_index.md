@@ -12,7 +12,7 @@ url: /aspose.slides.charts/ichartdataworkbook/get_worksheet/
 Returns worksheet of this workbook at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IChartDataWorksheet> Aspose::Slides::Charts::IChartDataWorkbook::get_Worksheet(int32_t index)=0
+System::SharedPtr<IChartDataWorksheet> Aspose::Slides::Charts::IChartDataWorkbook::get_Worksheet(int32_t index)
 ```
 
 ## See Also

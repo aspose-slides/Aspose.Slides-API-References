@@ -13,7 +13,7 @@ Represents an Alpha Inverse effect. Alpha (opacity) values are inverted by subtr
 
 ```cpp
 class IAlphaInverse : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                      public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IAlphaInverseEffectiveData>>
+                      public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IAlphaInverseEffectiveData>>
 ```
 
 ## Methods

@@ -12,7 +12,7 @@ url: /aspose.slides/ianimationtimeline/get_mainsequenceeffect/
 Returns effect from main sequence at the specified index.
 
 ```cpp
-virtual System::SharedPtr<Animation::IEffect> Aspose::Slides::IAnimationTimeLine::get_MainSequenceEffect(int32_t index)=0
+System::SharedPtr<Animation::IEffect> Aspose::Slides::IAnimationTimeLine::get_MainSequenceEffect(int32_t index)
 ```
 
 ## See Also

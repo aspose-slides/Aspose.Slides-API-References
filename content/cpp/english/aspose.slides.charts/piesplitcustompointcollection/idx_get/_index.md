@@ -21,11 +21,11 @@ System::SharedPtr<IChartDataPoint> Aspose::Slides::Charts::PieSplitCustomPointCo
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index. |
+## Remarks
 
-### Return Value
+
 
 [Chart](../../chart/) data point.
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

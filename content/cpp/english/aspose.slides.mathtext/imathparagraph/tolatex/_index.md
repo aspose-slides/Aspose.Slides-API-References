@@ -15,7 +15,12 @@ Gets mathematical equation in LaTeX format
 virtual System::String Aspose::Slides::MathText::IMathParagraph::ToLatex()=0
 ```
 
+
+### Return Value
+
+The string value.
 ## Remarks
+
 
 
 Example: 

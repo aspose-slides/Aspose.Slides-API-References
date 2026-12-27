@@ -32,7 +32,7 @@ virtual void Aspose::Slides::IMasterLayoutSlideCollection::RemoveAt(int32_t inde
 
 
 
-1) To avoid throwing of the PptxEditException check layout's HasDependingSlides property before. 2) You can use also [ILayoutSlide::Remove](../../ilayoutslide/remove/) method to simplify code. 
+1) To avoid throwing of the PptxEditException check layout's HasDependingSlides property before. 2) You can use also [ILayoutSlide::Remove()](../../ilayoutslide/remove/) method to simplify code. 
 ## See Also
 
 * Class [IMasterLayoutSlideCollection](../)

@@ -24,6 +24,13 @@ Joins runs with same formatting in all paragraphs in all acceptable shapes.
 virtual void Aspose::Slides::BaseSlide::JoinPortionsWithSameFormatting(System::SharedPtr<IShapeCollection> collection)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| collection | [System::SharedPtr](../../../system/sharedptr/)\<[IShapeCollection](../../ishapecollection/)\> | The collection. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

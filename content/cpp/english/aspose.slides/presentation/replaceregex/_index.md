@@ -20,7 +20,7 @@ void Aspose::Slides::Presentation::ReplaceRegex(System::SharedPtr<System::Text::
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| regex | [System::SharedPtr](../../../system/sharedptr/)\<[System::Text::RegularExpressions::Regex](../../../system.text.regularexpressions/regex/)\> | The regular expression [System::Text::RegularExpressions::Regex](../../../system.text.regularexpressions/regex/) to get strings to replace. |
+| regex | [System::SharedPtr](../../../system/sharedptr/)\<[System::Text::RegularExpressions::Regex](../../../system.text.regularexpressions/regex/)\> | The regular expression [Regex](../) to get strings to replace. |
 | newText | [System::String](../../../system/string/) | The string to replace all occurrences of the strings to be replaced. |
 | callback | [System::SharedPtr](../../../system/sharedptr/)\<[IFindResultCallback](../../ifindresultcallback/)\> | The callback object for receiving search results [IFindResultCallback](../../ifindresultcallback/). |
 ## Remarks

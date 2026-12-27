@@ -20,7 +20,7 @@ virtual void Aspose::Slides::ITextFrame::HighlightRegex(System::SharedPtr<System
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| regex | [System::SharedPtr](../../../system/sharedptr/)\<[System::Text::RegularExpressions::Regex](../../../system.text.regularexpressions/regex/)\> | The regular expression [System::Text::RegularExpressions::Regex](../../../system.text.regularexpressions/regex/) to get strings to highlight. |
+| regex | [System::SharedPtr](../../../system/sharedptr/)\<[System::Text::RegularExpressions::Regex](../../../system.text.regularexpressions/regex/)\> | The regular expression [Regex](../) to get strings to highlight. |
 | highlightColor | [System::Drawing::Color](../../../system.drawing/color/) | The color to highlight the text. |
 | callback | [System::SharedPtr](../../../system/sharedptr/)\<[IFindResultCallback](../../ifindresultcallback/)\> | The callback object for receiving search results [IFindResultCallback](../../ifindresultcallback/). |
 ## Remarks

@@ -15,6 +15,13 @@ Gets the element at the specified index. Read-only [IColorFormat](../../../aspos
 System::SharedPtr<IColorFormat> Aspose::Slides::Theme::ColorScheme::idx_get(ColorSchemeIndex index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | [ColorSchemeIndex](../../../aspose.slides/colorschemeindex/) | The zero-based index. |
+
 ## See Also
 
 * Enum [ColorSchemeIndex](../../../aspose.slides/colorschemeindex/)

@@ -1,7 +1,7 @@
 ---
 title: get_Orientation()
 second_title: Aspose.Slides for C++ API Reference
-description: "Orientation of transition split. Read Slides::Orientation."
+description: "Orientation of transition split. Read Aspose::Slides::Orientation."
 type: docs
 weight: 27
 url: /aspose.slides.slideshow/splittransition/get_orientation/
@@ -9,7 +9,7 @@ url: /aspose.slides.slideshow/splittransition/get_orientation/
 ## SplitTransition::get_Orientation() method
 
 
-Orientation of transition split. Read [Slides::Orientation](../../../aspose.slides/orientation/).
+Orientation of transition split. Read [Aspose::Slides::Orientation](../../../aspose.slides/orientation/).
 
 ```cpp
 Aspose::Slides::Orientation Aspose::Slides::SlideShow::SplitTransition::get_Orientation() override

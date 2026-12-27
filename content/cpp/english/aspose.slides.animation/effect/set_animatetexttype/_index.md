@@ -1,7 +1,7 @@
 ---
 title: set_AnimateTextType()
 second_title: Aspose.Slides for C++ API Reference
-description: Defines an animate text type for effect. The shape text can be animated by letter, by word or all at once. Write AnimateTextType.
+description: "Defines an animate text type for effect. The shape text can be animated by letter, by word or all at once. Write Effect::AnimateTextType."
 type: docs
 weight: 287
 url: /aspose.slides.animation/effect/set_animatetexttype/
@@ -9,7 +9,7 @@ url: /aspose.slides.animation/effect/set_animatetexttype/
 ## Effect::set_AnimateTextType(Aspose::Slides::Animation::AnimateTextType) method
 
 
-Defines an animate text type for effect. The shape text can be animated by letter, by word or all at once. Write [AnimateTextType](../../animatetexttype/).
+Defines an animate text type for effect. The shape text can be animated by letter, by word or all at once. Write [Effect::AnimateTextType](../).
 
 ```cpp
 void Aspose::Slides::Animation::Effect::set_AnimateTextType(Aspose::Slides::Animation::AnimateTextType value) override

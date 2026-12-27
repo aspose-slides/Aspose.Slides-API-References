@@ -19,10 +19,10 @@ enum class CommandEffectType : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Event | 0 |  |
-| Call | 1 |  |
-| Verb | 2 |  |
+| NotDefined | -1 | Not Defined command effect type. |
+| Event | 0 | Event command effect type. |
+| Call | 1 | Call command effect type. |
+| Verb | 2 | Verb command effect type. |
 
 ## See Also
 

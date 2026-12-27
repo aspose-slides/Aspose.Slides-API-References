@@ -12,7 +12,7 @@ url: /aspose.slides.theme/effectstyle/
 Represents an effect style.
 
 ```cpp
-class EffectStyle : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Theme::EffectStyleCollection>>,
+class EffectStyle : public Aspose::Slides::DomObject<System::SharedPtr<EffectStyleCollection>>,
                     public Aspose::Slides::Theme::IEffectStyle
 ```
 

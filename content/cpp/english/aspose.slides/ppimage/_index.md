@@ -28,10 +28,10 @@ class PPImage : public Aspose::Slides::IPPImage,
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | [System::ArrayPtr](../../system/arrayptr/)\<**uint8_t**\> [get_BinaryData](./get_binarydata/)() override | Returns the copy of an image's data. Read-only **uint8_t**\[\]. |
-| [System::String](../../system/string/) [get_ContentType](./get_contenttype/)() override | Returns a MIME type of an image, encoded in [PPImage::get_BinaryData](./get_binarydata/). Read-only [System::String](../../system/string/). |
+| [System::String](../../system/string/) [get_ContentType](./get_contenttype/)() override | Returns a MIME type of an image, encoded in [Aspose::Slides::PPImage::get_BinaryData](./get_binarydata/). Read-only [System::String](../../system/string/). |
 | **int32_t** [get_Height](./get_height/)() override | Returns a height of an image. Read-only **int32_t**. |
-| [System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::IImage](../iimage/)\> [get_Image](./get_image/)() override | Returns the copy of an image. Read-only [IImage](../iimage/). |
-| [System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::ISvgImage](../isvgimage/)\> [get_SvgImage](./get_svgimage/)() const override | Returns [ISvgImage](../isvgimage/) object [ISvgImage](../isvgimage/) |
+| [System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::IImage](../iimage/)\> [get_Image](./get_image/)() override | Returns the copy of an image. Read-only [Aspose::Slides::IImage](../iimage/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::ISvgImage](../isvgimage/)\> [get_SvgImage](./get_svgimage/)() const override | Returns [ISvgImage](../isvgimage/) object [Aspose::Slides::ISvgImage](../isvgimage/) |
 | **int32_t** [get_Width](./get_width/)() override | Returns a width of an image. Read-only **int32_t**. |
 | **int32_t** [get_X](./get_x/)() override | Returns a X-offset of an image. Read-only **int32_t**. |
 | **int32_t** [get_Y](./get_y/)() override | Returns a Y-offset of an image. Read-only **int32_t**. |
@@ -55,7 +55,7 @@ class PPImage : public Aspose::Slides::IPPImage,
 | void [ReplaceImage](./replaceimage/)([System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::IPPImage](../ippimage/)\>) override | Replaces image data. |
 | virtual void [ReplaceImage](../ippimage/replaceimage/)([System::SharedPtr](../../system/sharedptr/)\<[IImage](../iimage/)\>) | Replaces image. |
 | virtual void [ReplaceImage](../ippimage/replaceimage/)([System::SharedPtr](../../system/sharedptr/)\<[IPPImage](../ippimage/)\>) | Replaces image. |
-| void [set_SvgImage](./set_svgimage/)([System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::ISvgImage](../isvgimage/)\>) override | Sets [ISvgImage](../isvgimage/) object [ISvgImage](../isvgimage/) |
+| void [set_SvgImage](./set_svgimage/)([System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::ISvgImage](../isvgimage/)\>) override | Sets [ISvgImage](../isvgimage/) object [Aspose::Slides::ISvgImage](../isvgimage/) |
 | virtual void [set_SvgImage](../ippimage/set_svgimage/)([System::SharedPtr](../../system/sharedptr/)\<[ISvgImage](../isvgimage/)\>) | Sets [ISvgImage](../isvgimage/) object [ISvgImage](../isvgimage/) |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |

@@ -15,6 +15,17 @@ Adds the new [Trendline](../../trendline/) at the end of a collection and return
 System::SharedPtr<ITrendline> Aspose::Slides::Charts::TrendlineCollection::Add(TrendlineType trendlineType) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| trendlineType | [TrendlineType](../../trendlinetype/) | The trendline type. |
+
+### Return Value
+
+The trendline.
+
 ## See Also
 
 * Enum [TrendlineType](../../trendlinetype/)

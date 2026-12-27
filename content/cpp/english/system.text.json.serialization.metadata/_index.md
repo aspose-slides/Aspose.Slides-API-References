@@ -3,7 +3,7 @@ title: "System::Text::Json::Serialization::Metadata"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Text::Json::Serialization::Metadata namespace"
 type: docs
-weight: 1145
+weight: 1171
 url: /system.text.json.serialization.metadata/
 ---
 

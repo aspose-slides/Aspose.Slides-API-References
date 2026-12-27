@@ -3,7 +3,7 @@ title: OverflowException
 second_title: Aspose.Slides for C++ API Reference
 description: OverflowException typedef
 type: docs
-weight: 4096
+weight: 4109
 url: /system/overflowexception/
 ---
 ## OverflowException typedef

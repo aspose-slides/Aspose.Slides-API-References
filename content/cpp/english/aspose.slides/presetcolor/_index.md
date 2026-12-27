@@ -20,146 +20,146 @@ enum class PresetColor
 | Name | Value | Description |
 | --- | --- | --- |
 | NotDefined | -1 | Color preset is not defined. |
-| AliceBlue | 0 |  |
-| AntiqueWhite | 1 |  |
-| Aqua | 2 |  |
-| Aquamarine | 3 |  |
-| Azure | 4 |  |
-| Beige | 5 |  |
-| Bisque | 6 |  |
-| Black | 7 |  |
-| BlanchedAlmond | 8 |  |
-| Blue | 9 |  |
-| BlueViolet | 10 |  |
-| Brown | 11 |  |
-| BurlyWood | 12 |  |
-| CadetBlue | 13 |  |
-| Chartreuse | 14 |  |
-| Chocolate | 15 |  |
-| Coral | 16 |  |
-| CornflowerBlue | 17 |  |
-| Cornsilk | 18 |  |
-| Crimson | 19 |  |
-| Cyan | 20 |  |
-| DarkBlue | 21 |  |
-| DarkCyan | 22 |  |
-| DarkGoldenrod | 23 |  |
-| DarkGray | 24 |  |
-| DarkGreen | 25 |  |
-| DarkKhaki | 26 |  |
-| DarkMagenta | 27 |  |
-| DarkOliveGreen | 28 |  |
-| DarkOrange | 29 |  |
-| DarkOrchid | 30 |  |
-| DarkRed | 31 |  |
-| DarkSalmon | 32 |  |
-| DarkSeaGreen | 33 |  |
-| DarkSlateBlue | 34 |  |
-| DarkSlateGray | 35 |  |
-| DarkTurquoise | 36 |  |
-| DarkViolet | 37 |  |
-| DeepPink | 38 |  |
-| DeepSkyBlue | 39 |  |
-| DimGray | 40 |  |
-| DodgerBlue | 41 |  |
-| Firebrick | 42 |  |
-| FloralWhite | 43 |  |
-| ForestGreen | 44 |  |
-| Fuchsia | 45 |  |
-| Gainsboro | 46 |  |
-| GhostWhite | 47 |  |
-| Gold | 48 |  |
-| Goldenrod | 49 |  |
-| Gray | 50 |  |
-| Green | 51 |  |
-| GreenYellow | 52 |  |
-| Honeydew | 53 |  |
-| HotPink | 54 |  |
-| IndianRed | 55 |  |
-| Indigo | 56 |  |
-| Ivory | 57 |  |
-| Khaki | 58 |  |
-| Lavender | 59 |  |
-| LavenderBlush | 60 |  |
-| LawnGreen | 61 |  |
-| LemonChiffon | 62 |  |
-| LightBlue | 63 |  |
-| LightCoral | 64 |  |
-| LightCyan | 65 |  |
-| LightGoldenrodYellow | 66 |  |
-| LightGray | 67 |  |
-| LightGreen | 68 |  |
-| LightPink | 69 |  |
-| LightSalmon | 70 |  |
-| LightSeaGreen | 71 |  |
-| LightSkyBlue | 72 |  |
-| LightSlateGray | 73 |  |
-| LightSteelBlue | 74 |  |
-| LightYellow | 75 |  |
-| Lime | 76 |  |
-| LimeGreen | 77 |  |
-| Linen | 78 |  |
-| Magenta | 79 |  |
-| Maroon | 80 |  |
-| MediumAquamarine | 81 |  |
-| MediumBlue | 82 |  |
-| MediumOrchid | 83 |  |
-| MediumPurple | 84 |  |
-| MediumSeaGreen | 85 |  |
-| MediumSlateBlue | 86 |  |
-| MediumSpringGreen | 87 |  |
-| MediumTurquoise | 88 |  |
-| MediumVioletRed | 89 |  |
-| MidnightBlue | 90 |  |
-| MintCream | 91 |  |
-| MistyRose | 92 |  |
-| Moccasin | 93 |  |
-| NavajoWhite | 94 |  |
-| Navy | 95 |  |
-| OldLace | 96 |  |
-| Olive | 97 |  |
-| OliveDrab | 98 |  |
-| Orange | 99 |  |
-| OrangeRed | 100 |  |
-| Orchid | 101 |  |
-| PaleGoldenrod | 102 |  |
-| PaleGreen | 103 |  |
-| PaleTurquoise | 104 |  |
-| PaleVioletRed | 105 |  |
-| PapayaWhip | 106 |  |
-| PeachPuff | 107 |  |
-| Peru | 108 |  |
-| Pink | 109 |  |
-| Plum | 110 |  |
-| PowderBlue | 111 |  |
-| Purple | 112 |  |
-| Red | 113 |  |
-| RosyBrown | 114 |  |
-| RoyalBlue | 115 |  |
-| SaddleBrown | 116 |  |
-| Salmon | 117 |  |
-| SandyBrown | 118 |  |
-| SeaGreen | 119 |  |
-| SeaShell | 120 |  |
-| Sienna | 121 |  |
-| Silver | 122 |  |
-| SkyBlue | 123 |  |
-| SlateBlue | 124 |  |
-| SlateGray | 125 |  |
-| Snow | 126 |  |
-| SpringGreen | 127 |  |
-| SteelBlue | 128 |  |
-| Tan | 129 |  |
-| Teal | 130 |  |
-| Thistle | 131 |  |
-| Tomato | 132 |  |
-| Turquoise | 133 |  |
-| Violet | 134 |  |
-| Wheat | 135 |  |
-| White | 136 |  |
-| WhiteSmoke | 137 |  |
-| Yellow | 138 |  |
-| YellowGreen | 139 |  |
+| AliceBlue | 0 | Alice Blue color preset. |
+| AntiqueWhite | 1 | Antique White color preset. |
+| Aqua | 2 | Aqua color preset. |
+| Aquamarine | 3 | Aquamarine color preset. |
+| Azure | 4 | Azure color preset. |
+| Beige | 5 | Beige color preset. |
+| Bisque | 6 | Bisque color preset. |
+| Black | 7 | Black color preset. |
+| BlanchedAlmond | 8 | Blanched Almond color preset. |
+| Blue | 9 | Blue color preset. |
+| BlueViolet | 10 | Blue Violet color preset. |
+| Brown | 11 | Brown color preset. |
+| BurlyWood | 12 | Burly Wood color preset. |
+| CadetBlue | 13 | Cadet Blue color preset. |
+| Chartreuse | 14 | Chartreuse color preset. |
+| Chocolate | 15 | Chocolate color preset. |
+| Coral | 16 | Coral color preset. |
+| CornflowerBlue | 17 | Cornflower Blue color preset. |
+| Cornsilk | 18 | Cornsilk color preset. |
+| Crimson | 19 | Crimson color preset. |
+| Cyan | 20 | Cyan color preset. |
+| DarkBlue | 21 | Dark Blue color preset. |
+| DarkCyan | 22 | Dark Cyan color preset. |
+| DarkGoldenrod | 23 | Dark Goldenrod color preset. |
+| DarkGray | 24 | Dark Gray color preset. |
+| DarkGreen | 25 | Dark Green color preset. |
+| DarkKhaki | 26 | Dark Khaki color preset. |
+| DarkMagenta | 27 | Dark Magenta color preset. |
+| DarkOliveGreen | 28 | Dark Olive Green color preset. |
+| DarkOrange | 29 | Dark Orange color preset. |
+| DarkOrchid | 30 | Dark Orchid color preset. |
+| DarkRed | 31 | Dark Red color preset. |
+| DarkSalmon | 32 | Dark Salmon color preset. |
+| DarkSeaGreen | 33 | Dark Sea Green color preset. |
+| DarkSlateBlue | 34 | Dark Slate Blue color preset. |
+| DarkSlateGray | 35 | Dark Slate Gray color preset. |
+| DarkTurquoise | 36 | Dark Turquoise color preset. |
+| DarkViolet | 37 | Dark Violet color preset. |
+| DeepPink | 38 | Deep Pink color preset. |
+| DeepSkyBlue | 39 | Deep Sky Blue color preset. |
+| DimGray | 40 | Dim Gray color preset. |
+| DodgerBlue | 41 | Dodger Blue color preset. |
+| Firebrick | 42 | Firebrick color preset. |
+| FloralWhite | 43 | Floral White color preset. |
+| ForestGreen | 44 | Forest Green color preset. |
+| Fuchsia | 45 | Fuchsia color preset. |
+| Gainsboro | 46 | Gainsboro color preset. |
+| GhostWhite | 47 | Ghost White color preset. |
+| Gold | 48 | Gold color preset. |
+| Goldenrod | 49 | Goldenrod color preset. |
+| Gray | 50 | Gray color preset. |
+| Green | 51 | Green color preset. |
+| GreenYellow | 52 | Green Yellow color preset. |
+| Honeydew | 53 | Honeydew color preset. |
+| HotPink | 54 | Hot Pink color preset. |
+| IndianRed | 55 | Indian Red color preset. |
+| Indigo | 56 | Indigo color preset. |
+| Ivory | 57 | Ivory color preset. |
+| Khaki | 58 | Khaki color preset. |
+| Lavender | 59 | Lavender color preset. |
+| LavenderBlush | 60 | Lavender Blush color preset. |
+| LawnGreen | 61 | Lawn Green color preset. |
+| LemonChiffon | 62 | Lemon Chiffon color preset. |
+| LightBlue | 63 | Light Blue color preset. |
+| LightCoral | 64 | Light Coral color preset. |
+| LightCyan | 65 | Light Cyan color preset. |
+| LightGoldenrodYellow | 66 | Light Goldenrod Yellow color preset. |
+| LightGray | 67 | Light Gray color preset. |
+| LightGreen | 68 | Light Green color preset. |
+| LightPink | 69 | Light Pink color preset. |
+| LightSalmon | 70 | Light Salmon color preset. |
+| LightSeaGreen | 71 | Light Sea Green color preset. |
+| LightSkyBlue | 72 | Light Sky Blue color preset. |
+| LightSlateGray | 73 | Light Slate Gray color preset. |
+| LightSteelBlue | 74 | Light Steel Blue color preset. |
+| LightYellow | 75 | Light Yellow color preset. |
+| Lime | 76 | Lime color preset. |
+| LimeGreen | 77 | Lime Green color preset. |
+| Linen | 78 | Linen color preset. |
+| Magenta | 79 | Magenta color preset. |
+| Maroon | 80 | Maroon color preset. |
+| MediumAquamarine | 81 | Medium Aquamarine color preset. |
+| MediumBlue | 82 | Medium Blue color preset. |
+| MediumOrchid | 83 | Medium Orchid color preset. |
+| MediumPurple | 84 | Medium Purple color preset. |
+| MediumSeaGreen | 85 | Medium Sea Green color preset. |
+| MediumSlateBlue | 86 | Medium Slate Blue color preset. |
+| MediumSpringGreen | 87 | Medium Spring Green color preset. |
+| MediumTurquoise | 88 | Medium Turquoise color preset. |
+| MediumVioletRed | 89 | Medium Violet Red color preset. |
+| MidnightBlue | 90 | Midnight Blue color preset. |
+| MintCream | 91 | Mint Cream color preset. |
+| MistyRose | 92 | Misty Rose color preset. |
+| Moccasin | 93 | Moccasin color preset. |
+| NavajoWhite | 94 | Navajo White color preset. |
+| Navy | 95 | Navy color preset. |
+| OldLace | 96 | Old Lace color preset. |
+| Olive | 97 | Olive color preset. |
+| OliveDrab | 98 | Olive Drab color preset. |
+| Orange | 99 | Orange color preset. |
+| OrangeRed | 100 | Orange Red color preset. |
+| Orchid | 101 | Orchid color preset. |
+| PaleGoldenrod | 102 | Pale Goldenrod color preset. |
+| PaleGreen | 103 | Pale Green color preset. |
+| PaleTurquoise | 104 | Pale Turquoise color preset. |
+| PaleVioletRed | 105 | Pale Violet Red color preset. |
+| PapayaWhip | 106 | Papaya Whip color preset. |
+| PeachPuff | 107 | Peach Puff color preset. |
+| Peru | 108 | Peru color preset. |
+| Pink | 109 | Pink color preset. |
+| Plum | 110 | Plum color preset. |
+| PowderBlue | 111 | Powder Blue color preset. |
+| Purple | 112 | Purple color preset. |
+| Red | 113 | Red color preset. |
+| RosyBrown | 114 | Rosy Brown color preset. |
+| RoyalBlue | 115 | Royal Blue color preset. |
+| SaddleBrown | 116 | Saddle Brown color preset. |
+| Salmon | 117 | Salmon color preset. |
+| SandyBrown | 118 | Sandy Brown color preset. |
+| SeaGreen | 119 | Sea Green color preset. |
+| SeaShell | 120 | Sea Shell color preset. |
+| Sienna | 121 | Sienna color preset. |
+| Silver | 122 | Silver color preset. |
+| SkyBlue | 123 | Sky Blue color preset. |
+| SlateBlue | 124 | Slate Blue color preset. |
+| SlateGray | 125 | Slate Gray color preset. |
+| Snow | 126 | Snow color preset. |
+| SpringGreen | 127 | Spring Green color preset. |
+| SteelBlue | 128 | Steel Blue color preset. |
+| Tan | 129 | Tan color preset. |
+| Teal | 130 | Teal color preset. |
+| Thistle | 131 | Thistle color preset. |
+| Tomato | 132 | Tomato color preset. |
+| Turquoise | 133 | Turquoise color preset. |
+| Violet | 134 | Violet color preset. |
+| Wheat | 135 | Wheat color preset. |
+| White | 136 | White color preset. |
+| WhiteSmoke | 137 | White Smoke color preset. |
+| Yellow | 138 | Yellow color preset. |
+| YellowGreen | 139 | Yellow Green color preset. |
 
 ## See Also
 

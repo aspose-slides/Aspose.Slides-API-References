@@ -15,7 +15,14 @@ Updates properties of binded presentation.
 void Aspose::Slides::PresentationInfo::UpdateDocumentProperties(System::SharedPtr<IDocumentProperties> documentProperties) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| documentProperties | [System::SharedPtr](../../../system/sharedptr/)\<[IDocumentProperties](../../idocumentproperties/)\> | The document properties. |
 ## Remarks
+
 
 
 This sample shows how to call the [PresentationInfo::UpdateDocumentProperties](./) method to update the document properties returned by call of the [PresentationInfo::ReadDocumentProperties](../readdocumentproperties/) method. 

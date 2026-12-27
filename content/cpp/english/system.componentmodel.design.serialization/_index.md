@@ -3,7 +3,7 @@ title: "System::ComponentModel::Design::Serialization"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::ComponentModel::Design::Serialization namespace"
 type: docs
-weight: 456
+weight: 469
 url: /system.componentmodel.design.serialization/
 ---
 

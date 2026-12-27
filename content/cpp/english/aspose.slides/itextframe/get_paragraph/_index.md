@@ -12,7 +12,7 @@ url: /aspose.slides/itextframe/get_paragraph/
 Returns a paragraph in a frame at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IParagraph> Aspose::Slides::ITextFrame::get_Paragraph(int32_t index)=0
+System::SharedPtr<IParagraph> Aspose::Slides::ITextFrame::get_Paragraph(int32_t index)
 ```
 
 ## See Also

@@ -3,7 +3,7 @@ title: "System::Security::Authentication"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Security::Authentication namespace"
 type: docs
-weight: 872
+weight: 885
 url: /system.security.authentication/
 ---
 

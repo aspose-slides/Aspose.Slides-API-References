@@ -1,7 +1,7 @@
 ---
 title: get_TextInheritanceLimit()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns inhering depth for text properties. Read Export::TextInheritanceLimit."
+description: "Returns inhering depth for text properties. Read Aspose::Slides::Export::TextInheritanceLimit."
 type: docs
 weight: 27
 url: /aspose.slides.export/texttohtmlconversionoptions/get_textinheritancelimit/
@@ -9,7 +9,7 @@ url: /aspose.slides.export/texttohtmlconversionoptions/get_textinheritancelimit/
 ## TextToHtmlConversionOptions::get_TextInheritanceLimit() method
 
 
-Returns inhering depth for text properties. Read [Export::TextInheritanceLimit](../../textinheritancelimit/).
+Returns inhering depth for text properties. Read [Aspose::Slides::Export::TextInheritanceLimit](../../textinheritancelimit/).
 
 ```cpp
 Aspose::Slides::Export::TextInheritanceLimit Aspose::Slides::Export::TextToHtmlConversionOptions::get_TextInheritanceLimit() override

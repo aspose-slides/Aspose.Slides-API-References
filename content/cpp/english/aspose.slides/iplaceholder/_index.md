@@ -26,7 +26,7 @@ class IPlaceholder : public virtual System::Object
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | virtual **uint32_t** [get_Index](./get_index/)() | Gets the index of a placeholder. Read-only **uint32_t**. |
-| virtual [Aspose::Slides::Orientation](../orientation/) [get_Orientation](./get_orientation/)() | Gets the orientation of a placeholder. Read-only [Slides::Orientation](../orientation/). |
+| virtual [Aspose::Slides::Orientation](../orientation/) [get_Orientation](./get_orientation/)() | Gets the orientation of a placeholder. Read-only [Aspose::Slides::Orientation](../orientation/). |
 | virtual [PlaceholderSize](../placeholdersize/) [get_Size](./get_size/)() | Gets the size of a placeholder. Read-only [PlaceholderSize](../placeholdersize/). |
 | virtual [PlaceholderType](../placeholdertype/) [get_Type](./get_type/)() | Gets the type of a placeholder. Read-only [PlaceholderType](../placeholdertype/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |

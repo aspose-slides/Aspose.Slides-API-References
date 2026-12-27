@@ -12,7 +12,7 @@ url: /aspose.slides.export/presentationplayer/frametickhandler/
 Represents the frame tick handler of **PresentationPlayer::FrameTick** event.
 
 ```cpp
-using Aspose::Slides::Export::PresentationPlayer::FrameTickHandler =  System::MulticastDelegate<void(System::SharedPtr<PresentationPlayer>, System::SharedPtr<FrameTickEventArgs>)>
+using Aspose::Slides::Export::PresentationPlayer::FrameTickHandler =  System::MulticastDelegate<void(System::SharedPtr<Aspose::Slides::Export::PresentationPlayer>, System::SharedPtr<Aspose::Slides::Export::FrameTickEventArgs>)>
 ```
 
 

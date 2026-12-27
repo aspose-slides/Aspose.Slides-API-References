@@ -21,11 +21,11 @@ virtual System::String Aspose::Slides::ITagCollection::idx_get(System::String na
 | Parameter | Type | Description |
 | --- | --- | --- |
 | name | [System::String](../../../system/string/) | Key of a tag. |
+## Remarks
 
-### Return Value
+
 
 Value of a tag.
-
 ## See Also
 
 * Class [String](../../../system/string/)

@@ -31,7 +31,7 @@ class IParagraphFormatEffectiveData : public virtual System::Object
 | virtual **float** [get_DefaultTabSize](./get_defaulttabsize/)() | Returns default tabulation size. Read-only **float**. |
 | virtual **int16_t** [get_Depth](./get_depth/)() | Returns a depth of a paragraph. Read-only **int16_t**. |
 | virtual **bool** [get_EastAsianLineBreak](./get_eastasianlinebreak/)() | Determines whether the East Asian line break is used in a paragraph. Read-only **bool**. |
-| virtual [Aspose::Slides::FontAlignment](../fontalignment/) [get_FontAlignment](./get_fontalignment/)() | Returns a font alignment in a paragraph. Read-only [Slides::FontAlignment](../fontalignment/). |
+| virtual [Aspose::Slides::FontAlignment](../fontalignment/) [get_FontAlignment](./get_fontalignment/)() | Returns a font alignment in a paragraph. Read-only [Aspose::Slides::FontAlignment](../fontalignment/). |
 | virtual **bool** [get_HangingPunctuation](./get_hangingpunctuation/)() | Determines whether the hanging punctuation is used in a paragraph. Read-only **bool**. |
 | virtual **float** [get_Indent](./get_indent/)() | Returns paragraph First Line Indent/Hanging Indent. Hanging Indent can be defined with negative values. Read-only **float**. |
 | virtual **bool** [get_LatinLineBreak](./get_latinlinebreak/)() | Determines whether the Latin line break is used in a paragraph. Read-only **bool**. |

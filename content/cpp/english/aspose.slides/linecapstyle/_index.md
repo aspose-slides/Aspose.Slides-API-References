@@ -19,10 +19,10 @@ enum class LineCapStyle : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Round | 0 |  |
-| Square | 1 |  |
-| Flat | 2 |  |
+| NotDefined | -1 | Not Defined line cap style. |
+| Round | 0 | Round line cap style. |
+| Square | 1 | Square line cap style. |
+| Flat | 2 | Flat line cap style. |
 
 ## See Also
 

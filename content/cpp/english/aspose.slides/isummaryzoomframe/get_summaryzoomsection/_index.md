@@ -12,7 +12,7 @@ url: /aspose.slides/isummaryzoomframe/get_summaryzoomsection/
 Returns the Summary Zoom [Section](../../section/) object in the slide at the specified index. Read-only [Aspose::Slides::ISummaryZoomSection](../../isummaryzoomsection/).
 
 ```cpp
-virtual System::SharedPtr<ISummaryZoomSection> Aspose::Slides::ISummaryZoomFrame::get_SummaryZoomSection(int32_t index)=0
+System::SharedPtr<ISummaryZoomSection> Aspose::Slides::ISummaryZoomFrame::get_SummaryZoomSection(int32_t index)
 ```
 
 ## See Also

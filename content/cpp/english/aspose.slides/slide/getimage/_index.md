@@ -91,6 +91,11 @@ Returns a Thumbnail Image object (20% of real size).
 System::SharedPtr<IImage> Aspose::Slides::Slide::GetImage() override
 ```
 
+
+### Return Value
+
+The image.
+
 ## Slide::GetImage(System::Drawing::Size) method
 
 
@@ -125,9 +130,6 @@ System::SharedPtr<IImage> bmp = pres->get_Slide(0)->GetImage(System::Drawing::Si
 bmp->Save(u"Slide_0.jpg", Aspose::Slides::ImageFormat::Jpeg);
 ```
 
-
-
-
 ## Slide::GetImage(System::SharedPtr\<Export::ITiffOptions\>) method
 
 
@@ -152,7 +154,7 @@ Image object.
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when options.SlideLayoutOption is NotesCommentsLayoutingOptions and its property NotesPosition takes the value NotesPositions::BottomFull. |
+| InvalidOperationException | Thrown when options.SlideLayoutOption is NotesCommentsLayoutingOptions and its property NotesPosition takes the value NotesPositions.BottomFull. |
 
 
 ## Slide::GetImage(System::SharedPtr\<Export::IRenderingOptions\>) method
@@ -179,7 +181,7 @@ Image object.
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when notesCommentsLayouting.NotesPosition takes the value NotesPositions::BottomFull |
+| InvalidOperationException | Thrown when notesCommentsLayouting.NotesPosition takes the value NotesPositions.BottomFull |
 
 
 ## Slide::GetImage(System::SharedPtr\<Export::IRenderingOptions\>, float, float) method
@@ -208,7 +210,7 @@ Bitmap objects.
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when notesCommentsLayouting.NotesPosition takes the value NotesPositions::BottomFull |
+| InvalidOperationException | Thrown when notesCommentsLayouting.NotesPosition takes the value NotesPositions.BottomFull |
 
 ## Remarks
 
@@ -263,7 +265,7 @@ Image object.
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when options.SlideLayoutOption is NotesCommentsLayoutingOptions and its property NotesPosition takes the value NotesPositions::BottomFull. |
+| InvalidOperationException | Thrown when options.SlideLayoutOption is NotesCommentsLayoutingOptions and its property NotesPosition takes the value NotesPositions.BottomFull. |
 
 
 ## See Also

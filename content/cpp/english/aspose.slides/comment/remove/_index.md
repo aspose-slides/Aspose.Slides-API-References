@@ -20,7 +20,7 @@ void Aspose::Slides::Comment::Remove() override
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if comment is already removed |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if comment is already removed |
 
 
 ## See Also

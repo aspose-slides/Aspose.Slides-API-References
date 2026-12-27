@@ -26,7 +26,7 @@ virtual void Aspose::Slides::ISlideCollection::RemoveAt(int32_t index)=0
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) |  |
+| ArgumentOutOfRangeException | Thrown when the index is out of range. |
 
 
 ## See Also

@@ -26,8 +26,8 @@ virtual void Aspose::Slides::Theme::IOverrideTheme::InitColorSchemeFrom(System::
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown if the [ColorScheme](../../colorscheme/) is already initialized (not null). |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | Thrown if the colorScheme parameter is null. |
+| InvalidOperationException | Thrown if the [ColorScheme](../../colorscheme/) is already initialized (not null). |
+| ArgumentNullException | Thrown if the colorScheme parameter is null. |
 
 
 ## See Also

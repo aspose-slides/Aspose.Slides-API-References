@@ -15,6 +15,13 @@ Removes the specified value.
 void Aspose::Slides::Charts::TrendlineCollection::Remove(System::SharedPtr<ITrendline> value) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [System::SharedPtr](../../../system/sharedptr/)\<[ITrendline](../../itrendline/)\> | The value. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

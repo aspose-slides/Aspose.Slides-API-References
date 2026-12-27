@@ -15,10 +15,6 @@ Returns an object that can be used to synchronize access to the collection. Read
 System::SharedPtr<System::Object> Aspose::Slides::Charts::ChartCategoryCollection::get_SyncRoot() override
 ```
 
-## Remarks
-
-
-Returns a synchronization root. Read-only [System::Object](../../../system/object/). 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

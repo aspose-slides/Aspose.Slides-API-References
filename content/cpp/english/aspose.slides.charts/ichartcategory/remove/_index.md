@@ -20,7 +20,7 @@ virtual void Aspose::Slides::Charts::IChartCategory::Remove()=0
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if category is already removed from chart. |
+| [Aspose::Slides::PptxEditException](../../../aspose.slides/pptxeditexception/) | Thrown if category is already removed from chart. |
 
 
 ## See Also

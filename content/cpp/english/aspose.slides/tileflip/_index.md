@@ -19,11 +19,11 @@ enum class TileFlip
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| NoFlip | 0 |  |
-| FlipX | 1 |  |
-| FlipY | 2 |  |
-| FlipBoth | 3 |  |
+| NotDefined | -1 | Not Defined tile flip mode. |
+| NoFlip | 0 | No Flip tile mode. |
+| FlipX | 1 | Flip X tile mode. |
+| FlipY | 2 | Flip Y tile mode. |
+| FlipBoth | 3 | Flip Both tile mode. |
 
 ## See Also
 

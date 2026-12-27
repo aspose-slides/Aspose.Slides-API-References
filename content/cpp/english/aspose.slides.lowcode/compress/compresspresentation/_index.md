@@ -29,7 +29,7 @@ static void Aspose::Slides::LowCode::Compress::CompressPresentation(System::Shar
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | *presentation*  is **null**. |
+| ArgumentNullException | *presentation*  is **null**. |
 
 ## Remarks
 

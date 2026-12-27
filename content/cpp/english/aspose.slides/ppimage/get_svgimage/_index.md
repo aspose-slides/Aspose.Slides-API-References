@@ -1,7 +1,7 @@
 ---
 title: get_SvgImage()
 second_title: Aspose.Slides for C++ API Reference
-description: Returns ISvgImage object ISvgImage
+description: "Returns ISvgImage object Aspose::Slides::ISvgImage"
 type: docs
 weight: 27
 url: /aspose.slides/ppimage/get_svgimage/
@@ -9,7 +9,7 @@ url: /aspose.slides/ppimage/get_svgimage/
 ## PPImage::get_SvgImage() const method
 
 
-Returns [ISvgImage](../../isvgimage/) object [ISvgImage](../../isvgimage/)
+Returns [ISvgImage](../../isvgimage/) object [Aspose::Slides::ISvgImage](../../isvgimage/)
 
 ```cpp
 System::SharedPtr<Aspose::Slides::ISvgImage> Aspose::Slides::PPImage::get_SvgImage() const override

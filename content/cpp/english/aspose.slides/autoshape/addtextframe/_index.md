@@ -21,6 +21,10 @@ System::SharedPtr<ITextFrame> Aspose::Slides::AutoShape::AddTextFrame(System::St
 | Parameter | Type | Description |
 | --- | --- | --- |
 | text | [System::String](../../../system/string/) | Default text for a new [TextFrame](../../textframe/). |
+
+### Return Value
+
+The added text frame.
 ## Remarks
 
 

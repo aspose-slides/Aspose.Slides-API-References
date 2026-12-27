@@ -15,7 +15,15 @@ Initializes a new instance of the [MathSuperscriptElement](../) class.
 Aspose::Slides::MathText::MathSuperscriptElement::MathSuperscriptElement(System::SharedPtr<IMathElement> baseArg, System::SharedPtr<IMathElement> superScript)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseArg | [System::SharedPtr](../../../system/sharedptr/)\<[IMathElement](../../imathelement/)\> | The base argument. |
+| superScript | [System::SharedPtr](../../../system/sharedptr/)\<[IMathElement](../../imathelement/)\> | The super script. |
 ## Remarks
+
 
 
 Example: 

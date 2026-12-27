@@ -1,7 +1,7 @@
 ---
 title: get_NumberedBulletStyle()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns the style of a numbered bullet with no inheritance. Read Slides::NumberedBulletStyle."
+description: "Returns the style of a numbered bullet with no inheritance. Read Aspose::Slides::NumberedBulletStyle."
 type: docs
 weight: 144
 url: /aspose.slides/bulletformat/get_numberedbulletstyle/
@@ -9,7 +9,7 @@ url: /aspose.slides/bulletformat/get_numberedbulletstyle/
 ## BulletFormat::get_NumberedBulletStyle() method
 
 
-Returns the style of a numbered bullet with no inheritance. Read [Slides::NumberedBulletStyle](../../numberedbulletstyle/).
+Returns the style of a numbered bullet with no inheritance. Read [Aspose::Slides::NumberedBulletStyle](../../numberedbulletstyle/).
 
 ```cpp
 Aspose::Slides::NumberedBulletStyle Aspose::Slides::BulletFormat::get_NumberedBulletStyle() override

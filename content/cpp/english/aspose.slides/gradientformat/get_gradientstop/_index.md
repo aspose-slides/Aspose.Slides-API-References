@@ -12,7 +12,7 @@ url: /aspose.slides/gradientformat/get_gradientstop/
 Returns a gradient stop at the specified index.
 
 ```cpp
-System::SharedPtr<IGradientStop> Aspose::Slides::GradientFormat::get_GradientStop(int32_t index) override
+System::SharedPtr<IGradientStop> Aspose::Slides::GradientFormat::get_GradientStop(int32_t index)
 ```
 
 ## See Also

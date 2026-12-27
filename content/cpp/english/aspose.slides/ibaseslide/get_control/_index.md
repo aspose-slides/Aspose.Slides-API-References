@@ -12,7 +12,7 @@ url: /aspose.slides/ibaseslide/get_control/
 Returns the ActiveX control at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IControl> Aspose::Slides::IBaseSlide::get_Control(int32_t index)=0
+System::SharedPtr<IControl> Aspose::Slides::IBaseSlide::get_Control(int32_t index)
 ```
 
 ## See Also

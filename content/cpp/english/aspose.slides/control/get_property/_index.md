@@ -12,7 +12,7 @@ url: /aspose.slides/control/get_property/
 Returns an ActiveX property at the specified index.
 
 ```cpp
-System::String Aspose::Slides::Control::get_Property(System::String name) override
+System::String Aspose::Slides::Control::get_Property(System::String name)
 ```
 
 ## See Also

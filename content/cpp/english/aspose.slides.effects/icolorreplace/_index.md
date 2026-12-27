@@ -13,7 +13,7 @@ Represents a Color Replacement effect.
 
 ```cpp
 class IColorReplace : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                      public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IColorReplaceEffectiveData>>
+                      public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IColorReplaceEffectiveData>>
 ```
 
 ## Methods

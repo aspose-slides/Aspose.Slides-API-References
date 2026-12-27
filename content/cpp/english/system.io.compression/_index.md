@@ -3,7 +3,7 @@ title: "System::IO::Compression"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::IO::Compression namespace"
 type: docs
-weight: 625
+weight: 638
 url: /system.io.compression/
 ---
 

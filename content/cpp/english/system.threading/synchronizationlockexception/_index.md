@@ -3,7 +3,7 @@ title: SynchronizationLockException
 second_title: Aspose.Slides for C++ API Reference
 description: SynchronizationLockException typedef
 type: docs
-weight: 365
+weight: 404
 url: /system.threading/synchronizationlockexception/
 ---
 ## SynchronizationLockException typedef

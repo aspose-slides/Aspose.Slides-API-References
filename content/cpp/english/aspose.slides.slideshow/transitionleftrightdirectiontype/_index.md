@@ -19,8 +19,8 @@ enum class TransitionLeftRightDirectionType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Left | 0 |  |
-| Right | 1 |  |
+| Left | 0 | Left transition right direction type. |
+| Right | 1 | Right transition left direction type. |
 
 ## See Also
 

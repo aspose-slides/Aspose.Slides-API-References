@@ -15,6 +15,17 @@ Returns the first layout slide of specified type.
 System::SharedPtr<ILayoutSlide> Aspose::Slides::LayoutSlideCollection::GetByType(SlideLayoutType type) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | [SlideLayoutType](../../slidelayouttype/) | A type of layout slide to find. |
+
+### Return Value
+
+[LayoutSlide](../../layoutslide/) with specified type or null if no layouts found.
+
 ## See Also
 
 * Enum [SlideLayoutType](../../slidelayouttype/)

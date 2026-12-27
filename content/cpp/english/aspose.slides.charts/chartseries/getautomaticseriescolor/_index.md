@@ -16,6 +16,10 @@ System::Drawing::Color Aspose::Slides::Charts::ChartSeries::GetAutomaticSeriesCo
 ```
 
 
+### Return Value
+
+The automatic series color.
+
 ## See Also
 
 * Class [Color](../../../system.drawing/color/)

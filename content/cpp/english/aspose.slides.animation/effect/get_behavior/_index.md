@@ -12,7 +12,7 @@ url: /aspose.slides.animation/effect/get_behavior/
 Returns animation behavior at the specified index.
 
 ```cpp
-System::SharedPtr<IBehavior> Aspose::Slides::Animation::Effect::get_Behavior(int32_t index) override
+System::SharedPtr<IBehavior> Aspose::Slides::Animation::Effect::get_Behavior(int32_t index)
 ```
 
 ## See Also

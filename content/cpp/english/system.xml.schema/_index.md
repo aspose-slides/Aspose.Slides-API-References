@@ -3,7 +3,7 @@ title: "System::Xml::Schema"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Xml::Schema namespace"
 type: docs
-weight: 1327
+weight: 1353
 url: /system.xml.schema/
 ---
 

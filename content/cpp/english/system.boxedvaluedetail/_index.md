@@ -3,7 +3,7 @@ title: "System::BoxedValueDetail"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::BoxedValueDetail namespace"
 type: docs
-weight: 287
+weight: 300
 url: /system.boxedvaluedetail/
 ---
 

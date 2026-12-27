@@ -1,7 +1,7 @@
 ---
 title: get_ActualWidth()
 second_title: Aspose.Slides for C++ API Reference
-description: "Specifies actual width of the chart element. Call method IChart::ValidateChartLayout before to get actual values. Read float."
+description: Specifies actual width of the chart element. Call method IChart.ValidateChartLayout() before to get actual values. Read float.
 type: docs
 weight: 274
 url: /aspose.slides.charts/datalabel/get_actualwidth/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/datalabel/get_actualwidth/
 ## DataLabel::get_ActualWidth() method
 
 
-Specifies actual width of the chart element. Call method [IChart::ValidateChartLayout](../../ichart/validatechartlayout/) before to get actual values. Read **float**.
+Specifies actual width of the chart element. Call method [IChart.ValidateChartLayout()](../../ichart/validatechartlayout/) before to get actual values. Read **float**.
 
 ```cpp
 float Aspose::Slides::Charts::DataLabel::get_ActualWidth() override

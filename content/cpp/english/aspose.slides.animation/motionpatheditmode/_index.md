@@ -19,9 +19,9 @@ enum class MotionPathEditMode
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Relative | 0 |  |
-| Fixed | 1 |  |
+| NotDefined | -1 | Not Defined motion path edit mode. |
+| Relative | 0 | Relative motion path edit mode. |
+| Fixed | 1 | Fixed motion path edit mode. |
 
 ## See Also
 

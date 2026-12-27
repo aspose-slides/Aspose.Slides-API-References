@@ -54,9 +54,6 @@ textFrame->get_TextFrameFormat()->get_ThreeDFormat()->get_LightRig()->SetRotatio
 textFrame->get_TextFrameFormat()->get_ThreeDFormat()->get_Camera()->set_CameraType(CameraPresetType::PerspectiveContrastingRightFacing);
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

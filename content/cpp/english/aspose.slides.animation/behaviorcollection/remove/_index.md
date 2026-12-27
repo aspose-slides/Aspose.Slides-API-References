@@ -22,6 +22,16 @@ bool Aspose::Slides::Animation::BehaviorCollection::Remove(System::SharedPtr<IBe
 | --- | --- | --- |
 | item | [System::SharedPtr](../../../system/sharedptr/)\<[IBehavior](../../ibehavior/)\> | [Behavior](../../behavior/) to remove. |
 
+### Return Value
+
+**true**
+## Remarks
+
+
+
+if the item was removed; otherwise, **false**
+
+.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

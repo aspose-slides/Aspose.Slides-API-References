@@ -12,7 +12,7 @@ url: /aspose.slides.lowcode/foreach/foreachportioncallback/
 Callback that will be invoked for each [ForEach::Portion](../portion/) in the [ForEach::Paragraph](../paragraph/) on the [BaseSlide](../../../aspose.slides/baseslide/).
 
 ```cpp
-using Aspose::Slides::LowCode::ForEach::ForEachPortionCallback =  System::MulticastDelegate<void(System::SharedPtr<Aspose::Slides::Portion>, System::SharedPtr<Aspose::Slides::Paragraph>, System::SharedPtr<BaseSlide>, int32_t)>
+using Aspose::Slides::LowCode::ForEach::ForEachPortionCallback =  System::MulticastDelegate<void(System::SharedPtr<Aspose::Slides::Portion>, System::SharedPtr<Aspose::Slides::Paragraph>, System::SharedPtr<Aspose::Slides::BaseSlide>, int32_t)>
 ```
 
 

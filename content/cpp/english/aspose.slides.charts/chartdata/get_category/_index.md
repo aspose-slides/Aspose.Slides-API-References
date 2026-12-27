@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chartdata/get_category/
 Returns the primary category at the specified index. If [get_UseSecondaryCategories](../get_usesecondarycategories/) is false, get among all categories.
 
 ```cpp
-System::SharedPtr<IChartCategory> Aspose::Slides::Charts::ChartData::get_Category(int32_t index) override
+System::SharedPtr<IChartCategory> Aspose::Slides::Charts::ChartData::get_Category(int32_t index)
 ```
 
 

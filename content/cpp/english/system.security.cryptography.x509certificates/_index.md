@@ -3,7 +3,7 @@ title: "System::Security::Cryptography::X509Certificates"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Security::Cryptography::X509Certificates namespace"
 type: docs
-weight: 911
+weight: 924
 url: /system.security.cryptography.x509certificates/
 ---
 

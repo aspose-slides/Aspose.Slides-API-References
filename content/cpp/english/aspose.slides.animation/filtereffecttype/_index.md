@@ -19,25 +19,25 @@ enum class FilterEffectType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| None | 0 |  |
-| Barn | 1 |  |
-| Blinds | 2 |  |
-| Box | 3 |  |
-| Checkerboard | 4 |  |
-| Circle | 5 |  |
-| Diamond | 6 |  |
-| Dissolve | 7 |  |
-| Fade | 8 |  |
-| Image | 9 |  |
-| Pixelate | 10 |  |
-| Plus | 11 |  |
-| RandomBar | 12 |  |
-| Slide | 13 |  |
-| Stretch | 14 |  |
-| Strips | 15 |  |
-| Wedge | 16 |  |
-| Wheel | 17 |  |
-| Wipe | 18 |  |
+| None | 0 | None filter effect type. |
+| Barn | 1 | Barn filter effect type. |
+| Blinds | 2 | Blinds filter effect type. |
+| Box | 3 | Box filter effect type. |
+| Checkerboard | 4 | Checkerboard filter effect type. |
+| Circle | 5 | Circle filter effect type. |
+| Diamond | 6 | Diamond filter effect type. |
+| Dissolve | 7 | Dissolve filter effect type. |
+| Fade | 8 | Fade filter effect type. |
+| Image | 9 | Image filter effect type. |
+| Pixelate | 10 | Pixelate filter effect type. |
+| Plus | 11 | Plus filter effect type. |
+| RandomBar | 12 | Random Bar filter effect type. |
+| Slide | 13 | [Slide](../../aspose.slides/slide/) filter effect type. |
+| Stretch | 14 | Stretch filter effect type. |
+| Strips | 15 | Strips filter effect type. |
+| Wedge | 16 | Wedge filter effect type. |
+| Wheel | 17 | Wheel filter effect type. |
+| Wipe | 18 | Wipe filter effect type. |
 
 ## See Also
 

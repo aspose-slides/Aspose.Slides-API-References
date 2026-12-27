@@ -19,10 +19,10 @@ enum class PropertyCalcModeType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Discrete | 0 |  |
-| Linear | 1 |  |
-| Formula | 2 |  |
+| NotDefined | -1 | Not Defined property calc mode type. |
+| Discrete | 0 | Discrete property calc mode type. |
+| Linear | 1 | Linear property calc mode type. |
+| Formula | 2 | Formula property calc mode type. |
 
 ## See Also
 

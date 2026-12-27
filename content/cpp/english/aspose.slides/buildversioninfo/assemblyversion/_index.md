@@ -12,7 +12,7 @@ url: /aspose.slides/buildversioninfo/assemblyversion/
 Version of [Aspose.Slides](../../) assembly.
 
 ```cpp
-static const System::String & Aspose::Slides::BuildVersionInfo::AssemblyVersion()
+static System::String & Aspose::Slides::BuildVersionInfo::AssemblyVersion()
 ```
 
 ## See Also

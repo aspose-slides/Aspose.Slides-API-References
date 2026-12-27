@@ -20,7 +20,7 @@ void Aspose::Slides::Charts::ChartDataCell::set_CustomNumberFormat(System::Strin
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | Thrown if value is **null**. |
+| ArgumentNullException | Thrown if value is **null**. |
 
 
 ## See Also

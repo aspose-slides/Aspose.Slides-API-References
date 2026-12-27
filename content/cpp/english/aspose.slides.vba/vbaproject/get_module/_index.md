@@ -12,7 +12,7 @@ url: /aspose.slides.vba/vbaproject/get_module/
 Returns the module contained in the VBA project at the specified index.
 
 ```cpp
-System::SharedPtr<IVbaModule> Aspose::Slides::Vba::VbaProject::get_Module(int32_t index) override
+System::SharedPtr<IVbaModule> Aspose::Slides::Vba::VbaProject::get_Module(int32_t index)
 ```
 
 ## See Also

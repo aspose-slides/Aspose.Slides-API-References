@@ -1,7 +1,7 @@
 ---
 title: get_VolumeValue()
 second_title: Aspose.Slides for C++ API Reference
-description: Returns the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the Volume property. Read float.
+description: "Returns the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the VideoFrame::Volume property. Read float."
 type: docs
 weight: 105
 url: /aspose.slides/videoframe/get_volumevalue/
@@ -9,7 +9,7 @@ url: /aspose.slides/videoframe/get_volumevalue/
 ## VideoFrame::get_VolumeValue() method
 
 
-Returns the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the [Volume](../) property. Read **float**.
+Returns the exact video volume as a percentage. The value is expressed as a percentage from 0 to 100. Use this property to read or set volume values that are more precise than the predefined levels available through the [VideoFrame::Volume](../) property. Read **float**.
 
 ```cpp
 float Aspose::Slides::VideoFrame::get_VolumeValue() override

@@ -15,7 +15,12 @@ Gets mathematical equation in LaTeX format
 System::String Aspose::Slides::MathText::MathParagraph::ToLatex() override
 ```
 
+
+### Return Value
+
+The string value.
 ## Remarks
+
 
 
 Example: 

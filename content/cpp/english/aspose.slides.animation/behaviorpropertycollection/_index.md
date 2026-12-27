@@ -22,6 +22,7 @@ class BehaviorPropertyCollection : public Aspose::Slides::Animation::IBehaviorPr
 | virtual void [_add_range](../../system.collections.generic/ilist/_add_range/)(std::initializer_list\<T\>) | Adds a range of elements to the collection. |
 | void [Add](./add/)(const [System::SharedPtr](../../system/sharedptr/)\<[IBehaviorProperty](../ibehaviorproperty/)\>&) override | Adds a new property to the collection. |
 | void [Add](./add/)(const [System::String](../../system/string/)&) override | Adds a new property to the collection. |
+| virtual void [Add](../../system.collections.generic/icollection/add/)(const T&) | Adds element into collection. |
 | [iterator](./iterator/) [begin](./begin/)() | Gets iterator pointing to the first element (if any) of the collection. |
 | [const_iterator](./const_iterator/) [begin](./begin/)() const | Gets iterator pointing to the first element (if any) of the const-qualified instance of the collection. |
 | [const_iterator](./const_iterator/) [cbegin](./cbegin/)() const | Gets iterator pointing to the first const-qualified element (if any) of the collection. |
@@ -29,7 +30,8 @@ class BehaviorPropertyCollection : public Aspose::Slides::Animation::IBehaviorPr
 | void [Clear](./clear/)() override | Removes all properties from the collection. |
 | **bool** [Contains](./contains/)(const [System::SharedPtr](../../system/sharedptr/)\<[IBehaviorProperty](../ibehaviorproperty/)\>&) const override | Determines whether the [ICollection](../../system.collections.generic/icollection/) contains a specific value. |
 | **bool** [Contains](./contains/)(const [System::String](../../system/string/)&) const override | Determines whether the [ICollection](../../system.collections.generic/icollection/) contains a specific value. |
-| void [CopyTo](./copyto/)([System::ArrayPtr](../../system/arrayptr/)\<[System::SharedPtr](../../system/sharedptr/)\<[IBehaviorProperty](../ibehaviorproperty/)\>\>, **int32_t**) override | Copies the elements of the [ICollection](../../system.collections.generic/icollection/) to an [System::Array](../../system/array/), starting at a particular [System::Array](../../system/array/) index. |
+| virtual **bool** [Contains](../../system.collections.generic/icollection/contains/)(const T&) const | Checks if element is present in collection. |
+| void [CopyTo](./copyto/)([System::ArrayPtr](../../system/arrayptr/)\<[System::SharedPtr](../../system/sharedptr/)\<[IBehaviorProperty](../ibehaviorproperty/)\>\>, **int32_t**) override | Copies the elements of the [ICollection](../../system.collections.generic/icollection/) to an [System::ArrayBase](../../system/arraybase/), starting at a particular [System::ArrayBase](../../system/arraybase/) index. |
 | virtual void [CopyTo](../../system.collections.generic/icollection/copyto/)([System::ArrayPtr](../../system/arrayptr/)\<T\>, int) | Copies all collection elements to existing array elements. |
 | [iterator](./iterator/) [end](./end/)() | Gets iterator pointing right after the last element (if any) of the collection. |
 | [const_iterator](./const_iterator/) [end](./end/)() const | Gets iterator pointing right after the last element (if any) of the const-qualified instance of the collection. |
@@ -56,8 +58,9 @@ class BehaviorPropertyCollection : public Aspose::Slides::Animation::IBehaviorPr
 | virtual void [idx_set](../../system.collections.generic/ilist/idx_set/)(int, T) | Sets element at specified index. |
 | **int32_t** [IndexOf](./indexof/)(const [System::SharedPtr](../../system/sharedptr/)\<[IBehaviorProperty](../ibehaviorproperty/)\>&) const override | Determines the index of a specific item in the [IList](../../system.collections.generic/ilist/). |
 | **int32_t** [IndexOf](./indexof/)(const [System::String](../../system/string/)&) const override | Determines the index of a specific item by property value in the [IList](../../system.collections.generic/ilist/). |
+| virtual int [IndexOf](../../system.collections.generic/ilist/indexof/)(const T&) const | Gets index of first appearance of item in container. |
 | void [Insert](./insert/)(**int32_t**, const [System::SharedPtr](../../system/sharedptr/)\<[IBehaviorProperty](../ibehaviorproperty/)\>&) override | Inserts a new property to the collection at the specified index. |
-| void [Insert](./insert/)(**int32_t**, [System::String](../../system/string/)) override | Inserts a new property (with the specified property value) to the collection at the specified index. |
+| void [Insert](./insert/)(**int32_t**, const [System::String](../../system/string/)&) override | Inserts a new property (with the specified property value) to the collection at the specified index. |
 | virtual void [Insert](../../system.collections.generic/ilist/insert/)(int, const T&) | Inserts element into specified position, shifting other elements. |
 | virtual **bool** [Is](../../system/object/is/)(const [TypeInfo](../../system/typeinfo/)&) const | Check if object represents an instance of type described by targetType. Analog of C# 'is' operator. |
 | T [LINQ_Aggregate](../../system.collections.generic/ienumerable/linq_aggregate/)(const [Func](../../system/func/)\<T, T, T\>&) | Applies an accumulator function over a sequence. |
@@ -113,6 +116,8 @@ class BehaviorPropertyCollection : public Aspose::Slides::Animation::IBehaviorPr
 | T [LINQ_SingleOrDefault](../../system.collections.generic/ienumerable/linq_singleordefault/)(const [Func](../../system/func/)\<T, **bool**\>&) | Returns the single elemet of the sequence that satisfies a condition or default value if there are zero or more than one such elements. |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\> [LINQ_Skip](../../system.collections.generic/ienumerable/linq_skip/)(**int32_t**) | Skip a specified number of contiguous elements from the start of a sequence and returns rest. |
 | T [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)() | Computes the sum of all elelments in the sequence. |
+| ResultType [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)(const [Func](../../system/func/)\<T, ResultType\>&) | Computes the sum of all elelments in the sequence. |
+| ResultType [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)(const [Func](../../system/func/)\<Source, ResultType\>&) |  |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\> [LINQ_Take](../../system.collections.generic/ienumerable/linq_take/)(**int32_t**) | Returns a specified number of contiguous elements from the start of a sequence. |
 | [System::ArrayPtr](../../system/arrayptr/)\<T\> [LINQ_ToArray](../../system.collections.generic/ienumerable/linq_toarray/)() | Creates an array from a sequence. |
 | [SharedPtr](../../system/sharedptr/)\<[List](../../system.collections.generic/list/)\<T\>\> [LINQ_ToList](../../system.collections.generic/ienumerable/linq_tolist/)() | Creates a List\<T\> from a sequence. |
@@ -133,6 +138,7 @@ class BehaviorPropertyCollection : public Aspose::Slides::Animation::IBehaviorPr
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
 | **bool** [Remove](./remove/)(const [System::SharedPtr](../../system/sharedptr/)\<[IBehaviorProperty](../ibehaviorproperty/)\>&) override | Removes specified property from the collection. |
 | **bool** [Remove](./remove/)(const [System::String](../../system/string/)&) override | Removes specified property from the collection. |
+| virtual **bool** [Remove](../../system.collections.generic/icollection/remove/)(const T&) | Deletes element from collection. |
 | void [RemoveAt](./removeat/)(**int32_t**) override | Removes property at the specified index. |
 | virtual void [RemoveAt](../../system.collections.generic/ilist/removeat/)(int) | Removes element at specified index. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |

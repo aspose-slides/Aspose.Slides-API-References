@@ -1,7 +1,7 @@
 ---
 title: SetGeometryPaths()
 second_title: Aspose.Slides for C++ API Reference
-description: "Updates shape geometry from array of IGeometryPath. Coordinates must be relative to the left top corner of the shape. Changes the type of the shape (ShapeType) to ShapeType::Custom."
+description: "Updates shape geometry from array of IGeometryPath. Coordinates must be relative to the left top corner of the shape. Changes the type of the shape (GeometryShape::ShapeType) to Aspose::Slides::ShapeType::Custom."
 type: docs
 weight: 79
 url: /aspose.slides/geometryshape/setgeometrypaths/
@@ -9,7 +9,7 @@ url: /aspose.slides/geometryshape/setgeometrypaths/
 ## GeometryShape::SetGeometryPaths(System::ArrayPtr\<System::SharedPtr\<IGeometryPath\>\>) method
 
 
-Updates shape geometry from array of [IGeometryPath](../../igeometrypath/). Coordinates must be relative to the left top corner of the shape. Changes the type of the shape ([ShapeType](../../shapetype/)) to [ShapeType::Custom](../../shapetype/).
+Updates shape geometry from array of [IGeometryPath](../../igeometrypath/). Coordinates must be relative to the left top corner of the shape. Changes the type of the shape ([GeometryShape::ShapeType](../)) to [Aspose::Slides::ShapeType::Custom](../../shapetype/).
 
 ```cpp
 void Aspose::Slides::GeometryShape::SetGeometryPaths(System::ArrayPtr<System::SharedPtr<IGeometryPath>> geometryPaths) override
@@ -26,8 +26,8 @@ void Aspose::Slides::GeometryShape::SetGeometryPaths(System::ArrayPtr<System::Sh
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | No path found |
-| [System::ArgumentException](../../../system/argumentexception/) | Empty path |
+| ArgumentException | No path found |
+| ArgumentException | Empty path |
 
 ## Remarks
 

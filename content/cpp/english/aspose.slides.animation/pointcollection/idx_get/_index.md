@@ -20,8 +20,12 @@ System::SharedPtr<IPoint> Aspose::Slides::Animation::PointCollection::idx_get(in
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | **int32_t** |  |
+| index | **int32_t** | The zero-based index. |
+## Remarks
 
+
+
+The element at the specified index.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

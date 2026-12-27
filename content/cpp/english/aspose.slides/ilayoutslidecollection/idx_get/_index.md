@@ -15,6 +15,13 @@ Returns the layout slide by index. Read-only [ILayoutSlide](../../ilayoutslide/)
 virtual System::SharedPtr<ILayoutSlide> Aspose::Slides::ILayoutSlideCollection::idx_get(int32_t index)=0
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -19,19 +19,19 @@ enum class BevelPresetType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Angle | 0 |  |
-| ArtDeco | 1 |  |
-| Circle | 2 |  |
-| Convex | 3 |  |
-| CoolSlant | 4 |  |
-| Cross | 5 |  |
-| Divot | 6 |  |
-| HardEdge | 7 |  |
-| RelaxedInset | 8 |  |
-| Riblet | 9 |  |
-| Slope | 10 |  |
-| SoftRound | 11 |  |
+| NotDefined | -1 | Not Defined bevel preset. |
+| Angle | 0 | Angle bevel preset. |
+| ArtDeco | 1 | Art Deco bevel preset. |
+| Circle | 2 | Circle bevel preset. |
+| Convex | 3 | Convex bevel preset. |
+| CoolSlant | 4 | Cool Slant bevel preset. |
+| Cross | 5 | Cross bevel preset. |
+| Divot | 6 | Divot bevel preset. |
+| HardEdge | 7 | Hard Edge bevel preset. |
+| RelaxedInset | 8 | Relaxed Inset bevel preset. |
+| Riblet | 9 | Riblet bevel preset. |
+| Slope | 10 | Slope bevel preset. |
+| SoftRound | 11 | Soft Round bevel preset. |
 
 ## See Also
 

@@ -20,7 +20,7 @@ Aspose::Slides::Export::PresentationPlayer::PresentationPlayer(System::SharedPtr
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| generator | [System::SharedPtr](../../../system/sharedptr/)\<[PresentationAnimationsGenerator](../../presentationanimationsgenerator/)\> |  |
+| generator | [System::SharedPtr](../../../system/sharedptr/)\<[PresentationAnimationsGenerator](../../presentationanimationsgenerator/)\> | The generator. |
 | fps | **double** | Frames per second (FPS) |
 
 ## See Also

@@ -3,7 +3,7 @@ title: set_DocumentProperty()
 second_title: Aspose.Slides for C++ API Reference
 description: Set custom property defined by name.
 type: docs
-weight: 638
+weight: 625
 url: /aspose.slides/presentation/set_documentproperty/
 ---
 ## Presentation::set_DocumentProperty(System::String, System::SharedPtr\<System::Object\>) method
@@ -12,7 +12,7 @@ url: /aspose.slides/presentation/set_documentproperty/
 Set custom property defined by name.
 
 ```cpp
-void Aspose::Slides::Presentation::set_DocumentProperty(System::String name, System::SharedPtr<System::Object> value) override
+void Aspose::Slides::Presentation::set_DocumentProperty(System::String name, System::SharedPtr<System::Object> value)
 ```
 
 ## Remarks

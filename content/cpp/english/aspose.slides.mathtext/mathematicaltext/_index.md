@@ -56,7 +56,7 @@ class MathematicalText : public Aspose::Slides::MathText::MathElementBase,
 | [System::SharedPtr](../../system/sharedptr/)\<[IMathBlock](../imathblock/)\> [Join](../mathelementbase/join/)([System::SharedPtr](../../system/sharedptr/)\<[IMathElement](../imathelement/)\>) override | Joins a mathematical element and forms a mathematical block |
 | [System::SharedPtr](../../system/sharedptr/)\<[IMathBlock](../imathblock/)\> [Join](../mathelementbase/join/)([System::String](../../system/string/)) override | Joins a mathematical text and forms a mathematical block |
 | void [Lock](../../system/object/lock/)() | Implements C# lock() statement locking. Call directly or use [LockContext](../../system/lockcontext/) sentry object. |
-|  [MathematicalText](./mathematicaltext/)() | Default constructor (create String::Empty Value) |
+|  [MathematicalText](./mathematicaltext/)() | Default constructor (create String.Empty Value) |
 |  [MathematicalText](./mathematicaltext/)(char16_t) | Create [MathText](../) with single symbol |
 |  [MathematicalText](./mathematicaltext/)([System::String](../../system/string/)) | Create [MathematicalText](./) from text |
 |  [MathematicalText](./mathematicaltext/)([System::String](../../system/string/), [System::SharedPtr](../../system/sharedptr/)\<[IPortionFormat](../../aspose.slides/iportionformat/)\>) | Create [MathematicalText](./) from text and format settings |

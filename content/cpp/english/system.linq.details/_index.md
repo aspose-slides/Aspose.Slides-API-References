@@ -3,7 +3,7 @@ title: "System::Linq::Details"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Linq::Details namespace"
 type: docs
-weight: 651
+weight: 664
 url: /system.linq.details/
 ---
 
