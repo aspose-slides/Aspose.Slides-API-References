@@ -3,7 +3,7 @@ title: virtualizeEndConstIterator()
 second_title: Aspose.Slides for C++ API Reference
 description: Gets the implementation of end const iterator for the current container.
 type: docs
-weight: 235
+weight: 248
 url: /system.collections.generic/baseset/virtualizeendconstiterator/
 ---
 ## BaseSet::virtualizeEndConstIterator() const method

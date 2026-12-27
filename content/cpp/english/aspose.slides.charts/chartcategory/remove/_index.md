@@ -3,7 +3,7 @@ title: Remove()
 second_title: Aspose.Slides for C++ API Reference
 description: Removes category from chart.
 type: docs
-weight: 105
+weight: 118
 url: /aspose.slides.charts/chartcategory/remove/
 ---
 ## ChartCategory::Remove() method
@@ -20,7 +20,7 @@ void Aspose::Slides::Charts::ChartCategory::Remove() override
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if category is already removed from chart. |
+| [Aspose::Slides::PptxEditException](../../../aspose.slides/pptxeditexception/) | Thrown if category is already removed from chart. |
 
 
 ## See Also

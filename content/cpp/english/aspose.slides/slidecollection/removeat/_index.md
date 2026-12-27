@@ -26,7 +26,7 @@ void Aspose::Slides::SlideCollection::RemoveAt(int32_t index) override
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) |  |
+| ArgumentOutOfRangeException | Thrown when the index is out of range. |
 
 
 ## See Also

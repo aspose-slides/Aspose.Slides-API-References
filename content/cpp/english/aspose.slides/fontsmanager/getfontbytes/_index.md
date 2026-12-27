@@ -3,7 +3,7 @@ title: GetFontBytes()
 second_title: Aspose.Slides for C++ API Reference
 description: Retrieves the byte array representing the font data for a specified font style and font data.
 type: docs
-weight: 131
+weight: 157
 url: /aspose.slides/fontsmanager/getfontbytes/
 ---
 ## FontsManager::GetFontBytes(System::SharedPtr\<Aspose::Slides::IFontData\>, Aspose::Slides::FontStyleType) method
@@ -20,8 +20,8 @@ System::ArrayPtr<uint8_t> Aspose::Slides::FontsManager::GetFontBytes(System::Sha
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontData | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::IFontData](../../ifontdata/)\> | The font data object containing the information about the font [IFontData](../../ifontdata/). |
-| fontStyle | [Aspose::Slides::FontStyleType](../../fontstyletype/) | The style of the font for which the data is to be retrieved [FontStyleType](../../fontstyletype/). |
+| fontData | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::IFontData](../../ifontdata/)\> | The font data object containing the information about the font [Aspose::Slides::IFontData](../../ifontdata/). |
+| fontStyle | [Aspose::Slides::FontStyleType](../../fontstyletype/) | The style of the font for which the data is to be retrieved [Aspose::Slides::FontStyleType](../../fontstyletype/). |
 
 ### Return Value
 

@@ -30,9 +30,6 @@ for (const auto& worksheet : workbook->get_Worksheets())
 }
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

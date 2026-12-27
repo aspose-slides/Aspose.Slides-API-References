@@ -19,9 +19,6 @@ virtual System::SharedPtr<IFormat> Aspose::Slides::Charts::IChartDataPointLevel:
 
 
 
-
-
-
 ```cpp
 auto pres = MakeObject<Presentation>();
 auto chart = pres->get_Slides()->idx_get(0)->get_Shapes()->AddChart(ChartType::Treemap, 50.0f, 50.0f, 500.0f, 400.0f);

@@ -3,7 +3,7 @@ title: LegendEntryCollection
 second_title: Aspose.Slides for C++ API Reference
 description: Represents legends collection.
 type: docs
-weight: 1275
+weight: 1301
 url: /aspose.slides.charts/legendentrycollection/
 ---
 ## LegendEntryCollection class
@@ -29,7 +29,7 @@ class LegendEntryCollection : public Aspose::Slides::Charts::ILegendEntryCollect
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |
-| [System::SharedPtr](../../system/sharedptr/)\<[ILegendEntryProperties](../ilegendentryproperties/)\> [idx_get](./idx_get/)(**int32_t**) override | Gets properties of the legend entry corresponding to [Chart::get_ChartData()](../chart/get_chartdata/)-\>get_Series()\[0\].DataPoints\[index\] in case of chart type from this list: [ChartType::BarOfPie](../charttype/), [ChartType::ExplodedPie](../charttype/), [ChartType::ExplodedPie3D](../charttype/), [ChartType::Pie](../charttype/), [ChartType::Pie3D](../charttype/), [ChartType::PieOfPie](../charttype/); or corresponding to [Chart::get_ChartData()](../chart/get_chartdata/)-\>get_Series()\[index\] for other chart types. |
+| [System::SharedPtr](../../system/sharedptr/)\<[ILegendEntryProperties](../ilegendentryproperties/)\> [idx_get](./idx_get/)(**int32_t**) override | Gets properties of the legend entry corresponding to Chart.ChartData.Series\[0\].DataPoints\[index\] in case of chart type from this list: [ChartType.BarOfPie](../charttype/), [ChartType.ExplodedPie](../charttype/), [ChartType.ExplodedPie3D](../charttype/), [ChartType.Pie](../charttype/), [ChartType.Pie3D](../charttype/), [ChartType.PieOfPie](../charttype/); or corresponding to Chart.ChartData.Series\[index\] for other chart types. |
 | virtual **bool** [Is](../../system/object/is/)(const [TypeInfo](../../system/typeinfo/)&) const | Check if object represents an instance of type described by targetType. Analog of C# 'is' operator. |
 | void [Lock](../../system/object/lock/)() | Implements C# lock() statement locking. Call directly or use [LockContext](../../system/lockcontext/) sentry object. |
 | virtual [ptr](../../system/object/ptr/) [MemberwiseClone](../../system/object/memberwiseclone/)() const | Analog of C# [Object.MemberwiseClone()](../../system/object/memberwiseclone/) method. Enables cloning custom types. |

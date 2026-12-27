@@ -3,7 +3,7 @@ title: EmptyEnumerator
 second_title: Aspose.Slides for C++ API Reference
 description: Implements the IEnumerator interface for an empty generic collection.
 type: docs
-weight: 27
+weight: 40
 url: /system.linq.details/emptyenumerator/
 ---
 ## EmptyEnumerator class

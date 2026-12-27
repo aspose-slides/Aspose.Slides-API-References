@@ -3,7 +3,7 @@ title: ValueTupleTypeInfo
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a pointer to TypeInfo object that contains information about ValueTuple class.
 type: docs
-weight: 2029
+weight: 2094
 url: /system/valuetupletypeinfo/
 ---
 ## ValueTupleTypeInfo struct

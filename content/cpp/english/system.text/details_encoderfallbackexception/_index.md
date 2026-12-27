@@ -3,7 +3,7 @@ title: Details_EncoderFallbackException
 second_title: Aspose.Slides for C++ API Reference
 description: "Exception thrown by EncoderExceptionFallback when encoding fails. Never create instances of this class manually. Use the EncoderFallbackException class instead. Never wrap the EncoderFallbackException class instances into System::SmartPtr."
 type: docs
-weight: 118
+weight: 131
 url: /system.text/details_encoderfallbackexception/
 ---
 ## Details_EncoderFallbackException class

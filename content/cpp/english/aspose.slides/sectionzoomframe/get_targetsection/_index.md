@@ -15,7 +15,16 @@ Gets the section object that the [Section](../../section/) Zoom object links to.
 System::SharedPtr<ISection> Aspose::Slides::SectionZoomFrame::get_TargetSection() override
 ```
 
+
+### Exceptions
+
+| Exception | Description |
+| --- | --- |
+| ArgumentNullException | The property is set to **null**. |
+| ArgumentException | The specified section has no starting slide, or its starting slide belongs to a different presentation than the current target slide. This exception also occurs if the specified section is not a member of a presentation's section collection. |
+
 ## Remarks
+
 
 
 Next example demonstrates changing target section and creates new image for the section zoom object: 

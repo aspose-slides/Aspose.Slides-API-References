@@ -44,9 +44,6 @@ SlideUtil::FindAndReplaceText(pres, true, u"[this block] ", u"my text ", format)
 pres->Save(u"replaced", SaveFormat::Pptx);
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -19,11 +19,11 @@ enum class EffectFillType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Remove | 0 |  |
-| Freeze | 1 |  |
-| Hold | 2 |  |
-| Transition | 3 |  |
+| NotDefined | -1 | Not Defined effect fill type. |
+| Remove | 0 | Remove effect fill type. |
+| Freeze | 1 | Freeze effect fill type. |
+| Hold | 2 | Hold effect fill type. |
+| Transition | 3 | Transition effect fill type. |
 
 ## See Also
 

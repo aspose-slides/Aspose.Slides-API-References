@@ -1,7 +1,7 @@
 ---
 title: get_ThemeManager()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns the theme manager. Read-only Theme::IMasterThemeManager."
+description: Returns the theme manager. Read-only IMasterThemeManager.
 type: docs
 weight: 40
 url: /aspose.slides/masterhandoutslide/get_thememanager/
@@ -9,7 +9,7 @@ url: /aspose.slides/masterhandoutslide/get_thememanager/
 ## MasterHandoutSlide::get_ThemeManager() method
 
 
-Returns the theme manager. Read-only [Theme::IMasterThemeManager](../../../aspose.slides.theme/imasterthememanager/).
+Returns the theme manager. Read-only [IMasterThemeManager](../).
 
 ```cpp
 System::SharedPtr<Theme::IMasterThemeManager> Aspose::Slides::MasterHandoutSlide::get_ThemeManager() override

@@ -3,7 +3,7 @@ title: ProcessWindowStyle
 second_title: Aspose.Slides for C++ API Reference
 description: Style of process window.
 type: docs
-weight: 144
+weight: 157
 url: /system.diagnostics/processwindowstyle/
 ---
 ## ProcessWindowStyle enum

@@ -3,7 +3,7 @@ title: WebHeaderCollectionType
 second_title: Aspose.Slides for C++ API Reference
 description: Enumerates the types of the protocol headers collection.
 type: docs
-weight: 664
+weight: 677
 url: /system.net/webheadercollectiontype/
 ---
 ## WebHeaderCollectionType enum

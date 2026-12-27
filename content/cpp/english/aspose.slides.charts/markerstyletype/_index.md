@@ -3,7 +3,7 @@ title: MarkerStyleType
 second_title: Aspose.Slides for C++ API Reference
 description: Determines form of marker on chart's data point.
 type: docs
-weight: 1626
+weight: 1652
 url: /aspose.slides.charts/markerstyletype/
 ---
 ## MarkerStyleType enum
@@ -19,7 +19,7 @@ enum class MarkerStyleType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
+| NotDefined | -1 | Not Defined marker style type. |
 | Circle | 0 | Specifies a circle shall be drawn at each data point. |
 | Dash | 1 | Specifies a dash shall be drawn at each data point. |
 | Diamond | 2 | Specifies a diamond shall be drawn at each data point. |

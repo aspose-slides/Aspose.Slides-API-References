@@ -3,7 +3,7 @@ title: get_TrimFromStart()
 second_title: Aspose.Slides for C++ API Reference
 description: Trim start [ms]
 type: docs
-weight: 209
+weight: 235
 url: /aspose.slides/videoframe/get_trimfromstart/
 ---
 ## VideoFrame::get_TrimFromStart() method

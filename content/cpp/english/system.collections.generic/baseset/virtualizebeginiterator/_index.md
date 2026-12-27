@@ -3,7 +3,7 @@ title: virtualizeBeginIterator()
 second_title: Aspose.Slides for C++ API Reference
 description: Gets the implementation of begin iterator for the current container.
 type: docs
-weight: 196
+weight: 209
 url: /system.collections.generic/baseset/virtualizebeginiterator/
 ---
 ## BaseSet::virtualizeBeginIterator() method

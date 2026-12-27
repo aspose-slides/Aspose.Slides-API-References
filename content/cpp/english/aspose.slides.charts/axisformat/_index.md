@@ -12,7 +12,7 @@ url: /aspose.slides.charts/axisformat/
 Represents chart format properties.
 
 ```cpp
-class AxisFormat : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::Axis>>,
+class AxisFormat : public Aspose::Slides::DomObject<System::SharedPtr<Axis>>,
                    public Aspose::Slides::Charts::IAxisFormat,
                    public Aspose::Slides::IPVIObject
 ```
@@ -30,7 +30,7 @@ class AxisFormat : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Sl
 | [System::SharedPtr](../../system/sharedptr/)\<[IEffectFormat](../../aspose.slides/ieffectformat/)\> [get_Effect](./get_effect/)() override | Returns effects used for an axis. Read-only [IEffectFormat](../../aspose.slides/ieffectformat/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IFillFormat](../../aspose.slides/ifillformat/)\> [get_Fill](./get_fill/)() override | Returns fill style properties of an axis. Read-only [IFillFormat](../../aspose.slides/ifillformat/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[ILineFormat](../../aspose.slides/ilineformat/)\> [get_Line](./get_line/)() override | Returns line style properties of an axis. Read-only [ILineFormat](../../aspose.slides/ilineformat/). |
-| virtual ASPOSE_SLIDES_LOCAL_API **uint32_t** [get_Version](../../aspose.slides/ipviobject/get_version/)() | Version. Read-only **uint32_t**. |
+| virtual ASPOSE_SLIDES_LOCAL_API **uint32_t** [get_Version](../../aspose.slides/ipviobject/get_version/)() |  |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |

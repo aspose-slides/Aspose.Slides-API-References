@@ -1,7 +1,7 @@
 ---
 title: set_PresetShadowEffect()
 second_title: Aspose.Slides for C++ API Reference
-description: "Preset shadow. Write Effects::IPresetShadow."
+description: "Preset shadow. Write Aspose::Slides::Effects::IPresetShadow."
 type: docs
 weight: 157
 url: /aspose.slides/effectformat/set_presetshadoweffect/
@@ -9,7 +9,7 @@ url: /aspose.slides/effectformat/set_presetshadoweffect/
 ## EffectFormat::set_PresetShadowEffect(System::SharedPtr\<Effects::IPresetShadow\>) method
 
 
-Preset shadow. Write [Effects::IPresetShadow](../../../aspose.slides.effects/ipresetshadow/).
+Preset shadow. Write [Aspose::Slides::Effects::IPresetShadow](../../../aspose.slides.effects/ipresetshadow/).
 
 ```cpp
 void Aspose::Slides::EffectFormat::set_PresetShadowEffect(System::SharedPtr<Effects::IPresetShadow> value) override

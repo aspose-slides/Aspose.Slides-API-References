@@ -3,7 +3,7 @@ title: ChartDataPoint
 second_title: Aspose.Slides for C++ API Reference
 description: Represents series data point.
 type: docs
-weight: 144
+weight: 157
 url: /aspose.slides.charts/chartdatapoint/
 ---
 ## ChartDataPoint class
@@ -26,13 +26,17 @@ class ChartDataPoint : public Aspose::Slides::Charts::IChartDataPoint,
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
-| **float** [get_ActualHeight](./get_actualheight/)() override | Specifies actual height of the chart element. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
-| **float** [get_ActualWidth](./get_actualwidth/)() override | Specifies actual width of the chart element. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
-| **float** [get_ActualX](./get_actualx/)() override | Specifies actual x location (left) of the chart element relative to the left top corner of the chart. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
-| **float** [get_ActualY](./get_actualy/)() override | Specifies actual top of the chart element relative to the left top corner of the chart. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| **float** [get_ActualHeight](./get_actualheight/)() override | Specifies actual height of the chart element. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| **float** [get_ActualWidth](./get_actualwidth/)() override | Specifies actual width of the chart element. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| **float** [get_ActualX](./get_actualx/)() override | Specifies actual x location (left) of the chart element relative to the left top corner of the chart. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| **float** [get_ActualY](./get_actualy/)() override | Specifies actual top of the chart element relative to the left top corner of the chart. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_BubbleSize](./get_bubblesize/)() override | BubbleSize. Read-only [IDoubleChartValue](../idoublechartvalue/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedBubbleSize](./get_cachedbubblesize/)() override | Gets the cached bubble size of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedValue](./get_cachedvalue/)() override | Gets the cached value of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedXValue](./get_cachedxvalue/)() override | Gets the cached X value of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedYValue](./get_cachedyvalue/)() override | Gets the cached Y value of a chart data point. Read-only [ICachedChartValue](../icachedchartvalue/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_ColorValue](./get_colorvalue/)() override | Returns the color value of chart data point. Used with Map charts. Read-only [IDoubleChartValue](../idoublechartvalue/). |
-| [System::SharedPtr](../../system/sharedptr/)\<[IChartDataPointLevel](../ichartdatapointlevel/)\> [get_DataPointLevel](./get_datapointlevel/)(**int32_t**) override | Returns a data point level at the specified index. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IChartDataPointLevel](../ichartdatapointlevel/)\> [get_DataPointLevel](./get_datapointlevel/)(**int32_t**) | Returns a data point level at the specified index. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartDataPointLevelsManager](../ichartdatapointlevelsmanager/)\> [get_DataPointLevels](./get_datapointlevels/)() override | Returns container of data point levels. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IErrorBarsCustomValues](../ierrorbarscustomvalues/)\> [get_ErrorBarsCustomValues](./get_errorbarscustomvalues/)() override | Represents series error bars values in case of Custom value type. Read-only [IErrorBarsCustomValues](../ierrorbarscustomvalues/). |
 | **int32_t** [get_Explosion](./get_explosion/)() override | Specifies the amount the data point shall be moved from the center of the pie. Read **int32_t**. |
@@ -42,7 +46,7 @@ class ChartDataPoint : public Aspose::Slides::Charts::IChartDataPoint,
 | **bool** [get_IsBubble3D](./get_isbubble3d/)() override | Specifies that the bubbles have a 3-D effect applied to them. Read **bool**. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IDataLabel](../idatalabel/)\> [get_Label](./get_label/)() override | Label. Read-only [IDataLabel](../idatalabel/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IMarker](../imarker/)\> [get_Marker](./get_marker/)() override | Specifies a data marker. Read-only [IMarker](../imarker/). |
-| [System::SharedPtr](../../system/sharedptr/)\<[ILegendEntryProperties](../ilegendentryproperties/)\> [get_RelatedLegendEntry](./get_relatedlegendentry/)() override | Properties of corresponding legend entry in case of chart type from this list: [ChartType::BarOfPie](../charttype/), [ChartType::ExplodedPie](../charttype/), [ChartType::ExplodedPie3D](../charttype/), [ChartType::Pie](../charttype/), [ChartType::Pie3D](../charttype/), [ChartType::PieOfPie](../charttype/). Read-only [ILegendEntryProperties](../ilegendentryproperties/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ILegendEntryProperties](../ilegendentryproperties/)\> [get_RelatedLegendEntry](./get_relatedlegendentry/)() override | Properties of corresponding legend entry in case of chart type from this list: [ChartType.BarOfPie](../charttype/), [ChartType.ExplodedPie](../charttype/), [ChartType.ExplodedPie3D](../charttype/), [ChartType.Pie](../charttype/), [ChartType.Pie3D](../charttype/), [ChartType.PieOfPie](../charttype/). Read-only [ILegendEntryProperties](../ilegendentryproperties/). |
 | **bool** [get_SetAsTotal](./get_setastotal/)() override | Sets data point as total. Applied for Waterfall series type only. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_SizeValue](./get_sizevalue/)() override | Returns the size value of chart data point. Used with Treemap and Sunburst charts. Read-only [IDoubleChartValue](../idoublechartvalue/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IDoubleChartValue](../idoublechartvalue/)\> [get_Value](./get_value/)() override | Value. Read-only [IDoubleChartValue](../idoublechartvalue/). |

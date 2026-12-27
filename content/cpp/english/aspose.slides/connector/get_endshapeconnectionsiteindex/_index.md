@@ -20,7 +20,7 @@ uint32_t Aspose::Slides::Connector::get_EndShapeConnectionSiteIndex() override
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when value is less than [get_EndShapeConnectedTo()](../get_endshapeconnectedto/)-\>[get_ConnectionSiteCount()](../../shape/get_connectionsitecount/) |
+| ArgumentException | Thrown when value is less than EndShapeConnectedTo.ConnectionSiteCount |
 
 
 ## See Also

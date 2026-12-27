@@ -3,7 +3,7 @@ title: BubbleSizeRepresentationType
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies the possible ways to represent data as bubble chart sizes.
 type: docs
-weight: 1431
+weight: 1457
 url: /aspose.slides.charts/bubblesizerepresentationtype/
 ---
 ## BubbleSizeRepresentationType enum

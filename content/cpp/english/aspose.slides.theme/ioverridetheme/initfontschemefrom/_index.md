@@ -26,8 +26,8 @@ virtual void Aspose::Slides::Theme::IOverrideTheme::InitFontSchemeFrom(System::S
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown if the [FontScheme](../../fontscheme/) is already initialized (not null). |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | Thrown if the fontScheme parameter is null. |
+| InvalidOperationException | Thrown if the [FontScheme](../../fontscheme/) is already initialized (not null). |
+| ArgumentNullException | Thrown if the fontScheme parameter is null. |
 
 
 ## See Also

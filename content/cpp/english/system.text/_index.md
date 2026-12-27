@@ -3,7 +3,7 @@ title: "System::Text"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Text namespace"
 type: docs
-weight: 989
+weight: 1054
 url: /system.text/
 ---
 
@@ -14,6 +14,7 @@ url: /system.text/
 | Class | Description |
 | --- | --- |
 | [ASCIIEncoding](./asciiencoding/) | Represents ASCII encoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
+| [CodePagesEncodingProvider](./codepagesencodingprovider/) | Represents an encoding provider that supplies encodings for specific code pages. |
 | [Decoder](./decoder/) | Encapsulates decoding byte sequence into character sequence. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [DecoderExceptionFallback](./decoderexceptionfallback/) | Provides exception-throwing fallback strategy. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [DecoderExceptionFallbackBuffer](./decoderexceptionfallbackbuffer/) | [Buffer](../system/buffer/) for exception-throwing decoding fallback strategy. Doesn't store anything actually, but throws instead. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
@@ -34,20 +35,27 @@ url: /system.text/
 | [EncodingDecoder](./encodingdecoder/) | [Decoder](./decoder/) that uses encoding object for decoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [EncodingEncoder](./encodingencoder/) | [Encoder](./encoder/) that uses encoding object for encoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [EncodingInfo](./encodinginfo/) | Brief info on encoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
+| [EncodingProvider](./encodingprovider/) | Represents a base class for encoding providers that supply character encoding information. |
 | [ICUDecoder](./icudecoder/) | [Decoder](./decoder/) that uses ICU for decoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [ICUEncoder](./icuencoder/) | [Encoder](./encoder/) that uses ICU for encoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [ICUEncoding](./icuencoding/) | ICU-based encoding implementation. FOR INTERNAL USE. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [Latin1Encoding](./latin1encoding/) | Latin1 encoding support. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [StringBuilder](./stringbuilder/) | [Buffer](../system/buffer/) to accumulate string part by part. This type can be allocated either in stack as value type or in heap using [System::MakeObject()](../system/makeobject/) function. Once the object is allocated, never mix up these two usecases: having [SmartPtr](../system/smartptr/) pointers onto stack-allocated objects is strictly prohibited. |
-| [UnicodeEncoding](./unicodeencoding/) | Unicode encoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
+| [UnicodeEncoding](./unicodeencoding/) | [Unicode](../system.text.unicode/) encoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [UTF32Encoding](./utf32encoding/) | UTF-32 encoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [UTF7Encoding](./utf7encoding/) | UTF-7 encoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [UTF8Encoding](./utf8encoding/) | UTF-8 encoding. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
+| [ValueStringBuilder](./valuestringbuilder/) |  |
+## Structures
+
+| Struct | Description |
+| --- | --- |
+| [Rune](./rune/) | Represents a [Unicode](../system.text.unicode/) scalar value (\[ U+0000..U+D7FF \], inclusive; or \[ U+E000..U+10FFFF \], inclusive). It should be allocated on stack and passed to functions by value or by reference. |
 ## Enums
 
 | Enum | Description |
 | --- | --- |
-| [NormalizationForm](./normalizationform/) | Defines how to normalize Unicode string. |
+| [NormalizationForm](./normalizationform/) | Defines how to normalize [Unicode](../system.text.unicode/) string. |
 ## Typedefs
 
 | Typedef | Description |

@@ -3,7 +3,7 @@ title: IAxesManager
 second_title: Aspose.Slides for C++ API Reference
 description: Provides access to chart axes.
 type: docs
-weight: 521
+weight: 534
 url: /aspose.slides.charts/iaxesmanager/
 ---
 ## IAxesManager class

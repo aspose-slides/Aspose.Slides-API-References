@@ -21,11 +21,11 @@ virtual System::SharedPtr<IChartDataWorksheet> Aspose::Slides::Charts::IChartDat
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index of the worksheet in the collection. |
+## Remarks
 
-### Return Value
+
 
 Instance of the [IChartDataWorksheet](../../ichartdataworksheet/).
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

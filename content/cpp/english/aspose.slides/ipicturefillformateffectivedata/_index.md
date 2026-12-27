@@ -31,7 +31,7 @@ class IPictureFillFormatEffectiveData : public Aspose::Slides::IFillParamSource
 | virtual **float** [get_CropTop](./get_croptop/)() | Returns the number of percents of real image height that are cropped off the top of the picture. Read-only **float**. |
 | virtual **int32_t** [get_Dpi](./get_dpi/)() | Returns the dpi which is used to fill a picture. Read-only **int32_t**. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IPictureEffectiveData](../ipictureeffectivedata/)\> [get_Picture](./get_picture/)() | Returns the picture. Read-only [IPictureEffectiveData](../ipictureeffectivedata/). |
-| virtual [Aspose::Slides::PictureFillMode](../picturefillmode/) [get_PictureFillMode](./get_picturefillmode/)() | Returns the picture fill mode. Read-only [Slides::PictureFillMode](../picturefillmode/). |
+| virtual [Aspose::Slides::PictureFillMode](../picturefillmode/) [get_PictureFillMode](./get_picturefillmode/)() | Returns the picture fill mode. Read-only [Aspose::Slides::PictureFillMode](../picturefillmode/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |

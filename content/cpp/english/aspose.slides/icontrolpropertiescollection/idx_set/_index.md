@@ -21,8 +21,11 @@ virtual void Aspose::Slides::IControlPropertiesCollection::idx_set(System::Strin
 | Parameter | Type | Description |
 | --- | --- | --- |
 | name | [System::String](../../../system/string/) | Name of property. |
-| value | [System::String](../../../system/string/) |  |
+## Remarks
 
+
+
+The element at the specified index.
 ## See Also
 
 * Class [String](../../../system/string/)

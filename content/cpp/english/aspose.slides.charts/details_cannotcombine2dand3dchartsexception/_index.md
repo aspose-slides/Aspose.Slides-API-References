@@ -3,7 +3,7 @@ title: Details_CannotCombine2DAnd3DChartsException
 second_title: Aspose.Slides for C++ API Reference
 description: Exception which thrown when trying to combine 2D and 3D chart types.
 type: docs
-weight: 443
+weight: 456
 url: /aspose.slides.charts/details_cannotcombine2dand3dchartsexception/
 ---
 ## Details_CannotCombine2DAnd3DChartsException class

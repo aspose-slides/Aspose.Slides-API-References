@@ -3,7 +3,7 @@ title: EncoderExceptionFallbackBuffer
 second_title: Aspose.Slides for C++ API Reference
 description: "Buffer for exception-throwing encoding fallback strategy. Doesn't store anything actually, but throws instead. Objects of this class should only be allocated using System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument."
 type: docs
-weight: 157
+weight: 170
 url: /system.text/encoderexceptionfallbackbuffer/
 ---
 ## EncoderExceptionFallbackBuffer class

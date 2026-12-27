@@ -35,7 +35,7 @@ class ITextFrameFormatEffectiveData : public virtual System::Object
 | virtual **double** [get_MarginRight](./get_marginright/)() | Returns the right margin (points) in a [TextFrame](../textframe/). Read-only **double**. |
 | virtual **double** [get_MarginTop](./get_margintop/)() | Returns the top margin (points) in a [TextFrame](../textframe/). Read-only **double**. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[ITextStyleEffectiveData](../itextstyleeffectivedata/)\> [get_TextStyle](./get_textstyle/)() | Returns effective text's style. Read-only [ITextStyleEffectiveData](../itextstyleeffectivedata/). |
-| virtual [Aspose::Slides::TextVerticalType](../textverticaltype/) [get_TextVerticalType](./get_textverticaltype/)() | Returns text orientation. Read-only [Slides::TextVerticalType](../textverticaltype/). |
+| virtual [Aspose::Slides::TextVerticalType](../textverticaltype/) [get_TextVerticalType](./get_textverticaltype/)() | Returns text orientation. Read-only [Aspose::Slides::TextVerticalType](../textverticaltype/). |
 | virtual **bool** [get_WrapText](./get_wraptext/)() | Returns if text is wrapped at [TextFrame](../textframe/)'s margins. Read-only **bool**. |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |

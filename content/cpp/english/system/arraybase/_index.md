@@ -3,7 +3,7 @@ title: ArrayBase
 second_title: Aspose.Slides for C++ API Reference
 description: The dummy for System.Array class (abstract base class for all arrays) May be filled with functionality by request.
 type: docs
-weight: 27
+weight: 40
 url: /system/arraybase/
 ---
 ## ArrayBase class
@@ -19,6 +19,7 @@ class ArrayBase : public virtual System::Object
 
 | Method | Description |
 | --- | --- |
+| static [ArrayPtr](../arrayptr/)\<T\> [Empty](./empty/)() | Returns an empty array. |
 | virtual **bool** [Equals](../object/equals/)([ptr](../object/ptr/)) | Compares objects using C# [Object.Equals](../object/equals/) semantics. |
 | static std::enable_if\<[IsSmartPtr](../issmartptr/)\<T1\>::value&&[IsSmartPtr](../issmartptr/)\<T2\>::value, **bool**\>::type [Equals](../object/equals/)(T1 const&, T2 const&) | Compares reference type objects in C# style. |
 | static std::enable_if\<\![IsSmartPtr](../issmartptr/)\<T1\>::value&&\![IsSmartPtr](../issmartptr/)\<T2\>::value, **bool**\>::type [Equals](../object/equals/)(T1 const&, T2 const&) | Compares value type objects in C# style. |

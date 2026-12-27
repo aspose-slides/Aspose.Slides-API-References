@@ -3,7 +3,7 @@ title: CancellationTokenRegistration
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a registration for a cancellation token callback.
 type: docs
-weight: 27
+weight: 40
 url: /system.threading/cancellationtokenregistration/
 ---
 ## CancellationTokenRegistration class

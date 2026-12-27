@@ -3,7 +3,7 @@ title: get_GenericTypeArguments()
 second_title: Aspose.Slides for C++ API Reference
 description: Gets an array of the generic type arguments for this type.
 type: docs
-weight: 313
+weight: 339
 url: /system/typeinfo/get_generictypearguments/
 ---
 ## TypeInfo::get_GenericTypeArguments() const method

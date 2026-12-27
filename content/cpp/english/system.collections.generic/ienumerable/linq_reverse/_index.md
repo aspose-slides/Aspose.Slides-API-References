@@ -3,7 +3,7 @@ title: LINQ_Reverse()
 second_title: Aspose.Slides for C++ API Reference
 description: Inverts the order of the elements in a sequence.
 type: docs
-weight: 274
+weight: 326
 url: /system.collections.generic/ienumerable/linq_reverse/
 ---
 ## IEnumerable::LINQ_Reverse() method

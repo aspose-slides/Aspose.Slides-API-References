@@ -19,9 +19,9 @@ enum class ColorDirection
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Clockwise | 0 |  |
-| CounterClockwise | 1 |  |
+| NotDefined | -1 | Not Defined color direction. |
+| Clockwise | 0 | Clockwise color direction. |
+| CounterClockwise | 1 | Counter Clockwise color direction. |
 
 ## See Also
 

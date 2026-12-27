@@ -21,7 +21,7 @@ virtual System::SharedPtr<IStreamWrapper> Aspose::Slides::IStreamWrapperFactory:
 | Parameter | Type | Description |
 | --- | --- | --- |
 | fileName | [System::String](../../../system/string/) | File name [System::String](../../../system/string/) |
-| fileMode | [System::IO::FileMode](../../../system.io/filemode/) | File mode [System::IO::FileMode](../../../system.io/filemode/) |
+| fileMode | [System::IO::FileMode](../../../system.io/filemode/) | File mode [FileMode](../) |
 
 ### Return Value
 
@@ -42,8 +42,8 @@ virtual System::SharedPtr<IStreamWrapper> Aspose::Slides::IStreamWrapperFactory:
 | Parameter | Type | Description |
 | --- | --- | --- |
 | fileName | [System::String](../../../system/string/) | File name [System::String](../../../system/string/) |
-| fileMode | [System::IO::FileMode](../../../system.io/filemode/) | File mode [System::IO::FileMode](../../../system.io/filemode/) |
-| fileAccess | [System::IO::FileAccess](../../../system.io/fileaccess/) | File access [System::IO::FileAccess](../../../system.io/fileaccess/) |
+| fileMode | [System::IO::FileMode](../../../system.io/filemode/) | File mode [FileMode](../) |
+| fileAccess | [System::IO::FileAccess](../../../system.io/fileaccess/) | File access [FileAccess](../) |
 
 ### Return Value
 

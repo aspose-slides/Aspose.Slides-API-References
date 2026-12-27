@@ -3,7 +3,7 @@ title: GetElementType()
 second_title: Aspose.Slides for C++ API Reference
 description: NOT IMPLEMENTED.
 type: docs
-weight: 352
+weight: 378
 url: /system/typeinfo/getelementtype/
 ---
 ## TypeInfo::GetElementType() const method

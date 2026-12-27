@@ -3,7 +3,7 @@ title: DecoderFallbackException
 second_title: Aspose.Slides for C++ API Reference
 description: DecoderFallbackException typedef
 type: docs
-weight: 404
+weight: 456
 url: /system.text/decoderfallbackexception/
 ---
 ## DecoderFallbackException typedef

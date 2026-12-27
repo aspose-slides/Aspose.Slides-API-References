@@ -20,7 +20,7 @@ void Aspose::Slides::CommentAuthor::Remove() override
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if author is already removed. |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if author is already removed. |
 
 
 ## See Also

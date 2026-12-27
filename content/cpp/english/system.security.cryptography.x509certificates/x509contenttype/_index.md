@@ -3,7 +3,7 @@ title: X509ContentType
 second_title: Aspose.Slides for C++ API Reference
 description: Format of X.509 certificate.
 type: docs
-weight: 235
+weight: 274
 url: /system.security.cryptography.x509certificates/x509contenttype/
 ---
 ## X509ContentType enum

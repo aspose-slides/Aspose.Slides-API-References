@@ -3,7 +3,7 @@ title: UpDownBarsManager
 second_title: Aspose.Slides for C++ API Reference
 description: Provide access to up/down bars of Line- or Stock-chart.
 type: docs
-weight: 1392
+weight: 1418
 url: /aspose.slides.charts/updownbarsmanager/
 ---
 ## UpDownBarsManager class
@@ -12,7 +12,7 @@ url: /aspose.slides.charts/updownbarsmanager/
 Provide access to up/down bars of Line- or Stock-chart.
 
 ```cpp
-class UpDownBarsManager : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::ChartSeriesGroup>>,
+class UpDownBarsManager : public Aspose::Slides::DomObject<System::SharedPtr<ChartSeriesGroup>>,
                           public Aspose::Slides::Charts::IUpDownBarsManager
 ```
 

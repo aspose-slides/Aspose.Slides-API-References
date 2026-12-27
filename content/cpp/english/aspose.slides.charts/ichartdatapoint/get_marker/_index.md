@@ -3,7 +3,7 @@ title: get_Marker()
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies a data marker. Read-only IMarker.
 type: docs
-weight: 183
+weight: 235
 url: /aspose.slides.charts/ichartdatapoint/get_marker/
 ---
 ## IChartDataPoint::get_Marker() method

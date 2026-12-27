@@ -20,7 +20,7 @@ void Aspose::Slides::StreamWrapper::WriteByte(uint8_t value) override
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | **uint8_t** |  |
+| value | **uint8_t** | The value. |
 
 ## See Also
 

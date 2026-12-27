@@ -26,7 +26,7 @@ virtual void Aspose::Slides::ICommentCollection::Remove(System::SharedPtr<IComme
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | If comment is **null** |
+| ArgumentNullException | If comment is **null** |
 | [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if comment is already removed. |
 
 

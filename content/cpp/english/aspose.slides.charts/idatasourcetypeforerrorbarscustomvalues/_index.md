@@ -3,7 +3,7 @@ title: IDataSourceTypeForErrorBarsCustomValues
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies types of values in ChartDataPoint.ErrorBarsCustomValues properties list
 type: docs
-weight: 976
+weight: 1002
 url: /aspose.slides.charts/idatasourcetypeforerrorbarscustomvalues/
 ---
 ## IDataSourceTypeForErrorBarsCustomValues class

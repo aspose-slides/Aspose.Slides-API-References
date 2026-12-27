@@ -3,7 +3,7 @@ title: IDataLabelFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Represents formatting options for DataLabel.
 type: docs
-weight: 963
+weight: 989
 url: /aspose.slides.charts/idatalabelformat/
 ---
 ## IDataLabelFormat class

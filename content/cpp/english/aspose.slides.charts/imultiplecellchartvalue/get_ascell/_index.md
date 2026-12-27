@@ -12,7 +12,7 @@ url: /aspose.slides.charts/imultiplecellchartvalue/get_ascell/
 Returns a chart cell at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IChartDataCell> Aspose::Slides::Charts::IMultipleCellChartValue::get_AsCell(int32_t index)=0
+System::SharedPtr<IChartDataCell> Aspose::Slides::Charts::IMultipleCellChartValue::get_AsCell(int32_t index)
 ```
 
 ## See Also

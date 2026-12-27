@@ -19,9 +19,6 @@ System::String Aspose::Slides::Charts::DataLabelFormat::get_Separator() override
 
 
 If parent of this [DataLabelFormat](../) object is a [DataLabelCollection](../../datalabelcollection/) collection of data labels then this property gets or sets the default value of the Separator property for the new data labels in the [DataLabelCollection](../../datalabelcollection/) collection. Set this property with value also sets this value to the Separator property for all data labels in the [DataLabelCollection](../../datalabelcollection/) collection (i.e. "DataLabels.DefaultDataLabelFormat.Separator = val;" cause to all DataLabels\[i\].Separator is equal to val). 
-
-
-
 ## See Also
 
 * Class [String](../../../system/string/)

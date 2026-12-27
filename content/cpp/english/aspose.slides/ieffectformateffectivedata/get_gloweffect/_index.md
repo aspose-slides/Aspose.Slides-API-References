@@ -1,7 +1,7 @@
 ---
 title: get_GlowEffect()
 second_title: Aspose.Slides for C++ API Reference
-description: "Glow effect. Read-only Effects::IGlowEffectiveData."
+description: "Glow effect. Read-only Aspose::Slides::Effects::IGlowEffectiveData."
 type: docs
 weight: 40
 url: /aspose.slides/ieffectformateffectivedata/get_gloweffect/
@@ -9,7 +9,7 @@ url: /aspose.slides/ieffectformateffectivedata/get_gloweffect/
 ## IEffectFormatEffectiveData::get_GlowEffect() method
 
 
-Glow effect. Read-only [Effects::IGlowEffectiveData](../../../aspose.slides.effects/igloweffectivedata/).
+Glow effect. Read-only [Aspose::Slides::Effects::IGlowEffectiveData](../../../aspose.slides.effects/igloweffectivedata/).
 
 ```cpp
 virtual System::SharedPtr<Effects::IGlowEffectiveData> Aspose::Slides::IEffectFormatEffectiveData::get_GlowEffect()=0

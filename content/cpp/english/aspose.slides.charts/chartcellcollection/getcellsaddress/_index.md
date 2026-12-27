@@ -15,6 +15,11 @@ Returns address of the set of cells in workbook.
 System::String Aspose::Slides::Charts::ChartCellCollection::GetCellsAddress() override
 ```
 
+
+### Return Value
+
+The cells address.
+
 ## See Also
 
 * Class [String](../../../system/string/)

@@ -13,7 +13,7 @@ Represents base [IImageTransformOperation](../iimagetransformoperation/) interfa
 
 ```cpp
 class IAlphaReplace : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                      public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IAlphaReplaceEffectiveData>>
+                      public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IAlphaReplaceEffectiveData>>
 ```
 
 ## Methods

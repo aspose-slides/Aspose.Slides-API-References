@@ -27,9 +27,6 @@ gifOptions->set_TransitionFps(60);
 pres->Save(u"pres.gif", SaveFormat::Gif, gifOptions);
 ```
 
-
-
-
 ## See Also
 
 * Class [IGifOptions](../)

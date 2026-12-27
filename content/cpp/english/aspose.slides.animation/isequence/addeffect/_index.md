@@ -63,19 +63,19 @@ auto autoShape = System::ExplicitCast<IAutoShape>(presentation->get_Slides()->id
 auto paragraph = autoShape->get_TextFrame()->get_Paragraphs()->idx_get(0);
 // add Fly animation effect to selected paragraph
 auto effect = presentation->get_Slides()->idx_get(0)->get_Timeline()->get_MainSequence()->AddEffect(
-     paragraph, 
-     Animation::EffectType::Fly, 
-     Animation::EffectSubtype::Left, 
+     paragraph,
+     Animation::EffectType::Fly,
+     Animation::EffectSubtype::Left,
      Animation::EffectTriggerType::OnClick);
 ```
 
-## ISequence::AddEffect(System::SharedPtr\<Aspose::Slides::Charts::IChart\>, EffectChartMajorGroupingType, int32_t, EffectType, EffectSubtype, EffectTriggerType) method
+## ISequence::AddEffect(System::SharedPtr\<Charts::IChart\>, EffectChartMajorGroupingType, int32_t, EffectType, EffectSubtype, EffectTriggerType) method
 
 
 Adds the new chart animation effect for category or series to the end of sequence.
 
 ```cpp
-virtual System::SharedPtr<IEffect> Aspose::Slides::Animation::ISequence::AddEffect(System::SharedPtr<Aspose::Slides::Charts::IChart> chart, EffectChartMajorGroupingType type, int32_t index, EffectType effectType, EffectSubtype subtype, EffectTriggerType triggerType)=0
+virtual System::SharedPtr<IEffect> Aspose::Slides::Animation::ISequence::AddEffect(System::SharedPtr<Charts::IChart> chart, EffectChartMajorGroupingType type, int32_t index, EffectType effectType, EffectSubtype subtype, EffectTriggerType triggerType)=0
 ```
 
 
@@ -83,7 +83,7 @@ virtual System::SharedPtr<IEffect> Aspose::Slides::Animation::ISequence::AddEffe
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chart | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::Charts::IChart](../../../aspose.slides.charts/ichart/)\> | Chart object [Aspose::Slides::Charts::IChart](../../../aspose.slides.charts/ichart/) |
+| chart | [System::SharedPtr](../../../system/sharedptr/)\<[Charts::IChart](../../../aspose.slides.charts/ichart/)\> | Chart object [Aspose::Slides::Charts::IChart](../../../aspose.slides.charts/ichart/) |
 | type | [EffectChartMajorGroupingType](../../effectchartmajorgroupingtype/) | Type of an animation effect [EffectChartMinorGroupingType](../../effectchartminorgroupingtype/) |
 | index | **int32_t** | Index **int32_t** |
 | effectType | [EffectType](../../effecttype/) | Type of an animation effect [EffectType](../../effecttype/) |
@@ -94,13 +94,13 @@ virtual System::SharedPtr<IEffect> Aspose::Slides::Animation::ISequence::AddEffe
 
 New effect object [IEffect](../../ieffect/)
 
-## ISequence::AddEffect(System::SharedPtr\<Aspose::Slides::Charts::IChart\>, EffectChartMinorGroupingType, int32_t, int32_t, EffectType, EffectSubtype, EffectTriggerType) method
+## ISequence::AddEffect(System::SharedPtr\<Charts::IChart\>, EffectChartMinorGroupingType, int32_t, int32_t, EffectType, EffectSubtype, EffectTriggerType) method
 
 
 Adds the new chart animation effect for elements in category or series to the end of sequence.
 
 ```cpp
-virtual System::SharedPtr<IEffect> Aspose::Slides::Animation::ISequence::AddEffect(System::SharedPtr<Aspose::Slides::Charts::IChart> chart, EffectChartMinorGroupingType type, int32_t seriesIndex, int32_t categoriesIndex, EffectType effectType, EffectSubtype subtype, EffectTriggerType triggerType)=0
+virtual System::SharedPtr<IEffect> Aspose::Slides::Animation::ISequence::AddEffect(System::SharedPtr<Charts::IChart> chart, EffectChartMinorGroupingType type, int32_t seriesIndex, int32_t categoriesIndex, EffectType effectType, EffectSubtype subtype, EffectTriggerType triggerType)=0
 ```
 
 
@@ -108,7 +108,7 @@ virtual System::SharedPtr<IEffect> Aspose::Slides::Animation::ISequence::AddEffe
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| chart | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::Charts::IChart](../../../aspose.slides.charts/ichart/)\> | Chart object [Aspose::Slides::Charts::IChart](../../../aspose.slides.charts/ichart/) |
+| chart | [System::SharedPtr](../../../system/sharedptr/)\<[Charts::IChart](../../../aspose.slides.charts/ichart/)\> | Chart object [Aspose::Slides::Charts::IChart](../../../aspose.slides.charts/ichart/) |
 | type | [EffectChartMinorGroupingType](../../effectchartminorgroupingtype/) | Type of an animation effect [EffectChartMinorGroupingType](../../effectchartminorgroupingtype/) |
 | seriesIndex | **int32_t** | Index of chart series **int32_t** |
 | categoriesIndex | **int32_t** | Index of category **int32_t** |

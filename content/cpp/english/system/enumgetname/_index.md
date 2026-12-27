@@ -3,7 +3,7 @@ title: EnumGetName()
 second_title: Aspose.Slides for C++ API Reference
 description: "System::EnumGetName() function"
 type: docs
-weight: 2107
+weight: 2172
 url: /system/enumgetname/
 ---
 ## System::EnumGetName(T) function

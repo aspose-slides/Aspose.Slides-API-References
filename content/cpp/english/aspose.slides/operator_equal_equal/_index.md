@@ -1,7 +1,7 @@
 ---
 title: operator==()
 second_title: Aspose.Slides for C++ API Reference
-description: "Aspose::Slides::operator==() function"
+description: Checks if two FieldType objects is equal.
 type: docs
 weight: 5604
 url: /aspose.slides/operator_equal_equal/
@@ -9,20 +9,44 @@ url: /aspose.slides/operator_equal_equal/
 ## Aspose::Slides::operator==(System::SharedPtr\<FieldType\>, System::SharedPtr\<FieldType\>) function
 
 
-
+Checks if two [FieldType](../fieldtype/) objects is equal.
 
 ```cpp
 bool Aspose::Slides::operator==(System::SharedPtr<FieldType> a, System::SharedPtr<FieldType> b)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| a | [System::SharedPtr](../../system/sharedptr/)\<[FieldType](../fieldtype/)\> | First [FieldType](../fieldtype/) to compare. |
+| b | [System::SharedPtr](../../system/sharedptr/)\<[FieldType](../fieldtype/)\> | Second [FieldType](../fieldtype/) to compare. |
+
+### Return Value
+
+True if [FieldType](../fieldtype/) objects are equal.
+
 ## Aspose::Slides::operator==(System::SharedPtr\<Hyperlink\>, System::SharedPtr\<Hyperlink\>) function
 
 
-
+Tests two hyperlinks for equality.
 
 ```cpp
 bool Aspose::Slides::operator==(System::SharedPtr<Hyperlink> hlink1, System::SharedPtr<Hyperlink> hlink2)
 ```
+
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| hlink1 | [System::SharedPtr](../../system/sharedptr/)\<[Hyperlink](../hyperlink/)\> | First hyperlink to be tested. |
+| hlink2 | [System::SharedPtr](../../system/sharedptr/)\<[Hyperlink](../hyperlink/)\> | Second hyperlink to be tested. |
+
+### Return Value
+
+**True** if hyperlinks are equal.
 
 ## See Also
 

@@ -15,11 +15,10 @@ Returns the list of types of content marking that ought to be applied to a file.
 System::SharedPtr<System::Collections::Generic::IList<SensitivityLabelContentType>> Aspose::Slides::SensitivityLabel::get_ContentMarkTypes() override
 ```
 
+## Remarks
 
-### Return Value
 
 A list of content types [SensitivityLabelContentType](../../sensitivitylabelcontenttype/)
-
 ## See Also
 
 * Enum [SensitivityLabelContentType](../../sensitivitylabelcontenttype/)

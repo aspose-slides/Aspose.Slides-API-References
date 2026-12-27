@@ -3,7 +3,7 @@ title: DecoderReplacementFallbackBuffer
 second_title: Aspose.Slides for C++ API Reference
 description: Buffer for replacing decoding fallback strategy.
 type: docs
-weight: 92
+weight: 105
 url: /system.text/decoderreplacementfallbackbuffer/
 ---
 ## DecoderReplacementFallbackBuffer class

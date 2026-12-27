@@ -3,7 +3,7 @@ title: ReadOnlyMemory
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a read-only memory segment backed by an array.
 type: docs
-weight: 1223
+weight: 1262
 url: /system/readonlymemory/
 ---
 ## ReadOnlyMemory class

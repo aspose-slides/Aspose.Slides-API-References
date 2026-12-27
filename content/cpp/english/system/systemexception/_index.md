@@ -3,7 +3,7 @@ title: SystemException
 second_title: Aspose.Slides for C++ API Reference
 description: SystemException typedef
 type: docs
-weight: 3784
+weight: 3901
 url: /system/systemexception/
 ---
 ## SystemException typedef

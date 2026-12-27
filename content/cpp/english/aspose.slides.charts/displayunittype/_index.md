@@ -3,7 +3,7 @@ title: DisplayUnitType
 second_title: Aspose.Slides for C++ API Reference
 description: Determines multiplicity of the displayed data.
 type: docs
-weight: 1548
+weight: 1574
 url: /aspose.slides.charts/displayunittype/
 ---
 ## DisplayUnitType enum

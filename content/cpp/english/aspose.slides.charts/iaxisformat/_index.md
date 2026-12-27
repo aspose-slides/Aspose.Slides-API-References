@@ -3,7 +3,7 @@ title: IAxisFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart format properties.
 type: docs
-weight: 547
+weight: 560
 url: /aspose.slides.charts/iaxisformat/
 ---
 ## IAxisFormat class

@@ -3,7 +3,7 @@ title: ForEachMemberGVName()
 second_title: Aspose.Slides for C++ API Reference
 description: "System::ForEachMemberGVName() function"
 type: docs
-weight: 3134
+weight: 3225
 url: /system/foreachmembergvname/
 ---
 ## System::ForEachMemberGVName() function

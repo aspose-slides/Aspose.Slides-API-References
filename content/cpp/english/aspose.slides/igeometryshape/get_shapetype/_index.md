@@ -1,7 +1,7 @@
 ---
 title: get_ShapeType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns the geometry preset type. Note: on value changing all adjustment values will reset to their default values. Read Slides::ShapeType."
+description: "Returns the geometry preset type. Note: on value changing all adjustment values will reset to their default values. Read Aspose::Slides::ShapeType."
 type: docs
 weight: 14
 url: /aspose.slides/igeometryshape/get_shapetype/
@@ -9,7 +9,7 @@ url: /aspose.slides/igeometryshape/get_shapetype/
 ## IGeometryShape::get_ShapeType() method
 
 
-Returns the geometry preset type. Note: on value changing all adjustment values will reset to their default values. Read [Slides::ShapeType](../../shapetype/).
+Returns the geometry preset type. Note: on value changing all adjustment values will reset to their default values. Read [Aspose::Slides::ShapeType](../../shapetype/).
 
 ```cpp
 virtual Aspose::Slides::ShapeType Aspose::Slides::IGeometryShape::get_ShapeType()=0

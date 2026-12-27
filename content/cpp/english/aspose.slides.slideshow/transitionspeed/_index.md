@@ -19,9 +19,9 @@ enum class TransitionSpeed
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Fast | 0 |  |
-| Medium | 1 |  |
-| Slow | 2 |  |
+| Fast | 0 | Fast transition speed. |
+| Medium | 1 | Medium transition speed. |
+| Slow | 2 | Slow transition speed. |
 
 ## See Also
 

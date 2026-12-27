@@ -13,7 +13,8 @@ url: /system.collections.generic/baseset/
 
 ```cpp
 template<typename T,typename SET_T>class BaseSet : public virtual System::Object,
-                                                   public System::Collections::Generic::ICollection<T>
+                                                   public System::Collections::Generic::ICollection<T>,
+                                                   public System::Collections::Generic::IReadOnlyCollection<T>
 ```
 
 ## Methods
@@ -64,6 +65,7 @@ template<typename T,typename SET_T>class BaseSet : public virtual System::Object
 | **bool** [LINQ_Contains](../ienumerable/linq_contains/)(T) | Determines if a sequence contains a specified value. |
 | int [LINQ_Count](../ienumerable/linq_count/)() | Returns the number of elements in the sequence (calculated via direct counting). |
 | int [LINQ_Count](../ienumerable/linq_count/)(const [Func](../../system/func/)\<T, **bool**\>&) | Returns the number of elements in the sequence that satisfy the specified condition. |
+| [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<T\>\> [LINQ_Distinct](../ienumerable/linq_distinct/)() | Returns distinct elements from a sequence by using the default equality comparer to compare values. |
 | T [LINQ_ElementAt](../ienumerable/linq_elementat/)(int) | Returns the element at a specified index in a sequence. |
 | T [LINQ_ElementAtOrDefault](../ienumerable/linq_elementatordefault/)(int) | Returns the element at a specified index in a sequence. |
 | T [LINQ_First](../ienumerable/linq_first/)() | Returns the first element of a sequence. |
@@ -76,8 +78,10 @@ template<typename T,typename SET_T>class BaseSet : public virtual System::Object
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<[SharedPtr](../../system/sharedptr/)\<[System::Linq::IGrouping](../../system.linq/igrouping/)\<Key, Element\>\>\>\> [LINQ_GroupBy](../ienumerable/linq_groupby/)([System::Func](../../system/func/)\<Source, Key\>, [System::Func](../../system/func/)\<Source, Element\>) |  |
 | T [LINQ_Last](../ienumerable/linq_last/)() | Returns the last element of a sequence. |
 | T [LINQ_LastOrDefault](../ienumerable/linq_lastordefault/)() | Returns the last element of a sequence, or a default value if the sequence is empty. |
+| T [LINQ_Max](../ienumerable/linq_max/)() | Returns maximal element of the sequence. |
 | ResultType [LINQ_Max](../ienumerable/linq_max/)(const [Func](../../system/func/)\<T, ResultType\>&) | Invokes a transform function on each element of a generic sequence and returns the maximum resulting value. |
 | ResultType [LINQ_Max](../ienumerable/linq_max/)(const [Func](../../system/func/)\<Source, ResultType\>&) |  |
+| T [LINQ_Min](../ienumerable/linq_min/)() | Returns minimal element of the sequence. |
 | ResultType [LINQ_Min](../ienumerable/linq_min/)(const [Func](../../system/func/)\<T, ResultType\>&) | Invokes a transform function on each element of a generic sequence and returns the minimum resulting value. |
 | ResultType [LINQ_Min](../ienumerable/linq_min/)(const [Func](../../system/func/)\<Source, ResultType\>&) |  |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<ResultType\>\> [LINQ_OfType](../ienumerable/linq_oftype/)() | Filters the elements of the sequence based on the specified type. |
@@ -93,11 +97,22 @@ template<typename T,typename SET_T>class BaseSet : public virtual System::Object
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<Result\>\> [LINQ_Select](../ienumerable/linq_select/)(const [Func](../../system/func/)\<Source, **int32_t**, Result\>&) |  |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<ResultType\>\> [LINQ_SelectMany](../ienumerable/linq_selectmany/)(const [Func](../../system/func/)\<T, [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<ResultType\>\>\>&) | Projects each element of a sequence and combines the resulting sequences into one sequence. |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<Result\>\> [LINQ_SelectMany](../ienumerable/linq_selectmany/)(const [Func](../../system/func/)\<Source, [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<Result\>\>\>&) |  |
+| **bool** [LINQ_SequenceEqual](../ienumerable/linq_sequenceequal/)([SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<T\>\>, const [SharedPtr](../../system/sharedptr/)\<[IEqualityComparer](../iequalitycomparer/)\<T\>\>&) | Compares two sequences. |
+| **bool** [LINQ_SequenceEqual](../ienumerable/linq_sequenceequal/)([SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<T\>\>) | Compares two sequences. |
+| T [LINQ_Single](../ienumerable/linq_single/)() | Returns the single elemet of the sequence and throws an exception if there are zero or more than one element. |
+| T [LINQ_Single](../ienumerable/linq_single/)(const [Func](../../system/func/)\<T, **bool**\>&) | Returns the single elemet of the sequence that satisfies a condition and throws an exception if there are zero or more than one such elements. |
+| T [LINQ_SingleOrDefault](../ienumerable/linq_singleordefault/)() | Returns the single elemet of the sequence or default value if there are zero or more than one element. |
+| T [LINQ_SingleOrDefault](../ienumerable/linq_singleordefault/)(const [Func](../../system/func/)\<T, **bool**\>&) | Returns the single elemet of the sequence that satisfies a condition or default value if there are zero or more than one such elements. |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<T\>\> [LINQ_Skip](../ienumerable/linq_skip/)(**int32_t**) | Skip a specified number of contiguous elements from the start of a sequence and returns rest. |
+| T [LINQ_Sum](../ienumerable/linq_sum/)() | Computes the sum of all elelments in the sequence. |
+| ResultType [LINQ_Sum](../ienumerable/linq_sum/)(const [Func](../../system/func/)\<T, ResultType\>&) | Computes the sum of all elelments in the sequence. |
+| ResultType [LINQ_Sum](../ienumerable/linq_sum/)(const [Func](../../system/func/)\<Source, ResultType\>&) |  |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<T\>\> [LINQ_Take](../ienumerable/linq_take/)(**int32_t**) | Returns a specified number of contiguous elements from the start of a sequence. |
 | [System::ArrayPtr](../../system/arrayptr/)\<T\> [LINQ_ToArray](../ienumerable/linq_toarray/)() | Creates an array from a sequence. |
 | [SharedPtr](../../system/sharedptr/)\<[List](../list/)\<T\>\> [LINQ_ToList](../ienumerable/linq_tolist/)() | Creates a List\<T\> from a sequence. |
 | [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<T\>\> [LINQ_Where](../ienumerable/linq_where/)(std::function\<**bool**(T)\>) | Filters a sequence based on the specified predicate. |
+| [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<TResult\>\> [LINQ_Zip](../ienumerable/linq_zip/)([SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<TSecond\>\>, const [Func](../../system/func/)\<T, TSecond, TResult\>&) | Applies a specified function to the corresponding elements of two sequences, producing a sequence of the results. |
+| [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<TResult\>\> [LINQ_Zip](../ienumerable/linq_zip/)([SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<TSecond\>\>, const [Func](../../system/func/)\<TFirst, TSecond, TResult\>&) |  |
 | void [Lock](../../system/object/lock/)() | Implements C# lock() statement locking. Call directly or use [LockContext](../../system/lockcontext/) sentry object. |
 | virtual [ptr](../../system/object/ptr/) [MemberwiseClone](../../system/object/memberwiseclone/)() const | Analog of C# [Object.MemberwiseClone()](../../system/object/memberwiseclone/) method. Enables cloning custom types. |
 |  [Object](../../system/object/object/)() | Creates object. Initializes all internal data structures. |
@@ -120,6 +135,7 @@ template<typename T,typename SET_T>class BaseSet : public virtual System::Object
 | virtual [String](../../system/string/) [ToString](../../system/object/tostring/)() const | Analog of C# [Object.ToString()](../../system/object/tostring/) method. Enables converting custom objects to string. |
 | **bool** [TryAdd](./tryadd/)(const T&) | Adds element into set. |
 | static const [TypeInfo](../../system/typeinfo/)& [Type](../../system/object/type/)() | Implements C# typeof([System.Object](../../system/object/)) construct. |
+| void [UnionWith](./unionwith/)(const [SharedPtr](../../system/sharedptr/)\<[IEnumerable](../ienumerable/)\<T\>\>&) |  |
 | void [Unlock](../../system/object/unlock/)() | Implements C# lock() statement unlocking. Call directly or use [LockContext](../../system/lockcontext/) sentry object. |
 | System::Details::VirtualizedIteratorBase\<T\> \* [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Gets the implementation of begin const iterator for the current container. |
 | System::Details::VirtualizedIteratorBase\<T\> \* [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Gets the implementation of begin iterator for the current container. |
@@ -146,5 +162,6 @@ template<typename T,typename SET_T>class BaseSet : public virtual System::Object
 
 * Class [Object](../../system/object/)
 * Class [ICollection](../icollection/)
+* Class [IReadOnlyCollection](../ireadonlycollection/)
 * Namespace [System::Collections::Generic](../)
 * Library [Aspose.Slides](../../)

@@ -3,7 +3,7 @@ title: UriFormatException
 second_title: Aspose.Slides for C++ API Reference
 description: UriFormatException typedef
 type: docs
-weight: 3966
+weight: 4083
 url: /system/uriformatexception/
 ---
 ## UriFormatException typedef

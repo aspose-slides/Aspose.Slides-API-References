@@ -102,9 +102,6 @@ pres->get_Slides()->AddFromPdf(stream);
 pres->Save(u"fromPdfDocument.pptx", SaveFormat::Pptx);
 ```
 
-
-
-
 ## SlideCollection::AddFromPdf(System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Import::PdfImportOptions\>) method
 
 
@@ -143,9 +140,6 @@ pres->get_Slides()->AddFromPdf(stream, options);
 
 pres->Save(u"fromPdfDocument.pptx", SaveFormat::Pptx);
 ```
-
-
-
 
 ## See Also
 

@@ -3,7 +3,7 @@ title: WeakPtr
 second_title: Aspose.Slides for C++ API Reference
 description: "Subclass of System::SmartPtr which sets itself to weak mode at construction. Please note that this class doesn't guarantee that its instance will always remain in weak mode as set_Mode() is still accessible. This type is a pointer to manage other object's deletion. It should be allocated on stack and passed to functions either by value or by const reference."
 type: docs
-weight: 1522
+weight: 1574
 url: /system/weakptr/
 ---
 ## WeakPtr class
@@ -76,7 +76,6 @@ template<class T>class WeakPtr : public System::SmartPtr<T>
 |  [SmartPtr](../smartptr/smartptr/)(const [SmartPtr_](../smartptr/smartptr_/)&, [SmartPtrMode](../smartptrmode/)) | Copy constructs [SmartPtr](../smartptr/) object. Both pointers point to the same object afterwards. |
 |  [SmartPtr](../smartptr/smartptr/)(const [SmartPtr](../smartptr/)\<Q\>&, [SmartPtrMode](../smartptrmode/)) | Copy constructs [SmartPtr](../smartptr/) object. Both pointers point to the same object afterwards. Performs type conversion if allowed. |
 |  [SmartPtr](../smartptr/smartptr/)([SmartPtr_](../smartptr/smartptr_/)&&, [SmartPtrMode](../smartptrmode/)) | Move constructs [SmartPtr](../smartptr/) object. Effectively, swaps two pointers, if they are both of same mode. x may be unusable after call. |
-| explicit  [SmartPtr](../smartptr/smartptr/)(const [SmartPtr](../smartptr/)\<[Array](../array/)\<Y\>\>&, [SmartPtrMode](../smartptrmode/)) | Converts type of referenced array by creating a new array of different type. Useful if in C# there is an array type cast which is unsupported in C++. |
 | explicit  [SmartPtr](../smartptr/smartptr/)(const Y&) | Initializes empty array. Used to translate some C# code constructs. |
 |  [SmartPtr](../smartptr/smartptr/)(const [SmartPtr](../smartptr/)\<P\>&, [Pointee_](../smartptr/pointee_/) \*, [SmartPtrMode](../smartptrmode/)) | Constructs a [SmartPtr](../smartptr/) which shares ownership information with the initial value of ptr, but holds an unrelated and unmanaged pointer p. |
 | [SmartPtr](../smartptr/)\<Y\> [static_pointer_cast](../smartptr/static_pointer_cast/)() const | Casts pointer to different type using static_cast on pointed object. |

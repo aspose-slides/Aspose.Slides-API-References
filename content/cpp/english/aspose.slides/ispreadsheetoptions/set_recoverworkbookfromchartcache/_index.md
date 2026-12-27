@@ -20,7 +20,7 @@ virtual void Aspose::Slides::ISpreadsheetOptions::set_RecoverWorkbookFromChartCa
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when external workbook in unavailable and RecoverWorkbookFromChartCache property value is false. |
+| InvalidOperationException | Thrown when external workbook in unavailable and RecoverWorkbookFromChartCache property value is false. |
 
 ## Remarks
 

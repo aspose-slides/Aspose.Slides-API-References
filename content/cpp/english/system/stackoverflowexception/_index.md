@@ -3,7 +3,7 @@ title: StackOverflowException
 second_title: Aspose.Slides for C++ API Reference
 description: StackOverflowException typedef
 type: docs
-weight: 4135
+weight: 4252
 url: /system/stackoverflowexception/
 ---
 ## StackOverflowException typedef

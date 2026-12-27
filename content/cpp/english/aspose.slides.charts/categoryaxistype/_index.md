@@ -3,7 +3,7 @@ title: CategoryAxisType
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a type of a category axis.
 type: docs
-weight: 1444
+weight: 1470
 url: /aspose.slides.charts/categoryaxistype/
 ---
 ## CategoryAxisType enum

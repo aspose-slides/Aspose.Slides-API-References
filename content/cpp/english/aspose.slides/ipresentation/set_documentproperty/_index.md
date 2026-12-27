@@ -12,7 +12,7 @@ url: /aspose.slides/ipresentation/set_documentproperty/
 Set custom property defined by name.
 
 ```cpp
-virtual void Aspose::Slides::IPresentation::set_DocumentProperty(System::String name, System::SharedPtr<System::Object> value)=0
+void Aspose::Slides::IPresentation::set_DocumentProperty(System::String name, System::SharedPtr<System::Object> value)
 ```
 
 ## Remarks

@@ -1,7 +1,7 @@
 ---
 title: get_VbaProject()
 second_title: Aspose.Slides for C++ API Reference
-description: "Gets VBA project with presentation macros. Read Vba::IVbaProject."
+description: Gets VBA project with presentation macros. Read IVbaProject.
 type: docs
 weight: 300
 url: /aspose.slides/presentation/get_vbaproject/
@@ -9,7 +9,7 @@ url: /aspose.slides/presentation/get_vbaproject/
 ## Presentation::get_VbaProject() method
 
 
-Gets VBA project with presentation macros. Read [Vba::IVbaProject](../../../aspose.slides.vba/ivbaproject/).
+Gets VBA project with presentation macros. Read [IVbaProject](../).
 
 ```cpp
 System::SharedPtr<Vba::IVbaProject> Aspose::Slides::Presentation::get_VbaProject() override

@@ -3,7 +3,7 @@ title: get_FullScreenMode()
 second_title: Aspose.Slides for C++ API Reference
 description: Determines whether a video is shown in full screen mode. Read bool.
 type: docs
-weight: 131
+weight: 157
 url: /aspose.slides/videoframe/get_fullscreenmode/
 ---
 ## VideoFrame::get_FullScreenMode() method

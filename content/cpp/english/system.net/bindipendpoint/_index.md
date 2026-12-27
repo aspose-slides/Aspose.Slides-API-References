@@ -3,7 +3,7 @@ title: BindIPEndPoint
 second_title: Aspose.Slides for C++ API Reference
 description: BindIPEndPoint typedef
 type: docs
-weight: 690
+weight: 703
 url: /system.net/bindipendpoint/
 ---
 ## BindIPEndPoint typedef

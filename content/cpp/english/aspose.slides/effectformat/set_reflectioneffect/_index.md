@@ -1,7 +1,7 @@
 ---
 title: set_ReflectionEffect()
 second_title: Aspose.Slides for C++ API Reference
-description: "Reflection. Write Effects::IReflection."
+description: "Reflection. Write Aspose::Slides::Effects::IReflection."
 type: docs
 weight: 183
 url: /aspose.slides/effectformat/set_reflectioneffect/
@@ -9,7 +9,7 @@ url: /aspose.slides/effectformat/set_reflectioneffect/
 ## EffectFormat::set_ReflectionEffect(System::SharedPtr\<Effects::IReflection\>) method
 
 
-Reflection. Write [Effects::IReflection](../../../aspose.slides.effects/ireflection/).
+Reflection. Write [Aspose::Slides::Effects::IReflection](../../../aspose.slides.effects/ireflection/).
 
 ```cpp
 void Aspose::Slides::EffectFormat::set_ReflectionEffect(System::SharedPtr<Effects::IReflection> value) override

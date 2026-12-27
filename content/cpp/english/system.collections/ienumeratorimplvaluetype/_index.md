@@ -3,7 +3,7 @@ title: IEnumeratorImplValueType
 second_title: Aspose.Slides for C++ API Reference
 description: Wrapper the creates non generic IEnumerator implementation over the generic Iterator IEnumeratorImplRefType - wrapper for the value Types.
 type: docs
-weight: 92
+weight: 105
 url: /system.collections/ienumeratorimplvaluetype/
 ---
 ## IEnumeratorImplValueType class

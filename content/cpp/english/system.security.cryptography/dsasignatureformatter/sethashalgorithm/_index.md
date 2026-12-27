@@ -1,26 +1,32 @@
 ---
 title: SetHashAlgorithm()
 second_title: Aspose.Slides for C++ API Reference
-description: NOT IMPLEMENTED.
+description: Sets hash algorithm to use.
 type: docs
-weight: 14
+weight: 27
 url: /system.security.cryptography/dsasignatureformatter/sethashalgorithm/
 ---
 ## DSASignatureFormatter::SetHashAlgorithm(String) method
 
 
-NOT IMPLEMENTED.
+Sets hash algorithm to use.
 
 ```cpp
 void System::Security::Cryptography::DSASignatureFormatter::SetHashAlgorithm(String strName) override
 ```
 
 
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| strName | [String](../../../system/string/) | Hash algorithm name. Should be "SHA1", "SHA256", "SHA384" or "SHA512". |
+
 ### Exceptions
 
 | Exception | Description |
 | --- | --- |
-| NotImplementedException |  |
+| CryptographicUnexpectedOperationException | If the hash algorithm is not supported. |
 
 
 ## See Also

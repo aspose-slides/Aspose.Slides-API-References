@@ -12,7 +12,7 @@ url: /aspose.slides/presentation/get_section/
 Returns a slide section defined in the presentation at the specified index. Read-only [Aspose::Slides::ISection](../../isection/)
 
 ```cpp
-System::SharedPtr<ISection> Aspose::Slides::Presentation::get_Section(int32_t index) override
+System::SharedPtr<ISection> Aspose::Slides::Presentation::get_Section(int32_t index)
 ```
 
 ## See Also

@@ -31,13 +31,13 @@ static void Aspose::Slides::LowCode::Convert::ToPdf(System::String presPath, Sys
 Convert::ToPdf(u"pres.pptx", u"pres.pdf");
 ```
 
-## Convert::ToPdf(System::String, System::String, System::SharedPtr\<Aspose::Slides::Export::IPdfOptions\>) method
+## Convert::ToPdf(System::String, System::String, System::SharedPtr\<Export::IPdfOptions\>) method
 
 
 Converts [Presentation](../../../aspose.slides/presentation/) to PDF.
 
 ```cpp
-static void Aspose::Slides::LowCode::Convert::ToPdf(System::String presPath, System::String outPath, System::SharedPtr<Aspose::Slides::Export::IPdfOptions> options)
+static void Aspose::Slides::LowCode::Convert::ToPdf(System::String presPath, System::String outPath, System::SharedPtr<Export::IPdfOptions> options)
 ```
 
 
@@ -47,7 +47,7 @@ static void Aspose::Slides::LowCode::Convert::ToPdf(System::String presPath, Sys
 | --- | --- | --- |
 | presPath | [System::String](../../../system/string/) | Path of the input presentation |
 | outPath | [System::String](../../../system/string/) | Output path |
-| options | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::Export::IPdfOptions](../../../aspose.slides.export/ipdfoptions/)\> | Output PDF options |
+| options | [System::SharedPtr](../../../system/sharedptr/)\<[Export::IPdfOptions](../../../aspose.slides.export/ipdfoptions/)\> | Output PDF options |
 ## Remarks
 
 
@@ -87,13 +87,13 @@ auto pres = System::MakeObject<Presentation>(u"input.pptx");
 Convert::ToPdf(pres, u"output.pdf");
 ```
 
-## Convert::ToPdf(System::SharedPtr\<Presentation\>, System::String, System::SharedPtr\<Aspose::Slides::Export::IPdfOptions\>) method
+## Convert::ToPdf(System::SharedPtr\<Presentation\>, System::String, System::SharedPtr\<Export::IPdfOptions\>) method
 
 
 Converts [Presentation](../../../aspose.slides/presentation/) to PDF.
 
 ```cpp
-static void Aspose::Slides::LowCode::Convert::ToPdf(System::SharedPtr<Presentation> pres, System::String outPath, System::SharedPtr<Aspose::Slides::Export::IPdfOptions> options)
+static void Aspose::Slides::LowCode::Convert::ToPdf(System::SharedPtr<Presentation> pres, System::String outPath, System::SharedPtr<Export::IPdfOptions> options)
 ```
 
 
@@ -103,7 +103,7 @@ static void Aspose::Slides::LowCode::Convert::ToPdf(System::SharedPtr<Presentati
 | --- | --- | --- |
 | pres | [System::SharedPtr](../../../system/sharedptr/)\<[Presentation](../../../aspose.slides/presentation/)\> | Input presentation |
 | outPath | [System::String](../../../system/string/) | Output path |
-| options | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::Export::IPdfOptions](../../../aspose.slides.export/ipdfoptions/)\> | Output PDF options |
+| options | [System::SharedPtr](../../../system/sharedptr/)\<[Export::IPdfOptions](../../../aspose.slides.export/ipdfoptions/)\> | Output PDF options |
 ## Remarks
 
 

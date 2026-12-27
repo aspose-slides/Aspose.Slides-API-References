@@ -3,7 +3,7 @@ title: data()
 second_title: Aspose.Slides for C++ API Reference
 description: Underlying data structure accessor.
 type: docs
-weight: 157
+weight: 170
 url: /system.collections.generic/baseset/data/
 ---
 ## BaseSet::data() method

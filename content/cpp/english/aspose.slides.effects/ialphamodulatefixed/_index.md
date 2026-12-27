@@ -13,7 +13,7 @@ Represents an Alpha Modulate Fixed effect. Effect alpha (opacity) values are mul
 
 ```cpp
 class IAlphaModulateFixed : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                            public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IAlphaModulateFixedEffectiveData>>
+                            public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IAlphaModulateFixedEffectiveData>>
 ```
 
 ## Methods

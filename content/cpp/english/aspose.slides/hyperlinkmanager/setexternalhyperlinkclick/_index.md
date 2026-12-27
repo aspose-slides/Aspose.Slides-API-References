@@ -21,6 +21,10 @@ System::SharedPtr<IHyperlink> Aspose::Slides::HyperlinkManager::SetExternalHyper
 | Parameter | Type | Description |
 | --- | --- | --- |
 | url | [System::String](../../../system/string/) | [Hyperlink](../../hyperlink/) URL. |
+
+### Return Value
+
+The hyperlink.
 ## Remarks
 
 

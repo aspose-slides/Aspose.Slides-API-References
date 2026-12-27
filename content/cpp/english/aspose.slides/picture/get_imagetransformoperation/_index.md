@@ -12,7 +12,7 @@ url: /aspose.slides/picture/get_imagetransformoperation/
 Returns image transform operation at the specified index.
 
 ```cpp
-System::SharedPtr<Effects::IImageTransformOperation> Aspose::Slides::Picture::get_ImageTransformOperation(int32_t index) override
+System::SharedPtr<Effects::IImageTransformOperation> Aspose::Slides::Picture::get_ImageTransformOperation(int32_t index)
 ```
 
 ## See Also

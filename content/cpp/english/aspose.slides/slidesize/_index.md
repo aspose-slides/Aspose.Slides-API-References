@@ -12,7 +12,7 @@ url: /aspose.slides/slidesize/
 Represents the size and orientation of a slide.
 
 ```cpp
-class SlideSize : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Presentation>>,
+class SlideSize : public Aspose::Slides::DomObject<System::SharedPtr<Presentation>>,
                   public Aspose::Slides::ISlideSize
 ```
 

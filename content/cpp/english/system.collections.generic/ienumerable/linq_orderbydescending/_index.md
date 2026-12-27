@@ -3,7 +3,7 @@ title: LINQ_OrderByDescending()
 second_title: Aspose.Slides for C++ API Reference
 description: Sorts the elements of a sequence in descending order according to the key values selected by keySelector.
 type: docs
-weight: 222
+weight: 261
 url: /system.collections.generic/ienumerable/linq_orderbydescending/
 ---
 ## IEnumerable::LINQ_OrderByDescending(const Func\<T, Key\>&) method

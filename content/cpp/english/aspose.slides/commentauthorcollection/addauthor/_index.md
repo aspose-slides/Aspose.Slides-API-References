@@ -31,7 +31,7 @@ New [ICommentAuthor](../../icommentauthor/) object.
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if author with the same name and initials is already added. |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if author with the same name and initials is already added. |
 
 
 ## See Also

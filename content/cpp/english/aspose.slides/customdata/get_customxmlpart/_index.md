@@ -12,7 +12,7 @@ url: /aspose.slides/customdata/get_customxmlpart/
 Returns the custom XML part at the specified index.
 
 ```cpp
-System::SharedPtr<ICustomXmlPart> Aspose::Slides::CustomData::get_CustomXmlPart(int32_t index) override
+System::SharedPtr<ICustomXmlPart> Aspose::Slides::CustomData::get_CustomXmlPart(int32_t index)
 ```
 
 

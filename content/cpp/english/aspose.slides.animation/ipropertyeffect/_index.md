@@ -30,7 +30,7 @@ class IPropertyEffect : public virtual Aspose::Slides::Animation::IBehavior
 | virtual [System::String](../../system/string/) [get_By](./get_by/)() | Specifies a relative offset value for the animation with respect to its position before the start of the animation. Read [System::String](../../system/string/). |
 | virtual [PropertyCalcModeType](../propertycalcmodetype/) [get_CalcMode](./get_calcmode/)() | Specifies the interpolation mode for the animation Read [PropertyCalcModeType](../propertycalcmodetype/). |
 | virtual [System::String](../../system/string/) [get_From](./get_from/)() | Specifies the starting value of the animation. Read [System::String](../../system/string/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IPoint](../ipoint/)\> [get_Point](./get_point/)(**int32_t**) | Returns a point of the animation at the specified index. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IPoint](../ipoint/)\> [get_Point](./get_point/)(**int32_t**) | Returns a point of the animation at the specified index. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IPointCollection](../ipointcollection/)\> [get_Points](./get_points/)() | Specifies the points of the animation. Read [IPointCollection](../ipointcollection/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IBehaviorPropertyCollection](../ibehaviorpropertycollection/)\> [get_Properties](../ibehavior/get_properties/)() | Represents properties of behavior. Read-only [IBehaviorPropertyCollection](../ibehaviorpropertycollection/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[ITiming](../itiming/)\> [get_Timing](../ibehavior/get_timing/)() | Represents timing properties for the effect behavior. Read [ITiming](../itiming/). |

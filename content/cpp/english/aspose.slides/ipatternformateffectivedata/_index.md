@@ -27,7 +27,7 @@ class IPatternFormatEffectiveData : public virtual System::Object
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | virtual [System::Drawing::Color](../../system.drawing/color/) [get_BackColor](./get_backcolor/)() | Returns the background pattern color. Read-only [System::Drawing::Color](../../system.drawing/color/). |
 | virtual [System::Drawing::Color](../../system.drawing/color/) [get_ForeColor](./get_forecolor/)() | Returns the foreground pattern color. Read-only [System::Drawing::Color](../../system.drawing/color/). |
-| virtual [Aspose::Slides::PatternStyle](../patternstyle/) [get_PatternStyle](./get_patternstyle/)() | Returns the pattern style. Read-only [Slides::PatternStyle](../patternstyle/). |
+| virtual [Aspose::Slides::PatternStyle](../patternstyle/) [get_PatternStyle](./get_patternstyle/)() | Returns the pattern style. Read-only [Aspose::Slides::PatternStyle](../patternstyle/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IImage](../iimage/)\> [GetTileIImage](./gettileiimage/)([System::Drawing::Color](../../system.drawing/color/), [System::Drawing::Color](../../system.drawing/color/)) | Creates a tile image for the pattern fill with a specified colors. |

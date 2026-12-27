@@ -3,7 +3,7 @@ title: TickMarkType
 second_title: Aspose.Slides for C++ API Reference
 description: Represents the tick mark type for the specified axis.
 type: docs
-weight: 1717
+weight: 1743
 url: /aspose.slides.charts/tickmarktype/
 ---
 ## TickMarkType enum

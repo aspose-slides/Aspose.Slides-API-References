@@ -3,7 +3,7 @@ title: Remove()
 second_title: Aspose.Slides for C++ API Reference
 description: Removes DataPoint from chart series.
 type: docs
-weight: 339
+weight: 391
 url: /aspose.slides.charts/chartdatapoint/remove/
 ---
 ## ChartDataPoint::Remove() method
@@ -20,7 +20,7 @@ void Aspose::Slides::Charts::ChartDataPoint::Remove() override
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if data point is already removed from chart series. |
+| [Aspose::Slides::PptxEditException](../../../aspose.slides/pptxeditexception/) | Thrown if data point is already removed from chart series. |
 
 
 ## See Also

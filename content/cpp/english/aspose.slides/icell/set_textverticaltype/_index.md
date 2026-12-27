@@ -1,7 +1,7 @@
 ---
 title: set_TextVerticalType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the type of vertical text. Write Slides::TextVerticalType."
+description: "Sets the type of vertical text. Write Aspose::Slides::TextVerticalType."
 type: docs
 weight: 209
 url: /aspose.slides/icell/set_textverticaltype/
@@ -9,7 +9,7 @@ url: /aspose.slides/icell/set_textverticaltype/
 ## ICell::set_TextVerticalType(Aspose::Slides::TextVerticalType) method
 
 
-Sets the type of vertical text. Write [Slides::TextVerticalType](../../textverticaltype/).
+Sets the type of vertical text. Write [Aspose::Slides::TextVerticalType](../../textverticaltype/).
 
 ```cpp
 virtual void Aspose::Slides::ICell::set_TextVerticalType(Aspose::Slides::TextVerticalType value)=0

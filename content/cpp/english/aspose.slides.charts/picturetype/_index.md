@@ -3,7 +3,7 @@ title: PictureType
 second_title: Aspose.Slides for C++ API Reference
 description: Determines mode of bar picture filling.
 type: docs
-weight: 1652
+weight: 1678
 url: /aspose.slides.charts/picturetype/
 ---
 ## PictureType enum

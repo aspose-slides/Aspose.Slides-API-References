@@ -21,11 +21,11 @@ System::String Aspose::Slides::TagCollection::idx_get(System::String name) overr
 | Parameter | Type | Description |
 | --- | --- | --- |
 | name | [System::String](../../../system/string/) | Key of a tag. |
+## Remarks
 
-### Return Value
+
 
 Value of a tag.
-
 ## See Also
 
 * Class [String](../../../system/string/)

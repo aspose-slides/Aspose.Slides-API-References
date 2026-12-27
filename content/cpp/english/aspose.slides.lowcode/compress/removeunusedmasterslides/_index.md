@@ -3,7 +3,7 @@ title: RemoveUnusedMasterSlides()
 second_title: Aspose.Slides for C++ API Reference
 description: Makes compression of the Presentation by removing unused master slides.
 type: docs
-weight: 1
+weight: 14
 url: /aspose.slides.lowcode/compress/removeunusedmasterslides/
 ---
 ## Compress::RemoveUnusedMasterSlides(System::SharedPtr\<Presentation\>) method

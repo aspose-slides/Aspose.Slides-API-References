@@ -6,13 +6,13 @@ type: docs
 weight: 352
 url: /aspose.slides.animation/ieffect/set_behavior/
 ---
-## IEffect::set_Behavior(int32_t, System::SharedPtr\<IBehavior\>) method
+## IEffect::set_Behavior(int32_t, System::SharedPtr\<Aspose::Slides::Animation::IBehavior\>) method
 
 
 Set animation behavior at the specified index.
 
 ```cpp
-virtual void Aspose::Slides::Animation::IEffect::set_Behavior(int32_t index, System::SharedPtr<IBehavior> value)=0
+void Aspose::Slides::Animation::IEffect::set_Behavior(int32_t index, System::SharedPtr<Aspose::Slides::Animation::IBehavior> value)
 ```
 
 ## See Also

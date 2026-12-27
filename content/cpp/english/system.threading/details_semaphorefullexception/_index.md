@@ -3,7 +3,7 @@ title: Details_SemaphoreFullException
 second_title: Aspose.Slides for C++ API Reference
 description: Details_SemaphoreFullException class
 type: docs
-weight: 53
+weight: 79
 url: /system.threading/details_semaphorefullexception/
 ---
 ## Details_SemaphoreFullException class

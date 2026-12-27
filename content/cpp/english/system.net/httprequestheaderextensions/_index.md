@@ -3,7 +3,7 @@ title: HttpRequestHeaderExtensions
 second_title: Aspose.Slides for C++ API Reference
 description: Contains utility methods to work with the HttpRequestHeader enumeration values.
 type: docs
-weight: 222
+weight: 235
 url: /system.net/httprequestheaderextensions/
 ---
 ## HttpRequestHeaderExtensions class

@@ -3,7 +3,7 @@ title: DisplayBlanksAsType
 second_title: Aspose.Slides for C++ API Reference
 description: Determines how missing data will be displayed.
 type: docs
-weight: 1535
+weight: 1561
 url: /aspose.slides.charts/displayblanksastype/
 ---
 ## DisplayBlanksAsType enum

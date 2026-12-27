@@ -15,6 +15,23 @@ Return true if chartType is one of Bubble subtypes. Subtypes set corresponds to 
 static bool Aspose::Slides::Charts::ChartTypeCharacterizer::IsChartTypeBubble(ChartType chartType)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| chartType | [ChartType](../../charttype/) | The chart type. |
+
+### Return Value
+
+**true**
+## Remarks
+
+
+
+if the condition is met; otherwise, **false**
+
+.
 ## See Also
 
 * Enum [ChartType](../../charttype/)

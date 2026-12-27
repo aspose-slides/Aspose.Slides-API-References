@@ -3,7 +3,7 @@ title: "Aspose::Slides::Spreadsheet"
 second_title: Aspose.Slides for C++ API Reference
 description: "Aspose::Slides::Spreadsheet namespace"
 type: docs
-weight: 209
+weight: 222
 url: /aspose.slides.spreadsheet/
 ---
 

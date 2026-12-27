@@ -3,7 +3,7 @@ title: IsInstanceOf()
 second_title: Aspose.Slides for C++ API Reference
 description: Is-instance-of-compares arguments for IsInstanceOf assertion translation.
 type: docs
-weight: 118
+weight: 144
 url: /system.testpredicates/isinstanceof/
 ---
 ## System::TestPredicates::IsInstanceOf(const char \*, const char \*, const TypeInfo&, const T&) function

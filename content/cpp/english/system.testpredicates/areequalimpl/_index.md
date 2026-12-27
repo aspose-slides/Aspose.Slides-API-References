@@ -3,7 +3,7 @@ title: AreEqualImpl()
 second_title: Aspose.Slides for C++ API Reference
 description: Equal-compares floating point with arithmetic types.
 type: docs
-weight: 27
+weight: 40
 url: /system.testpredicates/areequalimpl/
 ---
 ## System::TestPredicates::AreEqualImpl(const char \*, const char \*, const T1, const T2, long long) function
@@ -448,6 +448,37 @@ template<typename T1,typename T2> std::enable_if<!std::is_null_pointer<T2>::valu
 
 gtest-styled assertion result.
 
+## System::TestPredicates::AreEqualImpl(const char \*, const char \*, const ValueTuple\<T1...\>&, const ValueTuple\<T2...\>&, long long) function
+
+
+Equal-compares value tuples.
+
+```cpp
+template<typename...,typename...> testing::AssertionResult System::TestPredicates::AreEqualImpl(const char *lhs_expr, const char *rhs_expr, const ValueTuple<T1...> &lhs, const ValueTuple<T2...> &rhs, long long s)
+```
+
+
+### Template parameters
+
+| Parameter | Description |
+| --- | --- |
+| T1 | LHS tuple element types. |
+| T2 | RHS tuple element types. |
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| lhs_expr | const char \* | LHS expression. |
+| rhs_expr | const char \* | RHS expression. |
+| lhs | const [ValueTuple](../../system/valuetuple/)\<T1...\>& | LHS value. |
+| rhs | const [ValueTuple](../../system/valuetuple/)\<T2...\>& | RHS value. |
+| s | long long | A service parameter that serves as a selector of the implementation of the function; the value of the parameter is ignored |
+
+### Return Value
+
+gtest-styled assertion result.
+
 ## System::TestPredicates::AreEqualImpl(const char \*, const char \*, T1, T2, int) function
 
 
@@ -517,6 +548,7 @@ gtest-styled assertion result.
 * Class [Object](../../system/object/)
 * Class [Stream](../../system.io/stream/)
 * Class [Nullable](../../system/nullable/)
+* Class [ValueTuple](../../system/valuetuple/)
 * Struct [IsSmartPtr](../../system/issmartptr/)
 * Struct [IsBoxable](../../system/isboxable/)
 * Struct [IsStringByteSequence](../../system/isstringbytesequence/)

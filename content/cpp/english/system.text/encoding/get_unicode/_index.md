@@ -9,7 +9,7 @@ url: /system.text/encoding/get_unicode/
 ## Encoding::get_Unicode() method
 
 
-Gets the standard Unicode encoding object.
+Gets the standard [Unicode](../../../system.text.unicode/) encoding object.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_Unicode()
@@ -18,7 +18,7 @@ static EncodingPtr System::Text::Encoding::get_Unicode()
 
 ### Return Value
 
-Unicode encoding.
+[Unicode](../../../system.text.unicode/) encoding.
 
 ## See Also
 

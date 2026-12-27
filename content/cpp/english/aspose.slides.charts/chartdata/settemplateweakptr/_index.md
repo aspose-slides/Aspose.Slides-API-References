@@ -3,7 +3,7 @@ title: SetTemplateWeakPtr()
 second_title: Aspose.Slides for C++ API Reference
 description: Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode.
 type: docs
-weight: 261
+weight: 274
 url: /aspose.slides.charts/chartdata/settemplateweakptr/
 ---
 ## ChartData::SetTemplateWeakPtr(uint32_t) method

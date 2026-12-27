@@ -15,7 +15,14 @@ Run the animation events generation for each slide.
 void Aspose::Slides::Export::PresentationAnimationsGenerator::Run(System::SharedPtr<System::Collections::Generic::IEnumerable<System::SharedPtr<ISlide>>> slides)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| slides | [System::SharedPtr](../../../system/sharedptr/)\<[System::Collections::Generic::IEnumerable](../../../system.collections.generic/ienumerable/)\<[System::SharedPtr](../../../system/sharedptr/)\<[ISlide](../../../aspose.slides/islide/)\>\>\> | The slides. |
 ## Remarks
+
 
 
 
@@ -40,9 +47,6 @@ player->FrameTick.connect(static_cast<std::function<void(System::SharedPtr<Prese
 animationsGenerator->Run(presentation->get_Slides());
 ```
 
-
-
-
 ## PresentationAnimationsGenerator::Run(System::SharedPtr\<System::Collections::Generic::IEnumerable\<System::SharedPtr\<ISlide\>\>\>, int32_t, PresentationPlayer::FrameTickHandler) method
 
 
@@ -52,7 +56,16 @@ Run the animation events generation for each slide.
 void Aspose::Slides::Export::PresentationAnimationsGenerator::Run(System::SharedPtr<System::Collections::Generic::IEnumerable<System::SharedPtr<ISlide>>> slides, int32_t fps, PresentationPlayer::FrameTickHandler onFrame)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| slides | [System::SharedPtr](../../../system/sharedptr/)\<[System::Collections::Generic::IEnumerable](../../../system.collections.generic/ienumerable/)\<[System::SharedPtr](../../../system/sharedptr/)\<[ISlide](../../../aspose.slides/islide/)\>\>\> | The slides. |
+| fps | **int32_t** | The fps. |
+| onFrame | [PresentationPlayer::FrameTickHandler](../../presentationplayer/frametickhandler/) | The on frame. |
 ## Remarks
+
 
 
 

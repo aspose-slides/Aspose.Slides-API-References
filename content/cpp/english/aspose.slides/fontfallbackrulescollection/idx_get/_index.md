@@ -15,7 +15,14 @@ Gets the rule at the specified index. Read-only [IFontFallBackRule](../../ifontf
 System::SharedPtr<IFontFallBackRule> Aspose::Slides::FontFallBackRulesCollection::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
 ## Remarks
+
 
 
 

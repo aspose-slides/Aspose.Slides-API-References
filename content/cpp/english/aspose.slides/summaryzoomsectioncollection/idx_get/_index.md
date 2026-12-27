@@ -15,7 +15,14 @@ Gets the element at the specified index. Read-only [ISummaryZoomSection](../../i
 System::SharedPtr<ISummaryZoomSection> Aspose::Slides::SummaryZoomSectionCollection::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
 ## Remarks
+
 
 
 The example demonstrates getting Summary Zoom [Section](../../section/) element by index: 

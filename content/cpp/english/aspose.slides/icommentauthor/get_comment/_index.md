@@ -12,7 +12,7 @@ url: /aspose.slides/icommentauthor/get_comment/
 Returns comment made by this author at the specified index. Read-only [Aspose::Slides::IComment](../../icomment/)
 
 ```cpp
-virtual System::SharedPtr<IComment> Aspose::Slides::ICommentAuthor::get_Comment(int32_t index)=0
+System::SharedPtr<IComment> Aspose::Slides::ICommentAuthor::get_Comment(int32_t index)
 ```
 
 ## See Also

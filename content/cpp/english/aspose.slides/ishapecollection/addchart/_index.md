@@ -28,7 +28,7 @@ virtual System::SharedPtr<Charts::IChart> Aspose::Slides::IShapeCollection::AddC
 
 ### Return Value
 
-The newly created [Charts::IChart](../../../aspose.slides.charts/ichart/).
+The newly created [IChart](../).
 
 ## IShapeCollection::AddChart(Charts::ChartType, float, float, float, float, bool) method
 
@@ -53,7 +53,7 @@ virtual System::SharedPtr<Charts::IChart> Aspose::Slides::IShapeCollection::AddC
 
 ### Return Value
 
-The newly created [Charts::IChart](../../../aspose.slides.charts/ichart/).
+The newly created [IChart](../).
 
 ## See Also
 

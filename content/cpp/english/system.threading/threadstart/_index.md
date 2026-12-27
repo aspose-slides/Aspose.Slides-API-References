@@ -3,7 +3,7 @@ title: ThreadStart
 second_title: Aspose.Slides for C++ API Reference
 description: Thread function with no parameters.
 type: docs
-weight: 430
+weight: 469
 url: /system.threading/threadstart/
 ---
 ## ThreadStart typedef

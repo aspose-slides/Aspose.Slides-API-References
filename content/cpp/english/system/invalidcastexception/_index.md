@@ -3,7 +3,7 @@ title: InvalidCastException
 second_title: Aspose.Slides for C++ API Reference
 description: InvalidCastException typedef
 type: docs
-weight: 4057
+weight: 4174
 url: /system/invalidcastexception/
 ---
 ## InvalidCastException typedef

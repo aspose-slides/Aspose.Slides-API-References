@@ -12,7 +12,7 @@ url: /aspose.slides/presentation/get_master/
 Returns a master slide defined in the presentation at the specified index. Read-only [Aspose::Slides::IMasterSlide](../../imasterslide/)
 
 ```cpp
-System::SharedPtr<IMasterSlide> Aspose::Slides::Presentation::get_Master(int32_t index) override
+System::SharedPtr<IMasterSlide> Aspose::Slides::Presentation::get_Master(int32_t index)
 ```
 
 ## See Also

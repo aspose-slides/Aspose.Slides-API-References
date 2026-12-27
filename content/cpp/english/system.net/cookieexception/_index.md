@@ -3,7 +3,7 @@ title: CookieException
 second_title: Aspose.Slides for C++ API Reference
 description: CookieException typedef
 type: docs
-weight: 677
+weight: 690
 url: /system.net/cookieexception/
 ---
 ## CookieException typedef

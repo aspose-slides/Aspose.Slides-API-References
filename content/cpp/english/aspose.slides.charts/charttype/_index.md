@@ -3,7 +3,7 @@ title: ChartType
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a type of chart.
 type: docs
-weight: 1483
+weight: 1509
 url: /aspose.slides.charts/charttype/
 ---
 ## ChartType enum

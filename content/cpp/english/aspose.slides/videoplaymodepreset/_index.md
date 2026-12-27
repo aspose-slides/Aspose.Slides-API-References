@@ -19,7 +19,7 @@ enum class VideoPlayModePreset
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Mixed | -1 |  |
+| Mixed | -1 | Mixed video play mode. |
 | Auto | 0 | Play automatically. |
 | OnClick | 1 | Play only when the video frame is clicked on. |
 | AllSlides | 2 | Play on all slides. |

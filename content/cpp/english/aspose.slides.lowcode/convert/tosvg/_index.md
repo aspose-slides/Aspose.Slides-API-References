@@ -92,13 +92,13 @@ auto callback = std::function<String(SharedPtr<Slide> slide, int32_t index)>([](
 Convert::ToSvg(pres, callback);
 ```
 
-## Convert::ToSvg(System::SharedPtr\<Presentation\>, System::SharedPtr\<Aspose::Slides::Export::ISVGOptions\>) method
+## Convert::ToSvg(System::SharedPtr\<Presentation\>, System::SharedPtr\<Export::ISVGOptions\>) method
 
 
 Converts [Presentation](../../../aspose.slides/presentation/) to SVG.
 
 ```cpp
-static void Aspose::Slides::LowCode::Convert::ToSvg(System::SharedPtr<Presentation> pres, System::SharedPtr<Aspose::Slides::Export::ISVGOptions> options)
+static void Aspose::Slides::LowCode::Convert::ToSvg(System::SharedPtr<Presentation> pres, System::SharedPtr<Export::ISVGOptions> options)
 ```
 
 
@@ -107,7 +107,7 @@ static void Aspose::Slides::LowCode::Convert::ToSvg(System::SharedPtr<Presentati
 | Parameter | Type | Description |
 | --- | --- | --- |
 | pres | [System::SharedPtr](../../../system/sharedptr/)\<[Presentation](../../../aspose.slides/presentation/)\> | Input presentation |
-| options | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::Export::ISVGOptions](../../../aspose.slides.export/isvgoptions/)\> | SVG export options |
+| options | [System::SharedPtr](../../../system/sharedptr/)\<[Export::ISVGOptions](../../../aspose.slides.export/isvgoptions/)\> | SVG export options |
 ## Remarks
 
 
@@ -122,13 +122,13 @@ svgOptions->set_VectorizeText(true);
 Convert::ToSvg(pres, svgOptions);
 ```
 
-## Convert::ToSvg(System::SharedPtr\<Presentation\>, Convert::GetOutPathCallback, System::SharedPtr\<Aspose::Slides::Export::ISVGOptions\>) method
+## Convert::ToSvg(System::SharedPtr\<Presentation\>, Convert::GetOutPathCallback, System::SharedPtr\<Export::ISVGOptions\>) method
 
 
 Converts [Presentation](../../../aspose.slides/presentation/) to SVG.
 
 ```cpp
-static void Aspose::Slides::LowCode::Convert::ToSvg(System::SharedPtr<Presentation> pres, Convert::GetOutPathCallback getOutPath, System::SharedPtr<Aspose::Slides::Export::ISVGOptions> options)
+static void Aspose::Slides::LowCode::Convert::ToSvg(System::SharedPtr<Presentation> pres, Convert::GetOutPathCallback getOutPath, System::SharedPtr<Export::ISVGOptions> options)
 ```
 
 
@@ -138,7 +138,7 @@ static void Aspose::Slides::LowCode::Convert::ToSvg(System::SharedPtr<Presentati
 | --- | --- | --- |
 | pres | [System::SharedPtr](../../../system/sharedptr/)\<[Presentation](../../../aspose.slides/presentation/)\> | Input presentation |
 | getOutPath | [Convert::GetOutPathCallback](../getoutpathcallback/) | Callback that returns the SVG output path for each slide in the presentation |
-| options | [System::SharedPtr](../../../system/sharedptr/)\<[Aspose::Slides::Export::ISVGOptions](../../../aspose.slides.export/isvgoptions/)\> | SVG export options |
+| options | [System::SharedPtr](../../../system/sharedptr/)\<[Export::ISVGOptions](../../../aspose.slides.export/isvgoptions/)\> | SVG export options |
 ## Remarks
 
 

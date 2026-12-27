@@ -3,7 +3,7 @@ title: IChartDataCell
 second_title: Aspose.Slides for C++ API Reference
 description: Represents cell for chart data.
 type: docs
-weight: 664
+weight: 690
 url: /aspose.slides.charts/ichartdatacell/
 ---
 ## IChartDataCell class

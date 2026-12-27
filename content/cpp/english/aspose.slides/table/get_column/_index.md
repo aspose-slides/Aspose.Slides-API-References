@@ -12,7 +12,7 @@ url: /aspose.slides/table/get_column/
 Returns a column at the specified index. Read-only [Aspose::Slides::IColumn](../../icolumn/).
 
 ```cpp
-System::SharedPtr<IColumn> Aspose::Slides::Table::get_Column(int32_t index) override
+System::SharedPtr<IColumn> Aspose::Slides::Table::get_Column(int32_t index)
 ```
 
 ## See Also

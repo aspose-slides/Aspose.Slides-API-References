@@ -37,8 +37,6 @@ shape->get_HyperlinkManager()->SetMacroHyperlinkClick(u"MacroName");
 ```
 
 
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

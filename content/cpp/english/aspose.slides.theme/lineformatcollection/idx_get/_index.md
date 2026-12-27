@@ -15,6 +15,13 @@ Gets the element at the specified index. Read-only [ILineFormat](../../../aspose
 System::SharedPtr<ILineFormat> Aspose::Slides::Theme::LineFormatCollection::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -60,7 +60,7 @@ void Aspose::Slides::GeometryPath::LineTo(System::Drawing::PointF point, uint32_
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Segment index is out of PathData range |
+| ArgumentOutOfRangeException | Segment index is out of PathData range |
 
 
 ## GeometryPath::LineTo(float, float, uint32_t) method
@@ -85,7 +85,7 @@ void Aspose::Slides::GeometryPath::LineTo(float x, float y, uint32_t index) over
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Segment index is out of PathData range |
+| ArgumentOutOfRangeException | Segment index is out of PathData range |
 
 
 ## See Also

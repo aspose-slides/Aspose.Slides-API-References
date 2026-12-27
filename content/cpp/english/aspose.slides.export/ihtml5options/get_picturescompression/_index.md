@@ -1,7 +1,7 @@
 ---
 title: get_PicturesCompression()
 second_title: Aspose.Slides for C++ API Reference
-description: Represents the pictures compression level Read PicturesCompression.
+description: "Represents the pictures compression level Read IHtml5Options::PicturesCompression."
 type: docs
 weight: 105
 url: /aspose.slides.export/ihtml5options/get_picturescompression/
@@ -9,7 +9,7 @@ url: /aspose.slides.export/ihtml5options/get_picturescompression/
 ## IHtml5Options::get_PicturesCompression() method
 
 
-Represents the pictures compression level Read [PicturesCompression](../../picturescompression/).
+Represents the pictures compression level Read [IHtml5Options::PicturesCompression](../).
 
 ```cpp
 virtual Aspose::Slides::Export::PicturesCompression Aspose::Slides::Export::IHtml5Options::get_PicturesCompression()=0

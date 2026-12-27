@@ -15,6 +15,18 @@ Creates new chart series and inserts it into the collection.
 System::SharedPtr<IChartSeries> Aspose::Slides::Charts::ChartSeriesCollection::Insert(int32_t index, ChartType type) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+| type | [ChartType](../../charttype/) | The type. |
+
+### Return Value
+
+The chart series.
+
 ## See Also
 
 * Enum [ChartType](../../charttype/)

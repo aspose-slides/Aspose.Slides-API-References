@@ -3,7 +3,7 @@ title: AreEqualMapOfObjects()
 second_title: Aspose.Slides for C++ API Reference
 description: "Equal-compares two maps using System::Object::Equals on elements."
 type: docs
-weight: 27
+weight: 53
 url: /system.testpredicates.details.sharedptrasserts/areequalmapofobjects/
 ---
 ## System::TestPredicates::Details::SharedPtrAsserts::AreEqualMapOfObjects(const T&, const T&) function

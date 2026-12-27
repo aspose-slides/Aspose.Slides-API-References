@@ -26,8 +26,6 @@ System::SharedPtr<IChartCategory> Aspose::Slides::Charts::ChartCategoryCollectio
 
 Added or existing category.
 
-
-
 ## ChartCategoryCollection::Add(System::SharedPtr\<System::Object\>) method
 
 
@@ -59,8 +57,6 @@ Added [IChartCategory](../../ichartcategory/).
 
 
 This method adds worksheet with name AUTO_DATA and adds all values there. If you use [ChartDataWorkbook](../../chartdataworkbook/) to add or edit cell values, be sure that you do not use this worksheet Maximum number of values added using this method must not exceed 16711680
-
-
 
 ## See Also
 

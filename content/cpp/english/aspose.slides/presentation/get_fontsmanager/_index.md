@@ -36,9 +36,6 @@ for (auto&& font : allFonts)
 presentation->Save(u"AddEmbeddedFont_out.pptx", SaveFormat::Pptx);
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

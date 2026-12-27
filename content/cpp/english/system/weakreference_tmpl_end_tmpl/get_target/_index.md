@@ -9,7 +9,7 @@ url: /system/weakreference_tmpl_end_tmpl/get_target/
 ## WeakReference\<\>::get_Target() const method
 
 
-Gets the object (the target) referenced by the current WeakReference object.
+Gets the object (the target) referenced by the current [WeakReference](../../weakreference/) object.
 
 ```cpp
 const WeakPtr<Object> & System::WeakReference<>::get_Target() const
@@ -18,7 +18,7 @@ const WeakPtr<Object> & System::WeakReference<>::get_Target() const
 
 ### Return Value
 
-[Object](../../object/) referenced by the current WeakReference object.
+[Object](../../object/) referenced by the current [WeakReference](../../weakreference/) object.
 
 ## See Also
 

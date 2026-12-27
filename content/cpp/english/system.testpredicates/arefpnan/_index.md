@@ -1,15 +1,15 @@
 ---
 title: AreFPNaN()
 second_title: Aspose.Slides for C++ API Reference
-description: namespace Details
+description: Checks that two floating point values are both NaNs. Handles situation when non-signalling NaN is supported.
 type: docs
-weight: 1
+weight: 27
 url: /system.testpredicates/arefpnan/
 ---
 ## System::TestPredicates::AreFPNaN(T1, T2) function
 
 
-namespace [Details](../../system.testpredicates.details/)
+Checks that two floating point values are both NaNs. Handles situation when non-signalling NaN is supported.
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<std::numeric_limits<T1>::has_quiet_NaN &&std::numeric_limits<T2>::has_quiet_NaN, bool>::type System::TestPredicates::AreFPNaN(T1 lhs, T2 rhs)
@@ -33,10 +33,7 @@ template<typename T1,typename T2> std::enable_if<std::numeric_limits<T1>::has_qu
 ### Return Value
 
 True if both **lhs** and **rhs** are floating point values, false otherwise.
-## Remarks
 
-
-Checks that two floating point values are both NaNs. Handles situation when non-signalling NaN is supported. 
 ## System::TestPredicates::AreFPNaN(T1, T2) function
 
 

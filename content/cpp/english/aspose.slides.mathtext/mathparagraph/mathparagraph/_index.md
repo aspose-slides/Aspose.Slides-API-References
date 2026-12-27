@@ -32,7 +32,14 @@ Initializes a new instance of the [MathParagraph](../) class.
 Aspose::Slides::MathText::MathParagraph::MathParagraph(System::SharedPtr<IMathBlock> mathBlock)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| mathBlock | [System::SharedPtr](../../../system/sharedptr/)\<[IMathBlock](../../imathblock/)\> | The math block. |
 ## Remarks
+
 
 
 Example: 

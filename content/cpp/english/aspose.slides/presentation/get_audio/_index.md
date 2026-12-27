@@ -12,7 +12,7 @@ url: /aspose.slides/presentation/get_audio/
 Return embedded audio file in the presentation at the specified index. Read-only [Aspose::Slides::IAudio](../../iaudio/)
 
 ```cpp
-System::SharedPtr<IAudio> Aspose::Slides::Presentation::get_Audio(int32_t index) override
+System::SharedPtr<IAudio> Aspose::Slides::Presentation::get_Audio(int32_t index)
 ```
 
 ## See Also

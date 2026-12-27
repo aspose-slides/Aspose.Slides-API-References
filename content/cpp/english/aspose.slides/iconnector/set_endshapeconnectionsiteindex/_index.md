@@ -20,7 +20,7 @@ virtual void Aspose::Slides::IConnector::set_EndShapeConnectionSiteIndex(uint32_
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when value is less than [get_EndShapeConnectedTo()](../get_endshapeconnectedto/)-\>[get_ConnectionSiteCount()](../../ishape/get_connectionsitecount/) |
+| [System::ArgumentException](../../../system/argumentexception/) | Thrown when value is less than EndShapeConnectedTo.ConnectionSiteCount |
 
 
 ## See Also

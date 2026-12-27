@@ -3,7 +3,7 @@ title: MulticastDelegate< ReturnType(ArgumentTypes...)>
 second_title: Aspose.Slides for C++ API Reference
 description: "Represents a collection of delegates. This type should be allocated on stack and passed to functions by value or by reference. Never use System::SmartPtr class to manage objects of this type."
 type: docs
-weight: 1106
+weight: 1145
 url: /system/multicastdelegate_tmpl_returntype_lbrace_argumenttypes_dots_rbrace__end_tmpl/
 ---
 ## MulticastDelegate\< ReturnType(ArgumentTypes...)\> class
@@ -30,12 +30,14 @@ template<class ReturnType,class...>class MulticastDelegate< ReturnType(ArgumentT
 | [MulticastDelegate](./multicastdelegate/)& [connect](./connect/)([Callback](./callback/)) | Adds the specified delegate to the collection. |
 | [MulticastDelegate](./multicastdelegate/)& [connect](./connect/)(std::function\<R(Args...)\>) | Adds the specified function object to the delegate collection. The function object is converted to the Callback delegate type before being added to the collection. |
 | [MulticastDelegate](./multicastdelegate/)& [connect](./connect/)([MulticastDelegate](./multicastdelegate/)&) | Adds the specified MulticastDelegate object to the delegate collection. |
+| [MulticastDelegate](./multicastdelegate/)& [connect](./connect/)(T&&) | Adds the delegates of the specified temporary MulticastDelegate object to the delegate collection. Allows connecting the result of a cast to the event's delegate type, e.g. connect(static_cast\<Handler\>(lambda)), which is what C# code like 'event += ((a, b) =\> ...)' is translated to. |
 | [MulticastDelegate](./multicastdelegate/)& [connect](./connect/)(MemberType ClassType::\*, ClassType \*) | Adds the specified non-static method of the specified object to the delegate collection. |
 | [MulticastDelegate](./multicastdelegate/)& [connect](./connect/)(MemberType ClassType::\*, const [SharedPtr](../sharedptr/)\<ClassType\>&) | Adds the specified non-static method of the specified object to the delegate collection. |
 | [MulticastDelegate](./multicastdelegate/)& [disconnect](./disconnect/)([Callback](./callback/)) | Removes the specified delegate from the delegate collection. |
 | [MulticastDelegate](./multicastdelegate/)& [disconnect](./disconnect/)(MemberType ClassType::\*, ClassType \*) | Removes the specified non-static method of the specified object from the delegate collection. |
 | [MulticastDelegate](./multicastdelegate/)& [disconnect](./disconnect/)(MemberType ClassType::\*, const [SharedPtr](../sharedptr/)\<ClassType\>&) | Removes the specified non-static method of the specified object from the delegate collection. |
 | [MulticastDelegate](./multicastdelegate/)& [disconnect](./disconnect/)([MulticastDelegate](./multicastdelegate/)&) | Removes the specified MulticastDelegate object from the delegate collection. |
+| [MulticastDelegate](./multicastdelegate/)& [disconnect](./disconnect/)(T&&) | Removes the delegates of the specified temporary MulticastDelegate object from the delegate collection. |
 | [MulticastDelegate](./multicastdelegate/)& [disconnect_all_slots](./disconnect_all_slots/)() | Removes all delegates from the delegate collection. |
 | **bool** [empty](./empty/)() const | Determines whether the delegate collection is empty. |
 | ReturnType [EndInvoke](./endinvoke/)(const [SharedPtr](../sharedptr/)\<[IAsyncResult](../iasyncresult/)\>&) | NOT IMPLEMENTED. |
@@ -51,6 +53,7 @@ template<class ReturnType,class...>class MulticastDelegate< ReturnType(ArgumentT
 |  [MulticastDelegate](./multicastdelegate/)([Callback](./callback/)&&) | Constructs an instance and puts the specified delegate to the delegates collection. |
 |  [MulticastDelegate](./multicastdelegate/)(T) | Constructs an instance and puts the specified value to the delegates collection. |
 |  [MulticastDelegate](./multicastdelegate/)(std::function\<ReturnType(ArgumentTypes...)\>) | Constructs an instance and puts the specified value to the delegates collection. |
+|  [MulticastDelegate](./multicastdelegate/)(F&&) | Constructs an instance and puts the specified callable to the delegates collection. Accepts lambdas, functors, and any callable convertible to std::function\<ReturnType(ArgumentTypes...)\>. |
 | **bool** [operator!=](./operator_not_equal/)(const std::nullptr_t&) const | Determines whether the delegate collection is not empty. |
 | **bool** [operator!=](./operator_not_equal/)(const [MulticastDelegate](./multicastdelegate/)&) const | Determines whether two instances of MulticastDelegate - the current object and the specified object - are inequal. |
 | ReturnType [operator()](./operator_call/)(ArgumentTypes...) const | Invokes all delegates currently present in the delegates collection. Delegates are invoked in the same order as they were added to the collection. The operator blocks while the delegates are executed. |

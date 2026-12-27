@@ -15,6 +15,23 @@ Return true if *chartType*  is one of 2D chart types.
 static bool Aspose::Slides::Charts::ChartTypeCharacterizer::Is2DChart(ChartType chartType)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| chartType | [ChartType](../../charttype/) | The chart type. |
+
+### Return Value
+
+**true**
+## Remarks
+
+
+
+if the condition is met; otherwise, **false**
+
+.
 ## See Also
 
 * Enum [ChartType](../../charttype/)

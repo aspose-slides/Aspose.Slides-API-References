@@ -19,10 +19,10 @@ enum class FilterEffectRevealType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| None | 0 |  |
-| In | 1 |  |
-| Out | 2 |  |
+| NotDefined | -1 | Not Defined filter effect reveal type. |
+| None | 0 | None filter effect reveal type. |
+| In | 1 | In filter effect reveal type. |
+| Out | 2 | Out filter effect reveal type. |
 
 ## See Also
 

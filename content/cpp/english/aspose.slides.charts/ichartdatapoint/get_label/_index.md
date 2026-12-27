@@ -3,7 +3,7 @@ title: get_Label()
 second_title: Aspose.Slides for C++ API Reference
 description: Represents the lable of chart data point. Read-only IDataLabel.
 type: docs
-weight: 92
+weight: 144
 url: /aspose.slides.charts/ichartdatapoint/get_label/
 ---
 ## IChartDataPoint::get_Label() method

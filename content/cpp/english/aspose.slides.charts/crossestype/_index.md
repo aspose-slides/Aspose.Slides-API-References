@@ -3,7 +3,7 @@ title: CrossesType
 second_title: Aspose.Slides for C++ API Reference
 description: Determines where axis will cross.
 type: docs
-weight: 1509
+weight: 1535
 url: /aspose.slides.charts/crossestype/
 ---
 ## CrossesType enum

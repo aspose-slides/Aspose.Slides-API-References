@@ -3,7 +3,7 @@ title: IWebRequestCreate
 second_title: Aspose.Slides for C++ API Reference
 description: "Provides the methods for creating the WebRequest class instances. Objects of this class should only be allocated using System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument."
 type: docs
-weight: 378
+weight: 391
 url: /system.net/iwebrequestcreate/
 ---
 ## IWebRequestCreate class

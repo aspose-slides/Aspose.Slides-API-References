@@ -3,7 +3,7 @@ title: set_LinkPathLong()
 second_title: Aspose.Slides for C++ API Reference
 description: "Sets the name of an video file which is linked to a VideoFrame. Write System::String."
 type: docs
-weight: 170
+weight: 196
 url: /aspose.slides/ivideoframe/set_linkpathlong/
 ---
 ## IVideoFrame::set_LinkPathLong(System::String) method

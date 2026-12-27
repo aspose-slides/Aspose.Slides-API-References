@@ -3,7 +3,7 @@ title: X509IncludeOption
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies what certificates in chain to include.
 type: docs
-weight: 248
+weight: 287
 url: /system.security.cryptography.x509certificates/x509includeoption/
 ---
 ## X509IncludeOption enum

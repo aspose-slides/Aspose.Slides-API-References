@@ -24,6 +24,13 @@ Initializes a new instance of the [Portion](../) class.
 Aspose::Slides::Portion::Portion(System::String str)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| str | [System::String](../../../system/string/) | The str. |
+
 ## Portion::Portion(System::SharedPtr\<Portion\>) constructor
 
 
@@ -32,6 +39,13 @@ Initializes a new instance of the [Portion](../) class.
 ```cpp
 Aspose::Slides::Portion::Portion(System::SharedPtr<Portion> portion)
 ```
+
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| portion | [System::SharedPtr](../../../system/sharedptr/)\<[Portion](../)\> | The portion. |
 
 ## See Also
 

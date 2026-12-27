@@ -19,9 +19,9 @@ enum class ColorSpace
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| RGB | 0 |  |
-| HSL | 1 |  |
+| NotDefined | -1 | Not Defined color space. |
+| RGB | 0 | RGB color space. |
+| HSL | 1 | HSL color space. |
 
 ## See Also
 

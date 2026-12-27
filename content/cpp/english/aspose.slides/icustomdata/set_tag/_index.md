@@ -12,7 +12,7 @@ url: /aspose.slides/icustomdata/set_tag/
 Set the Customer Data Tag specified at the index.
 
 ```cpp
-virtual void Aspose::Slides::ICustomData::set_Tag(System::String name, System::String value)=0
+void Aspose::Slides::ICustomData::set_Tag(System::String name, System::String value)
 ```
 
 ## See Also

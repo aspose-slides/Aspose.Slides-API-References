@@ -3,7 +3,7 @@ title: IChartData
 second_title: Aspose.Slides for C++ API Reference
 description: Represents data used for a chart plotting.
 type: docs
-weight: 651
+weight: 677
 url: /aspose.slides.charts/ichartdata/
 ---
 ## IChartData class
@@ -26,17 +26,17 @@ class IChartData : public virtual System::Object
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartCategoryCollection](../ichartcategorycollection/)\> [get_Categories](./get_categories/)() | Gets the primary categories (or both primary and secondary categories if [IChartData::set_UseSecondaryCategories](./set_usesecondarycategories/) is set to false). Read-only [IChartCategoryCollection](../ichartcategorycollection/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartCategory](../ichartcategory/)\> [get_Category](./get_category/)(**int32_t**) | Returns the primary category at the specified index. If [get_UseSecondaryCategories](./get_usesecondarycategories/) is false, get among all categories. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IChartCategory](../ichartcategory/)\> [get_Category](./get_category/)(**int32_t**) | Returns the primary category at the specified index. If [get_UseSecondaryCategories](./get_usesecondarycategories/) is false, get among all categories. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartDataWorkbook](../ichartdataworkbook/)\> [get_ChartDataWorkbook](./get_chartdataworkbook/)() | Gets the cells factory to create cells used for chart series or categories. Read-only [IChartDataWorkbook](../ichartdataworkbook/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartSeries](../ichartseries/)\> [get_ChartSeries](./get_chartseries/)(**int32_t**) | Returns the series at the specified index. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IChartSeries](../ichartseries/)\> [get_ChartSeries](./get_chartseries/)(**int32_t**) | Returns the series at the specified index. |
 | virtual [ChartDataSourceType](../chartdatasourcetype/) [get_DataSourceType](./get_datasourcetype/)() | Represents data source of the chart |
 | virtual [WorkbookType](../workbooktype/) [get_EmbeddedWorkbookType](./get_embeddedworkbooktype/)() | Gets the type of the embedded workbook. Returns [WorkbookType::NotDefined](../workbooktype/) if [IChartData::get_DataSourceType](./get_datasourcetype/) is [ChartDataSourceType::ExternalWorkbook](../chartdatasourcetype/). Read-only [WorkbookType](../workbooktype/). |
 | virtual [System::String](../../system/string/) [get_ExternalWorkbookPath](./get_externalworkbookpath/)() | Represents external workbook path if data source is external, null otherwise |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartCategoryCollection](../ichartcategorycollection/)\> [get_SecondaryCategories](./get_secondarycategories/)() | Gets the secondary categories if [IChartData::get_UseSecondaryCategories](./get_usesecondarycategories/) is true. Read-only [IChartCategoryCollection](../ichartcategorycollection/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartCategory](../ichartcategory/)\> [get_SecondaryCategory](./get_secondarycategory/)(**int32_t**) | Returns the secondary category at the specified index. If [get_UseSecondaryCategories](./get_usesecondarycategories/) is false, then [IChartData::get_SecondaryCategories](./get_secondarycategories/) is null. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IChartCategory](../ichartcategory/)\> [get_SecondaryCategory](./get_secondarycategory/)(**int32_t**) | Returns the secondary category at the specified index. If [get_UseSecondaryCategories](./get_usesecondarycategories/) is false, then SecondaryCategories is null. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartSeriesCollection](../ichartseriescollection/)\> [get_Series](./get_series/)() | Gets the series. Read-only [IChartSeriesCollection](../ichartseriescollection/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartSeriesGroup](../ichartseriesgroup/)\> [get_SeriesGroup](./get_seriesgroup/)([System::SharedPtr](../../system/sharedptr/)\<[IChartSeries](../ichartseries/)\>) |  |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartSeriesGroup](../ichartseriesgroup/)\> [get_SeriesGroup](./get_seriesgroup/)(**int32_t**) | Returns the group of series at the specified index. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IChartSeriesGroup](../ichartseriesgroup/)\> [get_SeriesGroup](./get_seriesgroup/)([System::SharedPtr](../../system/sharedptr/)\<[IChartSeries](../ichartseries/)\>) |  |
+| [System::SharedPtr](../../system/sharedptr/)\<[IChartSeriesGroup](../ichartseriesgroup/)\> [get_SeriesGroup](./get_seriesgroup/)(**int32_t**) | Returns the group of series at the specified index. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartSeriesGroupCollection](../ichartseriesgroupcollection/)\> [get_SeriesGroups](./get_seriesgroups/)() | Gets the groups of series. Read-only [IChartSeriesGroupCollection](../ichartseriesgroupcollection/). |
 | virtual **bool** [get_UseSecondaryCategories](./get_usesecondarycategories/)() | If set to false then [IChartData::get_SecondaryCategories](./get_secondarycategories/) returns null and data in [IChartData::get_Categories](./get_categories/) is used both for primary and secondary series. If set to true then data in [IChartData::get_SecondaryCategories](./get_secondarycategories/) is used for secondary series and data in [IChartData::get_Categories](./get_categories/) is used for primary series. Read **bool**. |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
@@ -55,6 +55,7 @@ class IChartData : public virtual System::Object
 | static std::enable_if\<\![IsSmartPtr](../../system/issmartptr/)\<T\>::value, **bool**\>::type [ReferenceEquals](../../system/object/referenceequals/)(T const&, std::nullptr_t) | Reference-compares value type object with nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, std::nullptr_t) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of string and nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
+| virtual void [RefreshData](./refreshdata/)() | Refreshes the chart data by reloading it from the source workbook. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | virtual void [set_UseSecondaryCategories](./set_usesecondarycategories/)(**bool**) | If set to false then [IChartData::get_SecondaryCategories](./get_secondarycategories/) returns null and data in [IChartData::get_Categories](./get_categories/) is used both for primary and secondary series. If set to true then data in [IChartData::get_SecondaryCategories](./get_secondarycategories/) is used for secondary series and data in [IChartData::get_Categories](./get_categories/) is used for primary series. Write **bool**. |
 | virtual void [SetExternalWorkbook](./setexternalworkbook/)([System::String](../../system/string/)) | Sets external workbook as a data source for the chart. [Chart](../chart/) data will be updated from the target workbook. |

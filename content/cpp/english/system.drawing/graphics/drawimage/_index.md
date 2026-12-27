@@ -49,6 +49,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | srcRect | const [RectangleF](../../rectanglef/)& | A rectangle that defines the region of the specified image to draw |
 | srcUnit | [GraphicsUnit](../../graphicsunit/) | The measurement units used by **srcRect** parameter |
 | imgAttributes | const [Imaging::ImageAttributesPtr](../../../system.drawing.imaging/imageattributesptr/)& | Specifies coloring and gamma information for the image |
+## Remarks
+
+
+
+Currently, only Default and [Bitmap](../../bitmap/) color-key settings are applied. 
 
 ## Graphics::DrawImage(const SharedPtr\<Image\>&, const System::Details::ArrayView\<PointF\>&, const RectangleF&, GraphicsUnit, const Imaging::ImageAttributesPtr&) method
 
@@ -69,6 +74,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | srcRect | const [RectangleF](../../rectanglef/)& | A rectangle that defines the region of the specified image to draw |
 | srcUnit | [GraphicsUnit](../../graphicsunit/) | The measurement units used by **srcRect** parameter |
 | imgAttributes | const [Imaging::ImageAttributesPtr](../../../system.drawing.imaging/imageattributesptr/)& | Specifies coloring and gamma information for the image |
+## Remarks
+
+
+
+Currently, only Default and [Bitmap](../../bitmap/) color-key settings are applied. 
 
 ## Graphics::DrawImage(const SharedPtr\<Image\>&, const System::Details::StackArray\<PointF, N\>&, const RectangleF&, GraphicsUnit, const Imaging::ImageAttributesPtr&) method
 
@@ -89,6 +99,11 @@ template<std::size_t> void System::Drawing::Graphics::DrawImage(const SharedPtr<
 | srcRect | const [RectangleF](../../rectanglef/)& | A rectangle that defines the region of the specified image to draw |
 | srcUnit | [GraphicsUnit](../../graphicsunit/) | The measurement units used by **srcRect** parameter |
 | imgAttributes | const [Imaging::ImageAttributesPtr](../../../system.drawing.imaging/imageattributesptr/)& | Specifies coloring and gamma information for the image |
+## Remarks
+
+
+
+Currently, only Default and [Bitmap](../../bitmap/) color-key settings are applied. 
 
 ## Graphics::DrawImage(const SharedPtr\<Image\>&, int, int) method
 
@@ -314,6 +329,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | srcHeight | int | The height of the upper left corner of the rectangle that specifies the portion of the image to draw |
 | srcUnit | [GraphicsUnit](../../graphicsunit/) | The measurement units in which parameters **srcX**, **srcY**, **srcWidth** and **srcHeight** are specified |
 | imgAttributes | const [Imaging::ImageAttributesPtr](../../../system.drawing.imaging/imageattributesptr/)& | Specifies coloring and gamma information for the image |
+## Remarks
+
+
+
+Currently, only Default and [Bitmap](../../bitmap/) color-key settings are applied. 
 
 ## Graphics::DrawImage(const SharedPtr\<Image\>&, Rectangle, float, float, float, float, GraphicsUnit, const Imaging::ImageAttributesPtr&) method
 
@@ -337,6 +357,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | srcHeight | **float** | The height of the upper left corner of the rectangle that specifies the portion of the image to draw |
 | srcUnit | [GraphicsUnit](../../graphicsunit/) | The measurement units in which parameters **srcX**, **srcY**, **srcWidth** and **srcHeight** are specified |
 | imgAttributes | const [Imaging::ImageAttributesPtr](../../../system.drawing.imaging/imageattributesptr/)& | Specifies coloring and gamma information for the image |
+## Remarks
+
+
+
+Currently, only Default and [Bitmap](../../bitmap/) color-key settings are applied. 
 
 ## Graphics::DrawImage(const SharedPtr\<Image\>&, Rectangle, int, int, int, int, GraphicsUnit) method
 
@@ -520,6 +545,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 | srcRect | [Rectangle](../../rectangle/) | A rectangle that defines the region of the specified image to draw |
 | srcUnit | [GraphicsUnit](../../graphicsunit/) | The measurement units used by **srcRect** parameter |
 | imageAttr | const [SharedPtr](../../../system/sharedptr/)\<[Imaging::ImageAttributes](../../../system.drawing.imaging/imageattributes/)\>& | Specifies coloring and gamma information for the image |
+## Remarks
+
+
+
+Currently, only Default and [Bitmap](../../bitmap/) color-key settings are applied. 
 
 ## Graphics::DrawImage(const SharedPtr\<Image\>&, float, float, RectangleF, GraphicsUnit) method
 

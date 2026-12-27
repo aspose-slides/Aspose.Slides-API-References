@@ -12,7 +12,7 @@ url: /aspose.slides/shapestyle/
 Represent shape's style reference.
 
 ```cpp
-class ShapeStyle : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Shape>>,
+class ShapeStyle : public Aspose::Slides::DomObject<System::SharedPtr<Shape>>,
                    public Aspose::Slides::IShapeStyle
 ```
 
@@ -30,7 +30,7 @@ class ShapeStyle : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Sl
 | **uint32_t** [get_EffectStyleIndex](./get_effectstyleindex/)() override | Returns shape's effect column index in a style matrix. Read **uint32_t**. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IColorFormat](../icolorformat/)\> [get_FillColor](./get_fillcolor/)() override | Returns a shape's fill color. Read-only [IColorFormat](../icolorformat/). |
 | **int16_t** [get_FillStyleIndex](./get_fillstyleindex/)() override | Returns shape's fill column index in style matrices. 0 means no fill, positive value - index in theme's fill styles, negative value - index in theme's background styles. Read **int16_t**. |
-| [Aspose::Slides::FontCollectionIndex](../fontcollectionindex/) [get_FontCollectionIndex](./get_fontcollectionindex/)() override | Returns shape's font index in a font collection. Read [Slides::FontCollectionIndex](../fontcollectionindex/). |
+| [Aspose::Slides::FontCollectionIndex](../fontcollectionindex/) [get_FontCollectionIndex](./get_fontcollectionindex/)() override | Returns shape's font index in a font collection. Read [Aspose::Slides::FontCollectionIndex](../fontcollectionindex/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IColorFormat](../icolorformat/)\> [get_FontColor](./get_fontcolor/)() override | Returns a shape's font color. Read-only [IColorFormat](../icolorformat/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IColorFormat](../icolorformat/)\> [get_LineColor](./get_linecolor/)() override | Returns a shape's outline color. Read-only [IColorFormat](../icolorformat/). |
 | **uint16_t** [get_LineStyleIndex](./get_linestyleindex/)() override | Returns line's column index in a style matrix. Read **uint16_t**. |
@@ -51,7 +51,7 @@ class ShapeStyle : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Sl
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | void [set_EffectStyleIndex](./set_effectstyleindex/)(**uint32_t**) override | Sets shape's effect column index in a style matrix. Write **uint32_t**. |
 | void [set_FillStyleIndex](./set_fillstyleindex/)(**int16_t**) override | Sets shape's fill column index in style matrices. 0 means no fill, positive value - index in theme's fill styles, negative value - index in theme's background styles. Write **int16_t**. |
-| void [set_FontCollectionIndex](./set_fontcollectionindex/)([Aspose::Slides::FontCollectionIndex](../fontcollectionindex/)) override | Sets shape's font index in a font collection. Write [Slides::FontCollectionIndex](../fontcollectionindex/). |
+| void [set_FontCollectionIndex](./set_fontcollectionindex/)([Aspose::Slides::FontCollectionIndex](../fontcollectionindex/)) override | Sets shape's font index in a font collection. Write [Aspose::Slides::FontCollectionIndex](../fontcollectionindex/). |
 | void [set_LineStyleIndex](./set_linestyleindex/)(**uint16_t**) override | Sets line's column index in a style matrix. Write **uint16_t**. |
 | void [SetTemplateWeakPtr](./settemplateweakptr/)(**uint32_t**) override | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |

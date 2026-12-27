@@ -3,7 +3,7 @@ title: PlatformID
 second_title: Aspose.Slides for C++ API Reference
 description: Represents an operating system platform.
 type: docs
-weight: 3212
+weight: 3303
 url: /system/platformid/
 ---
 ## PlatformID enum

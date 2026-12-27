@@ -15,6 +15,13 @@ Delete grouping item for defined level.
 void Aspose::Slides::Charts::ChartCategoryLevelsManager::DeleteGroupingItem(int32_t level) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| level | **int32_t** | The level. |
+
 ## See Also
 
 * Class [ChartCategoryLevelsManager](../)

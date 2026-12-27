@@ -19,9 +19,9 @@ enum class NewLineType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Windows | 0 | DOS & Windows OS new line - \\r\\n |
-| Unix | 1 | Unix & Mac OS X new line - \\n |
-| Mac | 2 | Mac (OS 9) new line - \\r |
+| Windows | 0 | Windows new line sequence: carriage return followed by line feed (**\\r<br>**). |
+| Unix | 1 | Unix and macOS new line sequence: line feed (**<br>**). |
+| Mac | 2 | Classic Mac OS (OS 9) new line sequence: carriage return (**\\r**). |
 
 ## Remarks
 

@@ -3,7 +3,7 @@ title: ChartTitle
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart title properties.
 type: docs
-weight: 326
+weight: 339
 url: /aspose.slides.charts/charttitle/
 ---
 ## ChartTitle class
@@ -27,10 +27,10 @@ class ChartTitle : public Aspose::Slides::Charts::IChartTitle,
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
-| **float** [get_ActualHeight](./get_actualheight/)() override | Specifies actual height of the chart element. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
-| **float** [get_ActualWidth](./get_actualwidth/)() override | Specifies actual width of the chart element. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
-| **float** [get_ActualX](./get_actualx/)() override | Specifies actual x location (left) of the chart element relative to the left top corner of the chart. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
-| **float** [get_ActualY](./get_actualy/)() override | Specifies actual top of the chart element relative to the left top corner of the chart. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| **float** [get_ActualHeight](./get_actualheight/)() override | Specifies actual height of the chart element. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| **float** [get_ActualWidth](./get_actualwidth/)() override | Specifies actual width of the chart element. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| **float** [get_ActualX](./get_actualx/)() override | Specifies actual x location (left) of the chart element relative to the left top corner of the chart. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| **float** [get_ActualY](./get_actualy/)() override | Specifies actual top of the chart element relative to the left top corner of the chart. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
 | **float** [get_Bottom](./get_bottom/)() override | Bottom. Read-only **float**. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChart](../ichart/)\> [get_Chart](./get_chart/)() override | Returns the parent chart. Read-only [IChart](../ichart/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IFormat](../iformat/)\> [get_Format](./get_format/)() override | Returns the fill, line, effect styles of a title. Read-only [IFormat](../iformat/). |
@@ -38,7 +38,7 @@ class ChartTitle : public Aspose::Slides::Charts::IChartTitle,
 | **bool** [get_Overlay](./get_overlay/)() override | Determines whether other chart elements shall be allowed to overlap title. Read **bool**. |
 | **float** [get_Right](./get_right/)() override | Right. Read-only **float**. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartTextFormat](../icharttextformat/)\> [get_TextFormat](./get_textformat/)() override | Returns text format. Read-only [IChartTextFormat](../icharttextformat/). |
-| [System::SharedPtr](../../system/sharedptr/)\<[ITextFrame](../../aspose.slides/itextframe/)\> [get_TextFrameForOverriding](./get_textframeforoverriding/)() override | Can contain a rich formatted text. If this property is not null then this formatted text value overrides auto-generated text. Auto-generated text is an implicit property of the data label, the display unit label of the value axis, the axis title, the chart title, the label of the trendline. Auto-generated text is formatted with the [IFormattedTextContainer::get_TextFormat](../iformattedtextcontainer/get_textformat/) property. Read-only [ITextFrame](../../aspose.slides/itextframe/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ITextFrame](../../aspose.slides/itextframe/)\> [get_TextFrameForOverriding](./get_textframeforoverriding/)() override | Can contain a rich formatted text. If this property is not null then this formatted text value overrides auto-generated text. Auto-generated text is an implicit property of the data label, the display unit label of the value axis, the axis title, the chart title, the label of the trendline. Auto-generated text is formatted with the IFormattedTextContainer.TextFormat property. Read-only [ITextFrame](../../aspose.slides/itextframe/). |
 | **float** [get_Width](./get_width/)() override | Returns the width of a title as a fraction of the width of the chart. Read **float**. |
 | **float** [get_X](./get_x/)() override | Returns the x coordinate of a title as a fraction of the width of the chart. Read **float**. |
 | **float** [get_Y](./get_y/)() override | Returns the y coordinate of a title as a fraction of the height of the chart. Read **float**. |

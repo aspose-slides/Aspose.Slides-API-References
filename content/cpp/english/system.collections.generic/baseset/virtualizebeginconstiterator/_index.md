@@ -3,7 +3,7 @@ title: virtualizeBeginConstIterator()
 second_title: Aspose.Slides for C++ API Reference
 description: Gets the implementation of begin const iterator for the current container.
 type: docs
-weight: 222
+weight: 235
 url: /system.collections.generic/baseset/virtualizebeginconstiterator/
 ---
 ## BaseSet::virtualizeBeginConstIterator() const method

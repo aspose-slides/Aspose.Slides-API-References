@@ -3,7 +3,7 @@ title: CancellationTokenSource
 second_title: Aspose.Slides for C++ API Reference
 description: A cancellation token source that can be used to trigger cancellation notifications.
 type: docs
-weight: 40
+weight: 53
 url: /system.threading/cancellationtokensource/
 ---
 ## CancellationTokenSource class

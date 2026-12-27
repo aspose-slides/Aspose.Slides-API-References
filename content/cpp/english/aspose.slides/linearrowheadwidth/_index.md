@@ -19,10 +19,10 @@ enum class LineArrowheadWidth : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Narrow | 0 |  |
-| Medium | 1 |  |
-| Wide | 2 |  |
+| NotDefined | -1 | Not Defined line arrowhead width. |
+| Narrow | 0 | Narrow line arrowhead width. |
+| Medium | 1 | Medium line arrowhead width. |
+| Wide | 2 | Wide line arrowhead width. |
 
 ## See Also
 

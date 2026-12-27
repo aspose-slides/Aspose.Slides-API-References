@@ -15,9 +15,6 @@ Represents the format of the error bars. Read [IFormat](../../iformat/).
 virtual System::SharedPtr<IFormat> Aspose::Slides::Charts::IErrorBarsFormat::get_Format()=0
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

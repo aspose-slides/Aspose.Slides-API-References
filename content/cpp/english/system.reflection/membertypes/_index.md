@@ -3,7 +3,7 @@ title: MemberTypes
 second_title: Aspose.Slides for C++ API Reference
 description: Marks each type of member.
 type: docs
-weight: 183
+weight: 196
 url: /system.reflection/membertypes/
 ---
 ## MemberTypes enum

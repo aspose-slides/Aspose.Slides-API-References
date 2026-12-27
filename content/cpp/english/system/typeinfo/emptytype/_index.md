@@ -3,7 +3,7 @@ title: EmptyType
 second_title: Aspose.Slides for C++ API Reference
 description: Constant representing empty list of TypeInfo.
 type: docs
-weight: 703
+weight: 755
 url: /system/typeinfo/emptytype/
 ---
 ## EmptyType field

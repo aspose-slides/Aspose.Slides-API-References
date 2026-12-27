@@ -3,7 +3,7 @@ title: ImplementsInterface< T, IComparable< T > >
 second_title: Aspose.Slides for C++ API Reference
 description: Template predicate that checks if boxed object should implement IComparable interface by itself.
 type: docs
-weight: 79
+weight: 118
 url: /system.boxedvaluedetail/implementsinterface_tmpl_t__icomparable_tmpl_t__end_tmpl__end_tmpl/
 ---
 ## ImplementsInterface\< T, IComparable\< T \> \> struct

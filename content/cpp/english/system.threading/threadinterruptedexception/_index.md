@@ -3,7 +3,7 @@ title: ThreadInterruptedException
 second_title: Aspose.Slides for C++ API Reference
 description: ThreadInterruptedException typedef
 type: docs
-weight: 391
+weight: 430
 url: /system.threading/threadinterruptedexception/
 ---
 ## ThreadInterruptedException typedef

@@ -28,9 +28,6 @@ options->set_ExportHiddenSlides(true);
 pres->Save(options);
 ```
 
-
-
-
 ## See Also
 
 * Class [IXamlOptions](../)

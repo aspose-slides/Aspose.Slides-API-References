@@ -3,7 +3,7 @@ title: SendOrPostCallback
 second_title: Aspose.Slides for C++ API Reference
 description: SendOrPostCallback typedef
 type: docs
-weight: 404
+weight: 443
 url: /system.threading/sendorpostcallback/
 ---
 ## SendOrPostCallback typedef

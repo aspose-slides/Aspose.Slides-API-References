@@ -26,13 +26,13 @@ void Aspose::Slides::MasterLayoutSlideCollection::RemoveAt(int32_t index) overri
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if layout is used in presentation (its HasDependingSlides property is true). |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if layout is used in presentation (its HasDependingSlides property is true). |
 
 ## Remarks
 
 
 
-1) To avoid throwing of the PptxEditException check layout's HasDependingSlides property before. 2) You can use also [ILayoutSlide::Remove](../../ilayoutslide/remove/) method to simplify code. 
+1) To avoid throwing of the PptxEditException check layout's HasDependingSlides property before. 2) You can use also [ILayoutSlide::Remove()](../../ilayoutslide/remove/) method to simplify code. 
 ## See Also
 
 * Class [MasterLayoutSlideCollection](../)

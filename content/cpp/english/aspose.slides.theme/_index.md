@@ -3,7 +3,7 @@ title: "Aspose::Slides::Theme"
 second_title: Aspose.Slides for C++ API Reference
 description: "Aspose::Slides::Theme namespace"
 type: docs
-weight: 222
+weight: 235
 url: /aspose.slides.theme/
 ---
 

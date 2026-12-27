@@ -3,7 +3,7 @@ title: IEnumerablePtr
 second_title: Aspose.Slides for C++ API Reference
 description: Enumerable interface pointer.
 type: docs
-weight: 339
+weight: 352
 url: /system.collections.generic/baseset/ienumerableptr/
 ---
 ## IEnumerablePtr typedef

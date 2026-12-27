@@ -22,7 +22,7 @@ virtual System::String Aspose::Slides::IParagraphCollection::ExportToHtml(int32_
 | --- | --- | --- |
 | firstParagraphIndex | **int32_t** | First paragraph index **int32_t** |
 | paragraphsCount | **int32_t** | [Paragraph](../../paragraph/) count **int32_t** |
-| options | [System::SharedPtr](../../../system/sharedptr/)\<[Export::ITextToHtmlConversionOptions](../../../aspose.slides.export/itexttohtmlconversionoptions/)\> | Convert options [Export::ITextToHtmlConversionOptions](../../../aspose.slides.export/itexttohtmlconversionoptions/) |
+| options | [System::SharedPtr](../../../system/sharedptr/)\<[Export::ITextToHtmlConversionOptions](../../../aspose.slides.export/itexttohtmlconversionoptions/)\> | Convert options [ITextToHtmlConversionOptions](../) |
 
 ### Return Value
 

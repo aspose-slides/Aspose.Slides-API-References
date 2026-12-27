@@ -3,7 +3,7 @@ title: HttpResponseHeader
 second_title: Aspose.Slides for C++ API Reference
 description: Enumerates the http response headers.
 type: docs
-weight: 599
+weight: 612
 url: /system.net/httpresponseheader/
 ---
 ## HttpResponseHeader enum

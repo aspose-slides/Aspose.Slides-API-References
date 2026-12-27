@@ -33,7 +33,7 @@ class Reflection : public Aspose::Slides::Effects::IReflection,
 | **float** [get_EndPosAlpha](./get_endposalpha/)() override | Specifies the end position (along the alpha gradient ramp) of the end alpha value (percents). Read **float**. |
 | **float** [get_EndReflectionOpacity](./get_endreflectionopacity/)() override | End reflection opacity. (percents). Read **float**. |
 | **float** [get_FadeDirection](./get_fadedirection/)() override | Specifies the direction to offset the reflection. (angle). Read **float**. |
-| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../../aspose.slides/ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../../aspose.slides/ipviobject/get_parent_ipresentationcomponent/)() | Returns parent [IPresentationComponent](../../aspose.slides/ipresentationcomponent/). Read-only [IPresentationComponent](../../aspose.slides/ipresentationcomponent/). |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../../aspose.slides/ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../../aspose.slides/ipviobject/get_parent_ipresentationcomponent/)() |  |
 | [RectangleAlignment](../../aspose.slides/rectanglealignment/) [get_RectangleAlign](./get_rectanglealign/)() override | Rectangle alignment. Read [RectangleAlignment](../../aspose.slides/rectanglealignment/). |
 | **bool** [get_RotateShadowWithShape](./get_rotateshadowwithshape/)() override | Specifies whether the reflection should rotate with the shape if the shape is rotated. Read **bool**. |
 | **double** [get_ScaleHorizontal](./get_scalehorizontal/)() override | Specifies the horizontal scaling factor, negative scaling causes a flip. (percents) Read **double**. |
@@ -42,7 +42,7 @@ class Reflection : public Aspose::Slides::Effects::IReflection,
 | **double** [get_SkewVertical](./get_skewvertical/)() override | Specifies the vertical skew angle. Read **double**. |
 | **float** [get_StartPosAlpha](./get_startposalpha/)() override | Specifies the start position (along the alpha gradient ramp) of the start alpha value (percents). Read **float**. |
 | **float** [get_StartReflectionOpacity](./get_startreflectionopacity/)() override | Starting reflection opacity. (percents). Read **float**. |
-| virtual ASPOSE_SLIDES_LOCAL_API **uint32_t** [get_Version](../../aspose.slides/ipviobject/get_version/)() | Version. Read-only **uint32_t**. |
+| virtual ASPOSE_SLIDES_LOCAL_API **uint32_t** [get_Version](../../aspose.slides/ipviobject/get_version/)() |  |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IReflectionEffectiveData](../ireflectioneffectivedata/)\> [GetEffective](./geteffective/)() override | Gets effective [Reflection](./) effect data with the inheritance applied. |
 | **int32_t** [GetHashCode](./gethashcode/)() const override | Serves as a hash function for a particular type. |

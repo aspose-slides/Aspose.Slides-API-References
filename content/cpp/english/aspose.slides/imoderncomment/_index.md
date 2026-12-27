@@ -82,9 +82,6 @@ auto modernComment = newAuthor->get_Comments()->AddModernComment(u"This is moder
 pres->Save(u"output.pptx", SaveFormat::Pptx);
 ```
 
-
-
-
 ## See Also
 
 * Class [IComment](../icomment/)

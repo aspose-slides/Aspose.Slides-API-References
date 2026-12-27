@@ -12,7 +12,7 @@ url: /aspose.slides/notesslidemanager/
 Notes slide manager.
 
 ```cpp
-class NotesSlideManager : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Slide>>,
+class NotesSlideManager : public Aspose::Slides::DomObject<System::SharedPtr<Slide>>,
                           public Aspose::Slides::INotesSlideManager
 ```
 

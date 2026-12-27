@@ -19,12 +19,12 @@ enum class BehaviorAdditiveType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| None | 0 |  |
-| Base | 1 |  |
-| Sum | 2 |  |
-| Replace | 3 |  |
-| Multiply | 4 |  |
+| NotDefined | -1 | Not Defined behavior additive type. |
+| None | 0 | None behavior additive type. |
+| Base | 1 | Base behavior additive type. |
+| Sum | 2 | Sum behavior additive type. |
+| Replace | 3 | Replace behavior additive type. |
+| Multiply | 4 | Multiply behavior additive type. |
 
 ## See Also
 

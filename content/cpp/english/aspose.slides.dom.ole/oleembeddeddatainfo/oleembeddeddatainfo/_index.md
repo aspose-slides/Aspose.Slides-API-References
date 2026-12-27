@@ -24,6 +24,14 @@ Creates a new instance of an embedded data info for OLE object.
 Aspose::Slides::DOM::Ole::OleEmbeddedDataInfo::OleEmbeddedDataInfo(System::ArrayPtr<uint8_t> embeddedFileData, System::String embeddedFileExtension)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| embeddedFileData | [System::ArrayPtr](../../../system/arrayptr/)\<**uint8_t**\> | The file data of the embedded OLE object. |
+| embeddedFileExtension | [System::String](../../../system/string/) | The file extension of the embedded OLE object. |
+
 ## See Also
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

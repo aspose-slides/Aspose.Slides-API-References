@@ -15,6 +15,11 @@ Gets document properties of binded presentation.
 System::SharedPtr<IDocumentProperties> Aspose::Slides::PresentationInfo::ReadDocumentProperties() override
 ```
 
+
+### Return Value
+
+The document properties.
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

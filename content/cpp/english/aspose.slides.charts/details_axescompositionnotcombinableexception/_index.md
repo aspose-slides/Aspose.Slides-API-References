@@ -3,7 +3,7 @@ title: Details_AxesCompositionNotCombinableException
 second_title: Aspose.Slides for C++ API Reference
 description: Exception which thrown when axes composition of the series is not combinable with present axes composition in chart.
 type: docs
-weight: 430
+weight: 443
 url: /aspose.slides.charts/details_axescompositionnotcombinableexception/
 ---
 ## Details_AxesCompositionNotCombinableException class

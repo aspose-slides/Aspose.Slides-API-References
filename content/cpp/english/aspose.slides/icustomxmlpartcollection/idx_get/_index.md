@@ -22,16 +22,17 @@ virtual System::SharedPtr<ICustomXmlPart> Aspose::Slides::ICustomXmlPartCollecti
 | --- | --- | --- |
 | index | **int32_t** | The zero-based index of the element to get. |
 
-### Return Value
-
-The element at the specified index.
-
 ### Exceptions
 
 | Exception | Description |
 | --- | --- |
 | [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | index is less than 0.-or-index is equal to or greater than Count |
 
+## Remarks
+
+
+
+The element at the specified index.
 
 ## See Also
 

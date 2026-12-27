@@ -16,9 +16,11 @@ System::SharedPtr<IChartSeries> Aspose::Slides::Charts::ChartSeriesCollection::i
 ```
 
 
-### Return Value
+### Arguments
 
-The element at the specified index.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
 
 ### Exceptions
 
@@ -26,9 +28,11 @@ The element at the specified index.
 | --- | --- |
 | [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | *index*  is not a valid index in the [IList](../../../system.collections.generic/ilist/). |
 
+## Remarks
 
 
 
+The element at the specified index. 
 
 ## See Also
 

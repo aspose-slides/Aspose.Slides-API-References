@@ -21,11 +21,11 @@ virtual System::SharedPtr<IPPImage> Aspose::Slides::IImageCollection::idx_get(in
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index. |
+## Remarks
 
-### Return Value
+
 
 Image.
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -1,7 +1,7 @@
 ---
 title: get_ContentType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns a MIME type of an image, encoded in PPImage::get_BinaryData. Read-only System::String."
+description: "Returns a MIME type of an image, encoded in Aspose::Slides::PPImage::get_BinaryData. Read-only System::String."
 type: docs
 weight: 53
 url: /aspose.slides/ppimage/get_contenttype/
@@ -9,7 +9,7 @@ url: /aspose.slides/ppimage/get_contenttype/
 ## PPImage::get_ContentType() method
 
 
-Returns a MIME type of an image, encoded in [PPImage::get_BinaryData](../get_binarydata/). Read-only [System::String](../../../system/string/).
+Returns a MIME type of an image, encoded in [Aspose::Slides::PPImage::get_BinaryData](../get_binarydata/). Read-only [System::String](../../../system/string/).
 
 ```cpp
 System::String Aspose::Slides::PPImage::get_ContentType() override

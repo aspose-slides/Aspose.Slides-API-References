@@ -12,7 +12,7 @@ url: /aspose.slides.charts/ilegend/get_entry/
 Get properties of legend entry corresponding to data point in chart at the specified index. In case of chart types: bar-of-pie, exploded pie, exploded pie 3D, pie, pie 3D, pie-of-pie, data point is taken from first series.
 
 ```cpp
-virtual System::SharedPtr<ILegendEntryProperties> Aspose::Slides::Charts::ILegend::get_Entry(int32_t index)=0
+System::SharedPtr<ILegendEntryProperties> Aspose::Slides::Charts::ILegend::get_Entry(int32_t index)
 ```
 
 ## See Also

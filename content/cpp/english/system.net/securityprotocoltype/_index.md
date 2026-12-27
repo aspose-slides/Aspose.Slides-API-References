@@ -3,7 +3,7 @@ title: SecurityProtocolType
 second_title: Aspose.Slides for C++ API Reference
 description: Enumerates the security protocol types.
 type: docs
-weight: 625
+weight: 638
 url: /system.net/securityprotocoltype/
 ---
 ## SecurityProtocolType enum

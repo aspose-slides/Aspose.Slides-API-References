@@ -3,7 +3,7 @@ title: FtpWebRequest
 second_title: Aspose.Slides for C++ API Reference
 description: Implements a File Transfer Protocol (FTP) client. Dummy class making it possible linking translated code with FtpWebRequest references, but not executing it. Contains no properly implemented members.
 type: docs
-weight: 170
+weight: 183
 url: /system.net/ftpwebrequest/
 ---
 ## FtpWebRequest class

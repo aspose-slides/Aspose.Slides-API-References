@@ -22,6 +22,16 @@ bool Aspose::Slides::Animation::BehaviorPropertyCollection::Remove(const System:
 | --- | --- | --- |
 | item | const [System::SharedPtr](../../../system/sharedptr/)\<[IBehaviorProperty](../../ibehaviorproperty/)\>& | Property to remove. |
 
+### Return Value
+
+**true**
+## Remarks
+
+
+
+if the item was removed; otherwise, **false**
+
+.
 ## BehaviorPropertyCollection::Remove(const System::String&) method
 
 
@@ -38,6 +48,16 @@ bool Aspose::Slides::Animation::BehaviorPropertyCollection::Remove(const System:
 | --- | --- | --- |
 | propertyValue | const [System::String](../../../system/string/)& | Value of the property to remove. |
 
+### Return Value
+
+**true**
+## Remarks
+
+
+
+if the item was removed; otherwise, **false**
+
+.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

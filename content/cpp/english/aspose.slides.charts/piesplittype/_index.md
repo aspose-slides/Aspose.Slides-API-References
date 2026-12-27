@@ -3,7 +3,7 @@ title: PieSplitType
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a type of splitting points in the second pie or bar on a pie-of-pie or bar-of-pie chart.
 type: docs
-weight: 1665
+weight: 1691
 url: /aspose.slides.charts/piesplittype/
 ---
 ## PieSplitType enum

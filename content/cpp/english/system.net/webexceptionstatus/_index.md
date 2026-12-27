@@ -3,7 +3,7 @@ title: WebExceptionStatus
 second_title: Aspose.Slides for C++ API Reference
 description: Enumerates the status codes of the WebException class.
 type: docs
-weight: 651
+weight: 664
 url: /system.net/webexceptionstatus/
 ---
 ## WebExceptionStatus enum

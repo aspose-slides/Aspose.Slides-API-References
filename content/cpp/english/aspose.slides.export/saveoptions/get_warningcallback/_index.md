@@ -12,7 +12,7 @@ url: /aspose.slides.export/saveoptions/get_warningcallback/
 Returns of sets an object which receives warnings and decides whether loading process will continue or will be aborted. Read [Aspose::Slides::Warnings::IWarningCallback](../../../aspose.slides.warnings/iwarningcallback/).
 
 ```cpp
-System::SharedPtr<Aspose::Slides::Warnings::IWarningCallback> Aspose::Slides::Export::SaveOptions::get_WarningCallback() override
+System::SharedPtr<Warnings::IWarningCallback> Aspose::Slides::Export::SaveOptions::get_WarningCallback() override
 ```
 
 ## See Also

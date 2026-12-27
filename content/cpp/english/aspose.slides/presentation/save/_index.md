@@ -130,6 +130,41 @@ pres->Save(u"Outputdoc-noCrop.html", SaveFormat::Html, htmlOpts);
 ```
  The following example shows how to convert [Slide](../../slide/) to HTML using C++. 
 ```cpp
+auto presentation = System::MakeObject<Presentation>(u"Individual-Slide.pptx");
+
+auto htmlOptions = System::MakeObject<HtmlOptions>();
+auto options = System::MakeObject<NotesCommentsLayoutingOptions>();
+options->set_NotesPosition(NotesPositions::BottomFull);
+htmlOptions->set_SlidesLayoutOptions(options);
+htmlOptions->set_HtmlFormatter(HtmlFormatter::CreateCustomFormatter(System::MakeObject<CustomFormattingController>()));
+
+// Saves File
+for (int32_t i = 0; i < presentation->get_Slides()->get_Count(); i++)
+{
+    presentation->Save(System::String(u"Individual Slide") + (i + 1) + u"_out.html",
+                       System::MakeArray<int32_t>({i + 1}), SaveFormat::Html, htmlOptions);
+}
+
+class CustomFormattingController : public IHtmlFormattingController
+{
+public:
+    void WriteDocumentStart(System::SharedPtr<IHtmlGenerator> generator, System::SharedPtr<IPresentation> presentation) override
+    {}
+    void WriteDocumentEnd(System::SharedPtr<IHtmlGenerator> generator, System::SharedPtr<IPresentation> presentation) override
+    {}
+    void WriteSlideStart(System::SharedPtr<IHtmlGenerator> generator, System::SharedPtr<ISlide> slide) override
+    {
+        generator->AddHtml(System::String::Format(u"<div class=\"slide\" name=\"slide\" id=\"slide{0}\">", generator->get_SlideIndex() + 1));
+    }
+    void WriteSlideEnd(System::SharedPtr<IHtmlGenerator> generator, System::SharedPtr<ISlide> slide) override
+    {
+        generator->AddHtml(u"</div>");
+    }
+    void WriteShapeStart(System::SharedPtr<IHtmlGenerator> generator, System::SharedPtr<IShape> shape) override
+    {}
+    void WriteShapeEnd(System::SharedPtr<IHtmlGenerator> generator, System::SharedPtr<IShape> shape) override
+    {}
+};
 ```
  The following example shows how to save CSS and [Images](../../images/) when exporting To HTML using C++. 
 ```cpp
@@ -290,7 +325,7 @@ void Aspose::Slides::Presentation::Save(System::SharedPtr<System::IO::Stream> st
 
 | Exception | Description |
 | --- | --- |
-| [System::NotSupportedException](../../../system/notsupportedexception/) | If you try to save encrypted file in none Office 2007-2010 format |
+| NotSupportedException | If you try to save encrypted file in none Office 2007-2010 format |
 
 
 ## Presentation::Save(System::SharedPtr\<Export::Xaml::IXamlOptions\>) method
@@ -322,8 +357,6 @@ pres->Save(options);
 ```
 
 
-
-
 ## Presentation::Save(System::String, System::ArrayPtr\<int32_t\>, Export::SaveFormat) method
 
 
@@ -346,9 +379,9 @@ void Aspose::Slides::Presentation::Save(System::String fname, System::ArrayPtr<i
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | When stream or slides parameter is null. |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | When slides parameter contains wrong page numbers. |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | When an unsupported SaveFormat is used, e.g. PPTX, PPTM, PPSX, PPSM, POTX, POTM, PPT, ODP. |
+| ArgumentNullException | When stream or slides parameter is null. |
+| ArgumentOutOfRangeException | When slides parameter contains wrong page numbers. |
+| InvalidOperationException | When an unsupported SaveFormat is used, e.g. PPTX, PPTM, PPSX, PPSM, POTX, POTM, PPT, ODP. |
 
 
 ## Presentation::Save(System::String, System::ArrayPtr\<int32_t\>, Export::SaveFormat, System::SharedPtr\<Export::ISaveOptions\>) method
@@ -411,9 +444,9 @@ void Aspose::Slides::Presentation::Save(System::SharedPtr<System::IO::Stream> st
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | When stream or slides parameter is null. |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | When slides parameter contains wrong page numbers. |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | When an unsupported SaveFormat is used, e.g. PPTX, PPTM, PPSX, PPSM, POTX, POTM, PPT, ODP. |
+| ArgumentNullException | When stream or slides parameter is null. |
+| ArgumentOutOfRangeException | When slides parameter contains wrong page numbers. |
+| InvalidOperationException | When an unsupported SaveFormat is used, e.g. PPTX, PPTM, PPSX, PPSM, POTX, POTM, PPT, ODP. |
 
 ## Remarks
 

@@ -32,9 +32,6 @@ if (link->get_Sound() != nullptr)
 }
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

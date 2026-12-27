@@ -3,7 +3,7 @@ title: LegendDataLabelPosition
 second_title: Aspose.Slides for C++ API Reference
 description: Determines position of data labels.
 type: docs
-weight: 1600
+weight: 1626
 url: /aspose.slides.charts/legenddatalabelposition/
 ---
 ## LegendDataLabelPosition enum

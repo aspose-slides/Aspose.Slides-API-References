@@ -1,7 +1,7 @@
 ---
 title: ThrowIfInterruptionRequested()
 second_title: Aspose.Slides for C++ API Reference
-description: "Throws an System::OperationCanceledException if interruption was requested."
+description: Throws an OperationCanceledException if interruption was requested.
 type: docs
 weight: 14
 url: /aspose.slides/iinterruptiontoken/throwifinterruptionrequested/
@@ -9,7 +9,7 @@ url: /aspose.slides/iinterruptiontoken/throwifinterruptionrequested/
 ## IInterruptionToken::ThrowIfInterruptionRequested() method
 
 
-Throws an [System::OperationCanceledException](../../../system/operationcanceledexception/)
+Throws an OperationCanceledException
 if interruption was requested.
 
 ```cpp

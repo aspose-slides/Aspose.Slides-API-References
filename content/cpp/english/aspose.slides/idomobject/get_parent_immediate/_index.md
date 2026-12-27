@@ -1,7 +1,7 @@
 ---
 title: get_Parent_Immediate()
 second_title: Aspose.Slides for C++ API Reference
-description: Returns Parent_Immediate object. Read-only IDOMObject.
+description: "IDOMObject::get_Parent_Immediate() method"
 type: docs
 weight: 1
 url: /aspose.slides/idomobject/get_parent_immediate/
@@ -9,7 +9,7 @@ url: /aspose.slides/idomobject/get_parent_immediate/
 ## IDOMObject::get_Parent_Immediate() method
 
 
-Returns Parent_Immediate object. Read-only [IDOMObject](../).
+
 
 ```cpp
 virtual ASPOSE_SLIDES_LOCAL_API System::SharedPtr<IDOMObject> Aspose::Slides::IDOMObject::get_Parent_Immediate()=0

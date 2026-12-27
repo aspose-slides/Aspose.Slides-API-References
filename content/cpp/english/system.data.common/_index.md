@@ -3,7 +3,7 @@ title: "System::Data::Common"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Data::Common namespace"
 type: docs
-weight: 456
+weight: 495
 url: /system.data.common/
 ---
 

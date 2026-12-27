@@ -3,7 +3,7 @@ title: CoalesceAssign()
 second_title: Aspose.Slides for C++ API Reference
 description: Implementation of '??=' operator translation.
 type: docs
-weight: 183
+weight: 196
 url: /system/objectext/coalesceassign/
 ---
 ## ObjectExt::CoalesceAssign(T0&, T1) method

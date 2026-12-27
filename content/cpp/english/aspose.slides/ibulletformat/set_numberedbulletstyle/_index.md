@@ -1,7 +1,7 @@
 ---
 title: set_NumberedBulletStyle()
 second_title: Aspose.Slides for C++ API Reference
-description: Sets the style of a numbered bullet with no inheritance. Write NumberedBulletStyle.
+description: "Sets the style of a numbered bullet with no inheritance. Write IBulletFormat::NumberedBulletStyle."
 type: docs
 weight: 170
 url: /aspose.slides/ibulletformat/set_numberedbulletstyle/
@@ -9,7 +9,7 @@ url: /aspose.slides/ibulletformat/set_numberedbulletstyle/
 ## IBulletFormat::set_NumberedBulletStyle(Aspose::Slides::NumberedBulletStyle) method
 
 
-Sets the style of a numbered bullet with no inheritance. Write [NumberedBulletStyle](../../numberedbulletstyle/).
+Sets the style of a numbered bullet with no inheritance. Write [IBulletFormat::NumberedBulletStyle](../).
 
 ```cpp
 virtual void Aspose::Slides::IBulletFormat::set_NumberedBulletStyle(Aspose::Slides::NumberedBulletStyle value)=0

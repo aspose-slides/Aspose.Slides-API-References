@@ -3,7 +3,7 @@ title: IRotation3D
 second_title: Aspose.Slides for C++ API Reference
 description: Represents 3D rotation of a chart.
 type: docs
-weight: 1171
+weight: 1197
 url: /aspose.slides.charts/irotation3d/
 ---
 ## IRotation3D class

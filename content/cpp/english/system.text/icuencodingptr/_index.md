@@ -3,7 +3,7 @@ title: ICUEncodingPtr
 second_title: Aspose.Slides for C++ API Reference
 description: ICU encoding pointer.
 type: docs
-weight: 430
+weight: 482
 url: /system.text/icuencodingptr/
 ---
 ## ICUEncodingPtr typedef

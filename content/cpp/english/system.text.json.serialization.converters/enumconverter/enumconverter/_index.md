@@ -1,0 +1,26 @@
+---
+title: EnumConverter()
+second_title: Aspose.Slides for C++ API Reference
+description: "EnumConverter::EnumConverter() constructor"
+type: docs
+weight: 1
+url: /system.text.json.serialization.converters/enumconverter/enumconverter/
+---
+## EnumConverter::EnumConverter(EnumConverterOptions, System::SharedPtr\<JsonNamingPolicy\>, System::SharedPtr\<JsonSerializerOptions\>) constructor
+
+
+
+
+```cpp
+System::Text::Json::Serialization::Converters::EnumConverter<T>::EnumConverter(EnumConverterOptions converterOptions, System::SharedPtr<JsonNamingPolicy> namingPolicy, System::SharedPtr<JsonSerializerOptions> options)
+```
+
+## See Also
+
+* Enum [EnumConverterOptions](../../enumconverteroptions/)
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [JsonNamingPolicy](../../../system.text.json/jsonnamingpolicy/)
+* Class [JsonSerializerOptions](../../../system.text.json/jsonserializeroptions/)
+* Class [EnumConverter](../)
+* Namespace [System::Text::Json::Serialization::Converters](../../)
+* Library [Aspose.Slides](../../../)

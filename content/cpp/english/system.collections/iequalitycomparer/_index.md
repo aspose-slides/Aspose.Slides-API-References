@@ -3,7 +3,7 @@ title: IEqualityComparer
 second_title: Aspose.Slides for C++ API Reference
 description: IEqualityComparer class
 type: docs
-weight: 105
+weight: 118
 url: /system.collections/iequalitycomparer/
 ---
 ## IEqualityComparer class

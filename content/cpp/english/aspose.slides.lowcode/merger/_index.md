@@ -21,9 +21,9 @@ class Merger
 | --- | --- |
 |  [Merger](./merger/)() |  |
 | static void [Process](./process/)([System::ArrayPtr](../../system/arrayptr/)\<[System::String](../../system/string/)\>, [System::String](../../system/string/)) | Merges multiple PowerPoint presentations of the same format into a single presentation file. |
-| static void [Process](./process/)([System::ArrayPtr](../../system/arrayptr/)\<[System::String](../../system/string/)\>, [System::String](../../system/string/), [System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::Export::ISaveOptions](../../aspose.slides.export/isaveoptions/)\>) | Merges multiple PowerPoint presentations of the same format into a single presentation file. |
+| static void [Process](./process/)([System::ArrayPtr](../../system/arrayptr/)\<[System::String](../../system/string/)\>, [System::String](../../system/string/), [System::SharedPtr](../../system/sharedptr/)\<[Export::ISaveOptions](../../aspose.slides.export/isaveoptions/)\>) | Merges multiple PowerPoint presentations of the same format into a single presentation file. |
 | static void [Process](./process/)([System::ArrayPtr](../../system/arrayptr/)\<[System::String](../../system/string/)\>, [System::SharedPtr](../../system/sharedptr/)\<[System::IO::Stream](../../system.io/stream/)\>) | Merges multiple PowerPoint presentations of the same format into a single presentation file. |
-| static void [Process](./process/)([System::ArrayPtr](../../system/arrayptr/)\<[System::String](../../system/string/)\>, [System::SharedPtr](../../system/sharedptr/)\<[System::IO::Stream](../../system.io/stream/)\>, [System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::Export::ISaveOptions](../../aspose.slides.export/isaveoptions/)\>) | Merges multiple PowerPoint presentations of the same format into a single presentation file. |
+| static void [Process](./process/)([System::ArrayPtr](../../system/arrayptr/)\<[System::String](../../system/string/)\>, [System::SharedPtr](../../system/sharedptr/)\<[System::IO::Stream](../../system.io/stream/)\>, [System::SharedPtr](../../system/sharedptr/)\<[Export::ISaveOptions](../../aspose.slides.export/isaveoptions/)\>) | Merges multiple PowerPoint presentations of the same format into a single presentation file. |
 ## See Also
 
 * Namespace [Aspose::Slides::LowCode](../)

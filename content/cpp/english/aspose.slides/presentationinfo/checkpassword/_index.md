@@ -30,8 +30,8 @@ True if the presentation is protected with open password and the password is cor
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) |  |
-| [System::NotSupportedException](../../../system/notsupportedexception/) |  |
+| InvalidOperationException | Thrown when the operation is not valid in the current state. |
+| NotSupportedException | Thrown when the operation is not supported. |
 
 ## Remarks
 

@@ -25,9 +25,6 @@ pres->get_SlideShowSettings()->set_SlideShowType(System::MakeObject<PresentedByS
 pres->Save(u"pres.pptx", Aspose::Slides::Export::SaveFormat::Pptx);
 ```
 
-
-
-
 ## See Also
 
 * Class [PresentedBySpeaker](../)

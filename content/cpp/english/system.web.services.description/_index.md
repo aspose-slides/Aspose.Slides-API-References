@@ -3,7 +3,7 @@ title: "System::Web::Services::Description"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Web::Services::Description namespace"
 type: docs
-weight: 1080
+weight: 1275
 url: /system.web.services.description/
 ---
 

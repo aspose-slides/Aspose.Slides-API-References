@@ -3,7 +3,7 @@ title: IsEnumMetaInfoDefined()
 second_title: Aspose.Slides for C++ API Reference
 description: "System::IsEnumMetaInfoDefined() function"
 type: docs
-weight: 2094
+weight: 2159
 url: /system/isenummetainfodefined/
 ---
 ## System::IsEnumMetaInfoDefined(T) function

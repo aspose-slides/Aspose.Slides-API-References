@@ -21,7 +21,7 @@ virtual int64_t Aspose::Slides::IStreamWrapper::Seek(int64_t offset, System::IO:
 | Parameter | Type | Description |
 | --- | --- | --- |
 | offset | **int64_t** | A byte offset relative to the origin parameter **int64_t** |
-| origin | [System::IO::SeekOrigin](../../../system.io/seekorigin/) | A value of type [System::IO::SeekOrigin](../../../system.io/seekorigin/) indicating the reference point used to obtain the new position |
+| origin | [System::IO::SeekOrigin](../../../system.io/seekorigin/) | A value of type [SeekOrigin](../) indicating the reference point used to obtain the new position |
 
 ### Return Value
 

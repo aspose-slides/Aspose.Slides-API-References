@@ -26,9 +26,9 @@ void Aspose::Slides::Charts::ChartData::SetRange(System::String formula) overrid
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | formula is null. |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Unsupported chart type |
-| [System::ArgumentException](../../../system/argumentexception/) | formula has incorrect format. |
+| ArgumentNullException | formula is null. |
+| InvalidOperationException | Unsupported chart type |
+| ArgumentException | formula has incorrect format. |
 
 
 ## See Also

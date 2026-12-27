@@ -15,6 +15,17 @@ Returns array of effects for the specified paragraph.
 System::ArrayPtr<System::SharedPtr<IEffect>> Aspose::Slides::Animation::Sequence::GetEffectsByParagraph(System::SharedPtr<IParagraph> paragraph) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| paragraph | [System::SharedPtr](../../../system/sharedptr/)\<[IParagraph](../../../aspose.slides/iparagraph/)\> | The paragraph. |
+
+### Return Value
+
+An array of effect items.
+
 ## See Also
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

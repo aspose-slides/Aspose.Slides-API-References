@@ -56,6 +56,7 @@ class BinaryWriter : public System::IDisposable
 | Detail::SmartPtrCounter \* [WeakRefAdded](../../system/object/weakrefadded/)() | Increments weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 | void [WeakRefRemoved](../../system/object/weakrefremoved/)() | Decrements weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 | virtual void [Write](./write/)(**uint8_t**) | Writes the specified unsigned 8-bit integer value to the output stream. |
+| virtual void [Write](./write/)(**int8_t**) | Writes the specified signed 8-bit integer value to the output stream. |
 | virtual void [Write](./write/)(const [ArrayPtr](../../system/arrayptr/)\<**uint8_t**\>&, int, int) | Writes the specified subrange of bytes from the specified byte array to the output stream. |
 | virtual void [Write](./write/)(const [ArrayPtr](../../system/arrayptr/)\<char_t\>&, int, int) | Writes the specified subrange of UTF-16 characters from the specified character array to the output stream. |
 | virtual void [Write](./write/)(**bool**) | Writes single byte with a value of 0 if **value** is 'true' and 1 if **value** is 'false' to the output stream. |

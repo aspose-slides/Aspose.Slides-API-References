@@ -3,7 +3,7 @@ title: SynchronizationContext
 second_title: Aspose.Slides for C++ API Reference
 description: Provides the basic functionality for propagating a synchronization context across various synchronization operations.
 type: docs
-weight: 196
+weight: 235
 url: /system.threading/synchronizationcontext/
 ---
 ## SynchronizationContext class

@@ -18,7 +18,7 @@ virtual int32_t Aspose::Slides::ISlideShowTransition::get_Duration()=0
 ## Remarks
 
 
-Corresponds to the **p14:dur** attribute of the **p:transition** element in the PresentationML schema. If not set, the duration is determined automatically based on the [Speed](../) property and the transition type. 
+Corresponds to the **p14:dur** attribute of the **p:transition** element in the PresentationML schema. If not set, the duration is determined automatically based on the [ISlideShowTransition::Speed](../) property and the transition type. 
 ## See Also
 
 * Class [ISlideShowTransition](../)

@@ -1,7 +1,7 @@
 ---
 title: set_TextAnchorType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the text anchor type. Write Slides::TextAnchorType."
+description: "Sets the text anchor type. Write Aspose::Slides::TextAnchorType."
 type: docs
 weight: 235
 url: /aspose.slides/icell/set_textanchortype/
@@ -9,7 +9,7 @@ url: /aspose.slides/icell/set_textanchortype/
 ## ICell::set_TextAnchorType(Aspose::Slides::TextAnchorType) method
 
 
-Sets the text anchor type. Write [Slides::TextAnchorType](../../textanchortype/).
+Sets the text anchor type. Write [Aspose::Slides::TextAnchorType](../../textanchortype/).
 
 ```cpp
 virtual void Aspose::Slides::ICell::set_TextAnchorType(Aspose::Slides::TextAnchorType value)=0

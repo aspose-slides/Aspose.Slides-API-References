@@ -3,7 +3,7 @@ title: set_EmbeddedVideo()
 second_title: Aspose.Slides for C++ API Reference
 description: Sets embedded video object. Write IVideo.
 type: docs
-weight: 196
+weight: 222
 url: /aspose.slides/ivideoframe/set_embeddedvideo/
 ---
 ## IVideoFrame::set_EmbeddedVideo(System::SharedPtr\<IVideo\>) method

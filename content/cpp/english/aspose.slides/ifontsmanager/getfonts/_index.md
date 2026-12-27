@@ -3,7 +3,7 @@ title: GetFonts()
 second_title: Aspose.Slides for C++ API Reference
 description: Returns the fonts used in the presentation
 type: docs
-weight: 53
+weight: 79
 url: /aspose.slides/ifontsmanager/getfonts/
 ---
 ## IFontsManager::GetFonts() method

@@ -12,7 +12,7 @@ url: /aspose.slides/igeometryshape/get_adjustment/
 Returns a shape's adjustments value at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IAdjustValue> Aspose::Slides::IGeometryShape::get_Adjustment(int32_t index)=0
+System::SharedPtr<IAdjustValue> Aspose::Slides::IGeometryShape::get_Adjustment(int32_t index)
 ```
 
 ## See Also

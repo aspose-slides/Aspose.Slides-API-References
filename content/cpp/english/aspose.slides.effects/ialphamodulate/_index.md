@@ -13,7 +13,7 @@ Represents an Alpha Modulate effect. Effect alpha (opacity) values are multiplie
 
 ```cpp
 class IAlphaModulate : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                       public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IAlphaModulateEffectiveData>>
+                       public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IAlphaModulateEffectiveData>>
 ```
 
 ## Methods

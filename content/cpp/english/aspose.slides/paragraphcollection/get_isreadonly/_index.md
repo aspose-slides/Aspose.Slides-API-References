@@ -15,11 +15,10 @@ Gets a value indicating whether the [ICollection](../../../system.collections.ge
 bool Aspose::Slides::ParagraphCollection::get_IsReadOnly()
 ```
 
+## Remarks
 
-### Return Value
 
-true if the [ICollection](../../../system.collections.generic/icollection/) is read-only; otherwise, false.
-
+true if the [ICollection](../../../system.collections.generic/icollection/) is read-only; otherwise, false. 
 ## See Also
 
 * Class [ParagraphCollection](../)

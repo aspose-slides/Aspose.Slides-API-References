@@ -3,7 +3,7 @@ title: SetBaseType()
 second_title: Aspose.Slides for C++ API Reference
 description: Sets base type descritor.
 type: docs
-weight: 612
+weight: 664
 url: /system/typeinfo/setbasetype/
 ---
 ## TypeInfo::SetBaseType(GetTypeInfoFunPtr) method

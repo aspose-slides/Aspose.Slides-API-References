@@ -3,7 +3,7 @@ title: IListWrapper
 second_title: Aspose.Slides for C++ API Reference
 description: Intrerface to support casting from generic to non-generic collection.
 type: docs
-weight: 157
+weight: 170
 url: /system.collections/ilistwrapper/
 ---
 ## IListWrapper class

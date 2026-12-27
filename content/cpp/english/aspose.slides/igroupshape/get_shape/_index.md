@@ -12,7 +12,7 @@ url: /aspose.slides/igroupshape/get_shape/
 Returns a shape inside group at the specified index. Read-only [Aspose::Slides::IShape](../../ishape/)
 
 ```cpp
-virtual System::SharedPtr<IShape> Aspose::Slides::IGroupShape::get_Shape(int32_t index)=0
+System::SharedPtr<IShape> Aspose::Slides::IGroupShape::get_Shape(int32_t index)
 ```
 
 ## See Also

@@ -3,7 +3,7 @@ title: BaseType
 second_title: Aspose.Slides for C++ API Reference
 description: Base type.
 type: docs
-weight: 79
+weight: 92
 url: /system.collections.generic/ilist/basetype/
 ---
 ## BaseType typedef

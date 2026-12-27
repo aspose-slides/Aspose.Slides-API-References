@@ -3,7 +3,7 @@ title: set_TrimFromStart()
 second_title: Aspose.Slides for C++ API Reference
 description: Trim start [ms]
 type: docs
-weight: 222
+weight: 248
 url: /aspose.slides/videoframe/set_trimfromstart/
 ---
 ## VideoFrame::set_TrimFromStart(float) method

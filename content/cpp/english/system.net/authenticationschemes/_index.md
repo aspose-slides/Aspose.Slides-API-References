@@ -3,7 +3,7 @@ title: AuthenticationSchemes
 second_title: Aspose.Slides for C++ API Reference
 description: Enumerates the authentication schemes.
 type: docs
-weight: 547
+weight: 560
 url: /system.net/authenticationschemes/
 ---
 ## AuthenticationSchemes enum

@@ -15,7 +15,12 @@ Get the current [PresentationPlayer](../../presentationplayer/) frame.
 System::SharedPtr<IImage> Aspose::Slides::Export::FrameTickEventArgs::GetFrame()
 ```
 
+
+### Return Value
+
+The frame.
 ## Remarks
+
 
 
 

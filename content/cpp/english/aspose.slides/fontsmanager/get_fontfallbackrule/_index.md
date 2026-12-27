@@ -3,7 +3,7 @@ title: get_FontFallBackRule()
 second_title: Aspose.Slides for C++ API Reference
 description: "Returns rule at the specified index for proper substitutions by fallback functionality. Read-only Aspose::Slides::IFontFallBackRule."
 type: docs
-weight: 170
+weight: 196
 url: /aspose.slides/fontsmanager/get_fontfallbackrule/
 ---
 ## FontsManager::get_FontFallBackRule(int32_t) method
@@ -12,7 +12,7 @@ url: /aspose.slides/fontsmanager/get_fontfallbackrule/
 Returns rule at the specified index for proper substitutions by fallback functionality. Read-only [Aspose::Slides::IFontFallBackRule](../../ifontfallbackrule/).
 
 ```cpp
-System::SharedPtr<Aspose::Slides::IFontFallBackRule> Aspose::Slides::FontsManager::get_FontFallBackRule(int32_t index) override
+System::SharedPtr<Aspose::Slides::IFontFallBackRule> Aspose::Slides::FontsManager::get_FontFallBackRule(int32_t index)
 ```
 
 ## See Also

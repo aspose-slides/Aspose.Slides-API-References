@@ -12,7 +12,7 @@ url: /aspose.slides/ipresentation/get_video/
 Return embedded video file in the presentation at the specified index. Read-only [Aspose::Slides::IVideo](../../ivideo/)
 
 ```cpp
-virtual System::SharedPtr<IVideo> Aspose::Slides::IPresentation::get_Video(int32_t index)=0
+System::SharedPtr<IVideo> Aspose::Slides::IPresentation::get_Video(int32_t index)
 ```
 
 ## See Also

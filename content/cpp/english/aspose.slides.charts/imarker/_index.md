@@ -3,7 +3,7 @@ title: IMarker
 second_title: Aspose.Slides for C++ API Reference
 description: Represents marker of a chert.
 type: docs
-weight: 1119
+weight: 1145
 url: /aspose.slides.charts/imarker/
 ---
 ## IMarker class

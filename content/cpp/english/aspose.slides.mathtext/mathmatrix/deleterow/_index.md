@@ -26,8 +26,8 @@ void Aspose::Slides::MathText::MathMatrix::DeleteRow(int32_t rowIndex) override
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | When you try to delete the last single row in the matrix |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | If rowIndex less than zero or greater or equal to the RowCount |
+| InvalidOperationException | When you try to delete the last single row in the matrix |
+| ArgumentOutOfRangeException | If rowIndex less than zero or greater or equal to the RowCount |
 
 ## Remarks
 

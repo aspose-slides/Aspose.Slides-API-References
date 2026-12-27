@@ -31,7 +31,7 @@ class SlideShowSettings : public System::Object
 | **bool** [get_ShowMediaControls](./get_showmediacontrols/)() const | Show Media Controls |
 | **bool** [get_ShowNarration](./get_shownarration/)() | Show Narration in [Slide](../slide/) Show |
 | [System::SharedPtr](../../system/sharedptr/)\<[SlidesRange](../slidesrange/)\> [get_Slides](./get_slides/)() const | [Slides](../) range |
-| [System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::SlideShowType](../slideshowtype/)\> [get_SlideShowType](./get_slideshowtype/)() | Gets the slide show type. Represented by the following [SlideShowType](../slideshowtype/) ancestors: [BrowsedAtKiosk](../browsedatkiosk/), [PresentedBySpeaker](../presentedbyspeaker/) and [BrowsedByIndividual](../browsedbyindividual/) |
+| [System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::SlideShowType](../slideshowtype/)\> [get_SlideShowType](./get_slideshowtype/)() | Gets the slide show type. Represented by the following [SlideShowSettings::SlideShowType](../) ancestors: [BrowsedAtKiosk](../browsedatkiosk/), [PresentedBySpeaker](../presentedbyspeaker/) and [BrowsedByIndividual](../browsedbyindividual/) |
 | **bool** [get_UseTimings](./get_usetimings/)() | Use Timings in [Slide](../slide/) Show |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
@@ -53,7 +53,7 @@ class SlideShowSettings : public System::Object
 | void [set_ShowMediaControls](./set_showmediacontrols/)(**bool**) | Show Media Controls |
 | void [set_ShowNarration](./set_shownarration/)(**bool**) | Show Narration in [Slide](../slide/) Show |
 | void [set_Slides](./set_slides/)([System::SharedPtr](../../system/sharedptr/)\<[SlidesRange](../slidesrange/)\>) | [Slides](../) range |
-| void [set_SlideShowType](./set_slideshowtype/)([System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::SlideShowType](../slideshowtype/)\>) | Sets the slide show type. Represented by the following [SlideShowType](../slideshowtype/) ancestors: [BrowsedAtKiosk](../browsedatkiosk/), [PresentedBySpeaker](../presentedbyspeaker/) and [BrowsedByIndividual](../browsedbyindividual/) |
+| void [set_SlideShowType](./set_slideshowtype/)([System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::SlideShowType](../slideshowtype/)\>) | Sets the slide show type. Represented by the following [SlideShowSettings::SlideShowType](../) ancestors: [BrowsedAtKiosk](../browsedatkiosk/), [PresentedBySpeaker](../presentedbyspeaker/) and [BrowsedByIndividual](../browsedbyindividual/) |
 | void [set_UseTimings](./set_usetimings/)(**bool**) | Use Timings in [Slide](../slide/) Show |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |

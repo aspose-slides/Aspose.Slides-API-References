@@ -3,7 +3,7 @@ title: is_vp_test()
 second_title: Aspose.Slides for C++ API Reference
 description: "System::is_vp_test() function"
 type: docs
-weight: 3108
+weight: 3199
 url: /system/is_vp_test/
 ---
 ## System::is_vp_test(const ::testing::TestInfo \*) function

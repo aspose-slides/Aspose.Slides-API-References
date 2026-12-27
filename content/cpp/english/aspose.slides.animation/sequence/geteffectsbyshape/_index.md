@@ -15,6 +15,17 @@ Returns array of effects for the specified shape.
 System::ArrayPtr<System::SharedPtr<IEffect>> Aspose::Slides::Animation::Sequence::GetEffectsByShape(System::SharedPtr<IShape> shape) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| shape | [System::SharedPtr](../../../system/sharedptr/)\<[IShape](../../../aspose.slides/ishape/)\> | The shape. |
+
+### Return Value
+
+An array of effect items.
+
 ## See Also
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

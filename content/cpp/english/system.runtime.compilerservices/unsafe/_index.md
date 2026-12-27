@@ -3,7 +3,7 @@ title: Unsafe
 second_title: Aspose.Slides for C++ API Reference
 description: Provides low-level operations for unsafe memory manipulation.
 type: docs
-weight: 118
+weight: 131
 url: /system.runtime.compilerservices/unsafe/
 ---
 ## Unsafe class

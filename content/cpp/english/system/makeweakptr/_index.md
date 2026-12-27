@@ -3,7 +3,7 @@ title: MakeWeakPtr()
 second_title: Aspose.Slides for C++ API Reference
 description: Converts raw pointer to weak pointer.
 type: docs
-weight: 2939
+weight: 3004
 url: /system/makeweakptr/
 ---
 ## System::MakeWeakPtr(X \*) function

@@ -44,9 +44,6 @@ newAuthor->get_Comments()->AddModernComment(u"This is modern comment", slide, nu
 pres->Save(u"output.pptx", SaveFormat::Pptx);
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

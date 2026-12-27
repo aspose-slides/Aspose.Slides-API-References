@@ -3,7 +3,7 @@ title: Details_DecoderFallbackException
 second_title: Aspose.Slides for C++ API Reference
 description: "Exception thrown by DecoderExceptionFallback when decoding fails. Never create instances of this class manually. Use the DecoderFallbackException class instead. Never wrap the DecoderFallbackException class instances into System::SmartPtr."
 type: docs
-weight: 105
+weight: 118
 url: /system.text/details_decoderfallbackexception/
 ---
 ## Details_DecoderFallbackException class

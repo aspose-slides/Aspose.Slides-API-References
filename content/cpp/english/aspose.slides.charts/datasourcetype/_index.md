@@ -3,7 +3,7 @@ title: DataSourceType
 second_title: Aspose.Slides for C++ API Reference
 description: Data source types.
 type: docs
-weight: 1522
+weight: 1548
 url: /aspose.slides.charts/datasourcetype/
 ---
 ## DataSourceType enum

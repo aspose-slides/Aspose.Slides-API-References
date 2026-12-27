@@ -1,7 +1,7 @@
 ---
 title: get_YValue()
 second_title: Aspose.Slides for C++ API Reference
-description: Returns the y value of chart data point. Read-only IDoubleChartValue.
+description: Gets the y value of a chart data point. Read-only IDoubleChartValue.
 type: docs
 weight: 14
 url: /aspose.slides.charts/ichartdatapoint/get_yvalue/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/ichartdatapoint/get_yvalue/
 ## IChartDataPoint::get_YValue() method
 
 
-Returns the y value of chart data point. Read-only [IDoubleChartValue](../../idoublechartvalue/).
+Gets the y value of a chart data point. Read-only [IDoubleChartValue](../../idoublechartvalue/).
 
 ```cpp
 virtual System::SharedPtr<IDoubleChartValue> Aspose::Slides::Charts::IChartDataPoint::get_YValue()=0

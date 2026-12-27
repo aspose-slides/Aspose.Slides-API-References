@@ -26,7 +26,7 @@ Aspose::Slides::Excel::ExcelDataWorkbook::ExcelDataWorkbook(System::String fileP
 
 | Exception | Description |
 | --- | --- |
-| [System::IO::FileNotFoundException](../../../system.io/filenotfoundexception/) | Thrown when the specified file does not exist. |
+| FileNotFoundException | Thrown when the specified file does not exist. |
 
 
 ## ExcelDataWorkbook::ExcelDataWorkbook(System::SharedPtr\<System::IO::Stream\>) constructor

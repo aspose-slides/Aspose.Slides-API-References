@@ -15,6 +15,11 @@ A rotation is defined through the use of a latitude coordinate, a longitude coor
 System::ArrayPtr<float> Aspose::Slides::Camera::GetRotation() override
 ```
 
+
+### Return Value
+
+An array of float items.
+
 ## See Also
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

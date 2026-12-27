@@ -18,7 +18,7 @@ void Aspose::Slides::Charts::ChartData::set_UseSecondaryCategories(bool value) o
 ## Remarks
 
 
-Example. What categories are related to series - [ChartData::get_Categories](../get_categories/) or [ChartData::get_SecondaryCategories](../get_secondarycategories/)? 
+Example. What categories are related to series - ChartData.Categories or ChartData.SecondaryCategories? 
 ```cpp
 if (series->get_PlotOnSecondAxis() && series->get_Chart()->get_ChartData()->get_UseSecondaryCategories())
 {

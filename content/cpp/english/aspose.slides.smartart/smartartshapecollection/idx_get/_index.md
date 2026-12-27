@@ -20,12 +20,12 @@ System::SharedPtr<ISmartArtShape> Aspose::Slides::SmartArt::SmartArtShapeCollect
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | **int32_t** |  |
+| index | **int32_t** | The zero-based index. |
+## Remarks
 
-### Return Value
+
 
 The [SmartArt](../../smartart/) shape
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

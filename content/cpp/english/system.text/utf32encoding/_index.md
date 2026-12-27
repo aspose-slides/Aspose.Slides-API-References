@@ -3,7 +3,7 @@ title: UTF32Encoding
 second_title: Aspose.Slides for C++ API Reference
 description: "UTF-32 encoding. Objects of this class should only be allocated using System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument."
 type: docs
-weight: 352
+weight: 378
 url: /system.text/utf32encoding/
 ---
 ## UTF32Encoding class
@@ -29,7 +29,7 @@ class UTF32Encoding : public System::Text::ICUEncoding
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | static [EncodingPtr](../../system/encodingptr/) [get_ASCII](../encoding/get_ascii/)() | Gets ASCII encoding. |
-| static [EncodingPtr](../../system/encodingptr/) [get_BigEndianUnicode](../encoding/get_bigendianunicode/)() | Gets the standard big-endian Unicode encoding object. |
+| static [EncodingPtr](../../system/encodingptr/) [get_BigEndianUnicode](../encoding/get_bigendianunicode/)() | Gets the standard big-endian [Unicode](../../system.text.unicode/) encoding object. |
 | static [EncodingPtr](../../system/encodingptr/) [get_BigEndianUTF32](../encoding/get_bigendianutf32/)() | Gets the standard big-endian UTF-32 encoding object. |
 | virtual [String](../../system/string/) [get_BodyName](../encoding/get_bodyname/)() | Gets mail agent body compatible encoding name. |
 | virtual int [get_CodePage](../encoding/get_codepage/)() | Gets Windows codepage ID. |
@@ -45,7 +45,7 @@ class UTF32Encoding : public System::Text::ICUEncoding
 | **bool** [get_IsReadOnly](../encoding/get_isreadonly/)() | Checks whether encoding is read-only. |
 | virtual **bool** [get_IsSingleByte](../encoding/get_issinglebyte/)() | Checks whether encoding is single byte. |
 | static [EncodingPtr](../../system/encodingptr/) [get_Latin1](../encoding/get_latin1/)() | Gets Latin1 encoding. FOR INTERNAL USE. |
-| static [EncodingPtr](../../system/encodingptr/) [get_Unicode](../encoding/get_unicode/)() | Gets the standard Unicode encoding object. |
+| static [EncodingPtr](../../system/encodingptr/) [get_Unicode](../encoding/get_unicode/)() | Gets the standard [Unicode](../../system.text.unicode/) encoding object. |
 | static [EncodingPtr](../../system/encodingptr/) [get_UTF32](../encoding/get_utf32/)() |  |
 | static [EncodingPtr](../../system/encodingptr/) [get_UTF7](../encoding/get_utf7/)() | Gets the standard UTF-7 encoding object. |
 | static [EncodingPtr](../../system/encodingptr/) [get_UTF8](../encoding/get_utf8/)() | Gets the standard UTF-8 encoding object. |
@@ -114,6 +114,7 @@ class UTF32Encoding : public System::Text::ICUEncoding
 | static std::enable_if\<\![IsSmartPtr](../../system/issmartptr/)\<T\>::value, **bool**\>::type [ReferenceEquals](../../system/object/referenceequals/)(T const&, std::nullptr_t) | Reference-compares value type object with nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, std::nullptr_t) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of string and nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
+| static void [RegisterProvider](../encoding/registerprovider/)(const [SharedPtr](../../system/sharedptr/)\<[EncodingProvider](../encodingprovider/)\>&) | Registers an encodings provider. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | void [set_DecoderFallback](../encoding/set_decoderfallback/)(const [DecoderFallbackPtr](../../system/decoderfallbackptr/)&) | Sets decoder fallback. |
 | void [set_EncoderFallback](../encoding/set_encoderfallback/)(const [EncoderFallbackPtr](../../system/encoderfallbackptr/)&) | Sets encoder fallback. |

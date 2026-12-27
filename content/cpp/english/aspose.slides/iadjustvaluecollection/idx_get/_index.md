@@ -21,11 +21,11 @@ virtual System::SharedPtr<IAdjustValue> Aspose::Slides::IAdjustValueCollection::
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | adjustment's index. |
+## Remarks
 
-### Return Value
+
 
 [IAdjustValue](../../iadjustvalue/).
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

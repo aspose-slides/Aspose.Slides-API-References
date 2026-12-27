@@ -3,7 +3,7 @@ title: ReplaceText()
 second_title: Aspose.Slides for C++ API Reference
 description: Replaces all occurrences of the specified text with another specified text.
 type: docs
-weight: 144
+weight: 157
 url: /aspose.slides/itextframe/replacetext/
 ---
 ## ITextFrame::ReplaceText(System::String, System::String, System::SharedPtr\<ITextSearchOptions\>, System::SharedPtr\<IFindResultCallback\>) method

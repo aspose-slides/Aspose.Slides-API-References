@@ -29,7 +29,7 @@ class MarkdownSaveOptions : public Aspose::Slides::Export::SaveOptions
 | [System::String](../../system/string/) [get_DefaultRegularFont](../saveoptions/get_defaultregularfont/)() override | Returns font used in case source font is not found. Reads [System::String](../../system/string/). |
 | [MarkdownExportType](../markdownexporttype/) [get_ExportType](./get_exporttype/)() const | Specifies markdown specification to convert presentation. Default is **TextOnly**. |
 | [Aspose::Slides::Export::Flavor](../flavor/) [get_Flavor](./get_flavor/)() const | Specifies markdown specification to convert presentation. Default is **Multi-markdown**. |
-| [Aspose::Slides::GradientStyle](../../aspose.slides/gradientstyle/) [get_GradientStyle](../saveoptions/get_gradientstyle/)() override | Returns the visual style of the gradient. Read [GradientStyle](../../aspose.slides/gradientstyle/). |
+| [Aspose::Slides::GradientStyle](../../aspose.slides/gradientstyle/) [get_GradientStyle](../saveoptions/get_gradientstyle/)() override | Returns the visual style of the gradient. Read [Aspose::Slides::GradientStyle](../../aspose.slides/gradientstyle/). |
 | [Aspose::Slides::Export::HandleRepeatedSpaces](../handlerepeatedspaces/) [get_HandleRepeatedSpaces](./get_handlerepeatedspaces/)() const | Specifies how repeated regular space characters should be handled during Markdown export. |
 | [System::String](../../system/string/) [get_ImagesSaveFolderName](./get_imagessavefoldername/)() const | Specifies folder name to save images. Default is **[Images](../../aspose.slides/images/)**. |
 | [Aspose::Slides::Export::NewLineType](../newlinetype/) [get_NewLineType](./get_newlinetype/)() const | Specifies whether the generated document should have new lines \\r(Macintosh) of \\n(Unix) or \\r\\n(Windows). Default is **Unix**. |
@@ -40,7 +40,7 @@ class MarkdownSaveOptions : public Aspose::Slides::Export::SaveOptions
 | **bool** [get_ShowSlideNumber](./get_showslidenumber/)() const | Specifies whether the generated document should show number of each slide or not. Default is **false**. |
 | **bool** [get_SkipJavaScriptLinks](../saveoptions/get_skipjavascriptlinks/)() override | Specifies whether to skip hyperlinks with JavaScript calls when saving the presentation. Read **bool**. The default value is **false**. |
 | [System::String](../../system/string/) [get_SlideNumberFormat](./get_slidenumberformat/)() | Gets the format string used for slide number headers in Markdown output. The format must include the "{0}" placeholder, which will be replaced with the slide index during export. Example: "# Slide {0}" will produce "# Slide 1", "# Slide 2", etc. |
-| [System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::Warnings::IWarningCallback](../../aspose.slides.warnings/iwarningcallback/)\> [get_WarningCallback](../saveoptions/get_warningcallback/)() override | Returns of sets an object which receives warnings and decides whether loading process will continue or will be aborted. Read [Aspose::Slides::Warnings::IWarningCallback](../../aspose.slides.warnings/iwarningcallback/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[Warnings::IWarningCallback](../../aspose.slides.warnings/iwarningcallback/)\> [get_WarningCallback](../saveoptions/get_warningcallback/)() override | Returns of sets an object which receives warnings and decides whether loading process will continue or will be aborted. Read [Aspose::Slides::Warnings::IWarningCallback](../../aspose.slides.warnings/iwarningcallback/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |
@@ -62,7 +62,7 @@ class MarkdownSaveOptions : public Aspose::Slides::Export::SaveOptions
 | void [set_DefaultRegularFont](../saveoptions/set_defaultregularfont/)([System::String](../../system/string/)) override | Sets font used in case source font is not found. Writes [System::String](../../system/string/). |
 | void [set_ExportType](./set_exporttype/)([MarkdownExportType](../markdownexporttype/)) | Specifies markdown specification to convert presentation. Default is **TextOnly**. |
 | void [set_Flavor](./set_flavor/)([Aspose::Slides::Export::Flavor](../flavor/)) | Specifies markdown specification to convert presentation. Default is **Multi-markdown**. |
-| void [set_GradientStyle](../saveoptions/set_gradientstyle/)([Aspose::Slides::GradientStyle](../../aspose.slides/gradientstyle/)) override | Sets the visual style of the gradient. Write [GradientStyle](../../aspose.slides/gradientstyle/). |
+| void [set_GradientStyle](../saveoptions/set_gradientstyle/)([Aspose::Slides::GradientStyle](../../aspose.slides/gradientstyle/)) override | Sets the visual style of the gradient. Write [Aspose::Slides::GradientStyle](../../aspose.slides/gradientstyle/). |
 | void [set_HandleRepeatedSpaces](./set_handlerepeatedspaces/)([Aspose::Slides::Export::HandleRepeatedSpaces](../handlerepeatedspaces/)) | Specifies how repeated regular space characters should be handled during Markdown export. |
 | void [set_ImagesSaveFolderName](./set_imagessavefoldername/)([System::String](../../system/string/)) | Specifies folder name to save images. Default is **[Images](../../aspose.slides/images/)**. |
 | void [set_NewLineType](./set_newlinetype/)([Aspose::Slides::Export::NewLineType](../newlinetype/)) | Specifies whether the generated document should have new lines \\r(Macintosh) of \\n(Unix) or \\r\\n(Windows). Default is **Unix**. |
@@ -73,7 +73,7 @@ class MarkdownSaveOptions : public Aspose::Slides::Export::SaveOptions
 | void [set_ShowSlideNumber](./set_showslidenumber/)(**bool**) | Specifies whether the generated document should show number of each slide or not. Default is **false**. |
 | void [set_SkipJavaScriptLinks](../saveoptions/set_skipjavascriptlinks/)(**bool**) override | Specifies whether to skip hyperlinks with JavaScript calls when saving the presentation. Write **bool**. The default value is **false**. |
 | void [set_SlideNumberFormat](./set_slidenumberformat/)([System::String](../../system/string/)) | Sets the format string used for slide number headers in Markdown output. The format must include the "{0}" placeholder, which will be replaced with the slide index during export. Example: "# Slide {0}" will produce "# Slide 1", "# Slide 2", etc. |
-| void [set_WarningCallback](../saveoptions/set_warningcallback/)([System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::Warnings::IWarningCallback](../../aspose.slides.warnings/iwarningcallback/)\>) override | Returns of sets an object which receives warnings and decides whether loading process will continue or will be aborted. Write [Aspose::Slides::Warnings::IWarningCallback](../../aspose.slides.warnings/iwarningcallback/). |
+| void [set_WarningCallback](../saveoptions/set_warningcallback/)([System::SharedPtr](../../system/sharedptr/)\<[Warnings::IWarningCallback](../../aspose.slides.warnings/iwarningcallback/)\>) override | Returns of sets an object which receives warnings and decides whether loading process will continue or will be aborted. Write [Aspose::Slides::Warnings::IWarningCallback](../../aspose.slides.warnings/iwarningcallback/). |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
@@ -88,8 +88,8 @@ class MarkdownSaveOptions : public Aspose::Slides::Export::SaveOptions
 
 | Typedef | Description |
 | --- | --- |
-| [MarkdownImageSavingHandler](./markdownimagesavinghandler/) | Invoked for each non-SVG image (bitmap or metafile) during Markdown export.<br>Return **true** to use the specified *link* ,<br>or **false** to apply the default saving logic. |
-| [MarkdownSvgImageSavingHandler](./markdownsvgimagesavinghandler/) | Invoked for each SVG image during Markdown export.<br>Return **true** to use the specified *link* ,<br>or **false** to apply the default saving logic. |
+| [MarkdownImageSavingHandler](./markdownimagesavinghandler/) | Invoked for each non-SVG image (bitmap or metafile) during Markdown export. Return **true** to use the specified *link* , or **false** to apply the default saving logic. |
+| [MarkdownSvgImageSavingHandler](./markdownsvgimagesavinghandler/) | Invoked for each SVG image during Markdown export. Return **true** to use the specified *link* , or **false** to apply the default saving logic. |
 ## Remarks
 
 

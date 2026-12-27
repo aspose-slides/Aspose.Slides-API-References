@@ -1,7 +1,7 @@
 ---
 title: get_FontFallBackRulesCollection()
 second_title: Aspose.Slides for C++ API Reference
-description: Represents a user's collection of FontFallBack rules for managing of collections of fonts for proper substitutions by fallback functionality Read IFontFallBackRulesCollection.
+description: "Represents a user's collection of FontFallBack rules for managing of collections of fonts for proper substitutions by fallback functionality Read Aspose::Slides::IFontFallBackRulesCollection."
 type: docs
 weight: 27
 url: /aspose.slides/fontsmanager/get_fontfallbackrulescollection/
@@ -9,7 +9,7 @@ url: /aspose.slides/fontsmanager/get_fontfallbackrulescollection/
 ## FontsManager::get_FontFallBackRulesCollection() method
 
 
-Represents a user's collection of FontFallBack rules for managing of collections of fonts for proper substitutions by fallback functionality Read [IFontFallBackRulesCollection](../../ifontfallbackrulescollection/).
+Represents a user's collection of FontFallBack rules for managing of collections of fonts for proper substitutions by fallback functionality Read [Aspose::Slides::IFontFallBackRulesCollection](../../ifontfallbackrulescollection/).
 
 ```cpp
 System::SharedPtr<Aspose::Slides::IFontFallBackRulesCollection> Aspose::Slides::FontsManager::get_FontFallBackRulesCollection() override

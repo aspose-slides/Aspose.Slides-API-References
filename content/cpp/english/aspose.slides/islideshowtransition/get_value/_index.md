@@ -1,7 +1,7 @@
 ---
 title: get_Value()
 second_title: Aspose.Slides for C++ API Reference
-description: "Slide show transition value. Read-only SlideShow::ITransitionValueBase."
+description: Slide show transition value. Read-only ITransitionValueBase.
 type: docs
 weight: 183
 url: /aspose.slides/islideshowtransition/get_value/
@@ -9,7 +9,7 @@ url: /aspose.slides/islideshowtransition/get_value/
 ## ISlideShowTransition::get_Value() method
 
 
-[Slide](../../slide/) show transition value. Read-only [SlideShow::ITransitionValueBase](../../../aspose.slides.slideshow/itransitionvaluebase/).
+[Slide](../../slide/) show transition value. Read-only [ITransitionValueBase](../).
 
 ```cpp
 virtual System::SharedPtr<SlideShow::ITransitionValueBase> Aspose::Slides::ISlideShowTransition::get_Value()=0

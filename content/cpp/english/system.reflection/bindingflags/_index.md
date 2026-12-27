@@ -3,7 +3,7 @@ title: BindingFlags
 second_title: Aspose.Slides for C++ API Reference
 description: Degines members and types lookup modes and bindings.
 type: docs
-weight: 157
+weight: 170
 url: /system.reflection/bindingflags/
 ---
 ## BindingFlags enum

@@ -6,13 +6,13 @@ type: docs
 weight: 79
 url: /system/valuetuple/operator_equal_equal/
 ---
-## ValueTuple::operator==(const ValueTuple&) const method
+## ValueTuple::operator==(const ValueTuple\<OtherArgs...\>&) const method
 
 
 
 
 ```cpp
-bool System::ValueTuple<Args>::operator==(const ValueTuple &other) const
+template<typename ...> bool System::ValueTuple<Args>::operator==(const ValueTuple<OtherArgs...> &other) const
 ```
 
 ## See Also

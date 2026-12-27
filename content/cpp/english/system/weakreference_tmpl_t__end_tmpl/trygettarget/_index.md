@@ -6,13 +6,13 @@ type: docs
 weight: 14
 url: /system/weakreference_tmpl_t__end_tmpl/trygettarget/
 ---
-## WeakReference\< T \>::TryGetTarget(const SmartPtr\<T\>&) const method
+## WeakReference\< T \>::TryGetTarget(SmartPtr\<T\>&) const method
 
 
-Gets the object (the target) referenced by the current WeakReference object.
+Gets the object (the target) referenced by the current [WeakReference](../../weakreference/) object.
 
 ```cpp
-bool System::WeakReference<T>::TryGetTarget(const SmartPtr<T> &data) const
+bool System::WeakReference<T>::TryGetTarget(SmartPtr<T> &data) const
 ```
 
 
@@ -20,7 +20,7 @@ bool System::WeakReference<T>::TryGetTarget(const SmartPtr<T> &data) const
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | const [SmartPtr](../../smartptr/)\<T\>& | [Object](../../object/) referenced by the current WeakReference object. |
+| data | [SmartPtr](../../smartptr/)\<T\>& | [Object](../../object/) referenced by the current [WeakReference](../../weakreference/) object. |
 
 ### Return Value
 

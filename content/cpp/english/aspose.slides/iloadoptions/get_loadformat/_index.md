@@ -1,7 +1,7 @@
 ---
 title: get_LoadFormat()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns format of a presentation to load. Read Slides::LoadFormat."
+description: "Returns format of a presentation to load. Read Aspose::Slides::LoadFormat."
 type: docs
 weight: 1
 url: /aspose.slides/iloadoptions/get_loadformat/
@@ -9,7 +9,7 @@ url: /aspose.slides/iloadoptions/get_loadformat/
 ## ILoadOptions::get_LoadFormat() method
 
 
-Returns format of a presentation to load. Read [Slides::LoadFormat](../../loadformat/).
+Returns format of a presentation to load. Read [Aspose::Slides::LoadFormat](../../loadformat/).
 
 ```cpp
 virtual Aspose::Slides::LoadFormat Aspose::Slides::ILoadOptions::get_LoadFormat()=0

@@ -65,7 +65,7 @@ class NormalViewProperties : public Aspose::Slides::INormalViewProperties
 ## Remarks
 
 
-The following example shows how to configure [ViewProperties::get_NormalViewProperties](../viewproperties/get_normalviewproperties/) properties of a PowerPoint [Presentation](../presentation/). 
+The following example shows how to configure ViewProperties.NormalViewProperties properties of a PowerPoint [Presentation](../presentation/). 
 ```cpp
 // Instantiate a presentation object that represents a presentation file
 auto pres = System::MakeObject<Presentation>(u"demo.pptx");

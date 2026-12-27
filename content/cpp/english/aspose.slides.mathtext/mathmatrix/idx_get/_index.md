@@ -26,6 +26,8 @@ System::SharedPtr<IMathElement> Aspose::Slides::MathText::MathMatrix::idx_get(in
 
 
 
+The element at the specified index.
+
 Example: 
 ```cpp
 auto matrix = System::MakeObject<MathMatrix>(2, 3);

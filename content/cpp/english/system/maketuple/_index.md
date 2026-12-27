@@ -3,7 +3,7 @@ title: MakeTuple()
 second_title: Aspose.Slides for C++ API Reference
 description: Creates tuple on stack.
 type: docs
-weight: 3082
+weight: 3173
 url: /system/maketuple/
 ---
 ## System::MakeTuple(Args...) function

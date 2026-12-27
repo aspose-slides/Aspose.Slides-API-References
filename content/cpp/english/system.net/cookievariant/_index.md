@@ -3,7 +3,7 @@ title: CookieVariant
 second_title: Aspose.Slides for C++ API Reference
 description: Enumerates the cookie specifications.
 type: docs
-weight: 560
+weight: 573
 url: /system.net/cookievariant/
 ---
 ## CookieVariant enum

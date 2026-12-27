@@ -3,7 +3,7 @@ title: get_InvertIfNegative()
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies the data point shall invert its colors if the value is negative. Read bool.
 type: docs
-weight: 235
+weight: 287
 url: /aspose.slides.charts/ichartdatapoint/get_invertifnegative/
 ---
 ## IChartDataPoint::get_InvertIfNegative() method

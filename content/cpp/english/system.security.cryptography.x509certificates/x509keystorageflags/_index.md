@@ -3,7 +3,7 @@ title: X509KeyStorageFlags
 second_title: Aspose.Slides for C++ API Reference
 description: Defines how to store key.
 type: docs
-weight: 261
+weight: 300
 url: /system.security.cryptography.x509certificates/x509keystorageflags/
 ---
 ## X509KeyStorageFlags enum

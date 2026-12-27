@@ -50,8 +50,6 @@ virtual void Aspose::Slides::Charts::IChartCellCollection::Add(System::SharedPtr
 
 This method adds worksheet with name AUTO_DATA and adds all values there. If you use [IChartDataWorkbook](../../ichartdataworkbook/) to add or edit [Cell](../../../aspose.slides/cell/) values, be sure that you do not use this worksheet Maximum number of values added using this method must not exceed 16711680
 
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -3,7 +3,7 @@ title: operator!=()
 second_title: Aspose.Slides for C++ API Reference
 description: "System::operator!=() function"
 type: docs
-weight: 2081
+weight: 2146
 url: /system/operator_not_equal/
 ---
 ## System::operator!=(ArraySegment\<T\>, ArraySegment\<T\>) function

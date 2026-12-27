@@ -3,7 +3,7 @@ title: Memory
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a mutable memory segment backed by an array.
 type: docs
-weight: 1093
+weight: 1132
 url: /system/memory/
 ---
 ## Memory class

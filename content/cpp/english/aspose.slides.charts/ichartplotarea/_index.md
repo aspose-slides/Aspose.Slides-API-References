@@ -3,7 +3,7 @@ title: IChartPlotArea
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart title properties.
 type: docs
-weight: 794
+weight: 820
 url: /aspose.slides.charts/ichartplotarea/
 ---
 ## IChartPlotArea class
@@ -26,15 +26,15 @@ class IChartPlotArea : public Aspose::Slides::Charts::ILayoutable,
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
-| virtual **float** [get_ActualHeight](../iactuallayout/get_actualheight/)() | Specifies actual height of the chart element. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
-| virtual **float** [get_ActualWidth](../iactuallayout/get_actualwidth/)() | Specifies actual width of the chart element. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
-| virtual **float** [get_ActualX](../iactuallayout/get_actualx/)() | Specifies actual x location (left) of the chart element relative to the left top corner of the chart. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
-| virtual **float** [get_ActualY](../iactuallayout/get_actualy/)() | Specifies actual top of the chart element relative to the left top corner of the chart. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| virtual **float** [get_ActualHeight](../iactuallayout/get_actualheight/)() | Specifies actual height of the chart element. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| virtual **float** [get_ActualWidth](../iactuallayout/get_actualwidth/)() | Specifies actual width of the chart element. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| virtual **float** [get_ActualX](../iactuallayout/get_actualx/)() | Specifies actual x location (left) of the chart element relative to the left top corner of the chart. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
+| virtual **float** [get_ActualY](../iactuallayout/get_actualy/)() | Specifies actual top of the chart element relative to the left top corner of the chart. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) before to get actual values. Read **float**. |
 | virtual **float** [get_Bottom](../ilayoutable/get_bottom/)() | Gets the top of the chart element as a fraction of the height of the chart. Read-only **float**. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChart](../ichart/)\> [get_Chart](../ichartcomponent/get_chart/)() | Returns the chart. Read-only [IChart](../ichart/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IFormat](../iformat/)\> [get_Format](./get_format/)() | Returns the format of a plot area. Read-only [IFormat](../iformat/). |
 | virtual **float** [get_Height](../ilayoutable/get_height/)() | Specifies the height of the chart element as a fraction of the height of the chart. Read **float**. |
-| virtual [Aspose::Slides::Charts::LayoutTargetType](../layouttargettype/) [get_LayoutTargetType](./get_layouttargettype/)() | If layout of the plot area defined manually this property specifies whether to layout the plot area by its inside (not including axis and axis labels) or outside (including axis and axis labels). Read [LayoutTargetType](../layouttargettype/). |
+| virtual [Aspose::Slides::Charts::LayoutTargetType](../layouttargettype/) [get_LayoutTargetType](./get_layouttargettype/)() | If layout of the plot area defined manually this property specifies whether to layout the plot area by its inside (not including axis and axis labels) or outside (including axis and axis labels). Read [IChartPlotArea::LayoutTargetType](../). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IPresentation](../../aspose.slides/ipresentation/)\> [get_Presentation](../../aspose.slides/ipresentationcomponent/get_presentation/)() | Returns the presentation. Read-only [IPresentation](../../aspose.slides/ipresentation/). |
 | virtual **float** [get_Right](../ilayoutable/get_right/)() | Gets the right of the chart element as a fraction of the width of the chart. Read-only **float**. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IBaseSlide](../../aspose.slides/ibaseslide/)\> [get_Slide](../../aspose.slides/islidecomponent/get_slide/)() | Returns the base slide. Read-only [IBaseSlide](../../aspose.slides/ibaseslide/). |
@@ -57,7 +57,7 @@ class IChartPlotArea : public Aspose::Slides::Charts::ILayoutable,
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | virtual void [set_Height](../ilayoutable/set_height/)(**float**) | Specifies the height of the chart element as a fraction of the height of the chart. Write **float**. |
-| virtual void [set_LayoutTargetType](./set_layouttargettype/)([Aspose::Slides::Charts::LayoutTargetType](../layouttargettype/)) | If layout of the plot area defined manually this property specifies whether to layout the plot area by its inside (not including axis and axis labels) or outside (including axis and axis labels). Write [LayoutTargetType](../layouttargettype/). |
+| virtual void [set_LayoutTargetType](./set_layouttargettype/)([Aspose::Slides::Charts::LayoutTargetType](../layouttargettype/)) | If layout of the plot area defined manually this property specifies whether to layout the plot area by its inside (not including axis and axis labels) or outside (including axis and axis labels). Write [IChartPlotArea::LayoutTargetType](../). |
 | virtual void [set_Width](../ilayoutable/set_width/)(**float**) | Specifies the width of the chart element as a fraction of the width of the chart. Write **float**. |
 | virtual void [set_X](../ilayoutable/set_x/)(**float**) | Specifies the x location (left) of the chart element as a fraction of the width of the chart. Write **float**. |
 | virtual void [set_Y](../ilayoutable/set_y/)(**float**) | Specifies the top of the chart element as a fraction of the height of the chart. Write **float**. |

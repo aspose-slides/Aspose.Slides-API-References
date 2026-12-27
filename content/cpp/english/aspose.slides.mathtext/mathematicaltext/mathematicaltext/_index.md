@@ -1,7 +1,7 @@
 ---
 title: MathematicalText()
 second_title: Aspose.Slides for C++ API Reference
-description: "Default constructor (create String::Empty Value)"
+description: Default constructor (create String.Empty Value)
 type: docs
 weight: 40
 url: /aspose.slides.mathtext/mathematicaltext/mathematicaltext/
@@ -9,7 +9,7 @@ url: /aspose.slides.mathtext/mathematicaltext/mathematicaltext/
 ## MathematicalText::MathematicalText() constructor
 
 
-Default constructor (create String::Empty Value)
+Default constructor (create String.Empty Value)
 
 ```cpp
 Aspose::Slides::MathText::MathematicalText::MathematicalText()

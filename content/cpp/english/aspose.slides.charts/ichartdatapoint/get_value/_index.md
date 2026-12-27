@@ -1,7 +1,7 @@
 ---
 title: get_Value()
 second_title: Aspose.Slides for C++ API Reference
-description: Returns the value of chart data point. Read-only IDoubleChartValue.
+description: Gets the value of a chart data point. Read-only IDoubleChartValue.
 type: docs
 weight: 40
 url: /aspose.slides.charts/ichartdatapoint/get_value/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/ichartdatapoint/get_value/
 ## IChartDataPoint::get_Value() method
 
 
-Returns the value of chart data point. Read-only [IDoubleChartValue](../../idoublechartvalue/).
+Gets the value of a chart data point. Read-only [IDoubleChartValue](../../idoublechartvalue/).
 
 ```cpp
 virtual System::SharedPtr<IDoubleChartValue> Aspose::Slides::Charts::IChartDataPoint::get_Value()=0

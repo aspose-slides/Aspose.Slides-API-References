@@ -3,7 +3,7 @@ title: set_TrimFromEnd()
 second_title: Aspose.Slides for C++ API Reference
 description: Trim end [ms]
 type: docs
-weight: 248
+weight: 274
 url: /aspose.slides/videoframe/set_trimfromend/
 ---
 ## VideoFrame::set_TrimFromEnd(float) method

@@ -13,7 +13,7 @@ Represents [IImageTransformOperation](../iimagetransformoperation/) interface.
 
 ```cpp
 class IGrayScale : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                   public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IGrayScaleEffectiveData>>
+                   public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IGrayScaleEffectiveData>>
 ```
 
 ## Methods

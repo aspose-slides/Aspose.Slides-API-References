@@ -3,7 +3,7 @@ title: MemoryHandle
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a handle to a block of memory.
 type: docs
-weight: 1
+weight: 53
 url: /system.buffers/memoryhandle/
 ---
 ## MemoryHandle class

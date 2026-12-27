@@ -3,7 +3,7 @@ title: const_pointer_cast()
 second_title: Aspose.Slides for C++ API Reference
 description: Casts smart pointers using const_cast.
 type: docs
-weight: 2978
+weight: 3043
 url: /system/const_pointer_cast/
 ---
 ## System::const_pointer_cast(SmartPtr\<X\> const&) function

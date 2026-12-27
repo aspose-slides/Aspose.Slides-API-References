@@ -3,7 +3,7 @@ title: HttpKnownHeaderNames
 second_title: Aspose.Slides for C++ API Reference
 description: Contains the string values of the known header names.
 type: docs
-weight: 209
+weight: 222
 url: /system.net/httpknownheadernames/
 ---
 ## HttpKnownHeaderNames class

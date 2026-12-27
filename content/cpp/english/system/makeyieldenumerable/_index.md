@@ -3,7 +3,7 @@ title: MakeYieldEnumerable()
 second_title: Aspose.Slides for C++ API Reference
 description: Creates an IEnumerable from a yield function.
 type: docs
-weight: 2445
+weight: 2510
 url: /system/makeyieldenumerable/
 ---
 ## System::MakeYieldEnumerable(const Details::YieldFunction\<T\>&) function

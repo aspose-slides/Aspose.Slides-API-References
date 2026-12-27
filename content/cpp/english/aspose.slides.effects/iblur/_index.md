@@ -13,7 +13,7 @@ Represents a [Blur](../blur/) effect that is applied to the entire shape, includ
 
 ```cpp
 class IBlur : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-              public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IBlurEffectiveData>>
+              public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IBlurEffectiveData>>
 ```
 
 ## Methods

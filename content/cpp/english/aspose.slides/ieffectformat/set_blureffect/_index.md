@@ -1,7 +1,7 @@
 ---
 title: set_BlurEffect()
 second_title: Aspose.Slides for C++ API Reference
-description: "Blur effect. Write Effects::IBlur."
+description: "Blur effect. Write Aspose::Slides::Effects::IBlur."
 type: docs
 weight: 27
 url: /aspose.slides/ieffectformat/set_blureffect/
@@ -9,7 +9,7 @@ url: /aspose.slides/ieffectformat/set_blureffect/
 ## IEffectFormat::set_BlurEffect(System::SharedPtr\<Effects::IBlur\>) method
 
 
-Blur effect. Write [Effects::IBlur](../../../aspose.slides.effects/iblur/).
+Blur effect. Write [Aspose::Slides::Effects::IBlur](../../../aspose.slides.effects/iblur/).
 
 ```cpp
 virtual void Aspose::Slides::IEffectFormat::set_BlurEffect(System::SharedPtr<Effects::IBlur> value)=0

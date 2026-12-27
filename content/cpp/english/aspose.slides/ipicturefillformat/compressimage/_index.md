@@ -21,7 +21,7 @@ virtual bool Aspose::Slides::IPictureFillFormat::CompressImage(bool deleteCroppe
 | Parameter | Type | Description |
 | --- | --- | --- |
 | deleteCroppedAreasOfImage | **bool** | If true, the method will remove the cropped areas of the image, potentially further reducing its size. |
-| resolution | [Export::PicturesCompression](../../../aspose.slides.export/picturescompression/) | The target resolution for compression, specified as a value of the [Export::PicturesCompression](../../../aspose.slides.export/picturescompression/) enum. |
+| resolution | [Export::PicturesCompression](../../../aspose.slides.export/picturescompression/) | The target resolution for compression, specified as a value of the [Aspose::Slides::Export::PicturesCompression](../../../aspose.slides.export/picturescompression/) enum. |
 
 ### Return Value
 

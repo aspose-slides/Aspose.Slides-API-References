@@ -3,7 +3,7 @@ title: InvalidatableTracker
 second_title: Aspose.Slides for C++ API Reference
 description: Class that implements trackers of Invalidatable objects.
 type: docs
-weight: 183
+weight: 196
 url: /system.collections/invalidatabletracker/
 ---
 ## InvalidatableTracker class

@@ -12,7 +12,7 @@ url: /aspose.slides.theme/imastertheme/get_extracolorscheme/
 Returns the additional color scheme at the specified index. This scheme don't affect presentation's look, it can be selected as main color scheme for a slide. Read-only [Aspose::Slides::Theme::IExtraColorScheme](../../iextracolorscheme/)
 
 ```cpp
-virtual System::SharedPtr<IExtraColorScheme> Aspose::Slides::Theme::IMasterTheme::get_ExtraColorScheme(int32_t index)=0
+System::SharedPtr<IExtraColorScheme> Aspose::Slides::Theme::IMasterTheme::get_ExtraColorScheme(int32_t index)
 ```
 
 ## See Also

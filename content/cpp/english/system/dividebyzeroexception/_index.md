@@ -3,7 +3,7 @@ title: DivideByZeroException
 second_title: Aspose.Slides for C++ API Reference
 description: DivideByZeroException typedef
 type: docs
-weight: 4005
+weight: 4122
 url: /system/dividebyzeroexception/
 ---
 ## DivideByZeroException typedef

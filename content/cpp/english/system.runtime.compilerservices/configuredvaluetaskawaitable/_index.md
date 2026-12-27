@@ -3,7 +3,7 @@ title: ConfiguredValueTaskAwaitable
 second_title: Aspose.Slides for C++ API Reference
 description: ConfiguredValueTaskAwaitable class
 type: docs
-weight: 40
+weight: 53
 url: /system.runtime.compilerservices/configuredvaluetaskawaitable/
 ---
 ## ConfiguredValueTaskAwaitable class

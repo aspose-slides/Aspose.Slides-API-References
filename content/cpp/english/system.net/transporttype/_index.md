@@ -3,7 +3,7 @@ title: TransportType
 second_title: Aspose.Slides for C++ API Reference
 description: Defines the transport type allowed for the socket.
 type: docs
-weight: 638
+weight: 651
 url: /system.net/transporttype/
 ---
 ## TransportType enum

@@ -19,9 +19,9 @@ enum class BackgroundType : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Themed | 0 |  |
-| OwnBackground | 1 |  |
+| NotDefined | -1 | Not Defined background type. |
+| Themed | 0 | Themed background type. |
+| OwnBackground | 1 | Own [Background](../background/) type. |
 
 ## See Also
 

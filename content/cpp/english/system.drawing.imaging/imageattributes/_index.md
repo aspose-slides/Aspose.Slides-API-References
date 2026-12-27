@@ -20,7 +20,7 @@ class ImageAttributes : public System::Object
 | Method | Description |
 | --- | --- |
 | void [ClearBrushRemapTable](./clearbrushremaptable/)() | NOT IMPLEMENTED. |
-| void [ClearColorKey](./clearcolorkey/)([ColorAdjustType](../coloradjusttype/)) | NOT IMPLEMENTED. |
+| void [ClearColorKey](./clearcolorkey/)([ColorAdjustType](../coloradjusttype/)) | Clears the color key for the specified category. |
 | void [ClearColorMatrix](./clearcolormatrix/)([ColorAdjustType](../coloradjusttype/)) | NOT IMPLEMENTED. |
 | void [ClearGamma](./cleargamma/)([ColorAdjustType](../coloradjusttype/)) | NOT IMPLEMENTED. |
 | void [ClearNoOp](./clearnoop/)([ColorAdjustType](../coloradjusttype/)) | NOT IMPLEMENTED. |
@@ -54,7 +54,7 @@ class ImageAttributes : public System::Object
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | void [SetBrushRemapTable](./setbrushremaptable/)(const [ArrayPtr](../../system/arrayptr/)\<[SharedPtr](../../system/sharedptr/)\<[ColorMap](../colormap/)\>\>&) | NOT IMPLEMENTED. |
-| void [SetColorKey](./setcolorkey/)([Color](../../system.drawing/color/), [Color](../../system.drawing/color/), [ColorAdjustType](../coloradjusttype/)) | NOT IMPLEMENTED. |
+| void [SetColorKey](./setcolorkey/)([Color](../../system.drawing/color/), [Color](../../system.drawing/color/), [ColorAdjustType](../coloradjusttype/)) | Sets the color range that is made transparent during rendering. |
 | void [SetColorMatrices](./setcolormatrices/)(const [SharedPtr](../../system/sharedptr/)\<[ColorMatrix](../colormatrix/)\>&, const [SharedPtr](../../system/sharedptr/)\<[ColorMatrix](../colormatrix/)\>&, [ColorMatrixFlag](../colormatrixflag/), [ColorAdjustType](../coloradjusttype/)) | NOT IMPLEMENTED. |
 | void [SetColorMatrix](./setcolormatrix/)(const [SharedPtr](../../system/sharedptr/)\<[ColorMatrix](../colormatrix/)\>&, [ColorMatrixFlag](../colormatrixflag/), [ColorAdjustType](../coloradjusttype/)) | Sets the color-adjustment matrix. |
 | void [SetGamma](./setgamma/)(**float**, [ColorAdjustType](../coloradjusttype/)) | NOT IMPLEMENTED. |

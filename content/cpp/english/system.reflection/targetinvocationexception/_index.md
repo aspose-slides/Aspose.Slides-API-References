@@ -3,7 +3,7 @@ title: TargetInvocationException
 second_title: Aspose.Slides for C++ API Reference
 description: "TargetInvocationException is thrown by methods invoked through reflection. Never wrap the TargetInvocationException class instances into System::SmartPtr."
 type: docs
-weight: 209
+weight: 222
 url: /system.reflection/targetinvocationexception/
 ---
 ## TargetInvocationException typedef

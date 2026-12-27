@@ -3,7 +3,7 @@ title: WeakReference< T >
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a weak reference, which references an object while still allowing that object to be deleted.
 type: docs
-weight: 1535
+weight: 1600
 url: /system/weakreference_tmpl_t__end_tmpl/
 ---
 ## WeakReference\< T \> class
@@ -40,10 +40,10 @@ template<typename T>class WeakReference< T > : public System::Object
 |  [Object](../object/object/)() | Creates object. Initializes all internal data structures. |
 |  [Object](../object/object/)([Object](../object/) const&) | Copy constructor. Doesn't copy anything, really, just initializes new object and enables copy constructing subclasses. |
 | **bool** [operator!=](./operator_not_equal/)(std::nullptr_t) const | Checks if referenced object is not null. |
-| **bool** [operator!=](./operator_not_equal/)(const [WeakReference](./weakreference/)\<T\>&) const | Compares referenced object to another instance WeakReference class. |
+| **bool** [operator!=](./operator_not_equal/)(const [WeakReference](../weakreference/)\<T\>&) const | Compares referenced object to another instance [WeakReference](../weakreference/) class. |
 | [Object](../object/)& [operator=](../object/operator_equal/)([Object](../object/) const&) | Assignment operator. Doesn't copy anything, really, just initializes new object and enables copy constructing subclasses. |
 | **bool** [operator==](./operator_equal_equal/)(std::nullptr_t) const | Checks if referenced object is null. |
-| **bool** [operator==](./operator_equal_equal/)(const [WeakReference](./weakreference/)\<T\>&) const | Compares referenced object to another instance WeakReference class. |
+| **bool** [operator==](./operator_equal_equal/)(const [WeakReference](../weakreference/)\<T\>&) const | Compares referenced object to another instance [WeakReference](../weakreference/) class. |
 | static **bool** [ReferenceEquals](../object/referenceequals/)([ptr](../object/ptr/) const&, [ptr](../object/ptr/) const&) | Compares objects by reference. |
 | static std::enable_if\<\![IsSmartPtr](../issmartptr/)\<T\>::value, **bool**\>::type [ReferenceEquals](../object/referenceequals/)(T const&, T const&) | Compares objects by reference. |
 | static std::enable_if\<\![IsSmartPtr](../issmartptr/)\<T\>::value, **bool**\>::type [ReferenceEquals](../object/referenceequals/)(T const&, std::nullptr_t) | Reference-compares value type object with nullptr. |
@@ -51,20 +51,20 @@ template<typename T>class WeakReference< T > : public System::Object
 | **bool** [ReferenceEquals](../object/referenceequals/)([String](../string/) const&, [String](../string/) const&) | Specialization of [Object::ReferenceEquals](../object/referenceequals/) for case of strings. |
 | int [RemovedSharedRefs](../object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | void [reset](./reset/)() |  |
-| void [SetTarget](./settarget/)(const [SmartPtr](../smartptr/)\<T\>&) | Sets the object (the target) referenced by the current WeakReference object. |
+| void [SetTarget](./settarget/)(const [SmartPtr](../smartptr/)\<T\>&) | Sets the object (the target) referenced by the current [WeakReference](../weakreference/) object. |
 | virtual void [SetTemplateWeakPtr](../object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../object/) \* [SharedRefAdded](../object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 | int [SharedRefRemovedSafe](../object/sharedrefremovedsafe/)() | Decrements and returns shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 | virtual [String](../string/) [ToString](../object/tostring/)() const | Analog of C# [Object.ToString()](../object/tostring/) method. Enables converting custom objects to string. |
-| **bool** [TryGetTarget](./trygettarget/)(const [SmartPtr](../smartptr/)\<T\>&) const | Gets the object (the target) referenced by the current WeakReference object. |
+| **bool** [TryGetTarget](./trygettarget/)([SmartPtr](../smartptr/)\<T\>&) const | Gets the object (the target) referenced by the current [WeakReference](../weakreference/) object. |
 | static const [TypeInfo](../typeinfo/)& [Type](../object/type/)() | Implements C# typeof([System.Object](../object/)) construct. |
 | void [Unlock](../object/unlock/)() | Implements C# lock() statement unlocking. Call directly or use [LockContext](../lockcontext/) sentry object. |
 | Detail::SmartPtrCounter \* [WeakRefAdded](../object/weakrefadded/)() | Increments weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 |  [WeakReference](./weakreference/)() | Default constructor. |
 |  [WeakReference](./weakreference/)(std::nullptr_t) | Constructor from nullptr. |
-|  [WeakReference](./weakreference/)(const [SmartPtr](../smartptr/)\<T\>&) | Initializes a new instance of the WeakReference class, referencing the specified object. |
-|  [WeakReference](./weakreference/)(const [SmartPtr](../smartptr/)\<T\>&, **bool**) | Initializes a new instance of the WeakReference class, referencing the specified object. |
+|  [WeakReference](./weakreference/)(const [SmartPtr](../smartptr/)\<T\>&) | Initializes a new instance of the [WeakReference](../weakreference/) class, referencing the specified object. |
+|  [WeakReference](./weakreference/)(const [SmartPtr](../smartptr/)\<T\>&, **bool**) | Initializes a new instance of the [WeakReference](../weakreference/) class, referencing the specified object. |
 | void [WeakRefRemoved](../object/weakrefremoved/)() | Decrements weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 | virtual  [~Object](../object/~object/)() | Destroys object. Frees all internal data structures. |
 

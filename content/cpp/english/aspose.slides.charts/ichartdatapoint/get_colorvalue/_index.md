@@ -1,15 +1,15 @@
 ---
 title: get_ColorValue()
 second_title: Aspose.Slides for C++ API Reference
-description: Returns the color value of chart data point. Used with Map charts. Read-only IDoubleChartValue.
+description: Gets the color value of a chart data point. Used with Map charts. Read-only IDoubleChartValue.
 type: docs
-weight: 66
+weight: 118
 url: /aspose.slides.charts/ichartdatapoint/get_colorvalue/
 ---
 ## IChartDataPoint::get_ColorValue() method
 
 
-Returns the color value of chart data point. Used with Map charts. Read-only [IDoubleChartValue](../../idoublechartvalue/).
+Gets the color value of a chart data point. Used with Map charts. Read-only [IDoubleChartValue](../../idoublechartvalue/).
 
 ```cpp
 virtual System::SharedPtr<IDoubleChartValue> Aspose::Slides::Charts::IChartDataPoint::get_ColorValue()=0

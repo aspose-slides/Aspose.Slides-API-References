@@ -13,7 +13,7 @@ Represents an Alpha Bi-Level effect. Alpha (Opacity) values less than the thresh
 
 ```cpp
 class IAlphaBiLevel : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                      public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IAlphaBiLevelEffectiveData>>
+                      public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IAlphaBiLevelEffectiveData>>
 ```
 
 ## Methods

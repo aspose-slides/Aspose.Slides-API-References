@@ -20,7 +20,7 @@ void Aspose::Slides::CustomXmlPart::Remove() override
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if xml part is already removed. |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if xml part is already removed. |
 
 
 ## See Also

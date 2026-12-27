@@ -3,7 +3,7 @@ title: ConfiguredResultTaskAwaitable
 second_title: Aspose.Slides for C++ API Reference
 description: ConfiguredResultTaskAwaitable class
 type: docs
-weight: 1
+weight: 14
 url: /system.runtime.compilerservices/configuredresulttaskawaitable/
 ---
 ## ConfiguredResultTaskAwaitable class

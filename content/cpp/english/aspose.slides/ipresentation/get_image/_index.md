@@ -12,7 +12,7 @@ url: /aspose.slides/ipresentation/get_image/
 Returns image in the presentation at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IPPImage> Aspose::Slides::IPresentation::get_Image(int32_t index)=0
+System::SharedPtr<IPPImage> Aspose::Slides::IPresentation::get_Image(int32_t index)
 ```
 
 ## See Also

@@ -9,7 +9,7 @@ url: /system/weakreference_tmpl_end_tmpl/get_isalive/
 ## WeakReference\<\>::get_IsAlive() const method
 
 
-Gets an indication whether the object referenced by the current WeakReference object has been deleted.
+Gets an indication whether the object referenced by the current [WeakReference](../../weakreference/) object has been deleted.
 
 ```cpp
 bool System::WeakReference<>::get_IsAlive() const

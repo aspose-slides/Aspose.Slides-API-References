@@ -25,9 +25,6 @@ System::SharedPtr<IExcelDataCell> cell = wb->GetCell(1, 1, 1);
 System::Console::WriteLine(System::ObjectExt::ToString(cell->get_Value()));
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

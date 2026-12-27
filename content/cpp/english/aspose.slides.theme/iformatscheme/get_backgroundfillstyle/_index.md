@@ -12,7 +12,7 @@ url: /aspose.slides.theme/iformatscheme/get_backgroundfillstyle/
 Returns the theme-defined background fill style at the specified index. Read-only [Aspose::Slides::IFillFormat](../../../aspose.slides/ifillformat/).
 
 ```cpp
-virtual System::SharedPtr<IFillFormat> Aspose::Slides::Theme::IFormatScheme::get_BackgroundFillStyle(int32_t index)=0
+System::SharedPtr<IFillFormat> Aspose::Slides::Theme::IFormatScheme::get_BackgroundFillStyle(int32_t index)
 ```
 
 ## See Also

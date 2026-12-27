@@ -19,9 +19,9 @@ enum class MotionOriginType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Parent | 0 |  |
-| Layout | 1 |  |
+| NotDefined | -1 | Not Defined motion origin type. |
+| Parent | 0 | Parent motion origin type. |
+| Layout | 1 | Layout motion origin type. |
 
 ## See Also
 

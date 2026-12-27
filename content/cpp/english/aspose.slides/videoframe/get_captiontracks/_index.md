@@ -3,7 +3,7 @@ title: get_CaptionTracks()
 second_title: Aspose.Slides for C++ API Reference
 description: Gets the collection of closed captions associated with the video frame. This property is read-only and returns an ICaptionsCollection containing all caption tracks.
 type: docs
-weight: 261
+weight: 287
 url: /aspose.slides/videoframe/get_captiontracks/
 ---
 ## VideoFrame::get_CaptionTracks() method

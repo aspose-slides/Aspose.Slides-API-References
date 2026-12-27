@@ -55,9 +55,9 @@ Aspose::Slides::Hyperlink::Hyperlink(System::SharedPtr<Hyperlink> source, System
 | source | [System::SharedPtr](../../../system/sharedptr/)\<[Hyperlink](../)\> | Source hyperlink |
 | targetFrame | [System::String](../../../system/string/) | Target frame |
 | tooltip | [System::String](../../../system/string/) | Tooltip text |
-| history | **bool** |  |
-| stopSoundsOnClick | **bool** |  |
-| highlightClick | **bool** |  |
+| history | **bool** | A value indicating whether the history flag is set. |
+| stopSoundsOnClick | **bool** | A value indicating whether the stop sounds on click flag is set. |
+| highlightClick | **bool** | A value indicating whether the highlight click flag is set. |
 
 ## See Also
 

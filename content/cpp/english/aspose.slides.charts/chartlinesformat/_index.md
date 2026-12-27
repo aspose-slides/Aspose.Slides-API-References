@@ -3,7 +3,7 @@ title: ChartLinesFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Represents gridlines format properties.
 type: docs
-weight: 235
+weight: 248
 url: /aspose.slides.charts/chartlinesformat/
 ---
 ## ChartLinesFormat class

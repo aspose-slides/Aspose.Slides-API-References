@@ -13,7 +13,7 @@ Represents a inner shadow effect.
 
 ```cpp
 class IInnerShadow : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                     public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IInnerShadowEffectiveData>>
+                     public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IInnerShadowEffectiveData>>
 ```
 
 ## Methods

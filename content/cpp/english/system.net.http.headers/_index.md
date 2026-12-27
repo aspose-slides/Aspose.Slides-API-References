@@ -3,7 +3,7 @@ title: "System::Net::Http::Headers"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Net::Http::Headers namespace"
 type: docs
-weight: 703
+weight: 742
 url: /system.net.http.headers/
 ---
 

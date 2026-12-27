@@ -26,13 +26,13 @@ bool System::ValueTuple<Args>::Equals(SharedPtr<Object> obj)
 
 True if the current and the specified objects are identical, otherwise - false
 
-## ValueTuple::Equals(const ValueTuple&) method
+## ValueTuple::Equals(const ValueTuple&) const method
 
 
 
 
 ```cpp
-bool System::ValueTuple<Args>::Equals(const ValueTuple &other)
+bool System::ValueTuple<Args>::Equals(const ValueTuple &other) const
 ```
 
 ## See Also

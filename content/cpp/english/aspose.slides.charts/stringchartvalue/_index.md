@@ -3,7 +3,7 @@ title: StringChartValue
 second_title: Aspose.Slides for C++ API Reference
 description: "Represent string value which can be stored in pptx presentation document in two ways: 1) in cell/cells of workbook related to chart; 2) as literal value."
 type: docs
-weight: 1340
+weight: 1366
 url: /aspose.slides.charts/stringchartvalue/
 ---
 ## StringChartValue class
@@ -26,12 +26,12 @@ class StringChartValue : public Aspose::Slides::Charts::BaseChartValue,
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
-| [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [get_AsCell](./get_ascell/)(**int32_t**) override | Returns a chart cell at the specified index. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [get_AsCell](./get_ascell/)(**int32_t**) | Returns a chart cell at the specified index. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartCellCollection](../ichartcellcollection/)\> [get_AsCells](./get_ascells/)() override | Null value assigning is not allowed. Returning value always is not null. Read [IChartCellCollection](../ichartcellcollection/). |
 | [System::String](../../system/string/) [get_AsLiteralString](./get_asliteralstring/)() override | Returns value as literal string. Read [System::String](../../system/string/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\> [get_Data](./get_data/)() override | Returns Data object. Read [System::Object](../../system/object/). |
-| [Aspose::Slides::Charts::DataSourceType](../datasourcetype/) [get_DataSourceType](../basechartvalue/get_datasourcetype/)() override | Specifies whether AsCell, AsCells, AsLiteralString or AsLiteralDouble property is actual in descendants. In other words it specifies the type of value of the Data property. Read [Charts::DataSourceType](../datasourcetype/). |
-| [System::String](../../system/string/) [GetCellsAddressInWorkbook](./getcellsaddressinworkbook/)() override | If DataSourceType property is [DataSourceType::Worksheet](../datasourcetype/) then this method returns address of the cells in workbook which represent the string data. Otherwise return empty string. |
+| [Aspose::Slides::Charts::DataSourceType](../datasourcetype/) [get_DataSourceType](../basechartvalue/get_datasourcetype/)() override | Specifies whether AsCell, AsCells, AsLiteralString or AsLiteralDouble property is actual in descendants. In other words it specifies the type of value of the Data property. Read [Aspose::Slides::Charts::DataSourceType](../datasourcetype/). |
+| [System::String](../../system/string/) [GetCellsAddressInWorkbook](./getcellsaddressinworkbook/)() override | If DataSourceType property is [DataSourceType.Worksheet](../datasourcetype/) then this method returns address of the cells in workbook which represent the string data. Otherwise return empty string. |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |
@@ -50,7 +50,7 @@ class StringChartValue : public Aspose::Slides::Charts::BaseChartValue,
 | void [set_AsCells](./set_ascells/)([System::SharedPtr](../../system/sharedptr/)\<[IChartCellCollection](../ichartcellcollection/)\>) override | Null value assigning is not allowed. Returning value always is not null. Write [IChartCellCollection](../ichartcellcollection/). |
 | void [set_AsLiteralString](./set_asliteralstring/)([System::String](../../system/string/)) override | Sets value as literal string. Write [System::String](../../system/string/). |
 | void [set_Data](./set_data/)([System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\>) override | Sets Data object. Write [System::Object](../../system/object/). |
-| void [set_DataSourceType](../basechartvalue/set_datasourcetype/)([Aspose::Slides::Charts::DataSourceType](../datasourcetype/)) override | Specifies whether AsCell, AsCells, AsLiteralString or AsLiteralDouble property is actual in descendants. In other words it specifies the type of value of the Data property. Write [Charts::DataSourceType](../datasourcetype/). |
+| void [set_DataSourceType](../basechartvalue/set_datasourcetype/)([Aspose::Slides::Charts::DataSourceType](../datasourcetype/)) override | Specifies whether AsCell, AsCells, AsLiteralString or AsLiteralDouble property is actual in descendants. In other words it specifies the type of value of the Data property. Write [Aspose::Slides::Charts::DataSourceType](../datasourcetype/). |
 | void [SetFromOneCell](./setfromonecell/)([System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\>) override | Sets value from specified cell. |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |

@@ -12,7 +12,7 @@ url: /aspose.slides/control/
 Represents an ActiveX control.
 
 ```cpp
-class Control : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::ControlCollection>>,
+class Control : public Aspose::Slides::DomObject<System::SharedPtr<ControlCollection>>,
                 public Aspose::Slides::IControl
 ```
 
@@ -32,7 +32,7 @@ class Control : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slide
 | [System::String](../../system/string/) [get_Name](./get_name/)() override | Gets the name of this control. Read [System::String](../../system/string/). |
 | [PersistenceType](../persistencetype/) [get_Persistence](./get_persistence/)() override | Gets the method used to store properties of the ActiveX control. Read only [PersistenceType](../persistencetype/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IControlPropertiesCollection](../icontrolpropertiescollection/)\> [get_Properties](./get_properties/)() override | Returns a collection of ActiveX properties. |
-| [System::String](../../system/string/) [get_Property](./get_property/)([System::String](../../system/string/)) override | Returns an ActiveX property at the specified index. |
+| [System::String](../../system/string/) [get_Property](./get_property/)([System::String](../../system/string/)) | Returns an ActiveX property at the specified index. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IPictureFillFormat](../ipicturefillformat/)\> [get_SubstitutePictureFormat](./get_substitutepictureformat/)() override | Returns [Control](./) image fill properties object. Read-only [IPictureFillFormat](../ipicturefillformat/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
@@ -52,7 +52,7 @@ class Control : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slide
 | void [set_ClassId](./set_classid/)([System::Guid](../../system/guid/)) | Gets class id of this control. Read-only [System::Guid](../../system/guid/). |
 | void [set_Frame](./set_frame/)([System::SharedPtr](../../system/sharedptr/)\<[IShapeFrame](../ishapeframe/)\>) override | Sets control's frame. Write [IShapeFrame](../ishapeframe/). |
 | void [set_Name](./set_name/)([System::String](../../system/string/)) override | Sets the name of this control. Write [System::String](../../system/string/). |
-| void [set_Property](./set_property/)([System::String](../../system/string/), [System::String](../../system/string/)) override | Set an ActiveX property at the specified index. |
+| void [set_Property](./set_property/)([System::String](../../system/string/), [System::String](../../system/string/)) | Set an ActiveX property at the specified index. |
 | void [SetTemplateWeakPtr](./settemplateweakptr/)(**uint32_t**) override | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

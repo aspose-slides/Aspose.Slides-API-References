@@ -12,7 +12,7 @@ url: /aspose.slides/control/set_property/
 Set an ActiveX property at the specified index.
 
 ```cpp
-void Aspose::Slides::Control::set_Property(System::String name, System::String value) override
+void Aspose::Slides::Control::set_Property(System::String name, System::String value)
 ```
 
 ## See Also

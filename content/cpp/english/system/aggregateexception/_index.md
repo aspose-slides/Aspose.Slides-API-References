@@ -3,7 +3,7 @@ title: AggregateException
 second_title: Aspose.Slides for C++ API Reference
 description: AggregateException typedef
 type: docs
-weight: 3654
+weight: 3758
 url: /system/aggregateexception/
 ---
 ## AggregateException typedef

@@ -13,7 +13,7 @@ Represents a [BrightnessContrast](../brightnesscontrast/) effect. Ajusts brightn
 
 ```cpp
 class IBrightnessContrast : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                            public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IBrightnessContrastEffectiveData>>
+                            public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IBrightnessContrastEffectiveData>>
 ```
 
 ## Methods

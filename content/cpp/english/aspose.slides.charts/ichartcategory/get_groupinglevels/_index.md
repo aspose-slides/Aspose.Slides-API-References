@@ -3,7 +3,7 @@ title: get_GroupingLevels()
 second_title: Aspose.Slides for C++ API Reference
 description: Managed container of the values of the chart category grouping levels. Multi-level category contain more then one grouping level. Grouping levels indexing is zero-based. Read-only IChartCategoryLevelsManager.
 type: docs
-weight: 92
+weight: 105
 url: /aspose.slides.charts/ichartcategory/get_groupinglevels/
 ---
 ## IChartCategory::get_GroupingLevels() method

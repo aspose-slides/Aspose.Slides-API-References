@@ -3,7 +3,7 @@ title: UriFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies how the URI is escaped.
 type: docs
-weight: 3303
+weight: 3407
 url: /system/uriformat/
 ---
 ## UriFormat enum

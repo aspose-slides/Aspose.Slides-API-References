@@ -12,7 +12,7 @@ url: /aspose.slides/presentation/get_documentproperty/
 Returns custom property defined by name.
 
 ```cpp
-System::SharedPtr<System::Object> Aspose::Slides::Presentation::get_DocumentProperty(System::String name) override
+System::SharedPtr<System::Object> Aspose::Slides::Presentation::get_DocumentProperty(System::String name)
 ```
 
 ## Remarks

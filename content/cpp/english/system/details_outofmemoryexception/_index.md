@@ -3,7 +3,7 @@ title: Details_OutOfMemoryException
 second_title: Aspose.Slides for C++ API Reference
 description: Details_OutOfMemoryException class
 type: docs
-weight: 638
+weight: 651
 url: /system/details_outofmemoryexception/
 ---
 ## Details_OutOfMemoryException class

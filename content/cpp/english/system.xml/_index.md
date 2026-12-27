@@ -3,7 +3,7 @@ title: "System::Xml"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Xml namespace"
 type: docs
-weight: 1132
+weight: 1327
 url: /system.xml/
 ---
 

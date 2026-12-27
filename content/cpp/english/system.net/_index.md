@@ -3,7 +3,7 @@ title: "System::Net"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Net namespace"
 type: docs
-weight: 664
+weight: 703
 url: /system.net/
 ---
 
@@ -13,6 +13,7 @@ url: /system.net/
 
 | Class | Description |
 | --- | --- |
+| [ArrayBuffer](./arraybuffer/) |  |
 | [Cookie](./cookie/) | Represents an HTTP cookie. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [CookieCollection](./cookiecollection/) | Represents a list of sorted cookies. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [CookieComparer](./cookiecomparer/) | Used to compare the [Cookie](./cookie/) class instances. Objects of this class should only be allocated using [System::MakeObject()](../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../system/smartptr/) pointer and use this pointer to pass it to functions as argument. |

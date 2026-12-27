@@ -66,9 +66,6 @@ for (auto&& fontSubstitution : pres->get_FontsManager()->GetSubstitutions())
 }
 ```
 
-
-
-
 ## See Also
 
 * Class [Object](../../system/object/)

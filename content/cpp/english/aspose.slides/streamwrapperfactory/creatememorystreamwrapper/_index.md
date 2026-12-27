@@ -15,6 +15,11 @@ Creates MemoryStream wrapper.
 System::SharedPtr<IStreamWrapper> Aspose::Slides::StreamWrapperFactory::CreateMemoryStreamWrapper() override
 ```
 
+
+### Return Value
+
+The created memory stream wrapper.
+
 ## StreamWrapperFactory::CreateMemoryStreamWrapper(System::ArrayPtr\<uint8_t\>) method
 
 
@@ -23,6 +28,17 @@ Creates MemoryStream wrapper based on the specified byte array.
 ```cpp
 System::SharedPtr<IStreamWrapper> Aspose::Slides::StreamWrapperFactory::CreateMemoryStreamWrapper(System::ArrayPtr<uint8_t> buffer) override
 ```
+
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| buffer | [System::ArrayPtr](../../../system/arrayptr/)\<**uint8_t**\> | The buffer. |
+
+### Return Value
+
+The created memory stream wrapper.
 
 ## See Also
 

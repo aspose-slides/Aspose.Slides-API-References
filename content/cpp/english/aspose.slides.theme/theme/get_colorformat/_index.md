@@ -1,7 +1,7 @@
 ---
 title: get_ColorFormat()
 second_title: Aspose.Slides for C++ API Reference
-description: "Theme::get_ColorFormat() method"
+description: "Returns the color scheme at the specified index. Read-only Aspose::Slides::IColorFormat"
 type: docs
 weight: 66
 url: /aspose.slides.theme/theme/get_colorformat/
@@ -9,10 +9,10 @@ url: /aspose.slides.theme/theme/get_colorformat/
 ## Theme::get_ColorFormat(ColorSchemeIndex) method
 
 
-
+Returns the color scheme at the specified index. Read-only [Aspose::Slides::IColorFormat](../../../aspose.slides/icolorformat/)
 
 ```cpp
-System::SharedPtr<IColorFormat> Aspose::Slides::Theme::Theme::get_ColorFormat(ColorSchemeIndex index) override
+System::SharedPtr<IColorFormat> Aspose::Slides::Theme::Theme::get_ColorFormat(ColorSchemeIndex index)
 ```
 
 ## See Also

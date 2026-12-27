@@ -3,7 +3,7 @@ title: ValueTaskAwaiter
 second_title: Aspose.Slides for C++ API Reference
 description: ValueTaskAwaiter class
 type: docs
-weight: 131
+weight: 144
 url: /system.runtime.compilerservices/valuetaskawaiter/
 ---
 ## ValueTaskAwaiter class

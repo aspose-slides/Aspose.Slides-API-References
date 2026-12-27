@@ -3,7 +3,7 @@ title: TraceEventType
 second_title: Aspose.Slides for C++ API Reference
 description: Identifies the type of event that has caused the trace.
 type: docs
-weight: 157
+weight: 170
 url: /system.diagnostics/traceeventtype/
 ---
 ## TraceEventType enum

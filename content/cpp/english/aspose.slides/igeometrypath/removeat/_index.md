@@ -20,7 +20,7 @@ virtual void Aspose::Slides::IGeometryPath::RemoveAt(int32_t index)=0
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | **int32_t** |  |
+| index | **int32_t** | The zero-based index. |
 
 ## See Also
 

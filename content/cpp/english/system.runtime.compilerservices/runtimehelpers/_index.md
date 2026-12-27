@@ -1,15 +1,15 @@
 ---
 title: RuntimeHelpers
 second_title: Aspose.Slides for C++ API Reference
-description: Helper class to get some object information in runtime.
+description: Provides a set of static methods and properties that provide support for compilers.
 type: docs
-weight: 92
+weight: 105
 url: /system.runtime.compilerservices/runtimehelpers/
 ---
 ## RuntimeHelpers class
 
 
-Helper class to get some object information in runtime.
+Provides a set of static methods and properties that provide support for compilers.
 
 ```cpp
 class RuntimeHelpers

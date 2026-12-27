@@ -68,7 +68,7 @@ void Aspose::Slides::GeometryPath::CubicBezierTo(System::Drawing::PointF point1,
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Segment index is out of PathData range |
+| ArgumentOutOfRangeException | Segment index is out of PathData range |
 
 
 ## GeometryPath::CubicBezierTo(float, float, float, float, float, float, uint32_t) method
@@ -97,7 +97,7 @@ void Aspose::Slides::GeometryPath::CubicBezierTo(float x1, float y1, float x2, f
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Segment index is out of PathData range |
+| ArgumentOutOfRangeException | Segment index is out of PathData range |
 
 
 ## See Also

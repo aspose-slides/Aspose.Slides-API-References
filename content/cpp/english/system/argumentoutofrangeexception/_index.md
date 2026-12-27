@@ -3,7 +3,7 @@ title: ArgumentOutOfRangeException
 second_title: Aspose.Slides for C++ API Reference
 description: ArgumentOutOfRangeException typedef
 type: docs
-weight: 3940
+weight: 4057
 url: /system/argumentoutofrangeexception/
 ---
 ## ArgumentOutOfRangeException typedef
@@ -12,7 +12,7 @@ url: /system/argumentoutofrangeexception/
 
 
 ```cpp
-using System::ArgumentOutOfRangeException = typedef System::ExceptionWrapper<Details_ArgumentOutOfRangeException >
+typedef System::ExceptionWrapper< Details_ArgumentOutOfRangeException > System::ArgumentOutOfRangeException
 ```
 
 ## See Also

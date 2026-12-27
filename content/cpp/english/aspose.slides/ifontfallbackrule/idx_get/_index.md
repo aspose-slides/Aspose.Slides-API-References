@@ -15,6 +15,13 @@ Gets the font name at the specified index.
 virtual System::String Aspose::Slides::IFontFallBackRule::idx_get(int32_t index)=0
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Class [String](../../../system/string/)

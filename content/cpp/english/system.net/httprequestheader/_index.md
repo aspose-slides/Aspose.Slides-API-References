@@ -3,7 +3,7 @@ title: HttpRequestHeader
 second_title: Aspose.Slides for C++ API Reference
 description: Enumerates the request headers.
 type: docs
-weight: 586
+weight: 599
 url: /system.net/httprequestheader/
 ---
 ## HttpRequestHeader enum

@@ -3,7 +3,7 @@ title: "System::IO"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::IO namespace"
 type: docs
-weight: 586
+weight: 625
 url: /system.io/
 ---
 

@@ -55,8 +55,8 @@ New slide.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) |  |
-| PptxEditException |  |
+| ArgumentNullException | Thrown when the argument is **null**<br>. |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown when the presentation cannot be edited. |
 
 ## Remarks
 
@@ -119,7 +119,7 @@ New slide.
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if there is no appropriate layout in specified master and allowCloneMissingLayout is false. |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if there is no appropriate layout in specified master and allowCloneMissingLayout is false. |
 
 
 ## See Also

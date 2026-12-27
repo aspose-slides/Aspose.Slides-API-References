@@ -19,33 +19,33 @@ enum class FilterEffectSubtype
 
 | Name | Value | Description |
 | --- | --- | --- |
-| None | 0 |  |
-| Across | 1 |  |
-| Down | 2 |  |
-| DownLeft | 3 |  |
-| DownRight | 4 |  |
-| FromBottom | 5 |  |
-| FromLeft | 6 |  |
-| FromRight | 7 |  |
-| FromTop | 8 |  |
-| Horizontal | 9 |  |
-| In | 10 |  |
-| InHorizontal | 11 |  |
-| InVertical | 12 |  |
-| Left | 13 |  |
-| Out | 14 |  |
-| OutHorizontal | 15 |  |
-| OutVertical | 16 |  |
-| Right | 17 |  |
-| Spokes1 | 18 |  |
-| Spokes2 | 19 |  |
-| Spokes3 | 20 |  |
-| Spokes4 | 21 |  |
-| Spokes8 | 22 |  |
-| Up | 23 |  |
-| UpLeft | 24 |  |
-| UpRight | 25 |  |
-| Vertical | 26 |  |
+| None | 0 | None filter effect subtype. |
+| Across | 1 | Across filter effect subtype. |
+| Down | 2 | Down filter effect subtype. |
+| DownLeft | 3 | Down Left filter effect subtype. |
+| DownRight | 4 | Down Right filter effect subtype. |
+| FromBottom | 5 | From Bottom filter effect subtype. |
+| FromLeft | 6 | From Left filter effect subtype. |
+| FromRight | 7 | From Right filter effect subtype. |
+| FromTop | 8 | From Top filter effect subtype. |
+| Horizontal | 9 | Horizontal filter effect subtype. |
+| In | 10 | In filter effect subtype. |
+| InHorizontal | 11 | In Horizontal filter effect subtype. |
+| InVertical | 12 | In Vertical filter effect subtype. |
+| Left | 13 | Left filter effect subtype. |
+| Out | 14 | Out filter effect subtype. |
+| OutHorizontal | 15 | Out Horizontal filter effect subtype. |
+| OutVertical | 16 | Out Vertical filter effect subtype. |
+| Right | 17 | Right filter effect subtype. |
+| Spokes1 | 18 | Spokes 1 filter effect subtype. |
+| Spokes2 | 19 | Spokes 2 filter effect subtype. |
+| Spokes3 | 20 | Spokes 3 filter effect subtype. |
+| Spokes4 | 21 | Spokes 4 filter effect subtype. |
+| Spokes8 | 22 | Spokes 8 filter effect subtype. |
+| Up | 23 | Up filter effect subtype. |
+| UpLeft | 24 | Up Left filter effect subtype. |
+| UpRight | 25 | Up Right filter effect subtype. |
+| Vertical | 26 | Vertical filter effect subtype. |
 
 ## See Also
 

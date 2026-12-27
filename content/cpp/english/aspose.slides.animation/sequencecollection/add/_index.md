@@ -15,6 +15,17 @@ Add new interactive sequence. Read/write [Sequence](../../sequence/).
 System::SharedPtr<ISequence> Aspose::Slides::Animation::SequenceCollection::Add(System::SharedPtr<IShape> shapeTrigger) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| shapeTrigger | [System::SharedPtr](../../../system/sharedptr/)\<[IShape](../../../aspose.slides/ishape/)\> | The shape trigger. |
+
+### Return Value
+
+The sequence.
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -3,7 +3,7 @@ title: BuildObject()
 second_title: Aspose.Slides for C++ API Reference
 description: Build an object with shared ownership.
 type: docs
-weight: 2276
+weight: 2341
 url: /system/buildobject/
 ---
 ## System::BuildObject(Args&&...) function

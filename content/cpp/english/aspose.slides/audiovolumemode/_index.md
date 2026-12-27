@@ -19,7 +19,7 @@ enum class AudioVolumeMode
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Mixed | -1 |  |
+| Mixed | -1 | Mixed audio volume mode. |
 | Mute | 0 | Zero sound volume. |
 | Low | 1 | Low sound volume. |
 | Medium | 2 | Medium sound volume. |

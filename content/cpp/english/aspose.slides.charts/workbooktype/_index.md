@@ -3,7 +3,7 @@ title: WorkbookType
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies the type of Open XML workbook file.
 type: docs
-weight: 1756
+weight: 1782
 url: /aspose.slides.charts/workbooktype/
 ---
 ## WorkbookType enum

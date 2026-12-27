@@ -3,7 +3,7 @@ title: X509NameType
 second_title: Aspose.Slides for C++ API Reference
 description: Type of X.509 certificate-contained name which relates to either issuer or subject of the certificate.
 type: docs
-weight: 287
+weight: 326
 url: /system.security.cryptography.x509certificates/x509nametype/
 ---
 ## X509NameType enum

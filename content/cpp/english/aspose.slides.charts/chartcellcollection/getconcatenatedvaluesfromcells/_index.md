@@ -15,6 +15,11 @@ Concatenation string from all cells string values.
 System::String Aspose::Slides::Charts::ChartCellCollection::GetConcatenatedValuesFromCells() override
 ```
 
+
+### Return Value
+
+The concatenated values from cells.
+
 ## See Also
 
 * Class [String](../../../system/string/)

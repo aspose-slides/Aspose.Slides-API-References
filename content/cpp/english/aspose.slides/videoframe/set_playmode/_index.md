@@ -3,7 +3,7 @@ title: set_PlayMode()
 second_title: Aspose.Slides for C++ API Reference
 description: Sets the video play mode. Write VideoPlayModePreset.
 type: docs
-weight: 118
+weight: 144
 url: /aspose.slides/videoframe/set_playmode/
 ---
 ## VideoFrame::set_PlayMode(VideoPlayModePreset) method

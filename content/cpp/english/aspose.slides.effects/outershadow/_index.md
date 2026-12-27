@@ -30,7 +30,7 @@ class OuterShadow : public Aspose::Slides::Effects::IOuterShadow,
 | **double** [get_BlurRadius](./get_blurradius/)() override | [Blur](../blur/) radius, in points. Default value – 0 pt. Read **double**. |
 | **float** [get_Direction](./get_direction/)() override | Direction of the shadow, in degrees. Default value – 0 ° (left-to-right). Read **float**. |
 | **double** [get_Distance](./get_distance/)() override | Distance of the shadow from the object, in points. Default value – 0 pt. Read **double**. |
-| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../../aspose.slides/ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../../aspose.slides/ipviobject/get_parent_ipresentationcomponent/)() | Returns parent [IPresentationComponent](../../aspose.slides/ipresentationcomponent/). Read-only [IPresentationComponent](../../aspose.slides/ipresentationcomponent/). |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../../aspose.slides/ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../../aspose.slides/ipviobject/get_parent_ipresentationcomponent/)() |  |
 | [RectangleAlignment](../../aspose.slides/rectanglealignment/) [get_RectangleAlign](./get_rectanglealign/)() override | Rectangle alignment. Default value – [RectangleAlignment::Bottom](../../aspose.slides/rectanglealignment/). Read [RectangleAlignment](../../aspose.slides/rectanglealignment/). |
 | **bool** [get_RotateShadowWithShape](./get_rotateshadowwithshape/)() override | Indicates whether the shadow rotates together with the shape. Default value – true. Read **bool**. |
 | **double** [get_ScaleHorizontal](./get_scalehorizontal/)() override | Horizontal scaling factor, in percent of the original size. Negative scaling causes a flip. Default value – 100 %. Read **double**. |
@@ -38,7 +38,7 @@ class OuterShadow : public Aspose::Slides::Effects::IOuterShadow,
 | [System::SharedPtr](../../system/sharedptr/)\<[IColorFormat](../../aspose.slides/icolorformat/)\> [get_ShadowColor](./get_shadowcolor/)() override | Color of the shadow. Default value – automatic black (theme-dependent). Read-only [IColorFormat](../../aspose.slides/icolorformat/). |
 | **double** [get_SkewHorizontal](./get_skewhorizontal/)() override | Horizontal skew angle, in degrees. Default value – 0 °. Read **double**. |
 | **double** [get_SkewVertical](./get_skewvertical/)() override | Vertical skew angle, in degrees. Default value – 0 °. Read **double**. |
-| virtual ASPOSE_SLIDES_LOCAL_API **uint32_t** [get_Version](../../aspose.slides/ipviobject/get_version/)() | Version. Read-only **uint32_t**. |
+| virtual ASPOSE_SLIDES_LOCAL_API **uint32_t** [get_Version](../../aspose.slides/ipviobject/get_version/)() |  |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IOuterShadowEffectiveData](../ioutershadoweffectivedata/)\> [GetEffective](./geteffective/)() override | Gets effective Outer Shadow effect data with the inheritance applied. |
 | **int32_t** [GetHashCode](./gethashcode/)() const override | Serves as a hash function for a particular type. |

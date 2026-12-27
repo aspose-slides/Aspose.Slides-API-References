@@ -1,26 +1,33 @@
 ---
 title: SetKey()
 second_title: Aspose.Slides for C++ API Reference
-description: NOT IMPLEMENTED.
+description: Sets key to use for verification.
 type: docs
-weight: 14
+weight: 27
 url: /system.security.cryptography/dsasignaturedeformatter/setkey/
 ---
 ## DSASignatureDeformatter::SetKey(SharedPtr\<AsymmetricAlgorithm\>) method
 
 
-NOT IMPLEMENTED.
+Sets key to use for verification.
 
 ```cpp
 void System::Security::Cryptography::DSASignatureDeformatter::SetKey(SharedPtr<AsymmetricAlgorithm> key) override
 ```
 
 
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| key | [SharedPtr](../../../system/sharedptr/)\<[AsymmetricAlgorithm](../../asymmetricalgorithm/)\> | [DSA](../../dsa/) algorithm that holds the public key. |
+
 ### Exceptions
 
 | Exception | Description |
 | --- | --- |
-| NotImplementedException |  |
+| ArgumentNullException | If **key** is null. |
+| InvalidCastException | If **key** is not a [DSA](../../dsa/) algorithm. |
 
 
 ## See Also

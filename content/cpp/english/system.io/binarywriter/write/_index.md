@@ -22,6 +22,22 @@ virtual void System::IO::BinaryWriter::Write(uint8_t value)
 | --- | --- | --- |
 | value | **uint8_t** | The value to write |
 
+## BinaryWriter::Write(int8_t) method
+
+
+Writes the specified signed 8-bit integer value to the output stream.
+
+```cpp
+virtual void System::IO::BinaryWriter::Write(int8_t value)
+```
+
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | **int8_t** | The value to write |
+
 ## BinaryWriter::Write(const ArrayPtr\<uint8_t\>&, int, int) method
 
 

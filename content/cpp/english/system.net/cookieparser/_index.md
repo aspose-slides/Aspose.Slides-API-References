@@ -3,7 +3,7 @@ title: CookieParser
 second_title: Aspose.Slides for C++ API Reference
 description: "Used to parse a cookie header and create an instance of the Cookie class. Objects of this class should only be allocated using System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument."
 type: docs
-weight: 53
+weight: 66
 url: /system.net/cookieparser/
 ---
 ## CookieParser class

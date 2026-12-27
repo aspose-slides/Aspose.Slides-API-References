@@ -16,6 +16,12 @@ System::SharedPtr<IVbaProject> Aspose::Slides::Vba::VbaProjectFactory::ReadVbaPr
 ```
 
 
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| data | [System::ArrayPtr](../../../system/arrayptr/)\<**uint8_t**\> | The data. |
+
 ### Return Value
 
 Read VBA project

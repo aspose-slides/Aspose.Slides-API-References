@@ -3,7 +3,7 @@ title: MakeValueAsync()
 second_title: Aspose.Slides for C++ API Reference
 description: "System::MakeValueAsync() function"
 type: docs
-weight: 3069
+weight: 3160
 url: /system/makevalueasync/
 ---
 ## System::MakeValueAsync(const Details::ResultAsyncFunction\<T\>&) function

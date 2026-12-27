@@ -18,7 +18,7 @@ NotesPositions Aspose::Slides::Export::NotesCommentsLayoutingOptions::get_NotesP
 ## Remarks
 
 
-Default is **[NotesPositions::None](../../notespositions/)**. 
+Default is **[NotesPositions.None](../../notespositions/)**. 
 ## See Also
 
 * Enum [NotesPositions](../../notespositions/)

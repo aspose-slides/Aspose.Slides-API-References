@@ -90,8 +90,6 @@ System::SharedPtr<IZoomFrame> zoomFrame = pres->get_Slides()->idx_get(0)->get_Sh
 ```
 
 
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

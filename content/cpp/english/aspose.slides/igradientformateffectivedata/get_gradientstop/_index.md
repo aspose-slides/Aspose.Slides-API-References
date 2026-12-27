@@ -12,7 +12,7 @@ url: /aspose.slides/igradientformateffectivedata/get_gradientstop/
 Returns a gradient stop at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IGradientStopEffectiveData> Aspose::Slides::IGradientFormatEffectiveData::get_GradientStop(int32_t index)=0
+System::SharedPtr<IGradientStopEffectiveData> Aspose::Slides::IGradientFormatEffectiveData::get_GradientStop(int32_t index)
 ```
 
 ## See Also

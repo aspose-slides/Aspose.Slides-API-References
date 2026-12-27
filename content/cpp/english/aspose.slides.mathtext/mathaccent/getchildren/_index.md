@@ -15,6 +15,11 @@ Get children elements
 System::ArrayPtr<System::SharedPtr<IMathElement>> Aspose::Slides::MathText::MathAccent::GetChildren() override
 ```
 
+
+### Return Value
+
+An array of math element items.
+
 ## See Also
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

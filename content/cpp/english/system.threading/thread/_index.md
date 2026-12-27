@@ -3,7 +3,7 @@ title: Thread
 second_title: Aspose.Slides for C++ API Reference
 description: "Thread implementation. Objects of this class should only be allocated using System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument."
 type: docs
-weight: 209
+weight: 248
 url: /system.threading/thread/
 ---
 ## Thread class
@@ -39,7 +39,7 @@ class Thread : public System::Object
 | static int [GetCurrentThreadId](./getcurrentthreadid/)() | Gets identifier of current thread. |
 | int [GetHashCode](./gethashcode/)() const override |  |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |
-| void [Interrupt](./interrupt/)() | Interrupt thread. Not implemented. |
+| void [Interrupt](./interrupt/)() | Interrupts a thread that is in the WaitSleepJoin state. If the thread is currently in the Running state, the interrupt is recorded as pending and will be delivered on the next [Sleep()](./sleep/) call. Has no effect on a thread that has not yet been started or is already Stopped. Matches .NET behavior for the Running case. |
 | virtual **bool** [Is](../../system/object/is/)(const [TypeInfo](../../system/typeinfo/)&) const | Check if object represents an instance of type described by targetType. Analog of C# 'is' operator. |
 | void [Join](./join/)() | Joins managed thread. Performs unlimited waiting if required. |
 | **bool** [Join](./join/)(int) | Joins managed thread. Performs limited waiting. |

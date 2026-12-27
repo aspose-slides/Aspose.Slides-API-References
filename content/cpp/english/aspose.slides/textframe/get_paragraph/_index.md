@@ -3,7 +3,7 @@ title: get_Paragraph()
 second_title: Aspose.Slides for C++ API Reference
 description: Returns a paragraph in a frame at the specified index.
 type: docs
-weight: 196
+weight: 209
 url: /aspose.slides/textframe/get_paragraph/
 ---
 ## TextFrame::get_Paragraph(int32_t) method
@@ -12,7 +12,7 @@ url: /aspose.slides/textframe/get_paragraph/
 Returns a paragraph in a frame at the specified index.
 
 ```cpp
-System::SharedPtr<IParagraph> Aspose::Slides::TextFrame::get_Paragraph(int32_t index) override
+System::SharedPtr<IParagraph> Aspose::Slides::TextFrame::get_Paragraph(int32_t index)
 ```
 
 ## See Also

@@ -12,7 +12,7 @@ url: /aspose.slides.vba/ivbaproject/get_reference/
 Returns the reference contained in the VBA project at the specified index.
 
 ```cpp
-virtual System::SharedPtr<IVbaReference> Aspose::Slides::Vba::IVbaProject::get_Reference(int32_t index)=0
+System::SharedPtr<IVbaReference> Aspose::Slides::Vba::IVbaProject::get_Reference(int32_t index)
 ```
 
 ## See Also

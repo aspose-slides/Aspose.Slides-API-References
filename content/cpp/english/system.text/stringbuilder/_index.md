@@ -3,7 +3,7 @@ title: StringBuilder
 second_title: Aspose.Slides for C++ API Reference
 description: "Buffer to accumulate string part by part. This type can be allocated either in stack as value type or in heap using System::MakeObject() function. Once the object is allocated, never mix up these two usecases: having SmartPtr pointers onto stack-allocated objects is strictly prohibited."
 type: docs
-weight: 326
+weight: 352
 url: /system.text/stringbuilder/
 ---
 ## StringBuilder class

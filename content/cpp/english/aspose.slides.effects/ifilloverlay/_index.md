@@ -13,7 +13,7 @@ Represents a Fill Overlay effect. A fill overlay may be used to specify an addit
 
 ```cpp
 class IFillOverlay : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                     public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IFillOverlayEffectiveData>>
+                     public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IFillOverlayEffectiveData>>
 ```
 
 ## Methods

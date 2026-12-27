@@ -16,6 +16,13 @@ System::SharedPtr<IVbaReferenceOleTypeLib> Aspose::Slides::Vba::VbaReferenceFact
 ```
 
 
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | [System::String](../../../system/string/) | The name. |
+| libid | [System::String](../../../system/string/) | The libid. |
+
 ### Return Value
 
 New OLE Automation type library reference

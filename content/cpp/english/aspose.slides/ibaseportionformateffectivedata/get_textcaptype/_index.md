@@ -1,7 +1,7 @@
 ---
 title: get_TextCapType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns the type of text capitalization. Read-only Slides::TextCapType."
+description: "Returns the type of text capitalization. Read-only Aspose::Slides::TextCapType."
 type: docs
 weight: 157
 url: /aspose.slides/ibaseportionformateffectivedata/get_textcaptype/
@@ -9,7 +9,7 @@ url: /aspose.slides/ibaseportionformateffectivedata/get_textcaptype/
 ## IBasePortionFormatEffectiveData::get_TextCapType() method
 
 
-Returns the type of text capitalization. Read-only [Slides::TextCapType](../../textcaptype/).
+Returns the type of text capitalization. Read-only [Aspose::Slides::TextCapType](../../textcaptype/).
 
 ```cpp
 virtual Aspose::Slides::TextCapType Aspose::Slides::IBasePortionFormatEffectiveData::get_TextCapType()=0

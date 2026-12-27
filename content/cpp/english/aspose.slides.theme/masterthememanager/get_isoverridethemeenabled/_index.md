@@ -1,7 +1,7 @@
 ---
 title: get_IsOverrideThemeEnabled()
 second_title: Aspose.Slides for C++ API Reference
-description: "Determines whether OverrideTheme overrides inherited effective theme (Presentation::get_MasterTheme) or not. Read bool."
+description: Determines whether OverrideTheme overrides inherited effective theme (Presentation.MasterTheme) or not. Read bool.
 type: docs
 weight: 27
 url: /aspose.slides.theme/masterthememanager/get_isoverridethemeenabled/
@@ -9,7 +9,7 @@ url: /aspose.slides.theme/masterthememanager/get_isoverridethemeenabled/
 ## MasterThemeManager::get_IsOverrideThemeEnabled() method
 
 
-Determines whether [OverrideTheme](../../overridetheme/) overrides inherited effective theme ([Presentation::get_MasterTheme](../../../aspose.slides/presentation/get_mastertheme/)) or not. Read **bool**.
+Determines whether [OverrideTheme](../../overridetheme/) overrides inherited effective theme (Presentation.MasterTheme) or not. Read **bool**.
 
 ```cpp
 bool Aspose::Slides::Theme::MasterThemeManager::get_IsOverrideThemeEnabled() override

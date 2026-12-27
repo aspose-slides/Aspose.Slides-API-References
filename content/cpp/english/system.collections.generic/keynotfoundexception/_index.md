@@ -3,7 +3,7 @@ title: KeyNotFoundException
 second_title: Aspose.Slides for C++ API Reference
 description: KeyNotFoundException typedef
 type: docs
-weight: 742
+weight: 807
 url: /system.collections.generic/keynotfoundexception/
 ---
 ## KeyNotFoundException typedef

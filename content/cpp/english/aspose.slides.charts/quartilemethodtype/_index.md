@@ -3,7 +3,7 @@ title: QuartileMethodType
 second_title: Aspose.Slides for C++ API Reference
 description: Returns type of quartile method
 type: docs
-weight: 1678
+weight: 1704
 url: /aspose.slides.charts/quartilemethodtype/
 ---
 ## QuartileMethodType enum

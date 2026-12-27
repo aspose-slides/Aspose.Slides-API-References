@@ -15,7 +15,14 @@ Returns a cell by it's position. Read-only [ICell](../../icell/).
 virtual System::SharedPtr<ICell> Aspose::Slides::ICellCollection::idx_get(int32_t index)=0
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
 ## Remarks
+
 
 
 One CellEx object can be returned for several indexes in case cell is merged. 

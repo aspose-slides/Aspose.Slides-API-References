@@ -19,27 +19,27 @@ enum class TransitionType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| None | 0 |  |
-| Blinds | 1 |  |
-| Checker | 2 |  |
+| None | 0 | None transition. |
+| Blinds | 1 | Blinds transition. |
+| Checker | 2 | Checker transition. |
 | Circle | 3 | Relates to transition [Shape](../../aspose.slides/shape/) (with option Circle) in PowerPoint 2010. |
-| Comb | 4 |  |
-| Cover | 5 |  |
-| Cut | 6 |  |
+| Comb | 4 | Comb transition. |
+| Cover | 5 | Cover transition. |
+| Cut | 6 | Cut transition. |
 | Diamond | 7 | Relates to transition [Shape](../../aspose.slides/shape/) (with option Diamond) in PowerPoint 2010. |
-| Dissolve | 8 |  |
-| Fade | 9 |  |
-| Newsflash | 10 |  |
+| Dissolve | 8 | Dissolve transition. |
+| Fade | 9 | Fade transition. |
+| Newsflash | 10 | Newsflash transition. |
 | Plus | 11 | Relates to transition [Shape](../../aspose.slides/shape/) (with option Plus) in PowerPoint 2010. |
-| Pull | 12 |  |
-| Push | 13 |  |
-| Random | 14 |  |
-| RandomBar | 15 |  |
+| Pull | 12 | Pull transition. |
+| Push | 13 | Push transition. |
+| Random | 14 | Random transition. |
+| RandomBar | 15 | Random Bar transition. |
 | Split | 16 | Equivalent to transition Wipe in PowerPoint 2010. |
-| Strips | 17 |  |
+| Strips | 17 | Strips transition. |
 | Wedge | 18 | Relates to transition Clock (with option Wedge) in PowerPoint 2010. |
 | Wheel | 19 | Relates to transition Clock (with option Clockwise) in PowerPoint 2010. |
-| Wipe | 20 |  |
+| Wipe | 20 | Wipe transition. |
 | Zoom | 21 | Relates to transition [Shape](../../aspose.slides/shape/) (with options In/Out) in PowerPoint 2010. See also [TransitionType::Warp](./) that relates to transition Zoom in PowerPoint 2010. |
 | Vortex | 22 | Available in PowerPoint 2010. |
 | Switch | 23 | Available in PowerPoint 2010. |

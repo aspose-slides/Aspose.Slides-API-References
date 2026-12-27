@@ -37,9 +37,6 @@ for (auto effect : effectsSequence)
 }
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

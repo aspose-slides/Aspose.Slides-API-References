@@ -30,7 +30,7 @@ class IPresentationInfo : public virtual System::Object
 | virtual **bool** [get_IsEncrypted](./get_isencrypted/)() | Gets True if binded presentation is encrypted, otherwise False. Read-only **bool**. |
 | virtual **bool** [get_IsPasswordProtected](./get_ispasswordprotected/)() | Gets a value that indicates whether a binded presentation is protected by a password to open. |
 | virtual [NullableBool](../nullablebool/) [get_IsWriteProtected](./get_iswriteprotected/)() | Gets a value that indicates whether a binded presentation is write protected. |
-| virtual [Aspose::Slides::LoadFormat](../loadformat/) [get_LoadFormat](./get_loadformat/)() | Gets format of the binded presentation. Read-only [Slides::LoadFormat](../loadformat/). |
+| virtual [Aspose::Slides::LoadFormat](../loadformat/) [get_LoadFormat](./get_loadformat/)() | Gets format of the binded presentation. Read-only [Aspose::Slides::LoadFormat](../loadformat/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |

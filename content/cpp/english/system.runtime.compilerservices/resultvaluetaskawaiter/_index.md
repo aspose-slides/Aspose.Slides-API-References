@@ -3,7 +3,7 @@ title: ResultValueTaskAwaiter
 second_title: Aspose.Slides for C++ API Reference
 description: ResultValueTaskAwaiter class
 type: docs
-weight: 79
+weight: 92
 url: /system.runtime.compilerservices/resultvaluetaskawaiter/
 ---
 ## ResultValueTaskAwaiter class

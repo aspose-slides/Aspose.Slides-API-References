@@ -3,7 +3,7 @@ title: AxesCompositionNotCombinableException
 second_title: Aspose.Slides for C++ API Reference
 description: AxesCompositionNotCombinableException typedef
 type: docs
-weight: 1769
+weight: 1795
 url: /aspose.slides.charts/axescompositionnotcombinableexception/
 ---
 ## AxesCompositionNotCombinableException typedef

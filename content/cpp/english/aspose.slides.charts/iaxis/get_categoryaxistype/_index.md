@@ -1,7 +1,7 @@
 ---
 title: get_CategoryAxisType()
 second_title: Aspose.Slides for C++ API Reference
-description: Specifies the type of the category axis. Read CategoryAxisType.
+description: "Specifies the type of the category axis. Read IAxis::CategoryAxisType."
 type: docs
 weight: 989
 url: /aspose.slides.charts/iaxis/get_categoryaxistype/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/iaxis/get_categoryaxistype/
 ## IAxis::get_CategoryAxisType() method
 
 
-Specifies the type of the category axis. Read [CategoryAxisType](../../categoryaxistype/).
+Specifies the type of the category axis. Read [IAxis::CategoryAxisType](../).
 
 ```cpp
 virtual Aspose::Slides::Charts::CategoryAxisType Aspose::Slides::Charts::IAxis::get_CategoryAxisType()=0

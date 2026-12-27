@@ -3,7 +3,7 @@ title: "System::Data"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Data namespace"
 type: docs
-weight: 443
+weight: 482
 url: /system.data/
 ---
 

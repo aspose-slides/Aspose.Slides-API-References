@@ -25,7 +25,7 @@ virtual void Aspose::Slides::ISlideSize::SetSize(SlideSizeType type, SlideSizeSc
 ## Remarks
 
 
-Assigning any value other than [SlideSizeType::Custom](../../slidesizetype/) adjusts the [System::Drawing::Size](../../../system.drawing/size/) based on the selected type, while preserving [Orientation](../../orientation/). 
+Assigning any value other than [SlideSizeType::Custom](../../slidesizetype/) adjusts the [System::Drawing::Size](../../../system.drawing/size/) based on the selected type, while preserving [ISlideSize::Orientation](../). 
 
 ## ISlideSize::SetSize(float, float, SlideSizeScaleType) method
 
@@ -47,7 +47,7 @@ virtual void Aspose::Slides::ISlideSize::SetSize(float width, float height, Slid
 ## Remarks
 
 
-This resets the [ISlideSize::get_Type](../get_type/) property to [SlideSizeType::Custom](../../slidesizetype/) and sets the [Orientation](../../orientation/). 
+This resets the [ISlideSize::get_Type](../get_type/) property to [SlideSizeType::Custom](../../slidesizetype/) and sets the [ISlideSize::Orientation](../). 
 
 ## See Also
 

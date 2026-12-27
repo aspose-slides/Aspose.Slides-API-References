@@ -19,10 +19,10 @@ enum class PropertyValueType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| String | 0 |  |
-| Number | 1 |  |
-| Color | 2 |  |
+| NotDefined | -1 | Not Defined property value type. |
+| String | 0 | String property value type. |
+| Number | 1 | Number property value type. |
+| Color | 2 | Color property value type. |
 
 ## See Also
 

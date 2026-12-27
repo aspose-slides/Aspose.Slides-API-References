@@ -3,7 +3,7 @@ title: IEnumerable
 second_title: Aspose.Slides for C++ API Reference
 description: IEnumerable is the base interface for all non-generic collections that can be enumerated.
 type: docs
-weight: 53
+weight: 66
 url: /system.collections/ienumerable/
 ---
 ## IEnumerable class

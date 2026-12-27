@@ -21,8 +21,11 @@ void Aspose::Slides::Animation::BehaviorPropertyCollection::idx_set(int32_t inde
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index of a property to return. |
-| value | [System::SharedPtr](../../../system/sharedptr/)\<[IBehaviorProperty](../../ibehaviorproperty/)\> | [Animation](../../) behavior property. |
+## Remarks
 
+
+
+[Animation](../../) behavior property.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

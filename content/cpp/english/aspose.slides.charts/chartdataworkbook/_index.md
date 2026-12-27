@@ -3,7 +3,7 @@ title: ChartDataWorkbook
 second_title: Aspose.Slides for C++ API Reference
 description: Provides access to embedded Excel workbook
 type: docs
-weight: 196
+weight: 209
 url: /aspose.slides.charts/chartdataworkbook/
 ---
 ## ChartDataWorkbook class
@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chartdataworkbook/
 Provides access to embedded [Excel](../../aspose.slides.excel/) workbook
 
 ```cpp
-class ChartDataWorkbook : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::ChartData>>,
+class ChartDataWorkbook : public Aspose::Slides::DomObject<System::SharedPtr<ChartData>>,
                           public Aspose::Slides::Charts::IChartDataWorkbook
 ```
 
@@ -28,7 +28,7 @@ class ChartDataWorkbook : public Aspose::Slides::DomObject<System::SharedPtr<Asp
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
-| [System::SharedPtr](../../system/sharedptr/)\<[IChartDataWorksheet](../ichartdataworksheet/)\> [get_Worksheet](./get_worksheet/)(**int32_t**) override | Returns worksheet of this workbook at the specified index. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IChartDataWorksheet](../ichartdataworksheet/)\> [get_Worksheet](./get_worksheet/)(**int32_t**) | Returns worksheet of this workbook at the specified index. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartDataWorksheetCollection](../ichartdataworksheetcollection/)\> [get_Worksheets](./get_worksheets/)() override | Gets a collection of worksheets. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [GetCell](./getcell/)([System::String](../../system/string/), **int32_t**, **int32_t**) override | Gets the cell that can be used for chart series or categories |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [GetCell](./getcell/)(**int32_t**, **int32_t**, **int32_t**) override | Gets the cell that can be used for chart series or categories |

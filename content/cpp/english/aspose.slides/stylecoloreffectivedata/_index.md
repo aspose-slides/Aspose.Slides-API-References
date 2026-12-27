@@ -25,7 +25,7 @@ class StyleColorEffectiveData : public System::Object
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
-| [System::SharedPtr](../../system/sharedptr/)\<[ColorFormat](../colorformat/)\> [get_StyleColorFormatUnresolved](./get_stylecolorformatunresolved/)() | StyleColorFormatUnresolved. Read-only [ColorFormat](../colorformat/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[ColorFormat](../colorformat/)\> [get_StyleColorFormatUnresolved](./get_stylecolorformatunresolved/)() |  |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | **int32_t** [GetHashCode](./gethashcode/)() const override | Analog of C# Object.GetHashCode() method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |

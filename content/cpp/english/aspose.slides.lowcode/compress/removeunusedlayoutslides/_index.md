@@ -3,7 +3,7 @@ title: RemoveUnusedLayoutSlides()
 second_title: Aspose.Slides for C++ API Reference
 description: Makes compression of the Presentation by removing unused layout slides.
 type: docs
-weight: 14
+weight: 27
 url: /aspose.slides.lowcode/compress/removeunusedlayoutslides/
 ---
 ## Compress::RemoveUnusedLayoutSlides(System::SharedPtr\<Presentation\>) method

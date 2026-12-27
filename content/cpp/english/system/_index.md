@@ -3,7 +3,7 @@ title: System
 second_title: Aspose.Slides for C++ API Reference
 description: System namespace
 type: docs
-weight: 274
+weight: 287
 url: /system/
 ---
 
@@ -14,6 +14,7 @@ url: /system/
 | Class | Description |
 | --- | --- |
 | [Activator](./activator/) | Contains methods to create types of objects. |
+| [AppDomain](./appdomain/) |  |
 | [Array](./array/) | Class that represents an array data structure. Objects of this class should only be allocated using [System::MakeArray()](./makearray/) and [System::MakeObject()](./makeobject/) functions. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](./smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [ArrayBase](./arraybase/) | The dummy for [System.Array](./array/) class (abstract base class for all arrays) May be filled with functionality by request. |
 | [ArraySegment](./arraysegment/) | Represents a segment of the one-dimensional array. This type should be allocated on stack and passed to functions by value or by reference. Never use [System::SmartPtr](./smartptr/) class to manage objects of this type. |
@@ -82,6 +83,7 @@ url: /system/
 | [Func](./func/) | Function delegate. This type should be allocated on stack and passed to functions by value or by reference. Never use [System::SmartPtr](./smartptr/) class to manage objects of this type. |
 | [GC](./gc/) | Represents an emulated Garbage Collection which acts more like a stub which effectively does nothing. This is a static type with no instance services. You should never create instances of it by any means. |
 | [Guid](./guid/) | Represents a Globally Unique IDentifier This type should be allocated on stack and passed to functions by value or by reference. Never use [System::SmartPtr](./smartptr/) class to manage objects of this type. |
+| [HexConverter](./hexconverter/) |  |
 | [IAsyncResult](./iasyncresult/) | Represents the status of asynchronous operation. Objects of this class should only be allocated using [System::MakeObject()](./makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](./smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [ICloneable](./icloneable/) | Defies a method that enables object cloning - creating a copy of an object. Objects of this class should only be allocated using [System::MakeObject()](./makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](./smartptr/) pointer and use this pointer to pass it to functions as argument. |
 | [IComparable](./icomparable/) | Defines a method that compares two objects. Objects of this class should only be allocated using [System::MakeObject()](./makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](./smartptr/) pointer and use this pointer to pass it to functions as argument. |
@@ -97,6 +99,7 @@ url: /system/
 | [Int64](./int64/) | Contains methods to work with the 64-bit integer. |
 | [LockContext](./lockcontext/) | Guard object implementing C# lock() statement. |
 | [MarshalByRefObject](./marshalbyrefobject/) | Provides access to objects across application domain boundaries in remoting-enabled applications. Objects of this class should only be allocated using [System::MakeObject()](./makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](./smartptr/) pointer and use this pointer to pass it to functions as argument. |
+| [Marvin](./marvin/) |  |
 | [Memory](./memory/) | Represents a mutable memory segment backed by an array. |
 | [MulticastDelegate\< ReturnType(ArgumentTypes...)\>](./multicastdelegate_tmpl_returntype_lbrace_argumenttypes_dots_rbrace__end_tmpl/) | Represents a collection of delegates. This type should be allocated on stack and passed to functions by value or by reference. Never use [System::SmartPtr](./smartptr/) class to manage objects of this type. |
 | [Nullable](./nullable/) | Forward declaration. |
@@ -110,6 +113,7 @@ url: /system/
 | [ReadOnlyMemory](./readonlymemory/) | Represents a read-only memory segment backed by an array. |
 | [ReadOnlySpan](./readonlyspan/) | Forward to use within [Span](./span/) class. |
 | [ScopedCulture](./scopedculture/) | Represents a culture used within the scope. |
+| [SequencePosition](./sequenceposition/) | Represents the position of an element in a sequence. It wraps a reference to a segment object (usually held by a ReadOnlySequence) and an integer offset into that segment. This type should be allocated on stack and passed to functions by value or by reference. Never use [System::SmartPtr](./smartptr/) class to manage objects of this type. |
 | [SmartPtr](./smartptr/) | Pointer class to wrap types being allocated on heap. Use it to manage memory for classes inheriting [Object](./object/). This pointer type follows intrusive pointer semantics. Reference counter is stored either in [Object](./object/) itself or in counter structure which is tied to [Object](./object/) instance tightly. In any case, all [SmartPtr](./smartptr/) instances form single ownership group regardless how they were created which is unlike how std::shared_ptr class behaves. Converting raw pointer to [SmartPtr](./smartptr/) is safe given there are other [SmartPtr](./smartptr/) instances holding shared references to the same object. [SmartPtr](./smartptr/) class instance can be in one of two states: shared pointer and weak pointer. To keep object alive, one should have count of shared references to it positive. Both weak and shared pointers can be used to access pointed object (to call methods, read or write fields, etc.), but weak pointers do not participate to shared pointer reference counting. [Object](./object/) is being deleted when the last 'shared' [SmartPtr](./smartptr/) pointer to it is being destroyed. So, make sure that this doesn't happen when no other shared [SmartPtr](./smartptr/) pointers to object exist, e. g. during object construction or destruction. Use System::Object::ThisProtector sentry objects (in C++ code) or CppCTORSelfReference or CppSelfReference attribute (in C# code being translated) to fix this issue. Similarily, make sure to break loop references by using [System::WeakPtr](./weakptr/) pointer class or [System::SmartPtrMode::Weak](./smartptrmode/) pointer mode (in C++ code) or CppWeakPtr attribute (in C# code being translated). If two or more objects reference each other using 'shared' pointers, they will never be deleted. If pointer type (weak or shared) should be switched in runtime, use [System::SmartPtr\<T\>::set_Mode()](./smartptr/set_mode/) method or [System::DynamicWeakPtr](./dynamicweakptr/) class. [SmartPtr](./smartptr/) class doesn't contain any virtual methods. You should only inherit it if you're creating a memory management strategy of your own. This type is a pointer to manage other object's deletion. It should be allocated on stack and passed to functions either by value or by const reference. |
 | [SmartPtrInfo](./smartptrinfo/) | Service class to test and alter [SmartPtr](./smartptr/)'s contents without knowing final type. Used for garbage collection and loop references detection, etc. Think of it as of 'pointer to pointer'. We can't use [SmartPtr](./smartptr/)'s basetype as it doesn't have any; instead, we use this 'info' class. |
 | [Span](./span/) | Represents a contiguous region of arbitrary memory similar to C++20's std::span. |
@@ -131,6 +135,7 @@ url: /system/
 | [Version](./version/) | Represents a version number. This type should be allocated on stack and passed to functions by value or by reference. Never use [System::SmartPtr](./smartptr/) class to manage objects of this type. |
 | [Void](./void/) |  |
 | [WeakPtr](./weakptr/) | Subclass of [System::SmartPtr](./smartptr/) which sets itself to weak mode at construction. Please note that this class doesn't guarantee that its instance will always remain in weak mode as [set_Mode()](./smartptr/set_mode/) is still accessible. This type is a pointer to manage other object's deletion. It should be allocated on stack and passed to functions either by value or by const reference. |
+| [WeakReference](./weakreference/) |  |
 | [WeakReference\< T \>](./weakreference_tmpl_t__end_tmpl/) | Represents a weak reference, which references an object while still allowing that object to be deleted. |
 | [WeakReference\<\>](./weakreference_tmpl_end_tmpl/) | Represents a weak reference, which references an object while still allowing that object to be deleted. |
 ## Structures
@@ -437,6 +442,8 @@ url: /system/
 | T \* [get_pointer](./get_pointer/)([System::SmartPtr](./smartptr/)\<T\> const&) | Gets referenced object of smart pointer. |
 | std::enable_if\<!System::detail::has_method_get_Count\<From\>::value, [Collections::Generic::ListPtr](../system.collections.generic/listptr/)\<To\>\>::type [CastEnumerableTo](./castenumerableto/)(const From&) | Performs the explicit casting of elements of the specified enumerable object to different type. |
 | std::enable_if\<System::detail::has_method_get_Count\<From\>::value, [Collections::Generic::ListPtr](../system.collections.generic/listptr/)\<To\>\>::type [CastEnumerableTo](./castenumerableto/)(const From&) | Performs the explicit casting of elements of the specified enumerable object to different type. |
+| [System::SharedPtr](./sharedptr/)\<[System::Collections::Generic::IEnumerator](../system.collections.generic/ienumerator/)\<To\>\> [CastEnumeratorTo](./castenumeratorto/)(const [System::SharedPtr](./sharedptr/)\<[System::Collections::Generic::IEnumerator](../system.collections.generic/ienumerator/)\<From\>\>&) | Performs a type cast of the enumerator by explicitly casting the type of each element over which the source enumerator iterates. |
+| auto [CovariantCast](./covariantcast/)(const From&) | Performs covariant cast from some object to covariant interface which it implements. |
 | std::enable_if_t\<[System::IsSmartPtr](./issmartptr/)\<From\>::value, [System::SharedPtr](./sharedptr/)\<[System::Array](./array/)\<To\>\>\> [StaticCastArray](./staticcastarray/)(const [System::SharedPtr](./sharedptr/)\<[System::Array](./array/)\<From\>\>&) | Performs casting of elements of the specified array to different type. Override for cases then From is [SmartPtr](./smartptr/) obj. |
 | std::enable_if_t\<\![System::IsSmartPtr](./issmartptr/)\<From\>::value&&[System::IsBoxable](./isboxable/)\<From\>::value&&std::is_same\<To, [System::SharedPtr](./sharedptr/)\<[Object](./object/)\>\>::value, [System::SharedPtr](./sharedptr/)\<[System::Array](./array/)\<To\>\>\> [StaticCastArray](./staticcastarray/)(const [System::SharedPtr](./sharedptr/)\<[System::Array](./array/)\<From\>\>&) | Performs casting of elements of the specified array to different type. Override for cases then From is Boxable and To is [Object](./object/)\[\]. |
 | [SharedPtr](./sharedptr/)\<[Array](./array/)\<To\>\> [DynamicCastArray](./dynamiccastarray/)(const [SharedPtr](./sharedptr/)\<[Array](./array/)\<From\>\>&) | Performs casting of elements of the specified array to different type. |
@@ -464,6 +471,7 @@ url: /system/
 | [SmartPtrMode](./smartptrmode/) | [SmartPtr](./smartptr/) pointer type: weak or shared. Defines whether pointer is being counted when it is being decided whether to delete object or not. |
 | [StringSplitOptions](./stringsplitoptions/) | Determines string splitting behavior. |
 | [StringComparison](./stringcomparison/) | Defines string comparison style. |
+| [ExceptionArgument](./exceptionargument/) |  |
 | [TypeCode](./typecode/) | Represents the type of an object. |
 | [UriKind](./urikind/) | Represents the kinds of URIs. |
 | [UriComponents](./uricomponents/) | Represents URI components. |
@@ -503,6 +511,7 @@ url: /system/
 | [AsyncCallback](./asynccallback/) | A delegate type that represents a method to be called when asynchronous operation completes. |
 | [BadImageFormatException](./badimageformatexception/) | The exception that is thrown when the file image of a dynamic link library (DLL) or an executable program is invalid. Never wrap the BadImageFormatException class instances into [System::SmartPtr](./smartptr/). |
 | [Converter](./converter/) | Represents a pointer to the invokable entity that accepts a single argument of the **TInput** type and returns a value of the **TOutput** type. |
+| [Held](./held/) |  |
 | [Event](./event/) | Represents an event - a mechanism through which subscribers are notified about an occurence of interest by means of a delegate invocation. |
 | [EventArgsPtr](./eventargsptr/) | Shared pointer to an instance of [EventArgs](./eventargs/) class. |
 | [EventHandler](./eventhandler/) | Represents a method that reacts to and processes an event. This type should be allocated on stack and passed to functions by value or by reference. Never use [System::SmartPtr](./smartptr/) class to manage objects of this type. |

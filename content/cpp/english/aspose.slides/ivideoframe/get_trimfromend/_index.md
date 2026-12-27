@@ -3,7 +3,7 @@ title: get_TrimFromEnd()
 second_title: Aspose.Slides for C++ API Reference
 description: Trim end [ms]
 type: docs
-weight: 235
+weight: 261
 url: /aspose.slides/ivideoframe/get_trimfromend/
 ---
 ## IVideoFrame::get_TrimFromEnd() method

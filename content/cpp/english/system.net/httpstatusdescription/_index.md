@@ -3,7 +3,7 @@ title: HttpStatusDescription
 second_title: Aspose.Slides for C++ API Reference
 description: Contains the utility methods to get the string representation of the HTTP status.
 type: docs
-weight: 248
+weight: 261
 url: /system.net/httpstatusdescription/
 ---
 ## HttpStatusDescription class

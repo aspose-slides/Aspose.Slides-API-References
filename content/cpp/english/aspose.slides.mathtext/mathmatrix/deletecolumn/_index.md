@@ -26,8 +26,8 @@ void Aspose::Slides::MathText::MathMatrix::DeleteColumn(int32_t columnIndex) ove
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | When you try to delete the last single column in the matrix |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | If columnIndex less than zero or greater or equal to the ColumnCount |
+| InvalidOperationException | When you try to delete the last single column in the matrix |
+| ArgumentOutOfRangeException | If columnIndex less than zero or greater or equal to the ColumnCount |
 
 ## Remarks
 

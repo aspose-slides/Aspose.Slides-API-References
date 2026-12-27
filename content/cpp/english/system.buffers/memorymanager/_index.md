@@ -3,7 +3,7 @@ title: MemoryManager
 second_title: Aspose.Slides for C++ API Reference
 description: Provides an abstraction for managing memory blocks.
 type: docs
-weight: 14
+weight: 66
 url: /system.buffers/memorymanager/
 ---
 ## MemoryManager class

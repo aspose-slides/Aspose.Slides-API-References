@@ -26,7 +26,7 @@ void Aspose::Slides::OleObjectFrame::SetEmbeddedData(System::SharedPtr<IOleEmbed
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | When embeddedData parameter is null. |
+| ArgumentNullException | When embeddedData parameter is null. |
 
 ## Remarks
 

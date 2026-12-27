@@ -26,7 +26,7 @@ virtual void Aspose::Slides::ICommentCollection::RemoveAt(int32_t index)=0
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Index is less than 0 or index is equal or greater than Count |
+| ArgumentOutOfRangeException | Index is less than 0 or index is equal or greater than Count |
 | [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if comment is already removed. |
 
 

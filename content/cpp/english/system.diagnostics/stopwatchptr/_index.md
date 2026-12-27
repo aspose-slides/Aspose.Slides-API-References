@@ -3,7 +3,7 @@ title: StopwatchPtr
 second_title: Aspose.Slides for C++ API Reference
 description: Pointer type.
 type: docs
-weight: 183
+weight: 196
 url: /system.diagnostics/stopwatchptr/
 ---
 ## StopwatchPtr typedef

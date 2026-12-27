@@ -15,6 +15,13 @@ Gets the font name at the specified index. Read-only [IFontFallBackRule](../../i
 System::String Aspose::Slides::FontFallBackRule::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Class [String](../../../system/string/)

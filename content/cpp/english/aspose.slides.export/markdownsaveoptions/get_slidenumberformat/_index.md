@@ -20,8 +20,8 @@ System::String Aspose::Slides::Export::MarkdownSaveOptions::get_SlideNumberForma
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | Thrown if the provided value is null or empty. |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown if the format string does not contain the "{0}" placeholder. |
+| ArgumentNullException | Thrown if the provided value is null or empty. |
+| ArgumentException | Thrown if the format string does not contain the "{0}" placeholder. |
 
 
 ## See Also

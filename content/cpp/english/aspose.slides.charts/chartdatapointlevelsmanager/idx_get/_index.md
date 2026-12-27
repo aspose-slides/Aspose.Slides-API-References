@@ -15,6 +15,13 @@ Returns [IChartDataPointLevel](../../ichartdatapointlevel/) object for defined l
 System::SharedPtr<IChartDataPointLevel> Aspose::Slides::Charts::ChartDataPointLevelsManager::idx_get(int32_t level) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| level | **int32_t** | The level. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

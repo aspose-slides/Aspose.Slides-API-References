@@ -12,16 +12,16 @@ url: /aspose.slides.animation/animationtimeline/get_textanimation/
 Returns text animation at the specified index.
 
 ```cpp
-System::SharedPtr<ITextAnimation> Aspose::Slides::Animation::AnimationTimeLine::get_TextAnimation(int32_t index) override
+System::SharedPtr<ITextAnimation> Aspose::Slides::Animation::AnimationTimeLine::get_TextAnimation(int32_t index)
 ```
 
 ## AnimationTimeLine::get_TextAnimation(System::SharedPtr\<IShape\>) method
 
 
-
+Returns text animation that related to the specified shape.
 
 ```cpp
-System::ArrayPtr<System::SharedPtr<ITextAnimation>> Aspose::Slides::Animation::AnimationTimeLine::get_TextAnimation(System::SharedPtr<IShape> shape) override
+System::ArrayPtr<System::SharedPtr<ITextAnimation>> Aspose::Slides::Animation::AnimationTimeLine::get_TextAnimation(System::SharedPtr<IShape> shape)
 ```
 
 ## See Also

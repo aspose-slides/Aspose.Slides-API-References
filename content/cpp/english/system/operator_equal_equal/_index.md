@@ -3,7 +3,7 @@ title: operator==()
 second_title: Aspose.Slides for C++ API Reference
 description: "System::operator==() function"
 type: docs
-weight: 2068
+weight: 2133
 url: /system/operator_equal_equal/
 ---
 ## System::operator==(ArraySegment\<T\>, ArraySegment\<T\>) function

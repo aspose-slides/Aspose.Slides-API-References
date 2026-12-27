@@ -3,7 +3,7 @@ title: set_t
 second_title: Aspose.Slides for C++ API Reference
 description: Underlying data type.
 type: docs
-weight: 274
+weight: 287
 url: /system.collections.generic/baseset/set_t/
 ---
 ## set_t typedef

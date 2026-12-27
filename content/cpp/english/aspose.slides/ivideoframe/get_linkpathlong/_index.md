@@ -3,7 +3,7 @@ title: get_LinkPathLong()
 second_title: Aspose.Slides for C++ API Reference
 description: "Returns the name of an video file which is linked to a VideoFrame. Read System::String."
 type: docs
-weight: 157
+weight: 183
 url: /aspose.slides/ivideoframe/get_linkpathlong/
 ---
 ## IVideoFrame::get_LinkPathLong() method

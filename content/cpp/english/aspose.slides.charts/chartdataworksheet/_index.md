@@ -3,7 +3,7 @@ title: ChartDataWorksheet
 second_title: Aspose.Slides for C++ API Reference
 description: Represents worksheet associated with IChartDataCell
 type: docs
-weight: 209
+weight: 222
 url: /aspose.slides.charts/chartdataworksheet/
 ---
 ## ChartDataWorksheet class
@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chartdataworksheet/
 Represents worksheet associated with [IChartDataCell](../ichartdatacell/)
 
 ```cpp
-class ChartDataWorksheet : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::ChartDataWorksheetCollection>>,
+class ChartDataWorksheet : public Aspose::Slides::DomObject<System::SharedPtr<ChartDataWorksheetCollection>>,
                            public Aspose::Slides::Charts::IChartDataWorksheet
 ```
 

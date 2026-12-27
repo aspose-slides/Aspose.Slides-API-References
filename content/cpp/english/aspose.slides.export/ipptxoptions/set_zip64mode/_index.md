@@ -1,7 +1,7 @@
 ---
 title: set_Zip64Mode()
 second_title: Aspose.Slides for C++ API Reference
-description: "Specifies whether the ZIP64 format is used for the Presentation document. The default value is Zip64Mode::IfNecessary"
+description: "Specifies whether the ZIP64 format is used for the Presentation document. The default value is Aspose::Slides::Export::Zip64Mode::IfNecessary"
 type: docs
 weight: 40
 url: /aspose.slides.export/ipptxoptions/set_zip64mode/
@@ -9,7 +9,7 @@ url: /aspose.slides.export/ipptxoptions/set_zip64mode/
 ## IPptxOptions::set_Zip64Mode(Aspose::Slides::Export::Zip64Mode) method
 
 
-Specifies whether the ZIP64 format is used for the [Presentation](../../../aspose.slides/presentation/) document. The default value is [Zip64Mode::IfNecessary](../../zip64mode/)
+Specifies whether the ZIP64 format is used for the [Presentation](../../../aspose.slides/presentation/) document. The default value is [Aspose::Slides::Export::Zip64Mode::IfNecessary](../../zip64mode/)
 
 ```cpp
 virtual void Aspose::Slides::Export::IPptxOptions::set_Zip64Mode(Aspose::Slides::Export::Zip64Mode value)=0
@@ -26,9 +26,6 @@ System::SharedPtr<PptxOptions> pptxOptions = System::MakeObject<PptxOptions>();
 pptxOptions->set_Zip64Mode(Zip64Mode::Always);
 pres->Save(u"demo-zip64.pptx", SaveFormat::Pptx, pptxOptions);
 ```
-
-
-
 
 ## See Also
 

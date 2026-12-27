@@ -3,7 +3,7 @@ title: Compress()
 second_title: Aspose.Slides for C++ API Reference
 description: "Compress::Compress() constructor"
 type: docs
-weight: 40
+weight: 66
 url: /aspose.slides.lowcode/compress/compress/
 ---
 ## Compress::Compress() constructor

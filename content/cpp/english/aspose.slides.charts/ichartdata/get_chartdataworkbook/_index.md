@@ -20,7 +20,7 @@ virtual System::SharedPtr<IChartDataWorkbook> Aspose::Slides::Charts::IChartData
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | Thrown when the workbook format is not supported. |
+| InvalidOperationException | Thrown when the workbook format is not supported. |
 
 
 ## See Also

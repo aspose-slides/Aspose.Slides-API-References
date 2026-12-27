@@ -1,7 +1,7 @@
 ---
 title: SetCategoryAxisTypeAutomatically()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets IAxis::get(set)_CategoryAxisType property with a value that is automatically determined based on axis data."
+description: Sets IAxis.CategoryAxisType property with a value that is automatically determined based on axis data.
 type: docs
 weight: 1275
 url: /aspose.slides.charts/axis/setcategoryaxistypeautomatically/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/axis/setcategoryaxistypeautomatically/
 ## Axis::SetCategoryAxisTypeAutomatically() method
 
 
-Sets IAxis::get(set)_CategoryAxisType property with a value that is automatically determined based on axis data.
+Sets IAxis.CategoryAxisType property with a value that is automatically determined based on axis data.
 
 ```cpp
 void Aspose::Slides::Charts::Axis::SetCategoryAxisTypeAutomatically() override

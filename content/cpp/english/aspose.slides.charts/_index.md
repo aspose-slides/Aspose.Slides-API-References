@@ -17,6 +17,7 @@ url: /aspose.slides.charts/
 | [Axis](./axis/) | Encapsulates the object that represents a chart's axis. |
 | [AxisFormat](./axisformat/) | Represents chart format properties. |
 | [BaseChartValue](./basechartvalue/) | Represents a value of a chart. |
+| [CachedChartValue](./cachedchartvalue/) | Represents a cached chart value (e.g., X, Y, bubble size, or the main value). |
 | [Chart](./chart/) | Represents an graphic chart on a slide. |
 | [ChartCategory](./chartcategory/) | Represents chart categories. |
 | [ChartCategoryCollection](./chartcategorycollection/) | Represents collection of [ChartCategory](./chartcategory/) |
@@ -44,7 +45,7 @@ url: /aspose.slides.charts/
 | [DataLabel](./datalabel/) | Represents a series labels. |
 | [DataLabelCollection](./datalabelcollection/) | Represents a series labels. |
 | [DataLabelFormat](./datalabelformat/) | Represents formatting options for [DataLabel](./datalabel/). |
-| [DataSourceTypeForErrorBarsCustomValues](./datasourcetypeforerrorbarscustomvalues/) | Specifies types of values in [ChartDataPoint::get_ErrorBarsCustomValues](./chartdatapoint/get_errorbarscustomvalues/) properties list |
+| [DataSourceTypeForErrorBarsCustomValues](./datasourcetypeforerrorbarscustomvalues/) | Specifies types of values in ChartDataPoint.ErrorBarsCustomValues properties list |
 | [DataTable](./datatable/) | Represents data table properties. |
 | [Details_AxesCompositionNotCombinableException](./details_axescompositionnotcombinableexception/) | Exception which thrown when axes composition of the series is not combinable with present axes composition in chart. |
 | [Details_CannotCombine2DAnd3DChartsException](./details_cannotcombine2dand3dchartsexception/) | Exception which thrown when trying to combine 2D and 3D chart types. |
@@ -57,6 +58,7 @@ url: /aspose.slides.charts/
 | [IAxis](./iaxis/) | Encapsulates the object that represents a chart's axis. |
 | [IAxisFormat](./iaxisformat/) | Represents chart format properties. |
 | [IBaseChartValue](./ibasechartvalue/) | Represents a value of a chart. |
+| [ICachedChartValue](./icachedchartvalue/) | Represents a cached chart value (e.g., X, Y, bubble size, or the main value). |
 | [IChart](./ichart/) | Represents an graphic chart on a slide. |
 | [IChartCategory](./ichartcategory/) | Represents chart categories. |
 | [IChartCategoryCollection](./ichartcategorycollection/) | Represents collection of [IChartCategory](./ichartcategory/) |
@@ -132,7 +134,7 @@ url: /aspose.slides.charts/
 | [ChartDataSourceType](./chartdatasourcetype/) | Represents a type of data source of the chart |
 | [ChartShapeType](./chartshapetype/) | Represents a shape of chart. |
 | [ChartType](./charttype/) | Represents a type of chart. |
-| [CombinableSeriesTypesGroup](./combinableseriestypesgroup/) | Enumeration of groups of combinable series types. Each element relates to group of types of chart series that can persist simultaneously in one [ChartSeriesGroup](./chartseriesgroup/). For example: [ChartType::PercentsStackedArea](./charttype/) series cannot be simultaneously with [ChartType::StackedArea](./charttype/) series in one [ChartSeriesGroup](./chartseriesgroup/). But two or more [ChartType::PercentsStackedArea](./charttype/) can be in one [ChartSeriesGroup](./chartseriesgroup/) simultaneously ([CombinableSeriesTypesGroup::AreaChart_PercentsStackedArea](./combinableseriestypesgroup/)). And [ChartType::Line](./charttype/) series can be with [ChartType::LineWithMarkers](./charttype/) series simultaneously in one [CombinableSeriesTypesGroup::LineChart_Line](./combinableseriestypesgroup/) [ChartSeriesGroup](./chartseriesgroup/). |
+| [CombinableSeriesTypesGroup](./combinableseriestypesgroup/) | Enumeration of groups of combinable series types. Each element relates to group of types of chart series that can persist simultaneously in one [ChartSeriesGroup](./chartseriesgroup/). For example: [ChartType.PercentsStackedArea](./charttype/) series cannot be simultaneously with [ChartType.StackedArea](./charttype/) series in one [ChartSeriesGroup](./chartseriesgroup/). But two or more [ChartType.PercentsStackedArea](./charttype/) can be in one [ChartSeriesGroup](./chartseriesgroup/) simultaneously ([CombinableSeriesTypesGroup.AreaChart_PercentsStackedArea](./combinableseriestypesgroup/)). And [ChartType.Line](./charttype/) series can be with [ChartType.LineWithMarkers](./charttype/) series simultaneously in one [CombinableSeriesTypesGroup.LineChart_Line](./combinableseriestypesgroup/) [ChartSeriesGroup](./chartseriesgroup/). |
 | [CrossesType](./crossestype/) | Determines where axis will cross. |
 | [DataSourceType](./datasourcetype/) | Data source types. |
 | [DisplayBlanksAsType](./displayblanksastype/) | Determines how missing data will be displayed. |

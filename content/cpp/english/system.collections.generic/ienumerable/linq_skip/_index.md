@@ -3,7 +3,7 @@ title: LINQ_Skip()
 second_title: Aspose.Slides for C++ API Reference
 description: Skip a specified number of contiguous elements from the start of a sequence and returns rest.
 type: docs
-weight: 313
+weight: 365
 url: /system.collections.generic/ienumerable/linq_skip/
 ---
 ## IEnumerable::LINQ_Skip(int32_t) method

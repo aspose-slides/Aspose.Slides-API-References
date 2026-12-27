@@ -3,7 +3,7 @@ title: Details_CookieException
 second_title: Aspose.Slides for C++ API Reference
 description: "Represents an exception thrown when the size of CookieContainer is greater than the MaxCookieSize property value. Never create instances of this class manually. Use the CookieException class instead. Never wrap the CookieException class instances into System::SmartPtr."
 type: docs
-weight: 79
+weight: 92
 url: /system.net/details_cookieexception/
 ---
 ## Details_CookieException class

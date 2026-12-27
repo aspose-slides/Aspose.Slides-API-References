@@ -3,7 +3,7 @@ title: CastToIList()
 second_title: Aspose.Slides for C++ API Reference
 description: "ObjectExt::CastToIList() method"
 type: docs
-weight: 222
+weight: 235
 url: /system/objectext/casttoilist/
 ---
 ## ObjectExt::CastToIList(const SmartPtr\<Object\>&) method

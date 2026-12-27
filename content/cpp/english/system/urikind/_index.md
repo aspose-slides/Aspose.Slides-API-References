@@ -3,7 +3,7 @@ title: UriKind
 second_title: Aspose.Slides for C++ API Reference
 description: Represents the kinds of URIs.
 type: docs
-weight: 3277
+weight: 3381
 url: /system/urikind/
 ---
 ## UriKind enum

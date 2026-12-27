@@ -81,9 +81,6 @@ void RunAnimation()
 }
 ```
 
-
-
-
 ## See Also
 
 * Class [Object](../../system/object/)

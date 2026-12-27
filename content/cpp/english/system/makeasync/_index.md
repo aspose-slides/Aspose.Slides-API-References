@@ -3,7 +3,7 @@ title: MakeAsync()
 second_title: Aspose.Slides for C++ API Reference
 description: "System::MakeAsync() function"
 type: docs
-weight: 3056
+weight: 3147
 url: /system/makeasync/
 ---
 ## System::MakeAsync(const Details::AsyncFunction&) function

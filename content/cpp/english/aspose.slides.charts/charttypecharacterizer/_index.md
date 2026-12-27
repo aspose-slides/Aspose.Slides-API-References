@@ -3,7 +3,7 @@ title: ChartTypeCharacterizer
 second_title: Aspose.Slides for C++ API Reference
 description: Helper for getting additional information about charts and series by its ChartType.
 type: docs
-weight: 339
+weight: 352
 url: /aspose.slides.charts/charttypecharacterizer/
 ---
 ## ChartTypeCharacterizer class

@@ -26,7 +26,7 @@ virtual void Aspose::Slides::ISvgImage::WriteAsEmf(System::SharedPtr<System::IO:
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | Target stream is **null** |
+| ArgumentNullException | Target stream is **null** |
 
 ## Remarks
 

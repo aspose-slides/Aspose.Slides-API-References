@@ -15,6 +15,17 @@ Create an image from the stream.
 static System::SharedPtr<IImage> Aspose::Slides::Images::FromStream(System::SharedPtr<System::IO::Stream> stream)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | [System::SharedPtr](../../../system/sharedptr/)\<[System::IO::Stream](../../../system.io/stream/)\> | The stream. |
+
+### Return Value
+
+The image.
+
 ## Images::FromStream(System::SharedPtr\<System::IO::Stream\>, bool) method
 
 
@@ -24,6 +35,18 @@ Create an image from the stream.
 static System::SharedPtr<IImage> Aspose::Slides::Images::FromStream(System::SharedPtr<System::IO::Stream> stream, bool useEmbeddedColorManagement)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | [System::SharedPtr](../../../system/sharedptr/)\<[System::IO::Stream](../../../system.io/stream/)\> | The stream. |
+| useEmbeddedColorManagement | **bool** | A value indicating whether the use embedded color management flag is set. |
+
+### Return Value
+
+The image.
+
 ## Images::FromStream(System::SharedPtr\<System::IO::Stream\>, bool, bool) method
 
 
@@ -32,6 +55,19 @@ Create an image from the stream.
 ```cpp
 static System::SharedPtr<IImage> Aspose::Slides::Images::FromStream(System::SharedPtr<System::IO::Stream> stream, bool useEmbeddedColorManagement, bool validateImageData)
 ```
+
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | [System::SharedPtr](../../../system/sharedptr/)\<[System::IO::Stream](../../../system.io/stream/)\> | The stream. |
+| useEmbeddedColorManagement | **bool** | A value indicating whether the use embedded color management flag is set. |
+| validateImageData | **bool** | A value indicating whether the validate image data flag is set. |
+
+### Return Value
+
+The image.
 
 ## See Also
 

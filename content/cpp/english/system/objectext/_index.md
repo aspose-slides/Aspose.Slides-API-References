@@ -3,7 +3,7 @@ title: ObjectExt
 second_title: Aspose.Slides for C++ API Reference
 description: Provides static methods that emulate C# Object methods called for non-Object C++ types (strings, numbers, etc.). This is a static type with no instance services. You should never create instances of it by any means.
 type: docs
-weight: 1158
+weight: 1197
 url: /system/objectext/
 ---
 ## ObjectExt class
@@ -30,6 +30,7 @@ class ObjectExt : public System::ObjectType
 | static T0 [Coalesce](./coalesce/)([System::Nullable](../nullable/)\<T0\>, T1) | Implementation of '??' operator translation for nullable types. |
 | static auto [CoalesceAssign](./coalesceassign/)(T0&, T1) | Implementation of '??=' operator translation. |
 | static std::conditional\<std::is_convertible\<RT2, RT1\>::value, RT1, RT2\>::type [CoalesceInternal](./coalesceinternal/)(RT1, F) | Implementation of '??' operator translation for non-nullable types. Overload for case if RT2 is convertable to RT1. |
+| static T0 [CoalesceVoid](./coalescevoid/)(T0, T1) | Implementation of '??' operator in case when right part returns void (it throws, for example) |
 | static std::enable_if\<[IsExceptionWrapper](../isexceptionwrapper/)\<T\>::value, **bool**\>::type [Equals](./equals/)(const T&, const T2&) |  |
 | static std::enable_if\<[IsSmartPtr](../issmartptr/)\<T\>::value, **bool**\>::type [Equals](./equals/)(const T&, const T2&) | Substitution for C# [Object.Equals](../object/equals/) calls working for any type in C++. Overload for smart pointer types. |
 | static std::enable_if\<\![IsExceptionWrapper](../isexceptionwrapper/)\<T\>::value&&\![IsSmartPtr](../issmartptr/)\<T\>::value&&!std::is_scalar\<T\>::value, **bool**\>::type [Equals](./equals/)(T, const T2&) | Substitution for C# [Object.Equals](../object/equals/) calls working for any type in C++. Overload for structure types. |

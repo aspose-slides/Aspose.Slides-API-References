@@ -29,9 +29,6 @@ animationsGenerator->set_IncludeHiddenSlides(false);
 animationsGenerator->Run(presentation->get_Slides());
 ```
 
-
-
-
 ## See Also
 
 * Class [PresentationAnimationsGenerator](../)

@@ -3,7 +3,7 @@ title: ValueType
 second_title: Aspose.Slides for C++ API Reference
 description: Value type.
 type: docs
-weight: 313
+weight: 326
 url: /system.collections.generic/baseset/valuetype/
 ---
 ## ValueType typedef

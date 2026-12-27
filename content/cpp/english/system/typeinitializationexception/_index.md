@@ -3,7 +3,7 @@ title: TypeInitializationException
 second_title: Aspose.Slides for C++ API Reference
 description: TypeInitializationException typedef
 type: docs
-weight: 4174
+weight: 4291
 url: /system/typeinitializationexception/
 ---
 ## TypeInitializationException typedef

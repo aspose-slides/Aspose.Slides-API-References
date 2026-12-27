@@ -15,10 +15,15 @@ Returns a basic placeholder shape (shape from the layout and/or master slide tha
 System::SharedPtr<IShape> Aspose::Slides::Shape::GetBasePlaceholder() override
 ```
 
+
+### Return Value
+
+The base placeholder.
 ## Remarks
 
 
 A null is returned if the current shape is not inherited.
+
 
 
 ```cpp
@@ -35,9 +40,6 @@ System::ArrayPtr<System::SharedPtr<IEffect>> layoutShapeEffects = slide->get_Lay
 System::SharedPtr<IShape> masterShape = layoutShape->GetBasePlaceholder();
 System::ArrayPtr<System::SharedPtr<IEffect>> masterShapeEffects = slide->get_LayoutSlide()->get_MasterSlide()->get_Timeline()->get_MainSequence()->GetEffectsByShape(masterShape);
 ```
-
-
-
 
 ## See Also
 

@@ -12,7 +12,7 @@ url: /aspose.slides/presentation/get_digitalsignature/
 Returns digital signature used to sign the presentation at the specified index.
 
 ```cpp
-System::SharedPtr<IDigitalSignature> Aspose::Slides::Presentation::get_DigitalSignature(int32_t index) override
+System::SharedPtr<IDigitalSignature> Aspose::Slides::Presentation::get_DigitalSignature(int32_t index)
 ```
 
 ## See Also

@@ -3,7 +3,7 @@ title: Array
 second_title: Aspose.Slides for C++ API Reference
 description: "Class that represents an array data structure. Objects of this class should only be allocated using System::MakeArray() and System::MakeObject() functions. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument."
 type: docs
-weight: 14
+weight: 27
 url: /system/array/
 ---
 ## Array class
@@ -13,7 +13,8 @@ Class that represents an array data structure. Objects of this class should only
 
 ```cpp
 template<typename T>class Array : public System::ArrayBase,
-                                  public System::Collections::Generic::IList<T>
+                                  public System::Collections::Generic::IList<T>,
+                                  public System::Collections::Generic::IReadOnlyList<T>
 ```
 
 
@@ -26,6 +27,7 @@ template<typename T>class Array : public System::ArrayBase,
 
 | Method | Description |
 | --- | --- |
+| virtual void [_add_range](../../system.collections.generic/ilist/_add_range/)(std::initializer_list\<T\>) | Adds a range of elements to the collection. |
 | void [Add](./add/)(const T&) override | Not supported because the array represented by the current object is read-only. |
 |  [Array](./array/)() | Constructs an empty array. |
 |  [Array](./array/)(int, const T&) | Filling constructor. |
@@ -79,6 +81,7 @@ template<typename T>class Array : public System::ArrayBase,
 | const **vector_t**& [data](./data/)() const | Returns a constant reference to the internal data structure used to store the array elements. |
 | vector_t::pointer [data_ptr](./data_ptr/)() | Returns a raw pointer to the beginning of the memory buffer where the array elements are stored. |
 | const [UnderlyingType](./underlyingtype/) \* [data_ptr](./data_ptr/)() const | Returns a constant raw pointer to the beginning of the memory buffer where the array elements are stored. |
+| static [ArrayPtr](../arrayptr/)\<T\> [Empty](../arraybase/empty/)() | Returns an empty array. |
 | [iterator](./iterator/) [end](./end/)() | Returns an iterator to the element following the last element of the container. This element acts as a placeholder; attempting to access it results in undefined behavior. |
 | [const_iterator](./const_iterator/) [end](./end/)() const | Returns an iterator to the element following the last element of the const-qualified container. This element acts as a placeholder; attempting to access it results in undefined behavior. |
 | virtual **bool** [Equals](../object/equals/)([ptr](../object/ptr/)) | Compares objects using C# [Object.Equals](../object/equals/) semantics. |
@@ -112,6 +115,7 @@ template<typename T>class Array : public System::ArrayBase,
 |  [ICollection](../../system.collections.generic/icollection/icollection/)(const [ICollection](../../system.collections.generic/icollection/)&) | Copy constructor. |
 |  [ICollection](../../system.collections.generic/icollection/icollection/)([ICollection](../../system.collections.generic/icollection/)&&) | Move constructor. |
 | T [idx_get](./idx_get/)(int) const override | Returns the item at the specified index. |
+| virtual T [idx_get](../../system.collections.generic/ireadonlylist/idx_get/)(**int32_t**) const | Gets element at specified index. |
 | void [idx_set](./idx_set/)(int, T) override | Sets the specified value as the item of the array at the specified index. |
 | int [IndexOf](./indexof/)(const T&) const override | Determines the index of the first occurrence of the specified item in the array. |
 | static int [IndexOf](./indexof/)(const [ArrayPtr](../arrayptr/)\<ArrayType\>&, const [ValueType](./valuetype/)&) | Determines the index of the first occurrence of specified item in the array. |
@@ -137,6 +141,7 @@ template<typename T>class Array : public System::ArrayBase,
 | **bool** [LINQ_Contains](../../system.collections.generic/ienumerable/linq_contains/)(T) | Determines if a sequence contains a specified value. |
 | int [LINQ_Count](../../system.collections.generic/ienumerable/linq_count/)() | Returns the number of elements in the sequence (calculated via direct counting). |
 | int [LINQ_Count](../../system.collections.generic/ienumerable/linq_count/)(const [Func](../func/)\<T, **bool**\>&) | Returns the number of elements in the sequence that satisfy the specified condition. |
+| [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\> [LINQ_Distinct](../../system.collections.generic/ienumerable/linq_distinct/)() | Returns distinct elements from a sequence by using the default equality comparer to compare values. |
 | T [LINQ_ElementAt](../../system.collections.generic/ienumerable/linq_elementat/)(int) | Returns the element at a specified index in a sequence. |
 | T [LINQ_ElementAtOrDefault](../../system.collections.generic/ienumerable/linq_elementatordefault/)(int) | Returns the element at a specified index in a sequence. |
 | T [LINQ_First](../../system.collections.generic/ienumerable/linq_first/)() | Returns the first element of a sequence. |
@@ -149,8 +154,10 @@ template<typename T>class Array : public System::ArrayBase,
 | [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<[SharedPtr](../sharedptr/)\<[System::Linq::IGrouping](../../system.linq/igrouping/)\<Key, Element\>\>\>\> [LINQ_GroupBy](../../system.collections.generic/ienumerable/linq_groupby/)([System::Func](../func/)\<Source, Key\>, [System::Func](../func/)\<Source, Element\>) |  |
 | T [LINQ_Last](../../system.collections.generic/ienumerable/linq_last/)() | Returns the last element of a sequence. |
 | T [LINQ_LastOrDefault](../../system.collections.generic/ienumerable/linq_lastordefault/)() | Returns the last element of a sequence, or a default value if the sequence is empty. |
+| T [LINQ_Max](../../system.collections.generic/ienumerable/linq_max/)() | Returns maximal element of the sequence. |
 | ResultType [LINQ_Max](../../system.collections.generic/ienumerable/linq_max/)(const [Func](../func/)\<T, ResultType\>&) | Invokes a transform function on each element of a generic sequence and returns the maximum resulting value. |
 | ResultType [LINQ_Max](../../system.collections.generic/ienumerable/linq_max/)(const [Func](../func/)\<Source, ResultType\>&) |  |
+| T [LINQ_Min](../../system.collections.generic/ienumerable/linq_min/)() | Returns minimal element of the sequence. |
 | ResultType [LINQ_Min](../../system.collections.generic/ienumerable/linq_min/)(const [Func](../func/)\<T, ResultType\>&) | Invokes a transform function on each element of a generic sequence and returns the minimum resulting value. |
 | ResultType [LINQ_Min](../../system.collections.generic/ienumerable/linq_min/)(const [Func](../func/)\<Source, ResultType\>&) |  |
 | [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<ResultType\>\> [LINQ_OfType](../../system.collections.generic/ienumerable/linq_oftype/)() | Filters the elements of the sequence based on the specified type. |
@@ -166,11 +173,22 @@ template<typename T>class Array : public System::ArrayBase,
 | [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<Result\>\> [LINQ_Select](../../system.collections.generic/ienumerable/linq_select/)(const [Func](../func/)\<Source, **int32_t**, Result\>&) |  |
 | [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<ResultType\>\> [LINQ_SelectMany](../../system.collections.generic/ienumerable/linq_selectmany/)(const [Func](../func/)\<T, [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<ResultType\>\>\>&) | Projects each element of a sequence and combines the resulting sequences into one sequence. |
 | [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<Result\>\> [LINQ_SelectMany](../../system.collections.generic/ienumerable/linq_selectmany/)(const [Func](../func/)\<Source, [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<Result\>\>\>&) |  |
+| **bool** [LINQ_SequenceEqual](../../system.collections.generic/ienumerable/linq_sequenceequal/)([SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\>, const [SharedPtr](../sharedptr/)\<[IEqualityComparer](../../system.collections.generic/iequalitycomparer/)\<T\>\>&) | Compares two sequences. |
+| **bool** [LINQ_SequenceEqual](../../system.collections.generic/ienumerable/linq_sequenceequal/)([SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\>) | Compares two sequences. |
+| T [LINQ_Single](../../system.collections.generic/ienumerable/linq_single/)() | Returns the single elemet of the sequence and throws an exception if there are zero or more than one element. |
+| T [LINQ_Single](../../system.collections.generic/ienumerable/linq_single/)(const [Func](../func/)\<T, **bool**\>&) | Returns the single elemet of the sequence that satisfies a condition and throws an exception if there are zero or more than one such elements. |
+| T [LINQ_SingleOrDefault](../../system.collections.generic/ienumerable/linq_singleordefault/)() | Returns the single elemet of the sequence or default value if there are zero or more than one element. |
+| T [LINQ_SingleOrDefault](../../system.collections.generic/ienumerable/linq_singleordefault/)(const [Func](../func/)\<T, **bool**\>&) | Returns the single elemet of the sequence that satisfies a condition or default value if there are zero or more than one such elements. |
 | [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\> [LINQ_Skip](../../system.collections.generic/ienumerable/linq_skip/)(**int32_t**) | Skip a specified number of contiguous elements from the start of a sequence and returns rest. |
+| T [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)() | Computes the sum of all elelments in the sequence. |
+| ResultType [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)(const [Func](../func/)\<T, ResultType\>&) | Computes the sum of all elelments in the sequence. |
+| ResultType [LINQ_Sum](../../system.collections.generic/ienumerable/linq_sum/)(const [Func](../func/)\<Source, ResultType\>&) |  |
 | [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\> [LINQ_Take](../../system.collections.generic/ienumerable/linq_take/)(**int32_t**) | Returns a specified number of contiguous elements from the start of a sequence. |
 | [System::ArrayPtr](../arrayptr/)\<T\> [LINQ_ToArray](../../system.collections.generic/ienumerable/linq_toarray/)() | Creates an array from a sequence. |
 | [SharedPtr](../sharedptr/)\<[List](../../system.collections.generic/list/)\<T\>\> [LINQ_ToList](../../system.collections.generic/ienumerable/linq_tolist/)() | Creates a List\<T\> from a sequence. |
 | [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\> [LINQ_Where](../../system.collections.generic/ienumerable/linq_where/)(std::function\<**bool**(T)\>) | Filters a sequence based on the specified predicate. |
+| [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<TResult\>\> [LINQ_Zip](../../system.collections.generic/ienumerable/linq_zip/)([SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<TSecond\>\>, const [Func](../func/)\<T, TSecond, TResult\>&) | Applies a specified function to the corresponding elements of two sequences, producing a sequence of the results. |
+| [SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<TResult\>\> [LINQ_Zip](../../system.collections.generic/ienumerable/linq_zip/)([SharedPtr](../sharedptr/)\<[IEnumerable](../../system.collections.generic/ienumerable/)\<TSecond\>\>, const [Func](../func/)\<TFirst, TSecond, TResult\>&) |  |
 | void [Lock](../object/lock/)() | Implements C# lock() statement locking. Call directly or use [LockContext](../lockcontext/) sentry object. |
 | [UnderlyingType](./underlyingtype/) [Max](./max/)() const | Finds the largest element in the array using [operator\<()](../operator_less/) to compare elements. |
 | virtual [ptr](../object/ptr/) [MemberwiseClone](../object/memberwiseclone/)() const | Analog of C# [Object.MemberwiseClone()](../object/memberwiseclone/) method. Enables cloning custom types. |
@@ -299,5 +317,6 @@ This code example produces the following output:
 
 * Class [ArrayBase](../arraybase/)
 * Class [IList](../../system.collections.generic/ilist/)
+* Class [IReadOnlyList](../../system.collections.generic/ireadonlylist/)
 * Namespace [System](../)
 * Library [Aspose.Slides](../../)

@@ -3,7 +3,7 @@ title: "System::Data::SqlClient"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Data::SqlClient namespace"
 type: docs
-weight: 469
+weight: 508
 url: /system.data.sqlclient/
 ---
 

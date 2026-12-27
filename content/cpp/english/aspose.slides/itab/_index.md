@@ -12,7 +12,7 @@ url: /aspose.slides/itab/
 Represents a tabulation for a text.
 
 ```cpp
-class ITab : public System::IComparable<System::SharedPtr<Aspose::Slides::ITab>>
+class ITab : public System::IComparable<System::SharedPtr<ITab>>
 ```
 
 ## Methods

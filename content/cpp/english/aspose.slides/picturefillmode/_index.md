@@ -19,8 +19,8 @@ enum class PictureFillMode
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Tile | 0 |  |
-| Stretch | 1 |  |
+| Tile | 0 | Tile picture fill mode. |
+| Stretch | 1 | Stretch picture fill mode. |
 
 ## See Also
 

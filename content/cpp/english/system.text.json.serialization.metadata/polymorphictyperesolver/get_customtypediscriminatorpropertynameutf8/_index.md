@@ -1,0 +1,24 @@
+---
+title: get_CustomTypeDiscriminatorPropertyNameUtf8()
+second_title: Aspose.Slides for C++ API Reference
+description: "PolymorphicTypeResolver::get_CustomTypeDiscriminatorPropertyNameUtf8() method"
+type: docs
+weight: 53
+url: /system.text.json.serialization.metadata/polymorphictyperesolver/get_customtypediscriminatorpropertynameutf8/
+---
+## PolymorphicTypeResolver::get_CustomTypeDiscriminatorPropertyNameUtf8() method
+
+
+
+
+```cpp
+System::SharedPtr<Array<uint8_t>> System::Text::Json::Serialization::Metadata::PolymorphicTypeResolver::get_CustomTypeDiscriminatorPropertyNameUtf8()
+```
+
+## See Also
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Array](../../../system/array/)
+* Class [PolymorphicTypeResolver](../)
+* Namespace [System::Text::Json::Serialization::Metadata](../../)
+* Library [Aspose.Slides](../../../)

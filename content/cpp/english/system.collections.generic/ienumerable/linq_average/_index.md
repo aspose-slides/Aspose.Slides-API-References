@@ -3,7 +3,7 @@ title: LINQ_Average()
 second_title: Aspose.Slides for C++ API Reference
 description: Computes the average of a sequence of numeric values.
 type: docs
-weight: 365
+weight: 417
 url: /system.collections.generic/ienumerable/linq_average/
 ---
 ## IEnumerable::LINQ_Average() method

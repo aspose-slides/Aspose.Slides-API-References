@@ -3,7 +3,7 @@ title: Marker
 second_title: Aspose.Slides for C++ API Reference
 description: Represents marker of a chert.
 type: docs
-weight: 1301
+weight: 1327
 url: /aspose.slides.charts/marker/
 ---
 ## Marker class

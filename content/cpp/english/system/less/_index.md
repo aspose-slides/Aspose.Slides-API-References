@@ -3,7 +3,7 @@ title: Less()
 second_title: Aspose.Slides for C++ API Reference
 description: Implements '<' relative pattern translation.
 type: docs
-weight: 2354
+weight: 2419
 url: /system/less/
 ---
 ## System::Less(const ExpressionT&, const ConstantT&) function

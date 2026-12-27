@@ -20,7 +20,7 @@ System::SharedPtr<IShape> Aspose::Slides::Connector::get_StartShapeConnectedTo()
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown when connected shape doesn't has any connection sites ([IShape::get_ConnectionSiteCount](../../ishape/get_connectionsitecount/) equals zero) |
+| ArgumentException | Thrown when connected shape doesn't has any connection sites (IShape.ConnectionSiteCount equals zero) |
 
 
 ## See Also

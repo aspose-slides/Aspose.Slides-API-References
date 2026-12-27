@@ -16,6 +16,10 @@ int32_t Aspose::Slides::StreamWrapper::ReadByte() override
 ```
 
 
+### Return Value
+
+The integer value.
+
 ## See Also
 
 * Class [StreamWrapper](../)

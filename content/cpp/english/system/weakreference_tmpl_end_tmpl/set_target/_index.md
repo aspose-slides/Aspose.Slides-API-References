@@ -9,7 +9,7 @@ url: /system/weakreference_tmpl_end_tmpl/set_target/
 ## WeakReference\<\>::set_Target(const SmartPtr\<Object\>&) method
 
 
-Sets the object (the target) referenced by the current WeakReference object.
+Sets the object (the target) referenced by the current [WeakReference](../../weakreference/) object.
 
 ```cpp
 void System::WeakReference<>::set_Target(const SmartPtr<Object> &data)

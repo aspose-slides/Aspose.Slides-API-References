@@ -3,7 +3,7 @@ title: Details_DataMisalignedException
 second_title: Aspose.Slides for C++ API Reference
 description: Details_DataMisalignedException class
 type: docs
-weight: 391
+weight: 404
 url: /system/details_datamisalignedexception/
 ---
 ## Details_DataMisalignedException class

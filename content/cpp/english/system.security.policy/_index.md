@@ -3,7 +3,7 @@ title: "System::Security::Policy"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Security::Policy namespace"
 type: docs
-weight: 911
+weight: 963
 url: /system.security.policy/
 ---
 

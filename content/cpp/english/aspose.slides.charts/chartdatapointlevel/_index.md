@@ -3,7 +3,7 @@ title: ChartDataPointLevel
 second_title: Aspose.Slides for C++ API Reference
 description: Represents data point level. Applies for Treemap and Sunburst chart.
 type: docs
-weight: 170
+weight: 183
 url: /aspose.slides.charts/chartdatapointlevel/
 ---
 ## ChartDataPointLevel class
@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chartdatapointlevel/
 Represents data point level. Applies for Treemap and Sunburst chart.
 
 ```cpp
-class ChartDataPointLevel : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::ChartDataPointLevelsManager>>,
+class ChartDataPointLevel : public Aspose::Slides::DomObject<System::SharedPtr<ChartDataPointLevelsManager>>,
                             public Aspose::Slides::Charts::IChartDataPointLevel
 ```
 

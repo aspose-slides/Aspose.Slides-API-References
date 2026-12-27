@@ -19,10 +19,10 @@ enum class LineJoinStyle : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Round | 0 |  |
-| Bevel | 1 |  |
-| Miter | 2 |  |
+| NotDefined | -1 | Not Defined line join style. |
+| Round | 0 | Round line join style. |
+| Bevel | 1 | Bevel line join style. |
+| Miter | 2 | Miter line join style. |
 
 ## See Also
 

@@ -13,7 +13,7 @@ Represents a [Duotone](../duotone/) effect.
 
 ```cpp
 class IDuotone : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                 public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IDuotoneEffectiveData>>
+                 public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IDuotoneEffectiveData>>
 ```
 
 ## Methods

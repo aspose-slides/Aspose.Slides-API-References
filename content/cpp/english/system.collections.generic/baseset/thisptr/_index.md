@@ -3,7 +3,7 @@ title: ThisPtr
 second_title: Aspose.Slides for C++ API Reference
 description: Pointer type.
 type: docs
-weight: 261
+weight: 274
 url: /system.collections.generic/baseset/thisptr/
 ---
 ## ThisPtr typedef

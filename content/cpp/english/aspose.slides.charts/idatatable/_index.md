@@ -3,7 +3,7 @@ title: IDataTable
 second_title: Aspose.Slides for C++ API Reference
 description: Represents data table properties.
 type: docs
-weight: 989
+weight: 1015
 url: /aspose.slides.charts/idatatable/
 ---
 ## IDataTable class

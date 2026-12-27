@@ -15,6 +15,13 @@ Returns an color scheme by index. Read-only [ExtraColorScheme](../../extracolors
 System::SharedPtr<IExtraColorScheme> Aspose::Slides::Theme::ExtraColorSchemeCollection::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

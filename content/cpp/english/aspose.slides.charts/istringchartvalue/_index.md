@@ -3,7 +3,7 @@ title: IStringChartValue
 second_title: Aspose.Slides for C++ API Reference
 description: "Represent string value which can be stored in pptx presentation document in two ways: 1) in cell/cells of workbook related to chart; 2) as literal value."
 type: docs
-weight: 1197
+weight: 1223
 url: /aspose.slides.charts/istringchartvalue/
 ---
 ## IStringChartValue class
@@ -25,12 +25,12 @@ class IStringChartValue : public Aspose::Slides::Charts::IMultipleCellChartValue
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [get_AsCell](../imultiplecellchartvalue/get_ascell/)(**int32_t**) | Returns a chart cell at the specified index. |
+| [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [get_AsCell](../imultiplecellchartvalue/get_ascell/)(**int32_t**) | Returns a chart cell at the specified index. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartCellCollection](../ichartcellcollection/)\> [get_AsCells](../imultiplecellchartvalue/get_ascells/)() | Returns the collection of chart cells. Read [IChartCellCollection](../ichartcellcollection/). |
-| virtual [System::String](../../system/string/) [get_AsLiteralString](./get_asliteralstring/)() | Returns the literal string if DataSourceType property is [DataSourceType::StringLiterals](../datasourcetype/). Read [System::String](../../system/string/). |
+| virtual [System::String](../../system/string/) [get_AsLiteralString](./get_asliteralstring/)() | Returns the literal string if DataSourceType property is [DataSourceType.StringLiterals](../datasourcetype/). Read [System::String](../../system/string/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\> [get_Data](../ibasechartvalue/get_data/)() |  |
-| virtual [Aspose::Slides::Charts::DataSourceType](../datasourcetype/) [get_DataSourceType](../ibasechartvalue/get_datasourcetype/)() | Specifies whether AsCell or AsLiteralString or AsLiteralDouble property is actual. In other words it specifies the type of value of the Data property. This property is read-only. For changing value of this property you can use one of the ChartDataPointCollection.DataSourceTypeFor\<...\> properties. Read [DataSourceType](../datasourcetype/). |
-| virtual [System::String](../../system/string/) [GetCellsAddressInWorkbook](./getcellsaddressinworkbook/)() | If DataSourceType property is [DataSourceType::Worksheet](../datasourcetype/) then this method returns address of the cells in workbook which represent the string data. Otherwise return empty string. |
+| virtual [Aspose::Slides::Charts::DataSourceType](../datasourcetype/) [get_DataSourceType](../ibasechartvalue/get_datasourcetype/)() | Specifies whether AsCell or AsLiteralString or AsLiteralDouble property is actual. In other words it specifies the type of value of the Data property. This property is read-only. For changing value of this property you can use one of the ChartDataPointCollection.DataSourceTypeFor\<...\> properties. Read [IBaseChartValue::DataSourceType](../). |
+| virtual [System::String](../../system/string/) [GetCellsAddressInWorkbook](./getcellsaddressinworkbook/)() | If DataSourceType property is [DataSourceType.Worksheet](../datasourcetype/) then this method returns address of the cells in workbook which represent the string data. Otherwise return empty string. |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |
@@ -47,9 +47,9 @@ class IStringChartValue : public Aspose::Slides::Charts::IMultipleCellChartValue
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | virtual void [set_AsCells](../imultiplecellchartvalue/set_ascells/)([System::SharedPtr](../../system/sharedptr/)\<[IChartCellCollection](../ichartcellcollection/)\>) | Sets the collection of chart cells. Write [IChartCellCollection](../ichartcellcollection/). |
-| virtual void [set_AsLiteralString](./set_asliteralstring/)([System::String](../../system/string/)) | Sets the literal string if DataSourceType property is [DataSourceType::StringLiterals](../datasourcetype/). Write [System::String](../../system/string/). |
+| virtual void [set_AsLiteralString](./set_asliteralstring/)([System::String](../../system/string/)) | Sets the literal string if DataSourceType property is [DataSourceType.StringLiterals](../datasourcetype/). Write [System::String](../../system/string/). |
 | virtual void [set_Data](../ibasechartvalue/set_data/)([System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\>) |  |
-| virtual void [set_DataSourceType](../ibasechartvalue/set_datasourcetype/)([Aspose::Slides::Charts::DataSourceType](../datasourcetype/)) | Specifies whether AsCell or AsLiteralString or AsLiteralDouble property is actual. In other words it specifies the type of value of the Data property. This property is read-only. For changing value of this property you can use one of the ChartDataPointCollection.DataSourceTypeFor\<...\> properties. Write [DataSourceType](../datasourcetype/). |
+| virtual void [set_DataSourceType](../ibasechartvalue/set_datasourcetype/)([Aspose::Slides::Charts::DataSourceType](../datasourcetype/)) | Specifies whether AsCell or AsLiteralString or AsLiteralDouble property is actual. In other words it specifies the type of value of the Data property. This property is read-only. For changing value of this property you can use one of the ChartDataPointCollection.DataSourceTypeFor\<...\> properties. Write [IBaseChartValue::DataSourceType](../). |
 | virtual void [SetFromOneCell](./setfromonecell/)([System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\>) | Sets value from specified cell. |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |

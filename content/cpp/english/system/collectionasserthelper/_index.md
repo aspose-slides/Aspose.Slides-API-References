@@ -3,7 +3,7 @@ title: CollectionAssertHelper
 second_title: Aspose.Slides for C++ API Reference
 description: Heler API for collection-related operations.
 type: docs
-weight: 1574
+weight: 1639
 url: /system/collectionasserthelper/
 ---
 ## CollectionAssertHelper struct

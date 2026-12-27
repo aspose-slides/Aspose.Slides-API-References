@@ -15,6 +15,13 @@ Copy color format from "color".
 void Aspose::Slides::ColorFormat::CopyFrom(System::SharedPtr<IColorFormat> color) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| color | [System::SharedPtr](../../../system/sharedptr/)\<[IColorFormat](../../icolorformat/)\> | The color. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

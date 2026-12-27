@@ -3,7 +3,7 @@ title: "Aspose::Slides::MathText"
 second_title: Aspose.Slides for C++ API Reference
 description: "Aspose::Slides::MathText namespace"
 type: docs
-weight: 157
+weight: 170
 url: /aspose.slides.mathtext/
 ---
 
@@ -14,7 +14,7 @@ url: /aspose.slides.mathtext/
 | Class | Description |
 | --- | --- |
 | [BaseScript](./basescript/) | Math script |
-| [IHasControlCharacterProperties](./ihascontrolcharacterproperties/) | [IMathElement](./imathelement/) with [Control](../aspose.slides/control/) Character Properties |
+| [IHasControlCharacterProperties](./ihascontrolcharacterproperties/) |  |
 | [IMathAccent](./imathaccent/) | Specifies the accent function, consisting of a base and a combining diacritical mark Example: 𝑎́ |
 | [IMathAccentFactory](./imathaccentfactory/) | Allows to create a math accent |
 | [IMathArray](./imatharray/) | Specifies a vertical array of equations or any mathematical objects |

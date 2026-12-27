@@ -15,6 +15,13 @@ Remove effect for the specified shape.
 void Aspose::Slides::Animation::Sequence::RemoveByShape(System::SharedPtr<IShape> shape) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| shape | [System::SharedPtr](../../../system/sharedptr/)\<[IShape](../../../aspose.slides/ishape/)\> | The shape. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

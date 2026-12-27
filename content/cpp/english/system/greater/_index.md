@@ -3,7 +3,7 @@ title: Greater()
 second_title: Aspose.Slides for C++ API Reference
 description: Implements '>' relative pattern translation.
 type: docs
-weight: 2367
+weight: 2432
 url: /system/greater/
 ---
 ## System::Greater(const ExpressionT&, const ConstantT&) function

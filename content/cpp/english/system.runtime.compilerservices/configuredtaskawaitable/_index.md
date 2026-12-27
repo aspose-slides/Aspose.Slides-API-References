@@ -3,7 +3,7 @@ title: ConfiguredTaskAwaitable
 second_title: Aspose.Slides for C++ API Reference
 description: ConfiguredTaskAwaitable class
 type: docs
-weight: 27
+weight: 40
 url: /system.runtime.compilerservices/configuredtaskawaitable/
 ---
 ## ConfiguredTaskAwaitable class

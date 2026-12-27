@@ -3,7 +3,7 @@ title: ChartDataSourceType
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a type of data source of the chart
 type: docs
-weight: 1457
+weight: 1483
 url: /aspose.slides.charts/chartdatasourcetype/
 ---
 ## ChartDataSourceType enum

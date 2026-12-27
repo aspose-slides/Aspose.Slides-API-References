@@ -3,7 +3,7 @@ title: get_EmbeddedVideo()
 second_title: Aspose.Slides for C++ API Reference
 description: Returns embedded video object. Read IVideo.
 type: docs
-weight: 183
+weight: 209
 url: /aspose.slides/videoframe/get_embeddedvideo/
 ---
 ## VideoFrame::get_EmbeddedVideo() method

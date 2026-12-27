@@ -1,7 +1,7 @@
 ---
 title: get_TextCapType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns the type of text capitalization. No inheritance applied. Read Slides::TextCapType."
+description: "Returns the type of text capitalization. No inheritance applied. Read Aspose::Slides::TextCapType."
 type: docs
 weight: 235
 url: /aspose.slides/baseportionformat/get_textcaptype/
@@ -9,7 +9,7 @@ url: /aspose.slides/baseportionformat/get_textcaptype/
 ## BasePortionFormat::get_TextCapType() method
 
 
-Returns the type of text capitalization. No inheritance applied. Read [Slides::TextCapType](../../textcaptype/).
+Returns the type of text capitalization. No inheritance applied. Read [Aspose::Slides::TextCapType](../../textcaptype/).
 
 ```cpp
 Aspose::Slides::TextCapType Aspose::Slides::BasePortionFormat::get_TextCapType() override

@@ -1,0 +1,36 @@
+---
+title: GetRSAPrivateKey()
+second_title: Aspose.Slides for C++ API Reference
+description: Gets RSA private key from the certificate.
+type: docs
+weight: 14
+url: /system.security.cryptography.x509certificates/rsacertificateextensions/getrsaprivatekey/
+---
+## RSACertificateExtensions::GetRSAPrivateKey(const SharedPtr\<X509Certificate2\>&) method
+
+
+Gets [RSA](../../../system.security.cryptography/rsa/) private key from the certificate.
+
+```cpp
+static SharedPtr<RSA> System::Security::Cryptography::X509Certificates::RSACertificateExtensions::GetRSAPrivateKey(const SharedPtr<X509Certificate2> &certificate)
+```
+
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| certificate | const [SharedPtr](../../../system/sharedptr/)\<[X509Certificate2](../../x509certificate2/)\>& | The certificate. |
+
+### Return Value
+
+[RSA](../../../system.security.cryptography/rsa/) private key or nullptr if the certificate doesn't have [RSA](../../../system.security.cryptography/rsa/) private key.
+
+## See Also
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [RSA](../../../system.security.cryptography/rsa/)
+* Class [X509Certificate2](../../x509certificate2/)
+* Class [RSACertificateExtensions](../)
+* Namespace [System::Security::Cryptography::X509Certificates](../../)
+* Library [Aspose.Slides](../../../)

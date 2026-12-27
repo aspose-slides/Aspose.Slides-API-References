@@ -3,7 +3,7 @@ title: GetEncoding()
 second_title: Aspose.Slides for C++ API Reference
 description: Gets encoding by name.
 type: docs
-weight: 508
+weight: 521
 url: /system.text/encoding/getencoding/
 ---
 ## Encoding::GetEncoding(const String&) method

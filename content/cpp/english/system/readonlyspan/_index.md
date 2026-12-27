@@ -3,7 +3,7 @@ title: ReadOnlySpan
 second_title: Aspose.Slides for C++ API Reference
 description: Forward to use within Span class.
 type: docs
-weight: 1236
+weight: 1275
 url: /system/readonlyspan/
 ---
 ## ReadOnlySpan class

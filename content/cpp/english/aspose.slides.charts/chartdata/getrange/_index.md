@@ -24,7 +24,7 @@ Cells data range formula. E.g: "Sheet1!$A$1:$C$4"
 
 | Exception | Description |
 | --- | --- |
-| [System::InvalidOperationException](../../../system/invalidoperationexception/) | [Chart](../../chart/) doesn't use workbook as a data source |
+| InvalidOperationException | [Chart](../../chart/) doesn't use workbook as a data source |
 
 ## Remarks
 

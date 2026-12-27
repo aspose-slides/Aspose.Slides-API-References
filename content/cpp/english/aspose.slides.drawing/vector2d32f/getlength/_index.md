@@ -1,7 +1,7 @@
 ---
 title: GetLength()
 second_title: Aspose.Slides for C++ API Reference
-description: Get length
+description: "Vector2d32f::GetLength() method"
 type: docs
 weight: 53
 url: /aspose.slides.drawing/vector2d32f/getlength/
@@ -9,12 +9,11 @@ url: /aspose.slides.drawing/vector2d32f/getlength/
 ## Vector2d32f::GetLength() method
 
 
-Get length
+
 
 ```cpp
 double Aspose::Slides::Drawing::Vector2d32f::GetLength()
 ```
-
 
 ## See Also
 

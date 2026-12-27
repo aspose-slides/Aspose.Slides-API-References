@@ -1,7 +1,7 @@
 ---
 title: CopyTo()
 second_title: Aspose.Slides for C++ API Reference
-description: "Copies the elements of the ICollection to an System::Array, starting at a particular System::Array index."
+description: "Copies the elements of the ICollection to an System::ArrayBase, starting at a particular System::ArrayBase index."
 type: docs
 weight: 66
 url: /aspose.slides.animation/behaviorpropertycollection/copyto/
@@ -9,7 +9,7 @@ url: /aspose.slides.animation/behaviorpropertycollection/copyto/
 ## BehaviorPropertyCollection::CopyTo(System::ArrayPtr\<System::SharedPtr\<IBehaviorProperty\>\>, int32_t) method
 
 
-Copies the elements of the [ICollection](../../../system.collections.generic/icollection/) to an [System::Array](../../../system/array/), starting at a particular [System::Array](../../../system/array/) index.
+Copies the elements of the [ICollection](../../../system.collections.generic/icollection/) to an [System::ArrayBase](../../../system/arraybase/), starting at a particular [System::ArrayBase](../../../system/arraybase/) index.
 
 ```cpp
 void Aspose::Slides::Animation::BehaviorPropertyCollection::CopyTo(System::ArrayPtr<System::SharedPtr<IBehaviorProperty>> array, int32_t arrayIndex) override
@@ -20,7 +20,7 @@ void Aspose::Slides::Animation::BehaviorPropertyCollection::CopyTo(System::Array
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| array | [System::ArrayPtr](../../../system/arrayptr/)\<[System::SharedPtr](../../../system/sharedptr/)\<[IBehaviorProperty](../../ibehaviorproperty/)\>\> | The one-dimensional [System::Array](../../../system/array/) that is the destination of the elements copied from [ICollection](../../../system.collections.generic/icollection/). The [System::Array](../../../system/array/) must have zero-based indexing. |
+| array | [System::ArrayPtr](../../../system/arrayptr/)\<[System::SharedPtr](../../../system/sharedptr/)\<[IBehaviorProperty](../../ibehaviorproperty/)\>\> | The one-dimensional [System::ArrayBase](../../../system/arraybase/) that is the destination of the elements copied from [ICollection](../../../system.collections.generic/icollection/). The [System::ArrayBase](../../../system/arraybase/) must have zero-based indexing. |
 | arrayIndex | **int32_t** | The zero-based index in *array*  at which copying begins. |
 
 ### Exceptions

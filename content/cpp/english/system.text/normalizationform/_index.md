@@ -3,13 +3,13 @@ title: NormalizationForm
 second_title: Aspose.Slides for C++ API Reference
 description: Defines how to normalize Unicode string.
 type: docs
-weight: 391
+weight: 443
 url: /system.text/normalizationform/
 ---
 ## NormalizationForm enum
 
 
-Defines how to normalize Unicode string.
+Defines how to normalize [Unicode](../../system.text.unicode/) string.
 
 ```cpp
 enum class NormalizationForm

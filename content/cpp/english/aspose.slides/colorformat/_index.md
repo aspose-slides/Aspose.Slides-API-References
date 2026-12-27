@@ -29,22 +29,22 @@ class ColorFormat : public Aspose::Slides::PVIObject,
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | **uint8_t** [get_B](./get_b/)() override | Returns the blue component of a color. All color transformations are ignored. Read **uint8_t**. |
 | [System::Drawing::Color](../../system.drawing/color/) [get_Color](./get_color/)() override | Returns resulting color (with all color transformations applied). Sets RGB colors and clears all color transformations. Read [System::Drawing::Color](../../system.drawing/color/). |
-| [System::SharedPtr](../../system/sharedptr/)\<[IColorOperation](../icoloroperation/)\> [get_ColorOperation](./get_coloroperation/)(**int32_t**) override | Returns color transformation operation applied to color at the specified index. Read/write [Aspose::Slides::IColorOperation](../icoloroperation/) |
+| [System::SharedPtr](../../system/sharedptr/)\<[IColorOperation](../icoloroperation/)\> [get_ColorOperation](./get_coloroperation/)(**int32_t**) | Returns color transformation operation applied to color at the specified index. Read/write [Aspose::Slides::IColorOperation](../icoloroperation/) |
 | [System::SharedPtr](../../system/sharedptr/)\<[IColorOperationCollection](../icoloroperationcollection/)\> [get_ColorTransform](./get_colortransform/)() override | Returns the collection of color transformations applied to a color. Read-only [IColorOperationCollection](../icoloroperationcollection/). |
-| [Aspose::Slides::ColorType](../colortype/) [get_ColorType](./get_colortype/)() override | Returns the color definition method. Read [Slides::ColorType](../colortype/). |
+| [Aspose::Slides::ColorType](../colortype/) [get_ColorType](./get_colortype/)() override | Returns the color definition method. Read [Aspose::Slides::ColorType](../colortype/). |
 | **float** [get_FloatB](./get_floatb/)() override | Returns the blue component of a color. All color transformations are ignored. Read **float**. |
 | **float** [get_FloatG](./get_floatg/)() override | Returns the green component of a color. All color transformations are ignored. Read **float**. |
 | **float** [get_FloatR](./get_floatr/)() override | Returns the red component of a color. All color transformations are ignored. Read **float**. |
 | **uint8_t** [get_G](./get_g/)() override | Returns the green component of a color. All color transformations are ignored. |
 | **float** [get_Hue](./get_hue/)() override | Returns the hue component of a color in HSL representation. All color transformations are ignored. Read **float**. |
 | **float** [get_Luminance](./get_luminance/)() override | Returns the luminance component of a color in HSL representation. All color transformations are ignored. Read **float**. |
-| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IDOMObject](../idomobject/)\> [get_Parent_Immediate](../idomobject/get_parent_immediate/)() | Returns Parent_Immediate object. Read-only [IDOMObject](../idomobject/). |
-| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../ipviobject/get_parent_ipresentationcomponent/)() | Returns parent [IPresentationComponent](../ipresentationcomponent/). Read-only [IPresentationComponent](../ipresentationcomponent/). |
-| [Aspose::Slides::PresetColor](../presetcolor/) [get_PresetColor](./get_presetcolor/)() override | Returns the color preset. Read [Slides::PresetColor](../presetcolor/). |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IDOMObject](../idomobject/)\> [get_Parent_Immediate](../idomobject/get_parent_immediate/)() |  |
+| virtual ASPOSE_SLIDES_LOCAL_API [System::SharedPtr](../../system/sharedptr/)\<[IPresentationComponent](../ipresentationcomponent/)\> [get_Parent_IPresentationComponent](../ipviobject/get_parent_ipresentationcomponent/)() |  |
+| [Aspose::Slides::PresetColor](../presetcolor/) [get_PresetColor](./get_presetcolor/)() override | Returns the color preset. Read [Aspose::Slides::PresetColor](../presetcolor/). |
 | **uint8_t** [get_R](./get_r/)() override | Returns the red component of a color. All color transformations are ignored. Read **uint8_t**. |
 | **float** [get_Saturation](./get_saturation/)() override | Returns the saturation component of a color in HSL representation. All color transformations are ignored. Read **float**. |
-| [Aspose::Slides::SchemeColor](../schemecolor/) [get_SchemeColor](./get_schemecolor/)() override | Returns the color identified by a color scheme. Read [Slides::SchemeColor](../schemecolor/). |
-| [Aspose::Slides::SystemColor](../systemcolor/) [get_SystemColor](./get_systemcolor/)() override | Returns the color identified by the system color table. Read [Slides::SystemColor](../systemcolor/). |
+| [Aspose::Slides::SchemeColor](../schemecolor/) [get_SchemeColor](./get_schemecolor/)() override | Returns the color identified by a color scheme. Read [Aspose::Slides::SchemeColor](../schemecolor/). |
+| [Aspose::Slides::SystemColor](../systemcolor/) [get_SystemColor](./get_systemcolor/)() override | Returns the color identified by the system color table. Read [Aspose::Slides::SystemColor](../systemcolor/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | **int32_t** [GetHashCode](./gethashcode/)() const override | Returns hash code. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |
@@ -62,19 +62,19 @@ class ColorFormat : public Aspose::Slides::PVIObject,
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | void [set_B](./set_b/)(**uint8_t**) override | Sets the blue component of a color. All color transformations are ignored. Write **uint8_t**. |
 | void [set_Color](./set_color/)([System::Drawing::Color](../../system.drawing/color/)) override | Returns resulting color (with all color transformations applied). Sets RGB colors and clears all color transformations. Write [System::Drawing::Color](../../system.drawing/color/). |
-| void [set_ColorOperation](./set_coloroperation/)(**int32_t**, [System::SharedPtr](../../system/sharedptr/)\<[IColorOperation](../icoloroperation/)\>) override | Set color transformation operation applied to color at the specified index. Read/write [Aspose::Slides::IColorOperation](../icoloroperation/) |
-| void [set_ColorType](./set_colortype/)([Aspose::Slides::ColorType](../colortype/)) override | Sets the color definition method. Write [Slides::ColorType](../colortype/). |
+| void [set_ColorOperation](./set_coloroperation/)(**int32_t**, [System::SharedPtr](../../system/sharedptr/)\<[Aspose::Slides::IColorOperation](../icoloroperation/)\>) | Set color transformation operation applied to color at the specified index. Read/write [Aspose::Slides::IColorOperation](../icoloroperation/) |
+| void [set_ColorType](./set_colortype/)([Aspose::Slides::ColorType](../colortype/)) override | Sets the color definition method. Write [Aspose::Slides::ColorType](../colortype/). |
 | void [set_FloatB](./set_floatb/)(**float**) override | Sets the blue component of a color. All color transformations are ignored. Write **float**. |
 | void [set_FloatG](./set_floatg/)(**float**) override | Sets the green component of a color. All color transformations are ignored. Write **float**. |
 | void [set_FloatR](./set_floatr/)(**float**) override | Sets the red component of a color. All color transformations are ignored. Write **float**. |
 | void [set_G](./set_g/)(**uint8_t**) override | Sets the green component of a color. All color transformations are ignored. |
 | void [set_Hue](./set_hue/)(**float**) override | Sets the hue component of a color in HSL representation. All color transformations are ignored. Write **float**. |
 | void [set_Luminance](./set_luminance/)(**float**) override | Sets the luminance component of a color in HSL representation. All color transformations are ignored. Write **float**. |
-| void [set_PresetColor](./set_presetcolor/)([Aspose::Slides::PresetColor](../presetcolor/)) override | Sets the color preset. Write [Slides::PresetColor](../presetcolor/). |
+| void [set_PresetColor](./set_presetcolor/)([Aspose::Slides::PresetColor](../presetcolor/)) override | Sets the color preset. Write [Aspose::Slides::PresetColor](../presetcolor/). |
 | void [set_R](./set_r/)(**uint8_t**) override | Sets the red component of a color. All color transformations are ignored. Write **uint8_t**. |
 | void [set_Saturation](./set_saturation/)(**float**) override | Sets the saturation component of a color in HSL representation. All color transformations are ignored. Write **float**. |
-| void [set_SchemeColor](./set_schemecolor/)([Aspose::Slides::SchemeColor](../schemecolor/)) override | Sets the color identified by a color scheme. Write [Slides::SchemeColor](../schemecolor/). |
-| void [set_SystemColor](./set_systemcolor/)([Aspose::Slides::SystemColor](../systemcolor/)) override | Sets the color identified by the system color table. Write [Slides::SystemColor](../systemcolor/). |
+| void [set_SchemeColor](./set_schemecolor/)([Aspose::Slides::SchemeColor](../schemecolor/)) override | Sets the color identified by a color scheme. Write [Aspose::Slides::SchemeColor](../schemecolor/). |
+| void [set_SystemColor](./set_systemcolor/)([Aspose::Slides::SystemColor](../systemcolor/)) override | Sets the color identified by the system color table. Write [Aspose::Slides::SystemColor](../systemcolor/). |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
@@ -85,7 +85,6 @@ class ColorFormat : public Aspose::Slides::PVIObject,
 | void [Unlock](../../system/object/unlock/)() | Implements C# lock() statement unlocking. Call directly or use [LockContext](../../system/lockcontext/) sentry object. |
 | Detail::SmartPtrCounter \* [WeakRefAdded](../../system/object/weakrefadded/)() | Increments weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 | void [WeakRefRemoved](../../system/object/weakrefremoved/)() | Decrements weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
-| ASPOSE_SLIDES_LOCAL_API void [WrapperLazyInitialization](../pviobject/wrapperlazyinitialization/)() const |  |
 | virtual  [~Object](../../system/object/~object/)() | Destroys object. Frees all internal data structures. |
 ## See Also
 

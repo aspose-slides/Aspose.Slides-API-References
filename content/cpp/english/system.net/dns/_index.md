@@ -3,7 +3,7 @@ title: Dns
 second_title: Aspose.Slides for C++ API Reference
 description: Provides methods to work with DNS.
 type: docs
-weight: 105
+weight: 118
 url: /system.net/dns/
 ---
 ## Dns class

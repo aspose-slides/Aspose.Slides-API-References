@@ -3,7 +3,7 @@ title: ExplicitCastToObject()
 second_title: Aspose.Slides for C++ API Reference
 description: "ObjectExt::ExplicitCastToObject() method"
 type: docs
-weight: 235
+weight: 248
 url: /system/objectext/explicitcasttoobject/
 ---
 ## ObjectExt::ExplicitCastToObject(const T&) method

@@ -15,7 +15,15 @@ Initializes a new instance of the [MathFunction](../) class.
 Aspose::Slides::MathText::MathFunction::MathFunction(System::SharedPtr<IMathElement> funcName, System::SharedPtr<IMathElement> baseArgument)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| funcName | [System::SharedPtr](../../../system/sharedptr/)\<[IMathElement](../../imathelement/)\> | The function name. |
+| baseArgument | [System::SharedPtr](../../../system/sharedptr/)\<[IMathElement](../../imathelement/)\> | The base argument. |
 ## Remarks
+
 
 
 Example: 
@@ -32,7 +40,15 @@ Initializes a new instance of the [MathFunction](../) class.
 Aspose::Slides::MathText::MathFunction::MathFunction(System::String funcName, System::SharedPtr<IMathElement> baseArgument)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| funcName | [System::String](../../../system/string/) | The function name. |
+| baseArgument | [System::SharedPtr](../../../system/sharedptr/)\<[IMathElement](../../imathelement/)\> | The base argument. |
 ## Remarks
+
 
 
 Example: 

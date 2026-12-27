@@ -3,7 +3,7 @@ title: GetFontBytes()
 second_title: Aspose.Slides for C++ API Reference
 description: Retrieves the byte array representing the font data for a specified font style and font data.
 type: docs
-weight: 131
+weight: 157
 url: /aspose.slides/ifontsmanager/getfontbytes/
 ---
 ## IFontsManager::GetFontBytes(System::SharedPtr\<IFontData\>, FontStyleType) method

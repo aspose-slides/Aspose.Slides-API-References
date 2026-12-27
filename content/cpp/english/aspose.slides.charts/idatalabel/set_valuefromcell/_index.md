@@ -1,7 +1,7 @@
 ---
 title: set_ValueFromCell()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets workbook data cell. Applied if IDataLabelFormat::get(set)_ShowLabelValueFromCell property equals true."
+description: Sets workbook data cell. Applied if IDataLabelFormat.ShowLabelValueFromCell property equals true.
 type: docs
 weight: 40
 url: /aspose.slides.charts/idatalabel/set_valuefromcell/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/idatalabel/set_valuefromcell/
 ## IDataLabel::set_ValueFromCell(System::SharedPtr\<IChartDataCell\>) method
 
 
-Sets workbook data cell. Applied if IDataLabelFormat::get(set)_ShowLabelValueFromCell property equals true.
+Sets workbook data cell. Applied if IDataLabelFormat.ShowLabelValueFromCell property equals true.
 
 ```cpp
 virtual void Aspose::Slides::Charts::IDataLabel::set_ValueFromCell(System::SharedPtr<IChartDataCell> value)=0

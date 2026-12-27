@@ -1,7 +1,7 @@
 ---
 title: get_LinkEmbedController()
 second_title: Aspose.Slides for C++ API Reference
-description: "Returns a callback object which controlls how external object will be stored. Read Export::ILinkEmbedController."
+description: Returns a callback object which controlls how external object will be stored. Read ILinkEmbedController.
 type: docs
 weight: 53
 url: /aspose.slides.export/texttohtmlconversionoptions/get_linkembedcontroller/
@@ -9,10 +9,10 @@ url: /aspose.slides.export/texttohtmlconversionoptions/get_linkembedcontroller/
 ## TextToHtmlConversionOptions::get_LinkEmbedController() method
 
 
-Returns a callback object which controlls how external object will be stored. Read [Export::ILinkEmbedController](../../ilinkembedcontroller/).
+Returns a callback object which controlls how external object will be stored. Read [ILinkEmbedController](../../ilinkembedcontroller/).
 
 ```cpp
-System::SharedPtr<Export::ILinkEmbedController> Aspose::Slides::Export::TextToHtmlConversionOptions::get_LinkEmbedController() override
+System::SharedPtr<ILinkEmbedController> Aspose::Slides::Export::TextToHtmlConversionOptions::get_LinkEmbedController() override
 ```
 
 ## See Also

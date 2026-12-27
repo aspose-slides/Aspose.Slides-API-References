@@ -3,7 +3,7 @@ title: GetEmbeddedFonts()
 second_title: Aspose.Slides for C++ API Reference
 description: Returns the fonts embedded in the presentation
 type: docs
-weight: 79
+weight: 105
 url: /aspose.slides/ifontsmanager/getembeddedfonts/
 ---
 ## IFontsManager::GetEmbeddedFonts() method

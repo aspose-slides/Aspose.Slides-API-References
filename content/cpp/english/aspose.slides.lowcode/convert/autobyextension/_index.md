@@ -27,7 +27,7 @@ static void Aspose::Slides::LowCode::Convert::AutoByExtension(System::String pre
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) |  |
+| ArgumentOutOfRangeException | Thrown when the index is out of range. |
 
 ## Remarks
 
@@ -37,9 +37,6 @@ static void Aspose::Slides::LowCode::Convert::AutoByExtension(System::String pre
 ```cpp
 Convert::AutoByExtension(u"pres.pptx", u"pres.pdf");
 ```
-
-
-
 
 ## See Also
 

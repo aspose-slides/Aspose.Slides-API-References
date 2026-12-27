@@ -15,6 +15,13 @@ Returns [IChartDataCell](../../ichartdatacell/) object for defined level.
 virtual System::SharedPtr<IChartDataCell> Aspose::Slides::Charts::IChartCategoryLevelsManager::idx_get(int32_t level)=0
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| level | **int32_t** | The level. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

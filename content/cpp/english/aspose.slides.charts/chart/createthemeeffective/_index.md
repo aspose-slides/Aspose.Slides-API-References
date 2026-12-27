@@ -12,8 +12,13 @@ url: /aspose.slides.charts/chart/createthemeeffective/
 Returns an effective theme for this chart.
 
 ```cpp
-System::SharedPtr<Aspose::Slides::Theme::IThemeEffectiveData> Aspose::Slides::Charts::Chart::CreateThemeEffective() override
+System::SharedPtr<Theme::IThemeEffectiveData> Aspose::Slides::Charts::Chart::CreateThemeEffective() override
 ```
+
+
+### Return Value
+
+The created theme effective.
 
 ## See Also
 

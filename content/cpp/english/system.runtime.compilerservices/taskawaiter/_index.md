@@ -3,7 +3,7 @@ title: TaskAwaiter
 second_title: Aspose.Slides for C++ API Reference
 description: TaskAwaiter class
 type: docs
-weight: 105
+weight: 118
 url: /system.runtime.compilerservices/taskawaiter/
 ---
 ## TaskAwaiter class

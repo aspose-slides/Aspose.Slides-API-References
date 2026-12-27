@@ -15,6 +15,11 @@ Get all [IHyperlinkContainer](../../ihyperlinkcontainer/) subobjects that contai
 System::SharedPtr<System::Collections::Generic::IList<System::SharedPtr<IHyperlinkContainer>>> Aspose::Slides::HyperlinkQueries::GetHyperlinkMouseOvers() override
 ```
 
+
+### Return Value
+
+The collection of items.
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

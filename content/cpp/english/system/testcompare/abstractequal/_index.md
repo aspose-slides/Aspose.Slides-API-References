@@ -3,7 +3,7 @@ title: AbstractEqual()
 second_title: Aspose.Slides for C++ API Reference
 description: Compares two collections of unknown type.
 type: docs
-weight: 14
+weight: 40
 url: /system/testcompare/abstractequal/
 ---
 ## TestCompare::AbstractEqual(SCG::ICollection\<T\> \*const, SCG::ICollection\<T\> \*const) method

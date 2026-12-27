@@ -3,7 +3,7 @@ title: OutOfMemoryException
 second_title: Aspose.Slides for C++ API Reference
 description: OutOfMemoryException typedef
 type: docs
-weight: 4018
+weight: 4135
 url: /system/outofmemoryexception/
 ---
 ## OutOfMemoryException typedef

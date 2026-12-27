@@ -12,7 +12,7 @@ url: /aspose.slides/table/get_row/
 Returns a row at the specified index.
 
 ```cpp
-System::SharedPtr<IRow> Aspose::Slides::Table::get_Row(int32_t index) override
+System::SharedPtr<IRow> Aspose::Slides::Table::get_Row(int32_t index)
 ```
 
 ## See Also

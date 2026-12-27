@@ -20,10 +20,14 @@ System::SharedPtr<IMotionCmdPath> Aspose::Slides::Animation::MotionPath::Add(Mot
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | [MotionCommandPathType](../../motioncommandpathtype/) |  |
-| pts | [System::ArrayPtr](../../../system/arrayptr/)\<[System::Drawing::PointF](../../../system.drawing/pointf/)\> |  |
-| ptsType | [MotionPathPointsType](../../motionpathpointstype/) |  |
-| bRelativeCoord | **bool** |  |
+| type | [MotionCommandPathType](../../motioncommandpathtype/) | The type. |
+| pts | [System::ArrayPtr](../../../system/arrayptr/)\<[System::Drawing::PointF](../../../system.drawing/pointf/)\> | The array of point f items. |
+| ptsType | [MotionPathPointsType](../../motionpathpointstype/) | The pts type. |
+| bRelativeCoord | **bool** | A value indicating whether the b relative coord flag is set. |
+
+### Return Value
+
+The motion cmd path.
 
 ## See Also
 

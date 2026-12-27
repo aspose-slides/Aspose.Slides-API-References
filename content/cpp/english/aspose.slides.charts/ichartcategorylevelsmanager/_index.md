@@ -3,7 +3,7 @@ title: IChartCategoryLevelsManager
 second_title: Aspose.Slides for C++ API Reference
 description: Managed container of the values of the chart category levels.
 type: docs
-weight: 612
+weight: 638
 url: /aspose.slides.charts/ichartcategorylevelsmanager/
 ---
 ## IChartCategoryLevelsManager class

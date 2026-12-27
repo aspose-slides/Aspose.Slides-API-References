@@ -1,7 +1,7 @@
 ---
 title: get_Zip64Mode()
 second_title: Aspose.Slides for C++ API Reference
-description: "Specifies whether the ZIP64 format is used for the Presentation document. The default value is Zip64Mode::IfNecessary"
+description: "Specifies whether the ZIP64 format is used for the Presentation document. The default value is Aspose::Slides::Export::Zip64Mode::IfNecessary"
 type: docs
 weight: 27
 url: /aspose.slides.export/pptxoptions/get_zip64mode/
@@ -9,7 +9,7 @@ url: /aspose.slides.export/pptxoptions/get_zip64mode/
 ## PptxOptions::get_Zip64Mode() method
 
 
-Specifies whether the ZIP64 format is used for the [Presentation](../../../aspose.slides/presentation/) document. The default value is [Zip64Mode::IfNecessary](../../zip64mode/)
+Specifies whether the ZIP64 format is used for the [Presentation](../../../aspose.slides/presentation/) document. The default value is [Aspose::Slides::Export::Zip64Mode::IfNecessary](../../zip64mode/)
 
 ```cpp
 Aspose::Slides::Export::Zip64Mode Aspose::Slides::Export::PptxOptions::get_Zip64Mode() override

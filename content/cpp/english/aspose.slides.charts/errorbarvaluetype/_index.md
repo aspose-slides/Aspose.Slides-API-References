@@ -3,7 +3,7 @@ title: ErrorBarValueType
 second_title: Aspose.Slides for C++ API Reference
 description: Represents type of error bar value
 type: docs
-weight: 1574
+weight: 1600
 url: /aspose.slides.charts/errorbarvaluetype/
 ---
 ## ErrorBarValueType enum

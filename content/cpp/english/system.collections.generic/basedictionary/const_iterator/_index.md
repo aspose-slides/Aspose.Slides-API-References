@@ -3,7 +3,7 @@ title: const_iterator
 second_title: Aspose.Slides for C++ API Reference
 description: Const iterator type.
 type: docs
-weight: 404
+weight: 417
 url: /system.collections.generic/basedictionary/const_iterator/
 ---
 ## const_iterator typedef

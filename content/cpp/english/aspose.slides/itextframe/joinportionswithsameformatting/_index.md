@@ -3,7 +3,7 @@ title: JoinPortionsWithSameFormatting()
 second_title: Aspose.Slides for C++ API Reference
 description: Joins runs with same formatting in all paragraphs.
 type: docs
-weight: 92
+weight: 105
 url: /aspose.slides/itextframe/joinportionswithsameformatting/
 ---
 ## ITextFrame::JoinPortionsWithSameFormatting() method

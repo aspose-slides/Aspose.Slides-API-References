@@ -12,7 +12,7 @@ url: /aspose.slides/field/
 Represents a field.
 
 ```cpp
-class Field : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Portion>>,
+class Field : public Aspose::Slides::DomObject<System::SharedPtr<Portion>>,
               public Aspose::Slides::IField
 ```
 

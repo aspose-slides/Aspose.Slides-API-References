@@ -3,7 +3,7 @@ title: "Aspose::Slides::Warnings"
 second_title: Aspose.Slides for C++ API Reference
 description: "Aspose::Slides::Warnings namespace"
 type: docs
-weight: 261
+weight: 274
 url: /aspose.slides.warnings/
 ---
 

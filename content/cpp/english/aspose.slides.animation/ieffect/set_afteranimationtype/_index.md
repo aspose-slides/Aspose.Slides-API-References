@@ -1,7 +1,7 @@
 ---
 title: set_AfterAnimationType()
 second_title: Aspose.Slides for C++ API Reference
-description: Defined an after animation type for effect. Write AfterAnimationType.
+description: "Defined an after animation type for effect. Write IEffect::AfterAnimationType."
 type: docs
 weight: 235
 url: /aspose.slides.animation/ieffect/set_afteranimationtype/
@@ -9,7 +9,7 @@ url: /aspose.slides.animation/ieffect/set_afteranimationtype/
 ## IEffect::set_AfterAnimationType(Aspose::Slides::Animation::AfterAnimationType) method
 
 
-Defined an after animation type for effect. Write [AfterAnimationType](../../afteranimationtype/).
+Defined an after animation type for effect. Write [IEffect::AfterAnimationType](../).
 
 ```cpp
 virtual void Aspose::Slides::Animation::IEffect::set_AfterAnimationType(Aspose::Slides::Animation::AfterAnimationType value)=0

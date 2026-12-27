@@ -3,7 +3,7 @@ title: "System::Security::Cryptography::Xml"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Security::Cryptography::Xml namespace"
 type: docs
-weight: 885
+weight: 937
 url: /system.security.cryptography.xml/
 ---
 

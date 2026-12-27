@@ -12,7 +12,7 @@ url: /aspose.slides.charts/axis/
 Encapsulates the object that represents a chart's axis.
 
 ```cpp
-class Axis : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::AxesManager>>,
+class Axis : public Aspose::Slides::DomObject<System::SharedPtr<AxesManager>>,
              public Aspose::Slides::Charts::IAxis
 ```
 
@@ -26,17 +26,17 @@ class Axis : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
-| **double** [get_ActualMajorUnit](./get_actualmajorunit/)() override | Specifies actual major unit of the axis. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) previously to get actual value. |
-| [TimeUnitType](../timeunittype/) [get_ActualMajorUnitScale](./get_actualmajorunitscale/)() override | Specifies actual major unit scale of the axis. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) previously to get actual value. |
-| **double** [get_ActualMaxValue](./get_actualmaxvalue/)() override | Specifies actual maximum value on the axis. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) previously to get actual value. |
-| **double** [get_ActualMinorUnit](./get_actualminorunit/)() override | Specifies actual minor unit of the axis. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) previously to get actual value. |
-| [TimeUnitType](../timeunittype/) [get_ActualMinorUnitScale](./get_actualminorunitscale/)() override | Specifies actual minor unit scale of the axis. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) previously to get actual value. |
-| **double** [get_ActualMinValue](./get_actualminvalue/)() override | Specifies actual minimum value on the axis. Call method [IChart::ValidateChartLayout](../ichart/validatechartlayout/) previously to get actual value. |
+| **double** [get_ActualMajorUnit](./get_actualmajorunit/)() override | Specifies actual major unit of the axis. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) previously to get actual value. |
+| [TimeUnitType](../timeunittype/) [get_ActualMajorUnitScale](./get_actualmajorunitscale/)() override | Specifies actual major unit scale of the axis. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) previously to get actual value. |
+| **double** [get_ActualMaxValue](./get_actualmaxvalue/)() override | Specifies actual maximum value on the axis. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) previously to get actual value. |
+| **double** [get_ActualMinorUnit](./get_actualminorunit/)() override | Specifies actual minor unit of the axis. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) previously to get actual value. |
+| [TimeUnitType](../timeunittype/) [get_ActualMinorUnitScale](./get_actualminorunitscale/)() override | Specifies actual minor unit scale of the axis. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) previously to get actual value. |
+| **double** [get_ActualMinValue](./get_actualminvalue/)() override | Specifies actual minimum value on the axis. Call method [IChart.ValidateChartLayout()](../ichart/validatechartlayout/) previously to get actual value. |
 | [AxisAggregationType](../axisaggregationtype/) [get_AggregationType](./get_aggregationtype/)() override | Represents aggregation type of category axis (binning). Applied to category. Used with Histogram or HistogramPareto series only. |
 | **bool** [get_AxisBetweenCategories](./get_axisbetweencategories/)() override | Represents if the value axis crosses the category axis between categories. This property applies only to category axes, and it doesn't apply to 3-D charts. Read **bool**. |
 | [TimeUnitType](../timeunittype/) [get_BaseUnitScale](./get_baseunitscale/)() override | Specifies the smallest time unit that is represented on the date axis. Read [TimeUnitType](../timeunittype/). |
-| **double** [get_BinWidth](./get_binwidth/)() override | Specifies bin width when AggregationType property value setted to [AxisAggregationType::ByBinWidth](../axisaggregationtype/). Applied to category axes. Used with Histogram or HistogramPareto series only. |
-| [Aspose::Slides::Charts::CategoryAxisType](../categoryaxistype/) [get_CategoryAxisType](./get_categoryaxistype/)() override | Specifies the type of the category axis. Read [Charts::CategoryAxisType](../categoryaxistype/). |
+| **double** [get_BinWidth](./get_binwidth/)() override | Specifies bin width when AggregationType property value setted to [AxisAggregationType.ByBinWidth](../axisaggregationtype/). Applied to category axes. Used with Histogram or HistogramPareto series only. |
+| [Aspose::Slides::Charts::CategoryAxisType](../categoryaxistype/) [get_CategoryAxisType](./get_categoryaxistype/)() override | Specifies the type of the category axis. Read [Aspose::Slides::Charts::CategoryAxisType](../categoryaxistype/). |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChart](../ichart/)\> [get_Chart](./get_chart/)() override | Returns the parent chart. Read-only [IChart](../ichart/). |
 | **float** [get_CrossAt](./get_crossat/)() override | Represents the point on the axis where the perpendicular axis crosses it. Read **float**. |
 | [CrossesType](../crossestype/) [get_CrossType](./get_crosstype/)() override | Represents the CrossType on the specified axis where the other axis crosses. Read [CrossesType](../crossestype/). |
@@ -70,11 +70,11 @@ class Axis : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::
 | [TimeUnitType](../timeunittype/) [get_MinorUnitScale](./get_minorunitscale/)() override | Represents the major unit scale for the date axis. Read [TimeUnitType](../timeunittype/). |
 | **double** [get_MinValue](./get_minvalue/)() override | Represents the minimum value on the value axis. Read **double**. |
 | [System::String](../../system/string/) [get_NumberFormat](./get_numberformat/)() override | Represents the format string for the [Axis](./) Labels. Read [System::String](../../system/string/). |
-| **uint32_t** [get_NumberOfBins](./get_numberofbins/)() override | Specifies number of bins when AggregationType property value setted to [AxisAggregationType::ByNumberOfBins](../axisaggregationtype/). Applied to category axes. Used with Histogram or HistogramPareto series only. |
+| **uint32_t** [get_NumberOfBins](./get_numberofbins/)() override | Specifies number of bins when AggregationType property value setted to [AxisAggregationType.ByNumberOfBins](../axisaggregationtype/). Applied to category axes. Used with Histogram or HistogramPareto series only. |
 | **double** [get_OverflowBin](./get_overflowbin/)() override | Specifies overflow bin custom value. Applied when IsAutomaticOverflowBin property setted to false and IsOverflowBin property equals true. |
 | [AxisPositionType](../axispositiontype/) [get_Position](./get_position/)() override | Represents position of axis. Read [AxisPositionType](../axispositiontype/). |
-| **bool** [get_ShowMajorGridLines](./get_showmajorgridlines/)() override | To hide major gridline set [get_MajorGridLinesFormat()](./get_majorgridlinesformat/)-\>get_Line()-\>get_FillFormat()-\>get(set)_FillType() to [FillType::NoFill](../../aspose.slides/filltype/). Read-only **bool**. |
-| **bool** [get_ShowMinorGridLines](./get_showminorgridlines/)() override | To hide minor gridline set [get_MinorGridLinesFormat()](./get_minorgridlinesformat/)-\>get_Line()-\>get_FillFormat()-\>get(set)_FillType() to [FillType::NoFill](../../aspose.slides/filltype/). Read-only **bool**. |
+| **bool** [get_ShowMajorGridLines](./get_showmajorgridlines/)() override | To hide major gridline set MajorGridLinesFormat.Line.FillFormat.FillType to [FillType.NoFill](../../aspose.slides/filltype/). Read-only **bool**. |
+| **bool** [get_ShowMinorGridLines](./get_showminorgridlines/)() override | To hide minor gridline set MinorGridLinesFormat.Line.FillFormat.FillType to [FillType.NoFill](../../aspose.slides/filltype/). Read-only **bool**. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IChartTextFormat](../icharttextformat/)\> [get_TextFormat](./get_textformat/)() override | Represents format of text. Read-only [IChartTextFormat](../icharttextformat/). |
 | [TickLabelPositionType](../ticklabelpositiontype/) [get_TickLabelPosition](./get_ticklabelposition/)() override | Represents the position of tick-mark labels on the specified axis. Read [TickLabelPositionType](../ticklabelpositiontype/). |
 | **float** [get_TickLabelRotationAngle](./get_ticklabelrotationangle/)() override | Represents the rotation angle of tick labels. Read **float**. |
@@ -100,8 +100,8 @@ class Axis : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::
 | void [set_AggregationType](./set_aggregationtype/)([AxisAggregationType](../axisaggregationtype/)) override | Represents aggregation type of category axis (binning). Applied to category. Used with Histogram or HistogramPareto series only. |
 | void [set_AxisBetweenCategories](./set_axisbetweencategories/)(**bool**) override | Represents if the value axis crosses the category axis between categories. This property applies only to category axes, and it doesn't apply to 3-D charts. Write **bool**. |
 | void [set_BaseUnitScale](./set_baseunitscale/)([TimeUnitType](../timeunittype/)) override | Specifies the smallest time unit that is represented on the date axis. Write [TimeUnitType](../timeunittype/). |
-| void [set_BinWidth](./set_binwidth/)(**double**) override | Specifies bin width when AggregationType property value setted to [AxisAggregationType::ByBinWidth](../axisaggregationtype/). Applied to category axes. Used with Histogram or HistogramPareto series only. |
-| void [set_CategoryAxisType](./set_categoryaxistype/)([Aspose::Slides::Charts::CategoryAxisType](../categoryaxistype/)) override | Specifies the type of the category axis. Write [Charts::CategoryAxisType](../categoryaxistype/). |
+| void [set_BinWidth](./set_binwidth/)(**double**) override | Specifies bin width when AggregationType property value setted to [AxisAggregationType.ByBinWidth](../axisaggregationtype/). Applied to category axes. Used with Histogram or HistogramPareto series only. |
+| void [set_CategoryAxisType](./set_categoryaxistype/)([Aspose::Slides::Charts::CategoryAxisType](../categoryaxistype/)) override | Specifies the type of the category axis. Write [Aspose::Slides::Charts::CategoryAxisType](../categoryaxistype/). |
 | void [set_CrossAt](./set_crossat/)(**float**) override | Represents the point on the axis where the perpendicular axis crosses it. Write **float**. |
 | void [set_CrossType](./set_crosstype/)([CrossesType](../crossestype/)) override | Represents the CrossType on the specified axis where the other axis crosses. Write [CrossesType](../crossestype/). |
 | void [set_DisplayUnit](./set_displayunit/)([DisplayUnitType](../displayunittype/)) override | Specifies the scaling value of the display units for the value axis. Write [DisplayUnitType](../displayunittype/). |
@@ -131,7 +131,7 @@ class Axis : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::
 | void [set_MinorUnitScale](./set_minorunitscale/)([TimeUnitType](../timeunittype/)) override | Represents the major unit scale for the date axis. Write [TimeUnitType](../timeunittype/). |
 | void [set_MinValue](./set_minvalue/)(**double**) override | Represents the minimum value on the value axis. Write **double**. |
 | void [set_NumberFormat](./set_numberformat/)([System::String](../../system/string/)) override | Represents the format string for the [Axis](./) Labels. Write [System::String](../../system/string/). |
-| void [set_NumberOfBins](./set_numberofbins/)(**uint32_t**) override | Specifies number of bins when AggregationType property value setted to [AxisAggregationType::ByNumberOfBins](../axisaggregationtype/). Applied to category axes. Used with Histogram or HistogramPareto series only. |
+| void [set_NumberOfBins](./set_numberofbins/)(**uint32_t**) override | Specifies number of bins when AggregationType property value setted to [AxisAggregationType.ByNumberOfBins](../axisaggregationtype/). Applied to category axes. Used with Histogram or HistogramPareto series only. |
 | void [set_OverflowBin](./set_overflowbin/)(**double**) override | Specifies overflow bin custom value. Applied when IsAutomaticOverflowBin property setted to false and IsOverflowBin property equals true. |
 | void [set_Position](./set_position/)([AxisPositionType](../axispositiontype/)) override | Represents position of axis. Write [AxisPositionType](../axispositiontype/). |
 | void [set_TickLabelPosition](./set_ticklabelposition/)([TickLabelPositionType](../ticklabelpositiontype/)) override | Represents the position of tick-mark labels on the specified axis. Write [TickLabelPositionType](../ticklabelpositiontype/). |
@@ -139,7 +139,7 @@ class Axis : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::
 | void [set_TickLabelSpacing](./set_ticklabelspacing/)(**uint32_t**) override | Specifies how many tick labels to skip between label that is drawn. Applied to category or series axis. Write **uint32_t**. |
 | void [set_TickMarksSpacing](./set_tickmarksspacing/)(**uint32_t**) override | Specifies how many tick marks shall be skipped before the next one shall be drawn. Applied to category or series axis. Write **uint16_t**. |
 | void [set_UnderflowBin](./set_underflowbin/)(**double**) override | Specifies underflow bin custom value. Applied when IsAutomaticUnderflowBin property setted to false and IsUnderflowBin property equals true. |
-| void [SetCategoryAxisTypeAutomatically](./setcategoryaxistypeautomatically/)() override | Sets IAxis::get(set)_CategoryAxisType property with a value that is automatically determined based on axis data. |
+| void [SetCategoryAxisTypeAutomatically](./setcategoryaxistypeautomatically/)() override | Sets IAxis.CategoryAxisType property with a value that is automatically determined based on axis data. |
 | void [SetTemplateWeakPtr](./settemplateweakptr/)(**uint32_t**) override | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

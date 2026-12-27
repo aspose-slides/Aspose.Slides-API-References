@@ -3,7 +3,7 @@ title: Details_WebException
 second_title: Aspose.Slides for C++ API Reference
 description: "Represents the exception that is thrown by WebRequest when an error occurs. Never create instances of this class manually. Use the WebException class instead. Never wrap the WebException class instances into System::SmartPtr."
 type: docs
-weight: 92
+weight: 105
 url: /system.net/details_webexception/
 ---
 ## Details_WebException class

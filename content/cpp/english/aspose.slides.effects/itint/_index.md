@@ -13,7 +13,7 @@ Represents a [Tint](../tint/) effect. Shifts effect color values towards/away fr
 
 ```cpp
 class ITint : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-              public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::ITintEffectiveData>>
+              public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<ITintEffectiveData>>
 ```
 
 ## Methods

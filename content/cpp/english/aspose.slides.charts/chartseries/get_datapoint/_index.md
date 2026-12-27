@@ -12,16 +12,16 @@ url: /aspose.slides.charts/chartseries/get_datapoint/
 Returns data point of this series at the specified index.
 
 ```cpp
-System::SharedPtr<IChartDataPoint> Aspose::Slides::Charts::ChartSeries::get_DataPoint(int32_t index) override
+System::SharedPtr<IChartDataPoint> Aspose::Slides::Charts::ChartSeries::get_DataPoint(int32_t index)
 ```
 
 ## ChartSeries::get_DataPoint(System::SharedPtr\<IChartDataPoint\>) method
 
 
-
+Return an index of the specified data point.
 
 ```cpp
-int32_t Aspose::Slides::Charts::ChartSeries::get_DataPoint(System::SharedPtr<IChartDataPoint> pt) override
+int32_t Aspose::Slides::Charts::ChartSeries::get_DataPoint(System::SharedPtr<IChartDataPoint> pt)
 ```
 
 ## See Also

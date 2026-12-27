@@ -3,7 +3,7 @@ title: DataLabel()
 second_title: Aspose.Slides for C++ API Reference
 description: Creates a new instance of DataLabel class.
 type: docs
-weight: 274
+weight: 300
 url: /aspose.slides.charts/datalabel/datalabel/
 ---
 ## DataLabel::DataLabel(System::SharedPtr\<IChartDataPoint\>) constructor

@@ -31,14 +31,14 @@ Added slide.
 
 | Exception | Description |
 | --- | --- |
-| [System::NotImplementedException](../../../system/notimplementedexception/) | Thrown if unsupported value of parameter *layoutType*  is passed. Layout types that are not supported now: Text, TwoColumnText, [Table](../../table/), TextAndChart, ChartAndText, Diagram, Chart, TextAndClipArt, ClipArtAndText, TextAndObject, ObjectAndText, Object, TextAndMedia, MediaAndText, ObjectOverText, TextOverObject, TextAndTwoObjects, TwoObjectsAndText, TwoObjectsOverText, FourObjects, ClipArtAndVerticalText, VerticalTitleAndTextOverChart, ObjectAndTwoObject, TwoObjectsAndObject. |
-| [System::ArgumentException](../../../system/argumentexception/) | Thrown if layout name value *layoutName*  is already in use in this collection of the layouts. |
+| NotImplementedException | Thrown if unsupported value of parameter *layoutType*  is passed. Layout types that are not supported now: Text, TwoColumnText, [Table](../../table/), TextAndChart, ChartAndText, Diagram, Chart, TextAndClipArt, ClipArtAndText, TextAndObject, ObjectAndText, Object, TextAndMedia, MediaAndText, ObjectOverText, TextOverObject, TextAndTwoObjects, TwoObjectsAndText, TwoObjectsOverText, FourObjects, ClipArtAndVerticalText, VerticalTitleAndTextOverChart, ObjectAndTwoObject, TwoObjectsAndObject. |
+| ArgumentException | Thrown if layout name value *layoutName*  is already in use in this collection of the layouts. |
 
 ## Remarks
 
 
 
-1) Added layout for value [SlideLayoutType::Custom](../../slidelayouttype/) of *layoutType*  contains no placeholders and no shapes. 2) Analogue of this method is method [IGlobalLayoutSlideCollection::Add(SharedPtr\<IMasterSlide\>, SlideLayoutType, String)](../../igloballayoutslidecollection/add/) accessed with [IPresentation::get_LayoutSlides()](../../ipresentation/get_layoutslides/) property. 
+1) Added layout for value [SlideLayoutType.Custom](../../slidelayouttype/) of *layoutType*  contains no placeholders and no shapes. 2) Analogue of this method is method [IGlobalLayoutSlideCollection::Add(SharedPtr\<IMasterSlide\>, SlideLayoutType, String)](../../igloballayoutslidecollection/add/) accessed with [IPresentation::get_LayoutSlides()](../../ipresentation/get_layoutslides/) property. 
 
 ## See Also
 

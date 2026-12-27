@@ -3,7 +3,7 @@ title: _add_range()
 second_title: Aspose.Slides for C++ API Reference
 description: C++ specific.
 type: docs
-weight: 170
+weight: 183
 url: /system.collections.generic/baseset/_add_range/
 ---
 ## BaseSet::_add_range(std::initializer_list\<T\>) method

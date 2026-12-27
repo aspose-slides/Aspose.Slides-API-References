@@ -18,7 +18,7 @@ System::Drawing::Color Aspose::Slides::Export::NotesCommentsLayoutingOptions::ge
 ## Remarks
 
 
-Default is **Color::get_SkyBlue**. 
+Default is **Color.SkyBlue**. 
 ## See Also
 
 * Class [Color](../../../system.drawing/color/)

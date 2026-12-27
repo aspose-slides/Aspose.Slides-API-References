@@ -3,7 +3,7 @@ title: GetAutomaticDataPointColor()
 second_title: Aspose.Slides for C++ API Reference
 description: Returns an automatic color of data point based on series index, data point index, ParentSeriesGroup.IsColorVaried propery and chart style. This color is used by default if FillType equals NotDefined.
 type: docs
-weight: 300
+weight: 352
 url: /aspose.slides.charts/ichartdatapoint/getautomaticdatapointcolor/
 ---
 ## IChartDataPoint::GetAutomaticDataPointColor() method

@@ -21,11 +21,11 @@ System::SharedPtr<IEffectStyle> Aspose::Slides::Theme::EffectStyleCollection::id
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Position of element. |
+## Remarks
 
-### Return Value
+
 
 Element at specified position.
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

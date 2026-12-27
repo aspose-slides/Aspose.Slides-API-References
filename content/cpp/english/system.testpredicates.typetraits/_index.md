@@ -3,7 +3,7 @@ title: "System::TestPredicates::TypeTraits"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::TestPredicates::TypeTraits namespace"
 type: docs
-weight: 976
+weight: 1041
 url: /system.testpredicates.typetraits/
 ---
 

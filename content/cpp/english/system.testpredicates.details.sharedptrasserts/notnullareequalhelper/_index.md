@@ -3,7 +3,7 @@ title: NotNullAreEqualHelper()
 second_title: Aspose.Slides for C++ API Reference
 description: Equal-compares abstract collections.
 type: docs
-weight: 66
+weight: 92
 url: /system.testpredicates.details.sharedptrasserts/notnullareequalhelper/
 ---
 ## System::TestPredicates::Details::SharedPtrAsserts::NotNullAreEqualHelper(const SharedPtr\<System::Collections::Generic::ICollection\<T\>\>&, const SharedPtr\<System::Collections::Generic::ICollection\<T\>\>&) function

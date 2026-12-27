@@ -1,7 +1,7 @@
 ---
 title: get_SlideShowType()
 second_title: Aspose.Slides for C++ API Reference
-description: "Gets the slide show type. Represented by the following SlideShowType ancestors: BrowsedAtKiosk, PresentedBySpeaker and BrowsedByIndividual"
+description: "Gets the slide show type. Represented by the following SlideShowSettings::SlideShowType ancestors: BrowsedAtKiosk, PresentedBySpeaker and BrowsedByIndividual"
 type: docs
 weight: 1
 url: /aspose.slides/slideshowsettings/get_slideshowtype/
@@ -9,7 +9,7 @@ url: /aspose.slides/slideshowsettings/get_slideshowtype/
 ## SlideShowSettings::get_SlideShowType() method
 
 
-Gets the slide show type. Represented by the following [SlideShowType](../../slideshowtype/) ancestors: [BrowsedAtKiosk](../../browsedatkiosk/), [PresentedBySpeaker](../../presentedbyspeaker/) and [BrowsedByIndividual](../../browsedbyindividual/)
+Gets the slide show type. Represented by the following [SlideShowSettings::SlideShowType](../) ancestors: [BrowsedAtKiosk](../../browsedatkiosk/), [PresentedBySpeaker](../../presentedbyspeaker/) and [BrowsedByIndividual](../../browsedbyindividual/)
 
 ```cpp
 System::SharedPtr<Aspose::Slides::SlideShowType> Aspose::Slides::SlideShowSettings::get_SlideShowType()

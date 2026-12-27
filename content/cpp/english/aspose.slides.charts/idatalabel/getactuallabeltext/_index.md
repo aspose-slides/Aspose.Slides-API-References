@@ -3,7 +3,7 @@ title: GetActualLabelText()
 second_title: Aspose.Slides for C++ API Reference
 description: Returns actual label text based on DataLabelFormat settings or TextFrameForOverriding.Text value.
 type: docs
-weight: 66
+weight: 92
 url: /aspose.slides.charts/idatalabel/getactuallabeltext/
 ---
 ## IDataLabel::GetActualLabelText() method

@@ -13,7 +13,7 @@ Represents an Alpha Ceiling effect. Alpha (opacity) values greater than zero are
 
 ```cpp
 class IAlphaCeiling : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                      public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::IAlphaCeilingEffectiveData>>
+                      public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<IAlphaCeilingEffectiveData>>
 ```
 
 ## Methods

@@ -3,7 +3,7 @@ title: AreEqual()
 second_title: Aspose.Slides for C++ API Reference
 description: Compares arrays of non-pointers.
 type: docs
-weight: 1
+weight: 27
 url: /system/testcompare/areequal/
 ---
 ## TestCompare::AreEqual(const SharedPtr\<Array\<T\>\>&, const SharedPtr\<Array\<U\>\>&) method

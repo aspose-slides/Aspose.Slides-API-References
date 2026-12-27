@@ -3,7 +3,7 @@ title: NotNullAreEqual()
 second_title: Aspose.Slides for C++ API Reference
 description: Equal-compares dictionaries of value types.
 type: docs
-weight: 53
+weight: 79
 url: /system.testpredicates.details.sharedptrasserts/notnullareequal/
 ---
 ## System::TestPredicates::Details::SharedPtrAsserts::NotNullAreEqual(const char \*, const char \*, const SharedPtr\<System::Collections::Generic::Dictionary\<K, V\>\>&, const SharedPtr\<System::Collections::Generic::Dictionary\<K, V\>\>&) function
@@ -351,6 +351,35 @@ template<typename T> testing::AssertionResult System::TestPredicates::Details::S
 
 gtest-styled assertion result.
 
+## System::TestPredicates::Details::SharedPtrAsserts::NotNullAreEqual(const char \*, const char \*, const SharedPtr\<System::Collections::Generic::IReadOnlyCollection\<T\>\>&, const SharedPtr\<System::Collections::Generic::IReadOnlyCollection\<T\>\>&) function
+
+
+Equal-compares abstract collections.
+
+```cpp
+template<typename T> testing::AssertionResult System::TestPredicates::Details::SharedPtrAsserts::NotNullAreEqual(const char *lhs_expr, const char *rhs_expr, const SharedPtr<System::Collections::Generic::IReadOnlyCollection<T>> &lhs, const SharedPtr<System::Collections::Generic::IReadOnlyCollection<T>> &rhs)
+```
+
+
+### Template parameters
+
+| Parameter | Description |
+| --- | --- |
+| T | Element type. |
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| lhs_expr | const char \* | LHS expression. |
+| rhs_expr | const char \* | RHS expression. |
+| lhs | const [SharedPtr](../../system/sharedptr/)\<[System::Collections::Generic::IReadOnlyCollection](../../system.collections.generic/ireadonlycollection/)\<T\>\>& | LHS value. |
+| rhs | const [SharedPtr](../../system/sharedptr/)\<[System::Collections::Generic::IReadOnlyCollection](../../system.collections.generic/ireadonlycollection/)\<T\>\>& | RHS value. |
+
+### Return Value
+
+gtest-styled assertion result.
+
 ## System::TestPredicates::Details::SharedPtrAsserts::NotNullAreEqual(const char \*, const char \*, const SharedPtr\<Object\>&, const SharedPtr\<Object\>&) function
 
 
@@ -416,6 +445,7 @@ gtest-styled assertion result.
 * Class [BitArray](../../system.collections/bitarray/)
 * Class [StringCollection](../../system.collections.specialized/stringcollection/)
 * Class [ICollection](../../system.collections.generic/icollection/)
+* Class [IReadOnlyCollection](../../system.collections.generic/ireadonlycollection/)
 * Class [Object](../../system/object/)
 * Namespace [System::TestPredicates::Details::SharedPtrAsserts](../)
 * Library [Aspose.Slides](../../)

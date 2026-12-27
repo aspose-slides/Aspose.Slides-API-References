@@ -1,7 +1,7 @@
 ---
 title: SwapXY()
 second_title: Aspose.Slides for C++ API Reference
-description: Swap X and Y
+description: "Vector2d32f::SwapXY() method"
 type: docs
 weight: 14
 url: /aspose.slides.drawing/vector2d32f/swapxy/
@@ -9,7 +9,7 @@ url: /aspose.slides.drawing/vector2d32f/swapxy/
 ## Vector2d32f::SwapXY() method
 
 
-Swap X and Y
+
 
 ```cpp
 void Aspose::Slides::Drawing::Vector2d32f::SwapXY()

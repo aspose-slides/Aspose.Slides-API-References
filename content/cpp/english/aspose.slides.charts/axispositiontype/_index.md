@@ -3,7 +3,7 @@ title: AxisPositionType
 second_title: Aspose.Slides for C++ API Reference
 description: Determines a position of axis.
 type: docs
-weight: 1418
+weight: 1444
 url: /aspose.slides.charts/axispositiontype/
 ---
 ## AxisPositionType enum

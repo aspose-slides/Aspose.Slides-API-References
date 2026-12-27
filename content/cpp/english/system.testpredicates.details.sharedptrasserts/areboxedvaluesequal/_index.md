@@ -3,7 +3,7 @@ title: AreBoxedValuesEqual()
 second_title: Aspose.Slides for C++ API Reference
 description: Equal-compares two Boxed types.
 type: docs
-weight: 79
+weight: 105
 url: /system.testpredicates.details.sharedptrasserts/areboxedvaluesequal/
 ---
 ## System::TestPredicates::Details::SharedPtrAsserts::AreBoxedValuesEqual(const char \*, const char \*, const SharedPtr\<BoxedValueBase\>&, const SharedPtr\<BoxedValueBase\>&) function

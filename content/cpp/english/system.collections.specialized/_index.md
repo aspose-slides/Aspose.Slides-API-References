@@ -3,7 +3,7 @@ title: "System::Collections::Specialized"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Collections::Specialized namespace"
 type: docs
-weight: 404
+weight: 430
 url: /system.collections.specialized/
 ---
 

@@ -3,7 +3,7 @@ title: TickLabelPositionType
 second_title: Aspose.Slides for C++ API Reference
 description: Represents the position type of tick-mark labels on the specified axis.
 type: docs
-weight: 1704
+weight: 1730
 url: /aspose.slides.charts/ticklabelpositiontype/
 ---
 ## TickLabelPositionType enum

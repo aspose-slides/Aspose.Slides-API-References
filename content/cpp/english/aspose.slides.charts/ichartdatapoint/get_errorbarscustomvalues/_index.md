@@ -3,7 +3,7 @@ title: get_ErrorBarsCustomValues()
 second_title: Aspose.Slides for C++ API Reference
 description: Represents series error bars values in case of Custom value type. Read-only IErrorBarsCustomValues.
 type: docs
-weight: 79
+weight: 131
 url: /aspose.slides.charts/ichartdatapoint/get_errorbarscustomvalues/
 ---
 ## IChartDataPoint::get_ErrorBarsCustomValues() method

@@ -23,6 +23,10 @@ System::SharedPtr<IDrawingGuide> Aspose::Slides::DrawingGuidesCollection::Add(Or
 | orientation | [Orientation](../../orientation/) | Orientation of the drawing guide. |
 | position | **float** | Position of the the drawing guide in points. |
 
+### Return Value
+
+The drawing guide.
+
 ## See Also
 
 * Enum [Orientation](../../orientation/)

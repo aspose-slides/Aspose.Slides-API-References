@@ -29,7 +29,7 @@ class IShapeStyle : public virtual System::Object
 | virtual **uint32_t** [get_EffectStyleIndex](./get_effectstyleindex/)() | Returns shape's effect column index in a style matrix. Read **uint32_t**. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IColorFormat](../icolorformat/)\> [get_FillColor](./get_fillcolor/)() | Returns a shape's fill color. Read-only [IColorFormat](../icolorformat/). |
 | virtual **int16_t** [get_FillStyleIndex](./get_fillstyleindex/)() | Returns shape's fill column index in style matrices. 0 means no fill, positive value - index in theme's fill styles, negative value - index in theme's background styles. Read **int16_t**. |
-| virtual [Aspose::Slides::FontCollectionIndex](../fontcollectionindex/) [get_FontCollectionIndex](./get_fontcollectionindex/)() | Returns shape's font index in a font collection. Read [Slides::FontCollectionIndex](../fontcollectionindex/). |
+| virtual [Aspose::Slides::FontCollectionIndex](../fontcollectionindex/) [get_FontCollectionIndex](./get_fontcollectionindex/)() | Returns shape's font index in a font collection. Read [Aspose::Slides::FontCollectionIndex](../fontcollectionindex/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IColorFormat](../icolorformat/)\> [get_FontColor](./get_fontcolor/)() | Returns a shape's font color. Read-only [IColorFormat](../icolorformat/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IColorFormat](../icolorformat/)\> [get_LineColor](./get_linecolor/)() | Returns a shape's outline color. Read-only [IColorFormat](../icolorformat/). |
 | virtual **uint16_t** [get_LineStyleIndex](./get_linestyleindex/)() | Returns line's column index in a style matrix. Read **uint16_t**. |
@@ -50,7 +50,7 @@ class IShapeStyle : public virtual System::Object
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | virtual void [set_EffectStyleIndex](./set_effectstyleindex/)(**uint32_t**) | Sets shape's effect column index in a style matrix. Write **uint32_t**. |
 | virtual void [set_FillStyleIndex](./set_fillstyleindex/)(**int16_t**) | Sets shape's fill column index in style matrices. 0 means no fill, positive value - index in theme's fill styles, negative value - index in theme's background styles. Write **int16_t**. |
-| virtual void [set_FontCollectionIndex](./set_fontcollectionindex/)([Aspose::Slides::FontCollectionIndex](../fontcollectionindex/)) | Sets shape's font index in a font collection. Write [Slides::FontCollectionIndex](../fontcollectionindex/). |
+| virtual void [set_FontCollectionIndex](./set_fontcollectionindex/)([Aspose::Slides::FontCollectionIndex](../fontcollectionindex/)) | Sets shape's font index in a font collection. Write [Aspose::Slides::FontCollectionIndex](../fontcollectionindex/). |
 | virtual void [set_LineStyleIndex](./set_linestyleindex/)(**uint16_t**) | Sets line's column index in a style matrix. Write **uint16_t**. |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |

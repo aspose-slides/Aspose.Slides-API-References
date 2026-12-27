@@ -64,7 +64,7 @@ virtual void Aspose::Slides::IGeometryPath::QuadraticBezierTo(System::Drawing::P
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Segment index is out of PathData range |
+| ArgumentOutOfRangeException | Segment index is out of PathData range |
 
 
 ## IGeometryPath::QuadraticBezierTo(float, float, float, float, uint32_t) method
@@ -91,7 +91,7 @@ virtual void Aspose::Slides::IGeometryPath::QuadraticBezierTo(float x1, float y1
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Segment index is out of PathData range |
+| ArgumentOutOfRangeException | Segment index is out of PathData range |
 
 
 ## See Also

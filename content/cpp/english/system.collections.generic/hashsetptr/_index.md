@@ -3,7 +3,7 @@ title: HashSetPtr
 second_title: Aspose.Slides for C++ API Reference
 description: Pointer to keep HashSet references. This type is a pointer to manage other object's deletion. It should be allocated on stack and passed to functions either by value or by const reference.
 type: docs
-weight: 235
+weight: 248
 url: /system.collections.generic/hashsetptr/
 ---
 ## HashSetPtr class
@@ -69,7 +69,6 @@ template<typename T>class HashSetPtr : public System::SmartPtr<HashSet<T>>
 |  [SmartPtr](../../system/smartptr/smartptr/)(const [SmartPtr_](../../system/smartptr/smartptr_/)&, [SmartPtrMode](../../system/smartptrmode/)) | Copy constructs [SmartPtr](../../system/smartptr/) object. Both pointers point to the same object afterwards. |
 |  [SmartPtr](../../system/smartptr/smartptr/)(const [SmartPtr](../../system/smartptr/)\<Q\>&, [SmartPtrMode](../../system/smartptrmode/)) | Copy constructs [SmartPtr](../../system/smartptr/) object. Both pointers point to the same object afterwards. Performs type conversion if allowed. |
 |  [SmartPtr](../../system/smartptr/smartptr/)([SmartPtr_](../../system/smartptr/smartptr_/)&&, [SmartPtrMode](../../system/smartptrmode/)) | Move constructs [SmartPtr](../../system/smartptr/) object. Effectively, swaps two pointers, if they are both of same mode. x may be unusable after call. |
-| explicit  [SmartPtr](../../system/smartptr/smartptr/)(const [SmartPtr](../../system/smartptr/)\<[Array](../../system/array/)\<Y\>\>&, [SmartPtrMode](../../system/smartptrmode/)) | Converts type of referenced array by creating a new array of different type. Useful if in C# there is an array type cast which is unsupported in C++. |
 | explicit  [SmartPtr](../../system/smartptr/smartptr/)(const Y&) | Initializes empty array. Used to translate some C# code constructs. |
 |  [SmartPtr](../../system/smartptr/smartptr/)(const [SmartPtr](../../system/smartptr/)\<P\>&, [Pointee_](../../system/smartptr/pointee_/) \*, [SmartPtrMode](../../system/smartptrmode/)) | Constructs a [SmartPtr](../../system/smartptr/) which shares ownership information with the initial value of ptr, but holds an unrelated and unmanaged pointer p. |
 | [SmartPtr](../../system/smartptr/)\<Y\> [static_pointer_cast](../../system/smartptr/static_pointer_cast/)() const | Casts pointer to different type using static_cast on pointed object. |

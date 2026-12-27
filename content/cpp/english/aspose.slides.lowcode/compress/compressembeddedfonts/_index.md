@@ -3,7 +3,7 @@ title: CompressEmbeddedFonts()
 second_title: Aspose.Slides for C++ API Reference
 description: Makes compression of the Presentation by removing unused characters from embedded fonts.
 type: docs
-weight: 27
+weight: 40
 url: /aspose.slides.lowcode/compress/compressembeddedfonts/
 ---
 ## Compress::CompressEmbeddedFonts(System::SharedPtr\<Presentation\>) method

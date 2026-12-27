@@ -3,7 +3,7 @@ title: virtualizeEndIterator()
 second_title: Aspose.Slides for C++ API Reference
 description: Gets the implementation of end iterator for the current container.
 type: docs
-weight: 209
+weight: 222
 url: /system.collections.generic/baseset/virtualizeenditerator/
 ---
 ## BaseSet::virtualizeEndIterator() method

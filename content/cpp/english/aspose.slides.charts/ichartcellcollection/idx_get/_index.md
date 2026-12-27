@@ -21,11 +21,11 @@ virtual System::SharedPtr<IChartDataCell> Aspose::Slides::Charts::IChartCellColl
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | Index of a cell. |
+## Remarks
 
-### Return Value
+
 
 [Cell](../../../aspose.slides/cell/) with data.
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

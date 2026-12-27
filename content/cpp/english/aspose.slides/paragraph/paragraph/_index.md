@@ -24,6 +24,13 @@ Copy constructor that initializes a new instance of a [Paragraph](../) class.
 Aspose::Slides::Paragraph::Paragraph(System::SharedPtr<Paragraph> para)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| para | [System::SharedPtr](../../../system/sharedptr/)\<[Paragraph](../)\> | The para. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

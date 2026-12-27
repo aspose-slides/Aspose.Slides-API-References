@@ -19,11 +19,11 @@ enum class MotionCommandPathType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| MoveTo | 0 |  |
-| LineTo | 1 |  |
-| CurveTo | 2 |  |
-| CloseLoop | 3 |  |
-| End | 4 |  |
+| MoveTo | 0 | Move To motion command path type. |
+| LineTo | 1 | Line To motion command path type. |
+| CurveTo | 2 | Curve To motion command path type. |
+| CloseLoop | 3 | Close Loop motion command path type. |
+| End | 4 | End motion command path type. |
 
 ## See Also
 

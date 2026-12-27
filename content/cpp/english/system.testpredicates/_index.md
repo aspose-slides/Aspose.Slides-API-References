@@ -3,19 +3,24 @@ title: "System::TestPredicates"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::TestPredicates namespace"
 type: docs
-weight: 937
+weight: 989
 url: /system.testpredicates/
 ---
 
 
 
+## Structures
+
+| Struct | Description |
+| --- | --- |
+| [FloatingPointTolerance](./floatingpointtolerance/) | namespace [Details](../system.testpredicates.details/) |
 ## Functions
 
 | Function | Description |
 | --- | --- |
-| std::enable_if\<std::numeric_limits\<T1\>::has_quiet_NaN&&std::numeric_limits\<T2\>::has_quiet_NaN, **bool**\>::type [AreFPNaN](./arefpnan/)(T1, T2) | namespace [Details](../system.testpredicates.details/) |
-| std::enable_if\<!std::numeric_limits\<T1\>::has_quiet_NaN\|\|!std::numeric_limits\<T2\>::has_quiet_NaN, **bool**\>::type [AreFPNaN](./arefpnan/)(T1, T2) | Checks that two floating point values are both NaNs. Handles situation when non-signalling NaN is not supported. |
 | testing::AssertionResult [AreEqual](./areequal/)(const char \*, const char \*, T1&&, T2&&) | Equal-compares arguments for AreEqual assertion translation. |
+| std::enable_if\<std::numeric_limits\<T1\>::has_quiet_NaN&&std::numeric_limits\<T2\>::has_quiet_NaN, **bool**\>::type [AreFPNaN](./arefpnan/)(T1, T2) | Checks that two floating point values are both NaNs. Handles situation when non-signalling NaN is supported. |
+| std::enable_if\<!std::numeric_limits\<T1\>::has_quiet_NaN\|\|!std::numeric_limits\<T2\>::has_quiet_NaN, **bool**\>::type [AreFPNaN](./arefpnan/)(T1, T2) | Checks that two floating point values are both NaNs. Handles situation when non-signalling NaN is not supported. |
 | std::enable_if\<[TypeTraits::AreFPandArithmetic](../system.testpredicates.typetraits/arefpandarithmetic/)\<T1, T2\>::value, testing::AssertionResult\>::type [AreEqualImpl](./areequalimpl/)(const char \*, const char \*, const T1, const T2, long long) | Equal-compares floating point with arithmetic types. |
 | std::enable_if\<[TypeTraits::AnyOfDecimal](../system.testpredicates.typetraits/anyofdecimal/)\<T1, T2\>::value, testing::AssertionResult\>::type [AreEqualImpl](./areequalimpl/)(const char \*, const char \*, const T1&, const T2&, long long) | Equal-compares values one or both of them being [Decimal](../system/decimal/). |
 | std::enable_if\<\![IsSmartPtr](../system/issmartptr/)\<T\>::value&&!std::is_same\<T, [System::String](../system/string/)\>::value&&detail::has_method_equals\<T\>::value, testing::AssertionResult\>::type [AreEqualImpl](./areequalimpl/)(const char \*, const char \*, const T&, const T&, long long) | Equal-compares non-pointer types using Equals method provided. |
@@ -31,8 +36,10 @@ url: /system.testpredicates/
 | std::enable_if\<[IsSmartPtr](../system/issmartptr/)\<T1\>::value&&[IsSmartPtr](../system/issmartptr/)\<T2\>::value&&std::is_base_of\<[System::IO::Stream](../system.io/stream/), typenameT1::Pointee_\>::value&&std::is_base_of\<[System::IO::Stream](../system.io/stream/), typenameT2::Pointee_\>::value, testing::AssertionResult\>::type [AreEqualImpl](./areequalimpl/)(const char \*, const char \*, const T1&, const T2&, long long) | Equal-compares pointer types. |
 | std::enable_if\<!std::is_null_pointer\<T1\>::value&&\![IsNullable](../system/isnullable/)\<T1\>::value, testing::AssertionResult\>::type [AreEqualImpl](./areequalimpl/)(const char \*, const char \*, T1, const [Nullable](../system/nullable/)\<T2\>&, long long) | Equal-compares a random type with a [Nullable](../system/nullable/) value. |
 | std::enable_if\<!std::is_null_pointer\<T2\>::value&&\![IsNullable](../system/isnullable/)\<T2\>::value, testing::AssertionResult\>::type [AreEqualImpl](./areequalimpl/)(const char \*, const char \*, const [Nullable](../system/nullable/)\<T1\>&, T2, long long) | Equal-compares a [Nullable](../system/nullable/) value with a random type. |
+| testing::AssertionResult [AreEqualImpl](./areequalimpl/)(const char \*, const char \*, const [ValueTuple](../system/valuetuple/)\<T1...\>&, const [ValueTuple](../system/valuetuple/)\<T2...\>&, long long) | Equal-compares value tuples. |
 | testing::AssertionResult [AreEqualImpl](./areequalimpl/)(const char \*, const char \*, T1, T2, int) | Equal-compares random types using gtest altorithms. |
 | std::enable_if\<std::is_same\<T, [System::String](../system/string/)\>::value, testing::AssertionResult\>::type [AreEqualImpl](./areequalimpl/)(const char \*, const char \*, const T&, const T&, long long) | Equal-compares two [System::String](../system/string/) values, guarding against invoking a member function on a null [String](../system/string/). Templated (rather than a plain overload taking const [String](../system/string/)&) so that mixed-type calls - e.g. a char16_t string literal compared against a [String](../system/string/) - fail to deduce a single consistent T and are excluded from this candidate entirely, instead of competing with the catch-all AreEqualImpl\<T1,T2\> template via the long long/int selector parameter and producing an ambiguous overload resolution. |
+| testing::AssertionResult [AreEqualCmp](./areequalcmp/)(const char \*, const char \*, const char \*, const T1&, const T2&, const Cmp&) |  |
 | testing::AssertionResult [AreNotEqual](./arenotequal/)(const char \*, const char \*, T1&&, T2&&) | Not-equal-compares arguments for AreEqual assertion translation. |
 | std::enable_if\<[TypeTraits::AnyOfDecimal](../system.testpredicates.typetraits/anyofdecimal/)\<T1, T2\>::value, testing::AssertionResult\>::type [AreNotEqualImpl](./arenotequalimpl/)(const char \*, const char \*, const T1&, const T2&, long long) | Not-equal-compares values one or both of them being [Decimal](../system/decimal/). |
 | std::enable_if\<std::is_same\<T, [System::String](../system/string/)\>::value, testing::AssertionResult\>::type [AreNotEqualImpl](./arenotequalimpl/)(const char \*, const char \*, const T&, const T&, long long) | Not-equal-compares two [System::String](../system/string/) values, guarding against invoking a member function on a null [String](../system/string/). Templated for the same deduction-based exclusion reasons as the AreEqualImpl [String](../system/string/) overload above. |

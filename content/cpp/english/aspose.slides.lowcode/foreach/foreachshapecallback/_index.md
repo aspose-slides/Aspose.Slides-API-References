@@ -12,7 +12,7 @@ url: /aspose.slides.lowcode/foreach/foreachshapecallback/
 Callback that will be invoked for each [ForEach::Shape](../shape/) in the [Presentation](../../../aspose.slides/presentation/).
 
 ```cpp
-using Aspose::Slides::LowCode::ForEach::ForEachShapeCallback =  System::MulticastDelegate<void(System::SharedPtr<Aspose::Slides::Shape>, System::SharedPtr<BaseSlide>, int32_t)>
+using Aspose::Slides::LowCode::ForEach::ForEachShapeCallback =  System::MulticastDelegate<void(System::SharedPtr<Aspose::Slides::Shape>, System::SharedPtr<Aspose::Slides::BaseSlide>, int32_t)>
 ```
 
 

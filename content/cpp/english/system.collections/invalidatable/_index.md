@@ -3,7 +3,7 @@ title: Invalidatable
 second_title: Aspose.Slides for C++ API Reference
 description: Class that makes it possible to track the state of its descendants through InvalidatableTracker objects.
 type: docs
-weight: 170
+weight: 183
 url: /system.collections/invalidatable/
 ---
 ## Invalidatable class

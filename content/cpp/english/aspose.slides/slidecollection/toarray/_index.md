@@ -30,6 +30,13 @@ System::ArrayPtr<System::SharedPtr<ISlide>> Aspose::Slides::SlideCollection::ToA
 ```
 
 
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| startIndex | **int32_t** | An index of a first slide to add. |
+| count | **int32_t** | A number of slides to add. |
+
 ### Return Value
 
 Array of [Slide](../../slide/)

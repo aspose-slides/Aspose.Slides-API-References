@@ -1,7 +1,7 @@
 ---
 title: Rect64d
 second_title: Aspose.Slides for C++ API Reference
-description: Rectangle struct
+description: Rect64d class
 type: docs
 weight: 40
 url: /aspose.slides.drawing/rect64d/
@@ -9,7 +9,7 @@ url: /aspose.slides.drawing/rect64d/
 ## Rect64d class
 
 
-Rectangle struct
+
 
 ```cpp
 class Rect64d : public System::Object,

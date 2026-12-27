@@ -3,7 +3,7 @@ title: TrendlineType
 second_title: Aspose.Slides for C++ API Reference
 description: Represents type of trend line
 type: docs
-weight: 1743
+weight: 1769
 url: /aspose.slides.charts/trendlinetype/
 ---
 ## TrendlineType enum

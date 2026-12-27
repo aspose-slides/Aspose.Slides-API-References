@@ -3,7 +3,7 @@ title: "System::Xml::Serialization"
 second_title: Aspose.Slides for C++ API Reference
 description: "System::Xml::Serialization namespace"
 type: docs
-weight: 1171
+weight: 1366
 url: /system.xml.serialization/
 ---
 

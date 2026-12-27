@@ -3,7 +3,7 @@ title: ITuple
 second_title: Aspose.Slides for C++ API Reference
 description: Defines a general-purpose Tuple implementation that allows access to Tuple instance members without knowing the underlying Tuple type.
 type: docs
-weight: 53
+weight: 66
 url: /system.runtime.compilerservices/ituple/
 ---
 ## ITuple class

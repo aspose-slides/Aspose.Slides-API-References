@@ -28,7 +28,7 @@ virtual System::SharedPtr<SmartArt::ISmartArt> Aspose::Slides::IShapeCollection:
 
 ### Return Value
 
-The newly created [SmartArt::ISmartArt](../../../aspose.slides.smartart/ismartart/).
+The newly created [ISmartArt](../).
 ## Remarks
 
 

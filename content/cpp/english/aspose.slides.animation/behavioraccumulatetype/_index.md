@@ -19,9 +19,9 @@ enum class BehaviorAccumulateType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Always | 0 |  |
-| None | 1 |  |
+| NotDefined | -1 | Not Defined behavior accumulate type. |
+| Always | 0 | Always behavior accumulate type. |
+| None | 1 | None behavior accumulate type. |
 
 ## See Also
 

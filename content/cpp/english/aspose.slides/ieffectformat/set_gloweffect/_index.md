@@ -1,7 +1,7 @@
 ---
 title: set_GlowEffect()
 second_title: Aspose.Slides for C++ API Reference
-description: "Glow effect. Write Effects::IGlow."
+description: "Glow effect. Write Aspose::Slides::Effects::IGlow."
 type: docs
 weight: 79
 url: /aspose.slides/ieffectformat/set_gloweffect/
@@ -9,7 +9,7 @@ url: /aspose.slides/ieffectformat/set_gloweffect/
 ## IEffectFormat::set_GlowEffect(System::SharedPtr\<Effects::IGlow\>) method
 
 
-Glow effect. Write [Effects::IGlow](../../../aspose.slides.effects/iglow/).
+Glow effect. Write [Aspose::Slides::Effects::IGlow](../../../aspose.slides.effects/iglow/).
 
 ```cpp
 virtual void Aspose::Slides::IEffectFormat::set_GlowEffect(System::SharedPtr<Effects::IGlow> value)=0

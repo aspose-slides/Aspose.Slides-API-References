@@ -3,7 +3,7 @@ title: IChartTextFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Chart operate with restricted set of text format properties. IChartTextFormat, IChartTextBlockFormat, IChartParagraphFormat, IChartPortionFormat interfaces describe this restricted set.
 type: docs
-weight: 898
+weight: 924
 url: /aspose.slides.charts/icharttextformat/
 ---
 ## IChartTextFormat class

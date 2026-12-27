@@ -12,7 +12,7 @@ url: /aspose.slides/icontrol/set_property/
 Set an ActiveX property at the specified index.
 
 ```cpp
-virtual void Aspose::Slides::IControl::set_Property(System::String name, System::String value)=0
+void Aspose::Slides::IControl::set_Property(System::String name, System::String value)
 ```
 
 ## See Also

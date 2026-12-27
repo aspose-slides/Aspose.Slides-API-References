@@ -15,6 +15,14 @@ This constructor creates new OLE Automation type library reference.
 Aspose::Slides::Vba::VbaReferenceOleTypeLib::VbaReferenceOleTypeLib(System::String name, System::String libid)
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | [System::String](../../../system/string/) | The name. |
+| libid | [System::String](../../../system/string/) | The libid. |
+
 ## See Also
 
 * Class [String](../../../system/string/)

@@ -3,7 +3,7 @@ title: "DictionaryHashSelector< System::String >"
 second_title: Aspose.Slides for C++ API Reference
 description: "Hash function selector for Dictionary class. This implementation uses GetHashCode function and applies to System::String."
 type: docs
-weight: 664
+weight: 729
 url: /system.collections.generic/dictionaryhashselector_tmpl_system_string__end_tmpl/
 ---
 ## DictionaryHashSelector\< System::String \> struct

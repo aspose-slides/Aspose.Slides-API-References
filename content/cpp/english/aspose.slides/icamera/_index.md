@@ -47,7 +47,7 @@ class ICamera : public virtual System::Object
 | virtual void [set_CameraType](./set_cameratype/)([CameraPresetType](../camerapresettype/)) | [Camera](../camera/) type Write [CameraPresetType](../camerapresettype/). |
 | virtual void [set_FieldOfViewAngle](./set_fieldofviewangle/)(**float**) | [Camera](../camera/) FOV (0-180 deg, field of View) Write **float**. |
 | virtual void [set_Zoom](./set_zoom/)(**float**) | [Camera](../camera/) zoom (positive value in percentage) Write **float**. |
-| virtual void [SetRotation](./setrotation/)(**float**, **float**, **float**) | A rotation is defined through the use of a latitude coordinate, a longitude coordinate, and a revolution about the axis as the latitude and longitude coordinates. If any of coordinate value is std::numeric_limits\<float\>::quiet_NaN(), all rotation is undefined. |
+| virtual void [SetRotation](./setrotation/)(**float**, **float**, **float**) | A rotation is defined through the use of a latitude coordinate, a longitude coordinate, and a revolution about the axis as the latitude and longitude coordinates. If any of coordinate value is float.NaN, all rotation is undefined. |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

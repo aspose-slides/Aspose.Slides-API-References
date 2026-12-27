@@ -3,7 +3,7 @@ title: Details_AggregateException
 second_title: Aspose.Slides for C++ API Reference
 description: Represents an exception that contains multiple inner exceptions.
 type: docs
-weight: 300
+weight: 313
 url: /system/details_aggregateexception/
 ---
 ## Details_AggregateException class

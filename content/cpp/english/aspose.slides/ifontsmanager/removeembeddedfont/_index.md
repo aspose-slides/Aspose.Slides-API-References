@@ -3,7 +3,7 @@ title: RemoveEmbeddedFont()
 second_title: Aspose.Slides for C++ API Reference
 description: Removes the embedded font
 type: docs
-weight: 92
+weight: 118
 url: /aspose.slides/ifontsmanager/removeembeddedfont/
 ---
 ## IFontsManager::RemoveEmbeddedFont(System::SharedPtr\<IFontData\>) method

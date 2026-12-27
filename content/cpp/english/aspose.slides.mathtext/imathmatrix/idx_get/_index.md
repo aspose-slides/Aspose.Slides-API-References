@@ -26,6 +26,8 @@ virtual System::SharedPtr<IMathElement> Aspose::Slides::MathText::IMathMatrix::i
 
 
 
+The element at the specified index.
+
 Example: 
 ```cpp
 auto matrix = System::MakeObject<MathMatrix>(2, 3);

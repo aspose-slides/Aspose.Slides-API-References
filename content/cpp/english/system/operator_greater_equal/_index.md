@@ -3,7 +3,7 @@ title: operator>=()
 second_title: Aspose.Slides for C++ API Reference
 description: "System::operator>=() function"
 type: docs
-weight: 2159
+weight: 2224
 url: /system/operator_greater_equal/
 ---
 ## System::operator\>=(std::nullptr_t, DateTime) function

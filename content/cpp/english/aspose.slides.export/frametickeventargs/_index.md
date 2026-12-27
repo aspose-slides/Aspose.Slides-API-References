@@ -72,9 +72,6 @@ player->FrameTick.connect(static_cast<std::function<void(System::SharedPtr<Prese
 animationsGenerator->Run(pres->get_Slides());
 ```
 
-
-
-
 ## See Also
 
 * Class [Object](../../system/object/)

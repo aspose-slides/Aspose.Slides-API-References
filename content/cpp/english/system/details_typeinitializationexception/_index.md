@@ -3,7 +3,7 @@ title: Details_TypeInitializationException
 second_title: Aspose.Slides for C++ API Reference
 description: Details_TypeInitializationException class
 type: docs
-weight: 742
+weight: 755
 url: /system/details_typeinitializationexception/
 ---
 ## Details_TypeInitializationException class

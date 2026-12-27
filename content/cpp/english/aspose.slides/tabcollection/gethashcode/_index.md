@@ -15,6 +15,11 @@ Returns hash code for this object.
 int32_t Aspose::Slides::TabCollection::GetHashCode() const override
 ```
 
+
+### Return Value
+
+The hash code for the object.
+
 ## See Also
 
 * Class [TabCollection](../)

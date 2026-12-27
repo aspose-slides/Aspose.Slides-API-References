@@ -3,7 +3,7 @@ title: InvalidOperationException
 second_title: Aspose.Slides for C++ API Reference
 description: InvalidOperationException typedef
 type: docs
-weight: 3810
+weight: 3927
 url: /system/invalidoperationexception/
 ---
 ## InvalidOperationException typedef

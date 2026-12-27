@@ -26,7 +26,7 @@ void Aspose::Slides::Slide::WriteAsEmf(System::SharedPtr<System::IO::Stream> str
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentNullException](../../../system/argumentnullexception/) | Target stream is **null** |
+| ArgumentNullException | Target stream is **null** |
 
 ## Remarks
 

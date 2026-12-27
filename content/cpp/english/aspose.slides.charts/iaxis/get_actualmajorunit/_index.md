@@ -1,7 +1,7 @@
 ---
 title: get_ActualMajorUnit()
 second_title: Aspose.Slides for C++ API Reference
-description: "Specifies actual major unit of the axis. Call method IChart::ValidateChartLayout previously to get actual value."
+description: Specifies actual major unit of the axis. Call method IChart.ValidateChartLayout() previously to get actual value.
 type: docs
 weight: 105
 url: /aspose.slides.charts/iaxis/get_actualmajorunit/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/iaxis/get_actualmajorunit/
 ## IAxis::get_ActualMajorUnit() method
 
 
-Specifies actual major unit of the axis. Call method [IChart::ValidateChartLayout](../../ichart/validatechartlayout/) previously to get actual value.
+Specifies actual major unit of the axis. Call method [IChart.ValidateChartLayout()](../../ichart/validatechartlayout/) previously to get actual value.
 
 ```cpp
 virtual double Aspose::Slides::Charts::IAxis::get_ActualMajorUnit()=0

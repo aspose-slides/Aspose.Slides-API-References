@@ -12,7 +12,7 @@ url: /aspose.slides/adjustvaluecollection/
 Reprasents a collection of shape's adjustments.
 
 ```cpp
-class AdjustValueCollection : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::GeometryShape>>,
+class AdjustValueCollection : public Aspose::Slides::DomObject<System::SharedPtr<GeometryShape>>,
                               public Aspose::Slides::IAdjustValueCollection
 ```
 

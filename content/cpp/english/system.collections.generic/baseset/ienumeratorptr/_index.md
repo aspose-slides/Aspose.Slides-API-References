@@ -3,7 +3,7 @@ title: IEnumeratorPtr
 second_title: Aspose.Slides for C++ API Reference
 description: Enumerator pointer.
 type: docs
-weight: 352
+weight: 365
 url: /system.collections.generic/baseset/ienumeratorptr/
 ---
 ## IEnumeratorPtr typedef

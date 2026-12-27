@@ -15,6 +15,13 @@ Sets the operation at the specified index. Write [IColorOperation](../../icoloro
 virtual void Aspose::Slides::IColorOperationCollection::idx_set(int32_t index, System::SharedPtr<IColorOperation> value)=0
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

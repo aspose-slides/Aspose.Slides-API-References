@@ -15,6 +15,17 @@ Returns count of effects for the specified shape.
 int32_t Aspose::Slides::Animation::Sequence::GetCount(System::SharedPtr<IShape> shape) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| shape | [System::SharedPtr](../../../system/sharedptr/)\<[IShape](../../../aspose.slides/ishape/)\> | The shape. |
+
+### Return Value
+
+The number of elements.
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

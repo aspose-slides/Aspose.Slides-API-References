@@ -18,7 +18,7 @@ virtual System::SharedPtr<IGlobalLayoutSlideCollection> Aspose::Slides::IPresent
 ## Remarks
 
 
-You can access to alternative API for adding/inserting/removing/cloning layout slides by using [IMasterSlide::get_LayoutSlides](../../imasterslide/get_layoutslides/) property. 
+You can access to alternative API for adding/inserting/removing/cloning layout slides by using IMasterSlide.LayoutSlides property. 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

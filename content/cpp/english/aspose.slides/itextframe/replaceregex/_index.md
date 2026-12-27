@@ -3,7 +3,7 @@ title: ReplaceRegex()
 second_title: Aspose.Slides for C++ API Reference
 description: Replaces all matches of the regular expression with the specified string.
 type: docs
-weight: 157
+weight: 170
 url: /aspose.slides/itextframe/replaceregex/
 ---
 ## ITextFrame::ReplaceRegex(System::SharedPtr\<System::Text::RegularExpressions::Regex\>, System::String, System::SharedPtr\<IFindResultCallback\>) method
@@ -20,7 +20,7 @@ virtual void Aspose::Slides::ITextFrame::ReplaceRegex(System::SharedPtr<System::
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| regex | [System::SharedPtr](../../../system/sharedptr/)\<[System::Text::RegularExpressions::Regex](../../../system.text.regularexpressions/regex/)\> | The regular expression [System::Text::RegularExpressions::Regex](../../../system.text.regularexpressions/regex/) to get strings to replace. |
+| regex | [System::SharedPtr](../../../system/sharedptr/)\<[System::Text::RegularExpressions::Regex](../../../system.text.regularexpressions/regex/)\> | The regular expression [Regex](../) to get strings to replace. |
 | newText | [System::String](../../../system/string/) | The string to replace all occurrences of the strings to be replaced. |
 | callback | [System::SharedPtr](../../../system/sharedptr/)\<[IFindResultCallback](../../ifindresultcallback/)\> | The callback object for receiving search results [IFindResultCallback](../../ifindresultcallback/). |
 ## Remarks

@@ -3,7 +3,7 @@ title: Encoding
 second_title: Aspose.Slides for C++ API Reference
 description: Encoding services.
 type: docs
-weight: 222
+weight: 235
 url: /system.text/encoding/
 ---
 ## Encoding class
@@ -29,7 +29,7 @@ class Encoding : public System::Object
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | static [EncodingPtr](../../system/encodingptr/) [get_ASCII](./get_ascii/)() | Gets ASCII encoding. |
-| static [EncodingPtr](../../system/encodingptr/) [get_BigEndianUnicode](./get_bigendianunicode/)() | Gets the standard big-endian Unicode encoding object. |
+| static [EncodingPtr](../../system/encodingptr/) [get_BigEndianUnicode](./get_bigendianunicode/)() | Gets the standard big-endian [Unicode](../../system.text.unicode/) encoding object. |
 | static [EncodingPtr](../../system/encodingptr/) [get_BigEndianUTF32](./get_bigendianutf32/)() | Gets the standard big-endian UTF-32 encoding object. |
 | virtual [String](../../system/string/) [get_BodyName](./get_bodyname/)() | Gets mail agent body compatible encoding name. |
 | virtual int [get_CodePage](./get_codepage/)() | Gets Windows codepage ID. |
@@ -45,7 +45,7 @@ class Encoding : public System::Object
 | **bool** [get_IsReadOnly](./get_isreadonly/)() | Checks whether encoding is read-only. |
 | virtual **bool** [get_IsSingleByte](./get_issinglebyte/)() | Checks whether encoding is single byte. |
 | static [EncodingPtr](../../system/encodingptr/) [get_Latin1](./get_latin1/)() | Gets Latin1 encoding. FOR INTERNAL USE. |
-| static [EncodingPtr](../../system/encodingptr/) [get_Unicode](./get_unicode/)() | Gets the standard Unicode encoding object. |
+| static [EncodingPtr](../../system/encodingptr/) [get_Unicode](./get_unicode/)() | Gets the standard [Unicode](../../system.text.unicode/) encoding object. |
 | static [EncodingPtr](../../system/encodingptr/) [get_UTF32](./get_utf32/)() |  |
 | static [EncodingPtr](../../system/encodingptr/) [get_UTF7](./get_utf7/)() | Gets the standard UTF-7 encoding object. |
 | static [EncodingPtr](../../system/encodingptr/) [get_UTF8](./get_utf8/)() | Gets the standard UTF-8 encoding object. |
@@ -107,6 +107,7 @@ class Encoding : public System::Object
 | static std::enable_if\<\![IsSmartPtr](../../system/issmartptr/)\<T\>::value, **bool**\>::type [ReferenceEquals](../../system/object/referenceequals/)(T const&, std::nullptr_t) | Reference-compares value type object with nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, std::nullptr_t) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of string and nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
+| static void [RegisterProvider](./registerprovider/)(const [SharedPtr](../../system/sharedptr/)\<[EncodingProvider](../encodingprovider/)\>&) | Registers an encodings provider. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | void [set_DecoderFallback](./set_decoderfallback/)(const [DecoderFallbackPtr](../../system/decoderfallbackptr/)&) | Sets decoder fallback. |
 | void [set_EncoderFallback](./set_encoderfallback/)(const [EncoderFallbackPtr](../../system/encoderfallbackptr/)&) | Sets encoder fallback. |

@@ -62,9 +62,7 @@ class IImage : public System::IDisposable
 ## Remarks
 
 
-This interface provides a common abstraction for handling both raster and vector images. 
-
- Implementations may vary depending on the underlying image type. 
+This interface provides a common abstraction for handling both raster and vector images. Implementations may vary depending on the underlying image type. 
 ## See Also
 
 * Class [IDisposable](../../system/idisposable/)

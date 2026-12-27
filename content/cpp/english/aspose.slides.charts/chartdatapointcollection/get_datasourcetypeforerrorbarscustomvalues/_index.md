@@ -1,7 +1,7 @@
 ---
 title: get_DataSourceTypeForErrorBarsCustomValues()
 second_title: Aspose.Slides for C++ API Reference
-description: "Specifies types of values in ChartDataPoint::get_ErrorBarsCustomValues properties list. Read-only IDataSourceTypeForErrorBarsCustomValues."
+description: Specifies types of values in ChartDataPoint.ErrorBarsCustomValues properties list. Read-only IDataSourceTypeForErrorBarsCustomValues.
 type: docs
 weight: 105
 url: /aspose.slides.charts/chartdatapointcollection/get_datasourcetypeforerrorbarscustomvalues/
@@ -9,7 +9,7 @@ url: /aspose.slides.charts/chartdatapointcollection/get_datasourcetypeforerrorba
 ## ChartDataPointCollection::get_DataSourceTypeForErrorBarsCustomValues() method
 
 
-Specifies types of values in [ChartDataPoint::get_ErrorBarsCustomValues](../../chartdatapoint/get_errorbarscustomvalues/) properties list. Read-only [IDataSourceTypeForErrorBarsCustomValues](../../idatasourcetypeforerrorbarscustomvalues/).
+Specifies types of values in ChartDataPoint.ErrorBarsCustomValues properties list. Read-only [IDataSourceTypeForErrorBarsCustomValues](../../idatasourcetypeforerrorbarscustomvalues/).
 
 ```cpp
 System::SharedPtr<IDataSourceTypeForErrorBarsCustomValues> Aspose::Slides::Charts::ChartDataPointCollection::get_DataSourceTypeForErrorBarsCustomValues() override

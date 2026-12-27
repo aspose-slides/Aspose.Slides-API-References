@@ -3,7 +3,7 @@ title: IFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart format properties.
 type: docs
-weight: 1041
+weight: 1067
 url: /aspose.slides.charts/iformat/
 ---
 ## IFormat class

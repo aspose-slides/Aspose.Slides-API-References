@@ -15,6 +15,13 @@ Adds the new reference to references collection
 void Aspose::Slides::Vba::VbaReferenceCollection::Add(System::SharedPtr<IVbaReference> value) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [System::SharedPtr](../../../system/sharedptr/)\<[IVbaReference](../../ivbareference/)\> | The value. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

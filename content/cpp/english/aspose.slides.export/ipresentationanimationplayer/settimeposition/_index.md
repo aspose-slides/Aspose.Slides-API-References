@@ -20,7 +20,7 @@ virtual ASPOSE_SLIDES_LOCAL_API void Aspose::Slides::Export::IPresentationAnimat
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| time | **double** |  |
+| time | **double** | The time. |
 
 ## See Also
 

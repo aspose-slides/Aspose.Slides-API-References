@@ -15,6 +15,11 @@ Get coordinates of the beginning of the portion. The X coordinate of point repre
 System::Drawing::PointF Aspose::Slides::Portion::GetCoordinates() override
 ```
 
+
+### Return Value
+
+The coordinates.
+
 ## See Also
 
 * Class [PointF](../../../system.drawing/pointf/)

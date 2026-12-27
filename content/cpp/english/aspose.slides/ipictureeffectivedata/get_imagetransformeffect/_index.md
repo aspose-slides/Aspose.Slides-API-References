@@ -12,7 +12,7 @@ url: /aspose.slides/ipictureeffectivedata/get_imagetransformeffect/
 Returns the image transform effect specified at the index.
 
 ```cpp
-virtual System::SharedPtr<Effects::IEffectEffectiveData> Aspose::Slides::IPictureEffectiveData::get_ImageTransformEffect(int32_t index)=0
+System::SharedPtr<Effects::IEffectEffectiveData> Aspose::Slides::IPictureEffectiveData::get_ImageTransformEffect(int32_t index)
 ```
 
 ## See Also

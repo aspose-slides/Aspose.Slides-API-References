@@ -12,12 +12,12 @@ url: /system.runtime.compilerservices/configuredresultvaluetaskawaitable/getawai
 
 
 ```cpp
-Runtime::CompilerServices::ResultTaskAwaiter<T> System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T>::GetAwaiter() const
+Runtime::CompilerServices::ResultValueTaskAwaiter<T> System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T>::GetAwaiter() const
 ```
 
 ## See Also
 
-* Class [ResultTaskAwaiter](../../resulttaskawaiter/)
+* Class [ResultValueTaskAwaiter](../../resultvaluetaskawaiter/)
 * Class [ConfiguredResultValueTaskAwaitable](../)
 * Namespace [System::Runtime::CompilerServices](../../)
 * Library [Aspose.Slides](../../../)

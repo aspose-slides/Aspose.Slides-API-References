@@ -30,7 +30,7 @@ Custom property name at the specified index.
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | Index is less than zero. Index is equal to or greater than Count. |
+| ArgumentOutOfRangeException | Index is less than zero. Index is equal to or greater than Count. |
 
 
 ## See Also

@@ -15,6 +15,13 @@ Gets the element at the specified index.
 System::SharedPtr<IVbaReference> Aspose::Slides::Vba::VbaReferenceCollection::idx_get(int32_t index) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

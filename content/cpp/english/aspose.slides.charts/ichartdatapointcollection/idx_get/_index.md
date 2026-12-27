@@ -15,6 +15,13 @@ Returns the series data point by index (its serial number in this collection).
 virtual System::SharedPtr<IChartDataPoint> Aspose::Slides::Charts::IChartDataPointCollection::idx_get(int32_t index)=0
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | **int32_t** | The zero-based index. |
+
 ## IChartDataPointCollection::idx_get(System::SharedPtr\<IChartDataPoint\>) method
 
 
@@ -23,6 +30,13 @@ Return index (serial number in this collection) of data point in this collection
 ```cpp
 virtual int32_t Aspose::Slides::Charts::IChartDataPointCollection::idx_get(System::SharedPtr<IChartDataPoint> pt)=0
 ```
+
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| pt | [System::SharedPtr](../../../system/sharedptr/)\<[IChartDataPoint](../../ichartdatapoint/)\> | The pt. |
 
 ## See Also
 

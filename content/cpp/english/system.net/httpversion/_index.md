@@ -3,7 +3,7 @@ title: HttpVersion
 second_title: Aspose.Slides for C++ API Reference
 description: Contains versions of HTTP.
 type: docs
-weight: 261
+weight: 274
 url: /system.net/httpversion/
 ---
 ## HttpVersion class

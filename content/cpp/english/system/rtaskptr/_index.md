@@ -3,7 +3,7 @@ title: RTaskPtr
 second_title: Aspose.Slides for C++ API Reference
 description: "An alias for a smart pointer that points to an instance of System::Threading::Tasks::ResultTask class."
 type: docs
-weight: 3615
+weight: 3719
 url: /system/rtaskptr/
 ---
 ## RTaskPtr typedef

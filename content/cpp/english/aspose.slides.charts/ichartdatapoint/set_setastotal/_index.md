@@ -3,7 +3,7 @@ title: set_SetAsTotal()
 second_title: Aspose.Slides for C++ API Reference
 description: Sets data point as total. Applied for Waterfall series type only.
 type: docs
-weight: 222
+weight: 274
 url: /aspose.slides.charts/ichartdatapoint/set_setastotal/
 ---
 ## IChartDataPoint::set_SetAsTotal(bool) method

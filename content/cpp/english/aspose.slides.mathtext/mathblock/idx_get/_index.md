@@ -21,13 +21,11 @@ System::SharedPtr<IMathElement> Aspose::Slides::MathText::MathBlock::idx_get(int
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | The zero-based index of the item |
-
-### Return Value
-
-The mathematical element.
 ## Remarks
 
 
+
+The mathematical element.
 
 Example: 
 ```cpp

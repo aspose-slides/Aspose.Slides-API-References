@@ -1,44 +1,18 @@
 ---
 title: IsNull()
 second_title: Aspose.Slides for C++ API Reference
-description: Checks if specific value is null. Version for arithmetic and enum types.
+description: Checks if specific value is null. Version for all types which can be compared with nullptr.
 type: docs
 weight: 1
 url: /system/testtools/isnull/
 ---
-## TestTools::IsNull(T) method
-
-
-Checks if specific value is null. [Version](../../version/) for arithmetic and enum types.
-
-```cpp
-template<typename T> static std::enable_if<std::is_arithmetic<T>::value||std::is_enum<T>::value, bool>::type System::TestTools::IsNull(T obj)
-```
-
-
-### Template parameters
-
-| Parameter | Description |
-| --- | --- |
-| T | Type of value being checked. |
-
-### Arguments
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | T | Value to check for null. |
-
-### Return Value
-
-Always returns false.
-
 ## TestTools::IsNull(const T&) method
 
 
-Checks if specific value is null. [Version](../../version/) for non-arithmetic and non-enum value types.
+Checks if specific value is null. [Version](../../version/) for all types which can be compared with nullptr.
 
 ```cpp
-template<typename T> static std::enable_if<!std::is_arithmetic<T>::value &&!std::is_enum<T>::value, bool>::type System::TestTools::IsNull(const T &obj)
+template<typename T> static auto System::TestTools::IsNull(const T &obj) -> decltype(obj==nullptr)
 ```
 
 
@@ -56,60 +30,21 @@ template<typename T> static std::enable_if<!std::is_arithmetic<T>::value &&!std:
 
 ### Return Value
 
-True if object is compared to nullptr as true, false otherwise.
+Result of obj's comparation with nullptr
 
-## TestTools::IsNull(const SharedPtr\<T\>&) method
+## TestTools::IsNull(...) method
 
 
-Checks if specific value is null. [Version](../../version/) for non-arithmetic value types.
+Checks if specific value is null. [Version](../../version/) for all other types.
 
 ```cpp
-template<typename T> static bool System::TestTools::IsNull(const SharedPtr<T> &obj)
+static bool System::TestTools::IsNull(...)
 ```
 
 
-### Template parameters
-
-| Parameter | Description |
-| --- | --- |
-| T | Type of value being checked. |
-
-### Arguments
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | const [SharedPtr](../../sharedptr/)\<T\>& | Value to check for null. |
-
 ### Return Value
 
-True if object is compared to nullptr as true, false otherwise.
-
-## TestTools::IsNull(System::Collections::Generic::KeyValuePair\<K, V\>&) method
-
-
-Checks if specific value is null. [Version](../../version/) for key-value pairs.
-
-```cpp
-template<typename K,typename V> static bool System::TestTools::IsNull(System::Collections::Generic::KeyValuePair<K, V> &kvp)
-```
-
-
-### Template parameters
-
-| Parameter | Description |
-| --- | --- |
-| K | Key type. |
-| V | Value type. |
-
-### Arguments
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| kvp | [System::Collections::Generic::KeyValuePair](../../../system.collections.generic/keyvaluepair/)\<K, V\>& | Pair object. |
-
-### Return Value
-
-True if pair is considered null, false otherwise.
+Always returns false.
 
 ## TestTools::IsNull(const System::String&) method
 
@@ -133,8 +68,6 @@ True if string is considered null, false otherwise.
 
 ## See Also
 
-* Typedef [SharedPtr](../../sharedptr/)
-* Class [KeyValuePair](../../../system.collections.generic/keyvaluepair/)
 * Class [String](../../string/)
 * Struct [TestTools](../)
 * Namespace [System](../../)

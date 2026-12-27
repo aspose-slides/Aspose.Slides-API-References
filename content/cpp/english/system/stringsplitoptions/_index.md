@@ -3,7 +3,7 @@ title: StringSplitOptions
 second_title: Aspose.Slides for C++ API Reference
 description: Determines string splitting behavior.
 type: docs
-weight: 3238
+weight: 3329
 url: /system/stringsplitoptions/
 ---
 ## StringSplitOptions enum

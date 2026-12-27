@@ -3,7 +3,7 @@ title: get_PlayMode()
 second_title: Aspose.Slides for C++ API Reference
 description: Returns the video play mode. Read VideoPlayModePreset.
 type: docs
-weight: 105
+weight: 131
 url: /aspose.slides/ivideoframe/get_playmode/
 ---
 ## IVideoFrame::get_PlayMode() method

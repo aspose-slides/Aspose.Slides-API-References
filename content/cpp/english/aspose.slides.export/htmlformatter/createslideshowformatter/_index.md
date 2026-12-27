@@ -23,6 +23,10 @@ static System::SharedPtr<HtmlFormatter> Aspose::Slides::Export::HtmlFormatter::C
 | css | [System::String](../../../system/string/) | Specifies URL of CCS file used. |
 | showSlideTitle | **bool** | Add slide title if there is one above slide image. |
 
+### Return Value
+
+The created slide show formatter.
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

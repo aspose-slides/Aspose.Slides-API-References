@@ -3,7 +3,7 @@ title: TypeInfo
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a particular type and provides information about it.
 type: docs
-weight: 1405
+weight: 1457
 url: /system/typeinfo/
 ---
 ## TypeInfo class
@@ -23,8 +23,10 @@ class TypeInfo
 | void [AddDefaultConstructor](./adddefaultconstructor/)() | Sets default constructor for the type T. |
 | void [AddDefaultConstructor](./adddefaultconstructor/)([DefaultConstructor](./defaultconstructor/)) | Sets default constructor by the functor that creates class instanse. |
 | void [AddMember](./addmember/)(const [SharedPtr](../sharedptr/)\<[System::Reflection::MemberInfo](../../system.reflection/memberinfo/)\>&) | Adds the specified member to the list of type's members. |
+| void [AddMethod](./addmethod/)(const [SharedPtr](../sharedptr/)\<[System::Reflection::MethodInfo](../../system.reflection/methodinfo/)\>&) | Adds a method to the list of type's methods. |
 | static const [TypeInfo](./)& [BoxedValueType](./boxedvaluetype/)() | Provides unique [TypeInfo](./) structure for **BoxedValue** type to be shared by multiple Boxed\* classes. |
 | **bool** [Equals](./equals/)(const [TypeInfo](./)&) const |  |
+| **bool** [Equals](./equals/)() const | Determines whether the current type is equal to the specified type. |
 | [System::SharedPtr](../sharedptr/)\<[System::Reflection::Assembly](../../system.reflection/assembly/)\> [get_Assembly](./get_assembly/)() const | NOT IMPLEMENTED. Returns a pointer to the assembly in which the type represented by the current object is declared. |
 | [String](../string/) [get_AssemblyQualifiedName](./get_assemblyqualifiedname/)() const | NOT IMPLEMENTED. Returns the fully qualified name including the assembly name of the type represented by the current object. |
 | [TypeInfo](./) [get_BaseType](./get_basetype/)() const | Returns base type descritor. |
@@ -39,6 +41,7 @@ class TypeInfo
 | **bool** [get_IsGenericType](./get_isgenerictype/)() const |  |
 | **bool** [get_IsGenericTypeDefinition](./get_isgenerictypedefinition/)() const | Gets a value indicating whether the current Type represents a generic type definition, from which other generic types can be constructed. |
 | **bool** [get_IsInterface](./get_isinterface/)() const | Gets a value indicating whether the Type is an interface; that is, not a class or a value type. |
+| **bool** [get_IsPublic](./get_ispublic/)() const | Gets a value indicating whether the Type is public. |
 | **bool** [get_IsSealed](./get_issealed/)() const | Gets a value indicating whether the Type is declared sealed. |
 | **bool** [get_IsValueType](./get_isvaluetype/)() const | Gets a value indicating whether the Type is a value type. |
 | **bool** [get_IsVisible](./get_isvisible/)() const | Gets a value indicating whether the Type can be accessed by code outside the assembly. |
@@ -58,6 +61,8 @@ class TypeInfo
 | [ArrayPtr](../arrayptr/)\<[TypeInfo](./)\> [GetInterfaces](./getinterfaces/)() const | Gets all the interfaces implemented or inherited by the current Type. |
 | [ArrayPtr](../arrayptr/)\<[SharedPtr](../sharedptr/)\<[System::Reflection::MemberInfo](../../system.reflection/memberinfo/)\>\> [GetMember](./getmember/)(const [String](../string/)&) const | Gets list of the members with specified name. |
 | [SharedPtr](../sharedptr/)\<[System::Reflection::MethodInfo](../../system.reflection/methodinfo/)\> [GetMethod](./getmethod/)(const [String](../string/)&) const | Gets method with specified name. |
+| [ArrayPtr](../arrayptr/)\<[SharedPtr](../sharedptr/)\<[System::Reflection::MethodInfo](../../system.reflection/methodinfo/)\>\> [GetMethods](./getmethods/)([System::Reflection::BindingFlags](../../system.reflection/bindingflags/)) const | Searches for the methods defined for the current Type, using the specified binding constraints. |
+| [ArrayPtr](../arrayptr/)\<[SharedPtr](../sharedptr/)\<[System::Reflection::MethodInfo](../../system.reflection/methodinfo/)\>\> [GetMethods](./getmethods/)() const | Returns all the public methods of the current Type. |
 | [ArrayPtr](../arrayptr/)\<[SharedPtr](../sharedptr/)\<[System::Reflection::PropertyInfo](../../system.reflection/propertyinfo/)\>\> [GetProperties](./getproperties/)() const | Returns all the public properties of the current Type. |
 | [ArrayPtr](../arrayptr/)\<[SharedPtr](../sharedptr/)\<[System::Reflection::PropertyInfo](../../system.reflection/propertyinfo/)\>\> [GetProperties](./getproperties/)([System::Reflection::BindingFlags](../../system.reflection/bindingflags/)) const | Searches for the properties of the current Type, using the specified binding constraints. |
 | [TypeInfo](./) [GetTemplParamType](./gettemplparamtype/)() const | Gets template parameter type descritor. |
@@ -71,6 +76,7 @@ class TypeInfo
 | **bool** [operator==](./operator_equal_equal/)(const [TypeInfo](./)&) const | Determines if the current and the specified [TypeInfo](./) objects are equal. |
 | **bool** [operator==](./operator_equal_equal/)(std::nullptr_t) const | Determines if the current [TypeInfo](./) object is a null-object, i.e. does not represent any type. |
 | void [reset](./reset/)() | Sets [TypeInfo](./) to null. |
+| void [set_IsPublic](./set_ispublic/)(**bool**) | Sets the public flag. |
 | void [set_IsValueType](./set_isvaluetype/)(**bool**) | Sets a value indicating whether the Type is a value type. |
 | void [SetBaseType](./setbasetype/)(GetTypeInfoFunPtr) | Sets base type descritor. |
 | void [SetTemplParamType](./settemplparamtype/)(const [TypeInfo](./)&) | Sets template parameter type descritor. |

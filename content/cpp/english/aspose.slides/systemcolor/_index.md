@@ -20,36 +20,36 @@ enum class SystemColor
 | Name | Value | Description |
 | --- | --- | --- |
 | NotDefined | -1 | [System](../../system/) color is not defined. |
-| ScrollBar | 0 |  |
-| Background | 1 |  |
-| ActiveCaption | 2 |  |
-| InactiveCaption | 3 |  |
-| Menu | 4 |  |
-| Window | 5 |  |
-| WindowFrame | 6 |  |
-| MenuText | 7 |  |
-| WindowText | 8 |  |
-| CaptionText | 9 |  |
-| ActiveBorder | 10 |  |
-| InactiveBorder | 11 |  |
-| AppWorkspace | 12 |  |
-| Highlight | 13 |  |
-| HighlightText | 14 |  |
-| BtnFace | 15 |  |
-| BtnShadow | 16 |  |
-| GrayText | 17 |  |
-| BtnText | 18 |  |
-| InactiveCaptionText | 19 |  |
-| BtnHighlight | 20 |  |
-| ThreeDDkShadow | 21 |  |
-| ThreeDLight | 22 |  |
-| InfoText | 23 |  |
-| InfoBk | 24 |  |
-| HotLight | 26 |  |
-| GradientActiveCaption | 27 |  |
-| GradientInactiveCaption | 28 |  |
-| MenuHighlight | 29 |  |
-| MenuBar | 30 |  |
+| ScrollBar | 0 | Scroll Bar system color. |
+| Background | 1 | [Background](../background/) system color. |
+| ActiveCaption | 2 | Active Caption system color. |
+| InactiveCaption | 3 | Inactive Caption system color. |
+| Menu | 4 | Menu system color. |
+| Window | 5 | Window system color. |
+| WindowFrame | 6 | Window Frame system color. |
+| MenuText | 7 | Menu Text system color. |
+| WindowText | 8 | Window Text system color. |
+| CaptionText | 9 | Caption Text system color. |
+| ActiveBorder | 10 | Active Border system color. |
+| InactiveBorder | 11 | Inactive Border system color. |
+| AppWorkspace | 12 | App Workspace system color. |
+| Highlight | 13 | Highlight system color. |
+| HighlightText | 14 | Highlight Text system color. |
+| BtnFace | 15 | Btn Face system color. |
+| BtnShadow | 16 | Btn Shadow system color. |
+| GrayText | 17 | Gray Text system color. |
+| BtnText | 18 | Btn Text system color. |
+| InactiveCaptionText | 19 | Inactive Caption Text system color. |
+| BtnHighlight | 20 | Btn Highlight system color. |
+| ThreeDDkShadow | 21 | Three D Dk Shadow system color. |
+| ThreeDLight | 22 | Three D Light system color. |
+| InfoText | 23 | Info Text system color. |
+| InfoBk | 24 | Info Bk system color. |
+| HotLight | 26 | Hot Light system color. |
+| GradientActiveCaption | 27 | Gradient Active Caption system color. |
+| GradientInactiveCaption | 28 | Gradient Inactive Caption system color. |
+| MenuHighlight | 29 | Menu Highlight system color. |
+| MenuBar | 30 | Menu Bar system color. |
 
 ## See Also
 

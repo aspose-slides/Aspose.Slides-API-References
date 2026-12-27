@@ -3,7 +3,7 @@ title: IChartComponent
 second_title: Aspose.Slides for C++ API Reference
 description: Represents a component of a chart.
 type: docs
-weight: 638
+weight: 664
 url: /aspose.slides.charts/ichartcomponent/
 ---
 ## IChartComponent class

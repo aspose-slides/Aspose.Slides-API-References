@@ -24,7 +24,7 @@ bool Aspose::Slides::Charts::PieSplitCustomPointCollection::Remove(const System:
 
 ### Return Value
 
-true if item is successfully removed; otherwise, false. This method also returns false if item was not found in the [System::Collections::Generic::List](../../../system.collections.generic/list/){T}.
+true if item is successfully removed; otherwise, false. This method also returns false if item was not found in the [System.Collections.Generic.List](../../../system.collections.generic/list/){T}.
 
 ## PieSplitCustomPointCollection::Remove(int32_t) method
 
@@ -46,8 +46,8 @@ void Aspose::Slides::Charts::PieSplitCustomPointCollection::Remove(int32_t dataP
 
 | Exception | Description |
 | --- | --- |
-| [System::ArgumentException](../../../system/argumentexception/) | Point with the given index was not found. |
-| [System::ArgumentOutOfRangeException](../../../system/argumentoutofrangeexception/) | *dataPointIndex*  is negative. |
+| ArgumentException | Point with the given index was not found. |
+| ArgumentOutOfRangeException | *dataPointIndex*  is negative. |
 
 
 ## See Also

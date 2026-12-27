@@ -1,7 +1,7 @@
 ---
 title: set_PictureFillMode()
 second_title: Aspose.Slides for C++ API Reference
-description: "Sets the picture fill mode. Write Slides::PictureFillMode."
+description: "Sets the picture fill mode. Write Aspose::Slides::PictureFillMode."
 type: docs
 weight: 40
 url: /aspose.slides/picturefillformat/set_picturefillmode/
@@ -9,7 +9,7 @@ url: /aspose.slides/picturefillformat/set_picturefillmode/
 ## PictureFillFormat::set_PictureFillMode(Aspose::Slides::PictureFillMode) method
 
 
-Sets the picture fill mode. Write [Slides::PictureFillMode](../../picturefillmode/).
+Sets the picture fill mode. Write [Aspose::Slides::PictureFillMode](../../picturefillmode/).
 
 ```cpp
 void Aspose::Slides::PictureFillFormat::set_PictureFillMode(Aspose::Slides::PictureFillMode value) override

@@ -3,7 +3,7 @@ title: tuple()
 second_title: Aspose.Slides for C++ API Reference
 description: "ValueTuple::tuple() method"
 type: docs
-weight: 105
+weight: 157
 url: /system/valuetuple/tuple/
 ---
 ## ValueTuple::tuple() method

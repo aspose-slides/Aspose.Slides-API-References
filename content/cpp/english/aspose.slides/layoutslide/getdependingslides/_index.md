@@ -16,6 +16,10 @@ System::ArrayPtr<System::SharedPtr<ISlide>> Aspose::Slides::LayoutSlide::GetDepe
 ```
 
 
+### Return Value
+
+An array of slide items.
+
 ## See Also
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

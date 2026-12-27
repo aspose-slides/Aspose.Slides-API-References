@@ -3,7 +3,7 @@ title: ILegendEntryProperties
 second_title: Aspose.Slides for C++ API Reference
 description: Represents legend properties of a chart.
 type: docs
-weight: 1106
+weight: 1132
 url: /aspose.slides.charts/ilegendentryproperties/
 ---
 ## ILegendEntryProperties class

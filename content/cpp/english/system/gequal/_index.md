@@ -3,7 +3,7 @@ title: GEqual()
 second_title: Aspose.Slides for C++ API Reference
 description: Implements '>=' relative pattern translation.
 type: docs
-weight: 2393
+weight: 2458
 url: /system/gequal/
 ---
 ## System::GEqual(const ExpressionT&, const ConstantT&) function

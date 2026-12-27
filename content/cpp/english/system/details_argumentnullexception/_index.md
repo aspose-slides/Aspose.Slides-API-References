@@ -3,7 +3,7 @@ title: Details_ArgumentNullException
 second_title: Aspose.Slides for C++ API Reference
 description: Details_ArgumentNullException class
 type: docs
-weight: 339
+weight: 352
 url: /system/details_argumentnullexception/
 ---
 ## Details_ArgumentNullException class

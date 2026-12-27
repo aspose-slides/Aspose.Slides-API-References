@@ -23,7 +23,7 @@ True if referenced object is null, false otherwise.
 ## WeakReference\< T \>::operator==(const WeakReference\<T\>&) const method
 
 
-Compares referenced object to another instance WeakReference class.
+Compares referenced object to another instance [WeakReference](../../weakreference/) class.
 
 ```cpp
 bool System::WeakReference<T>::operator==(const WeakReference<T> &other) const
@@ -34,7 +34,7 @@ bool System::WeakReference<T>::operator==(const WeakReference<T> &other) const
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| other | const [WeakReference](../weakreference/)\<T\>& | [Object](../../object/) compare to. |
+| other | const [WeakReference](../../weakreference/)\<T\>& | [Object](../../object/) compare to. |
 
 ### Return Value
 
@@ -42,7 +42,7 @@ True if compared objects reference the same object, false otherwise.
 
 ## See Also
 
-* Method [WeakReference](../weakreference/)
 * Class [WeakReference\< T \>](../)
+* Class [WeakReference](../../weakreference/)
 * Namespace [System](../../)
 * Library [Aspose.Slides](../../../)

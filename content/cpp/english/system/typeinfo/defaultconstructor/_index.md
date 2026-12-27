@@ -3,7 +3,7 @@ title: DefaultConstructor
 second_title: Aspose.Slides for C++ API Reference
 description: Function pointer to construct type.
 type: docs
-weight: 716
+weight: 768
 url: /system/typeinfo/defaultconstructor/
 ---
 ## DefaultConstructor typedef

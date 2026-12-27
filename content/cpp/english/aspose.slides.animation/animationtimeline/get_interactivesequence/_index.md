@@ -12,7 +12,7 @@ url: /aspose.slides.animation/animationtimeline/get_interactivesequence/
 Returns interactive sequence at the specified index. This sequence may contain only effects by "click on shape" with specifies target shape.
 
 ```cpp
-System::SharedPtr<ISequence> Aspose::Slides::Animation::AnimationTimeLine::get_InteractiveSequence(int32_t index) override
+System::SharedPtr<ISequence> Aspose::Slides::Animation::AnimationTimeLine::get_InteractiveSequence(int32_t index)
 ```
 
 ## See Also

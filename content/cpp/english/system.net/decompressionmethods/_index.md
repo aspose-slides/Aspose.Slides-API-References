@@ -3,7 +3,7 @@ title: DecompressionMethods
 second_title: Aspose.Slides for C++ API Reference
 description: Enumerates the compression-decompression algorithm.
 type: docs
-weight: 573
+weight: 586
 url: /system.net/decompressionmethods/
 ---
 ## DecompressionMethods enum

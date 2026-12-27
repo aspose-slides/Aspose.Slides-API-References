@@ -3,7 +3,7 @@ title: ParentLabelLayoutType
 second_title: Aspose.Slides for C++ API Reference
 description: Represents layout of category data labels. Used with Treemap series only.
 type: docs
-weight: 1639
+weight: 1665
 url: /aspose.slides.charts/parentlabellayouttype/
 ---
 ## ParentLabelLayoutType enum

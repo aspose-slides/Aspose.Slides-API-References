@@ -28,9 +28,6 @@ options->set_AnimateShapes(true);
 pres->Save(u"demo-animate-shapes.html", SaveFormat::Html5, options);
 ```
 
-
-
-
 ## See Also
 
 * Class [IHtml5Options](../)

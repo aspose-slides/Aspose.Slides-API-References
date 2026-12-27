@@ -3,7 +3,7 @@ title: GetField()
 second_title: Aspose.Slides for C++ API Reference
 description: Searches for the specified field, using the specified binding constraints.
 type: docs
-weight: 560
+weight: 612
 url: /system/typeinfo/getfield/
 ---
 ## TypeInfo::GetField(const System::String&, System::Reflection::BindingFlags) const method

@@ -112,29 +112,6 @@ System::SmartPtr<T>::SmartPtr(SmartPtr_ &&x, SmartPtrMode mode=SmartPtrMode::Sha
 | x | [SmartPtr_](../smartptr_/)&& | Pointer to move. |
 | mode | [SmartPtrMode](../../smartptrmode/) | Pointer mode. |
 
-## SmartPtr::SmartPtr(const SmartPtr\<Array\<Y\>\>&, SmartPtrMode) constructor
-
-
-Converts type of referenced array by creating a new array of different type. Useful if in C# there is an array type cast which is unsupported in C++.
-
-```cpp
-template<typename Y> System::SmartPtr<T>::SmartPtr(const SmartPtr<Array<Y>> &src, SmartPtrMode mode=SmartPtrMode::Shared)
-```
-
-
-### Template parameters
-
-| Parameter | Description |
-| --- | --- |
-| Y | Type of source array. |
-
-### Arguments
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| src | const [SmartPtr](../)\<[Array](../../array/)\<Y\>\>& | Pointer to array to create a copy of, but with different type of elements. |
-| mode | [SmartPtrMode](../../smartptrmode/) | Pointer mode. |
-
 ## SmartPtr::SmartPtr(const Y&) constructor
 
 
@@ -175,6 +152,5 @@ template<typename P> System::SmartPtr<T>::SmartPtr(const SmartPtr<P> &ptr, Point
 * Typedef [Pointee_](../pointee_/)
 * Typedef [SmartPtr_](../smartptr_/)
 * Class [SmartPtr](../)
-* Class [Array](../../array/)
 * Namespace [System](../../)
 * Library [Aspose.Slides](../../../)

@@ -3,7 +3,7 @@ title: iterator
 second_title: Aspose.Slides for C++ API Reference
 description: Iterator type.
 type: docs
-weight: 287
+weight: 300
 url: /system.collections.generic/baseset/iterator/
 ---
 ## iterator typedef

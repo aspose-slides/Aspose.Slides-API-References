@@ -15,9 +15,6 @@ Represents the format of the trend line. Write [IFormat](../../iformat/).
 virtual void Aspose::Slides::Charts::ITrendline::set_Format(System::SharedPtr<IFormat> value)=0
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

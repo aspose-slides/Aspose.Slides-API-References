@@ -19,8 +19,10 @@ class DSASignatureFormatter : public System::Security::Cryptography::AsymmetricS
 
 | Method | Description |
 | --- | --- |
-| [ArrayPtr](../../system/arrayptr/)\<**uint8_t**\> [CreateSignature](./createsignature/)([ArrayPtr](../../system/arrayptr/)\<**uint8_t**\>) override | NOT IMPLEMENTED. |
+| [ArrayPtr](../../system/arrayptr/)\<**uint8_t**\> [CreateSignature](./createsignature/)([ArrayPtr](../../system/arrayptr/)\<**uint8_t**\>) override | Creates the [DSA](../dsa/) signature for the specified hash. |
 | virtual [System::ArrayPtr](../../system/arrayptr/)\<**uint8_t**\> [CreateSignature](../asymmetricsignatureformatter/createsignature/)([System::SharedPtr](../../system/sharedptr/)\<[HashAlgorithm](../hashalgorithm/)\>) | Creates the signature for the specified hash value. |
+|  [DSASignatureFormatter](./dsasignatureformatter/)() | Constructor. |
+|  [DSASignatureFormatter](./dsasignatureformatter/)(const [SharedPtr](../../system/sharedptr/)\<[AsymmetricAlgorithm](../asymmetricalgorithm/)\>&) | Constructor. |
 | virtual **bool** [Equals](../../system/object/equals/)([ptr](../../system/object/ptr/)) | Compares objects using C# [Object.Equals](../../system/object/equals/) semantics. |
 | static std::enable_if\<[IsSmartPtr](../../system/issmartptr/)\<T1\>::value&&[IsSmartPtr](../../system/issmartptr/)\<T2\>::value, **bool**\>::type [Equals](../../system/object/equals/)(T1 const&, T2 const&) | Compares reference type objects in C# style. |
 | static std::enable_if\<\![IsSmartPtr](../../system/issmartptr/)\<T1\>::value&&\![IsSmartPtr](../../system/issmartptr/)\<T2\>::value, **bool**\>::type [Equals](../../system/object/equals/)(T1 const&, T2 const&) | Compares value type objects in C# style. |
@@ -42,8 +44,8 @@ class DSASignatureFormatter : public System::Security::Cryptography::AsymmetricS
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, std::nullptr_t) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of string and nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
-| void [SetHashAlgorithm](./sethashalgorithm/)([String](../../system/string/)) override | NOT IMPLEMENTED. |
-| void [SetKey](./setkey/)([SharedPtr](../../system/sharedptr/)\<[AsymmetricAlgorithm](../asymmetricalgorithm/)\>) override | NOT IMPLEMENTED. |
+| void [SetHashAlgorithm](./sethashalgorithm/)([String](../../system/string/)) override | Sets hash algorithm to use. |
+| void [SetKey](./setkey/)([SharedPtr](../../system/sharedptr/)\<[AsymmetricAlgorithm](../asymmetricalgorithm/)\>) override | Sets key to use for signing. |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

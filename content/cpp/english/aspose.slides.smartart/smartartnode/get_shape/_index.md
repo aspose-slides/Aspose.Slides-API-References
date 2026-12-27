@@ -12,7 +12,7 @@ url: /aspose.slides.smartart/smartartnode/get_shape/
 Returns a shape associated with this node at the specified index. Read-only [Aspose::Slides::SmartArt::ISmartArtShape](../../ismartartshape/)
 
 ```cpp
-System::SharedPtr<ISmartArtShape> Aspose::Slides::SmartArt::SmartArtNode::get_Shape(int32_t index) override
+System::SharedPtr<ISmartArtShape> Aspose::Slides::SmartArt::SmartArtNode::get_Shape(int32_t index)
 ```
 
 ## See Also

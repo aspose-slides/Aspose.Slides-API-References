@@ -3,7 +3,7 @@ title: ILayoutable
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies the exact position of a chart element.
 type: docs
-weight: 1067
+weight: 1093
 url: /aspose.slides.charts/ilayoutable/
 ---
 ## ILayoutable class

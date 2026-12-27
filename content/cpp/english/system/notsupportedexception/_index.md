@@ -3,7 +3,7 @@ title: NotSupportedException
 second_title: Aspose.Slides for C++ API Reference
 description: NotSupportedException typedef
 type: docs
-weight: 3888
+weight: 4005
 url: /system/notsupportedexception/
 ---
 ## NotSupportedException typedef

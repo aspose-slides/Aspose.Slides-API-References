@@ -13,7 +13,7 @@ Represents a [Luminance](../luminance/) effect. Brightness linearly shifts all c
 
 ```cpp
 class ILuminance : public virtual Aspose::Slides::Effects::IImageTransformOperation,
-                   public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<Aspose::Slides::Effects::ILuminanceEffectiveData>>
+                   public Aspose::Slides::IAccessiblePVIObject<System::SharedPtr<ILuminanceEffectiveData>>
 ```
 
 ## Methods

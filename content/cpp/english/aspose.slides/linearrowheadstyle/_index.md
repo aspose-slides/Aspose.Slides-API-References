@@ -19,13 +19,13 @@ enum class LineArrowheadStyle : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| None | 0 |  |
-| Triangle | 1 |  |
-| Stealth | 2 |  |
-| Diamond | 3 |  |
-| Oval | 4 |  |
-| Open | 5 |  |
+| NotDefined | -1 | Not Defined line end style. |
+| None | 0 | None line end style. |
+| Triangle | 1 | Triangle line end style. |
+| Stealth | 2 | Stealth line end style. |
+| Diamond | 3 | Diamond line end style. |
+| Oval | 4 | Oval line end style. |
+| Open | 5 | Open line end style. |
 
 ## See Also
 

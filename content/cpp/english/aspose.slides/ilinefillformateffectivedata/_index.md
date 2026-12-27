@@ -25,7 +25,7 @@ class ILineFillFormatEffectiveData : public Aspose::Slides::IFillParamSource
 | static **bool** [Equals](../../system/object/equals/)(**float** const&, **float** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
-| virtual [Aspose::Slides::FillType](../filltype/) [get_FillType](./get_filltype/)() | Returns the fill type. Read-only [Slides::FillType](../filltype/). |
+| virtual [Aspose::Slides::FillType](../filltype/) [get_FillType](./get_filltype/)() | Returns the fill type. Read-only [Aspose::Slides::FillType](../filltype/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IGradientFormatEffectiveData](../igradientformateffectivedata/)\> [get_GradientFormat](./get_gradientformat/)() | Returns the gradient fill format. Read-only [IGradientFormatEffectiveData](../igradientformateffectivedata/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IPatternFormatEffectiveData](../ipatternformateffectivedata/)\> [get_PatternFormat](./get_patternformat/)() | Returns the pattern fill format. Read-only [IPatternFormatEffectiveData](../ipatternformateffectivedata/). |
 | virtual **bool** [get_RotateWithShape](./get_rotatewithshape/)() | Determines whether the fill should be rotated with a shape. Read-only **bool**. |

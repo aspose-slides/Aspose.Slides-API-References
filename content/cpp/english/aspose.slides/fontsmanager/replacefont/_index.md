@@ -3,7 +3,7 @@ title: ReplaceFont()
 second_title: Aspose.Slides for C++ API Reference
 description: Replace font in presentation
 type: docs
-weight: 118
+weight: 144
 url: /aspose.slides/fontsmanager/replacefont/
 ---
 ## FontsManager::ReplaceFont(System::SharedPtr\<Aspose::Slides::IFontData\>, System::SharedPtr\<Aspose::Slides::IFontData\>) method

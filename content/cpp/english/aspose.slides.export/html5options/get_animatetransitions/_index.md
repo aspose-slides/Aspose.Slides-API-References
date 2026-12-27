@@ -28,9 +28,6 @@ options->set_AnimateTransitions(true);
 pres->Save(u"demo-animate-transitions.html", SaveFormat::Html5, options);
 ```
 
-
-
-
 ## See Also
 
 * Class [Html5Options](../)

@@ -3,7 +3,7 @@ title: IFormattedTextContainer
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart text format.
 type: docs
-weight: 1054
+weight: 1080
 url: /aspose.slides.charts/iformattedtextcontainer/
 ---
 ## IFormattedTextContainer class

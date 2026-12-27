@@ -3,7 +3,7 @@ title: LegendPositionType
 second_title: Aspose.Slides for C++ API Reference
 description: Determines a position of legend on a chart.
 type: docs
-weight: 1613
+weight: 1639
 url: /aspose.slides.charts/legendpositiontype/
 ---
 ## LegendPositionType enum

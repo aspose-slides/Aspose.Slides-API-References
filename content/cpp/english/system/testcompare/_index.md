@@ -3,7 +3,7 @@ title: TestCompare
 second_title: Aspose.Slides for C++ API Reference
 description: Service structure providing interface to compare collections.
 type: docs
-weight: 1938
+weight: 2003
 url: /system/testcompare/
 ---
 ## TestCompare struct
@@ -45,6 +45,14 @@ class TestCompare
 | static **bool** [AreEqual](./areequal/)(const [SharedPtr](../sharedptr/)\<[SCG::SortedList](../../system.collections.generic/sortedlist/)\<K1, U1\>\>&, const [SharedPtr](../sharedptr/)\<[SCG::SortedList](../../system.collections.generic/sortedlist/)\<K2, U2\>\>&) | Compares sorted lists of different types. |
 | static **bool** [AreEqual](./areequal/)(const [System::Collections::Specialized::StringCollectionPtr](../../system.collections.specialized/stringcollectionptr/)&, const [System::Collections::Specialized::StringCollectionPtr](../../system.collections.specialized/stringcollectionptr/)&) | Compares string collections. |
 | static **bool** [AreEqual](./areequal/)(const [System::SharedPtr](../sharedptr/)\<[SCG::IEnumerable](../../system.collections.generic/ienumerable/)\<T\>\>&, const [System::SharedPtr](../sharedptr/)\<[SCG::IEnumerable](../../system.collections.generic/ienumerable/)\<U\>\>&) | Compares IEnumerable instances. |
+| static **double**& [GetDefaultFloatingPointTolerance](./getdefaultfloatingpointtolerance/)() |  |
+| static std::enable_if_t\<**IsEnumerable**\<T\>::value, typename **IsEnumerable**\<T\>::EnumeratorType\> [GetEnumeratorOrNull](./getenumeratorornull/)(const T&) |  |
+| static std::enable_if_t\<\!**IsEnumerable**\<T\>::value, [System::Collections::Generic::IEnumerator](../../system.collections.generic/ienumerator/)\<int\> \*\> [GetEnumeratorOrNull](./getenumeratorornull/)(const T&) |  |
+## Typedefs
+
+| Typedef | Description |
+| --- | --- |
+| [void_t](./void_t/) |  |
 ## See Also
 
 * Namespace [System](../)

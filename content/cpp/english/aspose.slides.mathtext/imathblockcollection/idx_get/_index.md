@@ -21,13 +21,11 @@ virtual System::SharedPtr<IMathBlock> Aspose::Slides::MathText::IMathBlockCollec
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | **int32_t** | The zero-based index of the item to get |
-
-### Return Value
-
-The block of a mathematical text.
 ## Remarks
 
 
+
+The block of a mathematical text.
 
 Example: 
 ```cpp

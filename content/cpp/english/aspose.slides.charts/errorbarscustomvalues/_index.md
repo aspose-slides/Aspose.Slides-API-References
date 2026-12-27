@@ -3,7 +3,7 @@ title: ErrorBarsCustomValues
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies the errors bar values. It shall be used only when the Error bars value type is Custom.
 type: docs
-weight: 469
+weight: 482
 url: /aspose.slides.charts/errorbarscustomvalues/
 ---
 ## ErrorBarsCustomValues class
@@ -12,7 +12,7 @@ url: /aspose.slides.charts/errorbarscustomvalues/
 Specifies the errors bar values. It shall be used only when the Error bars value type is Custom.
 
 ```cpp
-class ErrorBarsCustomValues : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::ChartDataPoint>>,
+class ErrorBarsCustomValues : public Aspose::Slides::DomObject<System::SharedPtr<ChartDataPoint>>,
                               public Aspose::Slides::Charts::IErrorBarsCustomValues
 ```
 

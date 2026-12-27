@@ -3,7 +3,7 @@ title: ArgumentException
 second_title: Aspose.Slides for C++ API Reference
 description: ArgumentException typedef
 type: docs
-weight: 3914
+weight: 4031
 url: /system/argumentexception/
 ---
 ## ArgumentException typedef
@@ -12,7 +12,7 @@ url: /system/argumentexception/
 
 
 ```cpp
-using System::ArgumentException = typedef System::ExceptionWrapper<Details_ArgumentException >
+typedef System::ExceptionWrapper< Details_ArgumentException > System::ArgumentException
 ```
 
 ## See Also

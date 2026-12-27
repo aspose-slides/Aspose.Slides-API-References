@@ -3,7 +3,7 @@ title: ChartWall
 second_title: Aspose.Slides for C++ API Reference
 description: Represents walls on 3d charts.
 type: docs
-weight: 352
+weight: 365
 url: /aspose.slides.charts/chartwall/
 ---
 ## ChartWall class
@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chartwall/
 Represents walls on 3d charts.
 
 ```cpp
-class ChartWall : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::Chart>>,
+class ChartWall : public Aspose::Slides::DomObject<System::SharedPtr<Chart>>,
                   public Aspose::Slides::Charts::IChartWall
 ```
 
@@ -27,7 +27,7 @@ class ChartWall : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Sli
 | static **bool** [Equals](../../system/object/equals/)(**double** const&, **double** const&) | Emulates C#-style floating point comparison where two NaNs are considered equal even though according to IEC 60559:1989 NaN is not equal to any value, including NaN. |
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | [System::SharedPtr](../../system/sharedptr/)\<[IFormat](../iformat/)\> [get_Format](./get_format/)() override | Returns the wall fill, line, effect, 3d styles. Read-only [IFormat](../iformat/). |
-| [Aspose::Slides::Charts::PictureType](../picturetype/) [get_PictureType](./get_picturetype/)() override | Return or sets the picture type. Read [Charts::PictureType](../picturetype/). |
+| [Aspose::Slides::Charts::PictureType](../picturetype/) [get_PictureType](./get_picturetype/)() override | Return or sets the picture type. Read [Aspose::Slides::Charts::PictureType](../picturetype/). |
 | **int32_t** [get_Thickness](./get_thickness/)() override | Returns the walls thickness as a percentage of the largest dimension of the plot volume. Read **int32_t**. |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
@@ -44,7 +44,7 @@ class ChartWall : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Sli
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, std::nullptr_t) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of string and nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
-| void [set_PictureType](./set_picturetype/)([Aspose::Slides::Charts::PictureType](../picturetype/)) override | Return or sets the picture type. Write [Charts::PictureType](../picturetype/). |
+| void [set_PictureType](./set_picturetype/)([Aspose::Slides::Charts::PictureType](../picturetype/)) override | Return or sets the picture type. Write [Aspose::Slides::Charts::PictureType](../picturetype/). |
 | void [set_Thickness](./set_thickness/)(**int32_t**) override | Sets the walls thickness as a percentage of the largest dimension of the plot volume. Write **int32_t**. |
 | void [SetTemplateWeakPtr](./settemplateweakptr/)(**uint32_t**) override | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |

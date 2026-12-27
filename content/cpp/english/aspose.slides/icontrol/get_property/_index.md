@@ -12,7 +12,7 @@ url: /aspose.slides/icontrol/get_property/
 Returns an ActiveX property at the specified index.
 
 ```cpp
-virtual System::String Aspose::Slides::IControl::get_Property(System::String name)=0
+System::String Aspose::Slides::IControl::get_Property(System::String name)
 ```
 
 ## See Also

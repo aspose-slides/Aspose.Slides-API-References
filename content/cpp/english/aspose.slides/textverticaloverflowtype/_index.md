@@ -19,10 +19,10 @@ enum class TextVerticalOverflowType : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Overflow | 0 |  |
-| Ellipsis | 1 |  |
-| Clip | 2 |  |
+| NotDefined | -1 | Not Defined text vertical overflow type. |
+| Overflow | 0 | Overflow text vertical type. |
+| Ellipsis | 1 | Ellipsis text vertical overflow type. |
+| Clip | 2 | Clip text vertical overflow type. |
 
 ## See Also
 

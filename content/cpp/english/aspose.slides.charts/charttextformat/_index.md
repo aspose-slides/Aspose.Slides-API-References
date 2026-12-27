@@ -3,7 +3,7 @@ title: ChartTextFormat
 second_title: Aspose.Slides for C++ API Reference
 description: Specifies default text formatting for chart text elements.
 type: docs
-weight: 313
+weight: 326
 url: /aspose.slides.charts/charttextformat/
 ---
 ## ChartTextFormat class

@@ -3,7 +3,7 @@ title: Ptr
 second_title: Aspose.Slides for C++ API Reference
 description: RTTI.
 type: docs
-weight: 560
+weight: 573
 url: /system.text/encoding/ptr/
 ---
 ## Ptr typedef

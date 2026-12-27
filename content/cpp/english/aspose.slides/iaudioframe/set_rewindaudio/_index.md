@@ -36,9 +36,6 @@ audioFrame->set_RewindAudio(true);
 pres->Save(u"AudioFrame_out.pptx", SaveFormat::Pptx);
 ```
 
-
-
-
 ## See Also
 
 * Class [IAudioFrame](../)

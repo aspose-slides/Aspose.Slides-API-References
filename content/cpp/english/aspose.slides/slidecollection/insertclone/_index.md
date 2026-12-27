@@ -107,7 +107,7 @@ Inserted slide.
 
 | Exception | Description |
 | --- | --- |
-| PptxEditException | Thrown if there is no appropriate layout in specified master and allowCloneMissingLayout is false. |
+| [Aspose::Slides::PptxEditException](../../pptxeditexception/) | Thrown if there is no appropriate layout in specified master and allowCloneMissingLayout is false. |
 
 
 ## See Also

@@ -3,7 +3,7 @@ title: ChartDataPointLevelsManager
 second_title: Aspose.Slides for C++ API Reference
 description: Container of data point levels. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based.
 type: docs
-weight: 183
+weight: 196
 url: /aspose.slides.charts/chartdatapointlevelsmanager/
 ---
 ## ChartDataPointLevelsManager class
@@ -12,7 +12,7 @@ url: /aspose.slides.charts/chartdatapointlevelsmanager/
 Container of data point levels. Applied for Treeamp and Sunburst series. Data point levels indexing is zero-based.
 
 ```cpp
-class ChartDataPointLevelsManager : public Aspose::Slides::DomObject<System::SharedPtr<Aspose::Slides::Charts::ChartDataPoint>>,
+class ChartDataPointLevelsManager : public Aspose::Slides::DomObject<System::SharedPtr<ChartDataPoint>>,
                                     public Aspose::Slides::Charts::IChartDataPointLevelsManager
 ```
 

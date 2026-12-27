@@ -3,7 +3,7 @@ title: DataTable
 second_title: Aspose.Slides for C++ API Reference
 description: Represents data table properties.
 type: docs
-weight: 417
+weight: 430
 url: /aspose.slides.charts/datatable/
 ---
 ## DataTable class

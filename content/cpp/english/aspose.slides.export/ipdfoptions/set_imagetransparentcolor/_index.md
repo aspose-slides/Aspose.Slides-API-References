@@ -1,7 +1,7 @@
 ---
 title: set_ImageTransparentColor()
 second_title: Aspose.Slides for C++ API Reference
-description: Sets the image transparent color.
+description: "Sets the RGB color assigned to fully transparent pixels when IPdfOptions::ApplyImageTransparent is enabled."
 type: docs
 weight: 404
 url: /aspose.slides.export/ipdfoptions/set_imagetransparentcolor/
@@ -9,16 +9,12 @@ url: /aspose.slides.export/ipdfoptions/set_imagetransparentcolor/
 ## IPdfOptions::set_ImageTransparentColor(System::Drawing::Color) method
 
 
-Sets the image transparent color.
+Sets the RGB color assigned to fully transparent pixels when [IPdfOptions::ApplyImageTransparent](../) is enabled.
 
 ```cpp
 virtual void Aspose::Slides::Export::IPdfOptions::set_ImageTransparentColor(System::Drawing::Color value)=0
 ```
 
-## Remarks
-
-
-The color of the image transparent. 
 ## See Also
 
 * Class [Color](../../../system.drawing/color/)

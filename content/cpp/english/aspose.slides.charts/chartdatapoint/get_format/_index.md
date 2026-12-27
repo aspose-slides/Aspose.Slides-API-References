@@ -15,9 +15,6 @@ Represents the formatting properties. Read [IFormat](../../iformat/).
 System::SharedPtr<IFormat> Aspose::Slides::Charts::ChartDataPoint::get_Format() override
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

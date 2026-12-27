@@ -12,7 +12,7 @@ url: /aspose.slides/baseslide/get_shape/
 Returns the shape at the specified index. Read-only [Aspose::Slides::IShape](../../ishape/)
 
 ```cpp
-System::SharedPtr<IShape> Aspose::Slides::BaseSlide::get_Shape(int32_t index) override
+System::SharedPtr<IShape> Aspose::Slides::BaseSlide::get_Shape(int32_t index)
 ```
 
 ## See Also

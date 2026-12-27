@@ -3,7 +3,7 @@ title: operator=()
 second_title: Aspose.Slides for C++ API Reference
 description: "ValueTuple::operator=() method"
 type: docs
-weight: 92
+weight: 144
 url: /system/valuetuple/operator_equal/
 ---
 ## ValueTuple::operator=(const ValueTuple\<OtherArgs...\>&) method

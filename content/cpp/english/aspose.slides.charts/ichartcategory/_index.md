@@ -3,7 +3,7 @@ title: IChartCategory
 second_title: Aspose.Slides for C++ API Reference
 description: Represents chart categories.
 type: docs
-weight: 586
+weight: 612
 url: /aspose.slides.charts/ichartcategory/
 ---
 ## IChartCategory class
@@ -27,10 +27,11 @@ class IChartCategory : public virtual System::Object
 | virtual **bool** [FastCast](../../system/object/fastcast/)(const Details::FastRttiBase&, void \*\*) const | For internal purposes only. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [get_AsCell](./get_ascell/)() | Returns [IChartDataCell](../ichartdatacell/) object. If category is multi-level then used [IChartDataCell](../ichartdatacell/) object for level "0". Read [IChartDataCell](../ichartdatacell/). |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\> [get_AsLiteral](./get_asliteral/)() | Returns AsLiteral if UseCell is false. Read [System::Object](../../system/object/). |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [get_GroupingLevel](./get_groupinglevel/)(**int32_t**) | Returns a chart category grouping level at the specified index. |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[ICachedChartValue](../icachedchartvalue/)\> [get_CachedValue](./get_cachedvalue/)() | Gets the cached value of a chart category. Read-only [ICachedChartValue](../icachedchartvalue/). |
+| [System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\> [get_GroupingLevel](./get_groupinglevel/)(**int32_t**) | Returns a chart category grouping level at the specified index. |
 | virtual [System::SharedPtr](../../system/sharedptr/)\<[IChartCategoryLevelsManager](../ichartcategorylevelsmanager/)\> [get_GroupingLevels](./get_groupinglevels/)() | Managed container of the values of the chart category grouping levels. Multi-level category contain more then one grouping level. Grouping levels indexing is zero-based. Read-only [IChartCategoryLevelsManager](../ichartcategorylevelsmanager/). |
 | virtual **bool** [get_UseCell](./get_usecell/)() | If true then AsCell property is actual. In other words, worksheet is used for storing category (this case supports a multi-level category). If false then AsLiteral property is actual. In other words, worksheet is NOT used for storing category (and this case doesn't support a multi-level categories). Read-only **bool**. |
-| virtual [System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\> [get_Value](./get_value/)() | If UseCell is true then this property represents [get_AsCell()](./get_ascell/)-\>get(set)_Value() property. If UseCell is false then this property represents AsLiteral property. Read [System::Object](../../system/object/). |
+| virtual [System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\> [get_Value](./get_value/)() | If UseCell is true then this property represents AsCell.Value property. If UseCell is false then this property represents AsLiteral property. Read [System::Object](../../system/object/). |
 | Detail::SmartPtrCounter \* [GetCounter](../../system/object/getcounter/)() | Gets reference counter data structure associated with the object. |
 | virtual **int32_t** [GetHashCode](../../system/object/gethashcode/)() const | Analog of C# [Object.GetHashCode()](../../system/object/gethashcode/) method. Enables hashing of custom objects. |
 | virtual const [TypeInfo](../../system/typeinfo/)& [GetType](../../system/object/gettype/)() const | Gets actual type of object. Analog of C# [System.Object.GetType()](../../system/object/gettype/) call. |
@@ -49,7 +50,7 @@ class IChartCategory : public virtual System::Object
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
 | virtual void [set_AsCell](./set_ascell/)([System::SharedPtr](../../system/sharedptr/)\<[IChartDataCell](../ichartdatacell/)\>) | Sets [IChartDataCell](../ichartdatacell/) object. If category is multi-level then used [IChartDataCell](../ichartdatacell/) object for level "0". Write [IChartDataCell](../ichartdatacell/). |
 | virtual void [set_AsLiteral](./set_asliteral/)([System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\>) | Sets AsLiteral if UseCell is false. Write [System::Object](../../system/object/). |
-| virtual void [set_Value](./set_value/)([System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\>) | If UseCell is true then this property represents [get_AsCell()](./get_ascell/)-\>get(set)_Value() property. If UseCell is false then this property represents AsLiteral property. Write [System::Object](../../system/object/). |
+| virtual void [set_Value](./set_value/)([System::SharedPtr](../../system/sharedptr/)\<[System::Object](../../system/object/)\>) | If UseCell is true then this property represents AsCell.Value property. If UseCell is false then this property represents AsLiteral property. Write [System::Object](../../system/object/). |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

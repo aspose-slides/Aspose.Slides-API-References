@@ -3,7 +3,7 @@ title: Details_ThreadStateException
 second_title: Aspose.Slides for C++ API Reference
 description: Details_ThreadStateException class
 type: docs
-weight: 105
+weight: 131
 url: /system.threading/details_threadstateexception/
 ---
 ## Details_ThreadStateException class

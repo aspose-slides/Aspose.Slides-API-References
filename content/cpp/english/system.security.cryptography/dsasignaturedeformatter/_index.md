@@ -19,6 +19,8 @@ class DSASignatureDeformatter : public System::Security::Cryptography::Asymmetri
 
 | Method | Description |
 | --- | --- |
+|  [DSASignatureDeformatter](./dsasignaturedeformatter/)() | Constructor. |
+|  [DSASignatureDeformatter](./dsasignaturedeformatter/)(const [SharedPtr](../../system/sharedptr/)\<[AsymmetricAlgorithm](../asymmetricalgorithm/)\>&) | Constructor. |
 | virtual **bool** [Equals](../../system/object/equals/)([ptr](../../system/object/ptr/)) | Compares objects using C# [Object.Equals](../../system/object/equals/) semantics. |
 | static std::enable_if\<[IsSmartPtr](../../system/issmartptr/)\<T1\>::value&&[IsSmartPtr](../../system/issmartptr/)\<T2\>::value, **bool**\>::type [Equals](../../system/object/equals/)(T1 const&, T2 const&) | Compares reference type objects in C# style. |
 | static std::enable_if\<\![IsSmartPtr](../../system/issmartptr/)\<T1\>::value&&\![IsSmartPtr](../../system/issmartptr/)\<T2\>::value, **bool**\>::type [Equals](../../system/object/equals/)(T1 const&, T2 const&) | Compares value type objects in C# style. |
@@ -40,8 +42,8 @@ class DSASignatureDeformatter : public System::Security::Cryptography::Asymmetri
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, std::nullptr_t) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of string and nullptr. |
 | **bool** [ReferenceEquals](../../system/object/referenceequals/)([String](../../system/string/) const&, [String](../../system/string/) const&) | Specialization of [Object::ReferenceEquals](../../system/object/referenceequals/) for case of strings. |
 | int [RemovedSharedRefs](../../system/object/removedsharedrefs/)(int) | Decreases shared reference count by specified value. |
-| void [SetHashAlgorithm](./sethashalgorithm/)([String](../../system/string/)) override | NOT IMPLEMENTED. |
-| void [SetKey](./setkey/)([SharedPtr](../../system/sharedptr/)\<[AsymmetricAlgorithm](../asymmetricalgorithm/)\>) override | NOT IMPLEMENTED. |
+| void [SetHashAlgorithm](./sethashalgorithm/)([String](../../system/string/)) override | Sets hash algorithm to use. |
+| void [SetKey](./setkey/)([SharedPtr](../../system/sharedptr/)\<[AsymmetricAlgorithm](../asymmetricalgorithm/)\>) override | Sets key to use for verification. |
 | virtual void [SetTemplateWeakPtr](../../system/object/settemplateweakptr/)(**uint32_t**) | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | int [SharedCount](../../system/object/sharedcount/)() const | Gets current value of shared reference counter. |
 | [Object](../../system/object/) \* [SharedRefAdded](../../system/object/sharedrefadded/)() | Increments shared reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
@@ -49,7 +51,7 @@ class DSASignatureDeformatter : public System::Security::Cryptography::Asymmetri
 | virtual [String](../../system/string/) [ToString](../../system/object/tostring/)() const | Analog of C# [Object.ToString()](../../system/object/tostring/) method. Enables converting custom objects to string. |
 | static const [TypeInfo](../../system/typeinfo/)& [Type](../../system/object/type/)() | Implements C# typeof([System.Object](../../system/object/)) construct. |
 | void [Unlock](../../system/object/unlock/)() | Implements C# lock() statement unlocking. Call directly or use [LockContext](../../system/lockcontext/) sentry object. |
-| **bool** [VerifySignature](./verifysignature/)([ArrayPtr](../../system/arrayptr/)\<**uint8_t**\>, [ArrayPtr](../../system/arrayptr/)\<**uint8_t**\>) override | NOT IMPLEMENTED. |
+| **bool** [VerifySignature](./verifysignature/)([ArrayPtr](../../system/arrayptr/)\<**uint8_t**\>, [ArrayPtr](../../system/arrayptr/)\<**uint8_t**\>) override | Verifies the [DSA](../dsa/) signature of the specified hash. |
 | virtual **bool** [VerifySignature](../asymmetricsignaturedeformatter/verifysignature/)([System::SharedPtr](../../system/sharedptr/)\<[HashAlgorithm](../hashalgorithm/)\>, [System::ArrayPtr](../../system/arrayptr/)\<**uint8_t**\>) | Verifies signature on data. Not implemented. |
 | Detail::SmartPtrCounter \* [WeakRefAdded](../../system/object/weakrefadded/)() | Increments weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |
 | void [WeakRefRemoved](../../system/object/weakrefremoved/)() | Decrements weak reference count. Shouldn't be called directly; instead, use smart pointers or ThisProtector. |

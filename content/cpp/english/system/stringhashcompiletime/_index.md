@@ -3,7 +3,7 @@ title: StringHashCompiletime
 second_title: Aspose.Slides for C++ API Reference
 description: A helper class that generates a hash value from a c-string.
 type: docs
-weight: 1327
+weight: 1379
 url: /system/stringhashcompiletime/
 ---
 ## StringHashCompiletime class

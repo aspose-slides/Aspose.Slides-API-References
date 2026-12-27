@@ -27,7 +27,7 @@ System::WeakReference<T>::WeakReference(std::nullptr_t)
 ## WeakReference\< T \>::WeakReference(const SmartPtr\<T\>&) method
 
 
-Initializes a new instance of the WeakReference class, referencing the specified object.
+Initializes a new instance of the [WeakReference](../../weakreference/) class, referencing the specified object.
 
 ```cpp
 System::WeakReference<T>::WeakReference(const SmartPtr<T> &data)
@@ -43,7 +43,7 @@ System::WeakReference<T>::WeakReference(const SmartPtr<T> &data)
 ## WeakReference\< T \>::WeakReference(const SmartPtr\<T\>&, bool) method
 
 
-Initializes a new instance of the WeakReference class, referencing the specified object.
+Initializes a new instance of the [WeakReference](../../weakreference/) class, referencing the specified object.
 
 ```cpp
 System::WeakReference<T>::WeakReference(const SmartPtr<T> &data, bool trackResurrection)

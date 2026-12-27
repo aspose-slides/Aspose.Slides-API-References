@@ -3,7 +3,7 @@ title: UInt64
 second_title: Aspose.Slides for C++ API Reference
 description: Contains methods to work with the unsigned 64-bit integer.
 type: docs
-weight: 2016
+weight: 2081
 url: /system/uint64/
 ---
 ## UInt64 struct

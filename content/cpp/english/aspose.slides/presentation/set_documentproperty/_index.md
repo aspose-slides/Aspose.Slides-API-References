@@ -12,7 +12,7 @@ url: /aspose.slides/presentation/set_documentproperty/
 Set custom property defined by name.
 
 ```cpp
-void Aspose::Slides::Presentation::set_DocumentProperty(System::String name, System::SharedPtr<System::Object> value) override
+void Aspose::Slides::Presentation::set_DocumentProperty(System::String name, System::SharedPtr<System::Object> value)
 ```
 
 ## Remarks

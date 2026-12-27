@@ -15,6 +15,13 @@ Converts this portion to the automaticaly updated field.
 void Aspose::Slides::Portion::AddField(System::SharedPtr<IFieldType> fieldType) override
 ```
 
+
+### Arguments
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldType | [System::SharedPtr](../../../system/sharedptr/)\<[IFieldType](../../ifieldtype/)\> | The field type. |
+
 ## Portion::AddField(System::String) method
 
 

@@ -3,7 +3,7 @@ title: GetCertContentType()
 second_title: Aspose.Slides for C++ API Reference
 description: Gets the type of certificate contained in the specified byte array.
 type: docs
-weight: 391
+weight: 313
 url: /system.security.cryptography.x509certificates/x509certificate2/getcertcontenttype/
 ---
 ## X509Certificate2::GetCertContentType(const ByteArrayPtr&) method

@@ -18,7 +18,7 @@ virtual SlideSizeType Aspose::Slides::ISlideSize::get_Type()=0
 ## Remarks
 
 
-Assigning any value other than [SlideSizeType::Custom](../../slidesizetype/) adjusts the [System::Drawing::Size](../../../system.drawing/size/) according to the predefined dimensions, while retaining the current [Orientation](../../orientation/). 
+Assigning any value other than [SlideSizeType::Custom](../../slidesizetype/) adjusts the [System::Drawing::Size](../../../system.drawing/size/) according to the predefined dimensions, while retaining the current [ISlideSize::Orientation](../). 
 ## See Also
 
 * Enum [SlideSizeType](../../slidesizetype/)

@@ -3,7 +3,7 @@ title: MakeSharedPtr()
 second_title: Aspose.Slides for C++ API Reference
 description: Converts raw pointer to smart pointer.
 type: docs
-weight: 2926
+weight: 2991
 url: /system/makesharedptr/
 ---
 ## System::MakeSharedPtr(X \*) function

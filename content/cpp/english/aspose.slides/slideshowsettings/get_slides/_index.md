@@ -29,9 +29,6 @@ slidesRange->set_End(3);
 pres->get_SlideShowSettings()->set_Slides(slidesRange);
 ```
 
-
-
-
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

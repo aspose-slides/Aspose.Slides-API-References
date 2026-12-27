@@ -19,9 +19,9 @@ enum class LineAlignment : int8_t
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | -1 |  |
-| Center | 0 |  |
-| Inset | 1 |  |
+| NotDefined | -1 | Not Defined line alignment. |
+| Center | 0 | Center line alignment. |
+| Inset | 1 | Inset line alignment. |
 
 ## See Also
 

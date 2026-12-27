@@ -22,6 +22,10 @@ System::SharedPtr<ITextFrame> Aspose::Slides::Charts::ChartTitle::AddTextFrameFo
 | --- | --- | --- |
 | text | [System::String](../../../system/string/) | Text for a new TextFrameForOverriding. |
 
+### Return Value
+
+The added text frame for overriding.
+
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
